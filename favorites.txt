@@ -1,0 +1,46 @@
+# My favourite channels -> playlists/<source>/my-favorites.m3u
+#
+# One channel name per line, exactly as it appears in the playlist (case and punctuation don't matter).
+# "## Section name" starts a new group in the favourites playlist. Lines starting with "#" are comments.
+# Rebuild with:  python tools/common/make-favorites.py
+# This is a starter list - edit it freely.
+
+## Telugu Entertainment
+Zee Telugu HD
+Maa TV HD
+ETV Telugu HD
+ETV Plus HD
+ETV Life
+ETV Comedy
+ETV Josh
+Telugu One
+
+## Telugu Movies
+Maa Movies HD
+Maa Gold USA
+ETV Cinema HD
+KTV New Movies
+Superfine Films
+
+## Telugu Music
+ETV Music
+ETV Beats
+Maa Music USA
+K Music Telugu
+
+## Telugu News
+TV9 Telugu
+NTV
+TV5 News
+V6 News
+Sakshi TV
+ABN Andhra Jyothi
+ETV AP
+ETV Telangana
+10 TV
+T News
+
+## Devotional
+SVBC Telugu
+Tirumala HD
+Aastha Telugu

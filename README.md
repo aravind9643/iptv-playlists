@@ -3,35 +3,94 @@
 A personal collection of M3U playlists and the tools that build them, organized by source.
 
 ```
-playlists/<source>/   ready-to-use .m3u files
-tools/<source>/       scripts that build or clean up those playlists
+favorites.txt            channels you actually watch -> my-favorites.m3u
+playlists/<source>/      ready-to-use .m3u files
+tools/common/            tools that work on any playlist (stream checker, favourites, helpers)
+tools/<source>/          tools specific to one source
 ```
+
+Every playlist starts with a `# Built <date> · N channels · N streams` line and, where available, a TV-guide link
+(`url-tvg`) plus `tvg-id` tags so players like TiviMate and Kodi can show what's on now.
 
 ## Sources
 
 ### bhoomtv
 
-| File | Contents |
+<!-- STATS:bhoomtv -->
+| Playlist | Channels | Streams | Groups | Built |
+|---|---:|---:|---:|---|
+| [`all-channels-by-category.m3u`](playlists/bhoomtv/all-channels-by-category.m3u) | 1440 | 2247 | 29 | - |
+| [`all-channels-by-language.m3u`](playlists/bhoomtv/all-channels-by-language.m3u) | 1392 | 2071 | 49 | 2026-12-08 |
+| [`my-favorites.m3u`](playlists/bhoomtv/my-favorites.m3u) | 30 | 78 | 5 | 2026-12-08 |
+| [`telugu-tv-and-news.m3u`](playlists/bhoomtv/telugu-tv-and-news.m3u) | 138 | 210 | 5 | 2026-12-08 |
+| [`telugu-tv-only.m3u`](playlists/bhoomtv/telugu-tv-only.m3u) | 97 | 139 | 4 | 2026-12-08 |
+<!-- /STATS:bhoomtv -->
+
+| Playlist | What's in it |
 |---|---|
-| `playlists/bhoomtv/all-channels-by-language.m3u` | All channels, grouped as **Language \| Genre** (Telugu first), duplicates removed |
-| `playlists/bhoomtv/all-channels-by-category.m3u` | All channels, raw output grouped by site category |
-| `playlists/bhoomtv/telugu-tv-and-news.m3u` | Telugu TV + Telugu News |
-| `playlists/bhoomtv/telugu-tv-only.m3u` | Telugu TV only (no news), direct streams |
+| `all-channels-by-language.m3u` | **Main playlist.** Every channel, grouped `Telugu \| News`, `Telugu \| Movies`, … (Telugu first) |
+| `all-channels-by-category.m3u` | Raw download from the builder, grouped by the site's own categories. Input for the tools |
+| `telugu-tv-and-news.m3u` | All Telugu groups |
+| `telugu-tv-only.m3u` | Telugu groups without news |
+| `my-favorites.m3u` | Only the channels listed in `favorites.txt` |
+
+**Refreshing the playlists**
+
+1. Install `tools/bhoomtv/playlist-builder.user.js` in Tampermonkey, open the site, tick all categories,
+   choose *Group by: Site category*, click **Build playlist**, then **Download .m3u**.
+   It saves `all-channels-by-category.m3u` — put it in `playlists/bhoomtv/`.
+2. Rebuild everything else:
+   ```
+   python tools/bhoomtv/update-playlists.py --check
+   ```
+   (`--check` also removes dead streams; leave it out for a quick rebuild.)
+3. Commit and push.
 
 **Tools**
 
-- `tools/bhoomtv/playlist-builder.user.js` — Tampermonkey userscript. Adds a panel on the source site to pick categories and download an organized playlist. Install it in Tampermonkey, open the site, choose categories, click **Build playlist**, then **Download .m3u**.
-- `tools/bhoomtv/organize-playlist.py` — regroups an existing playlist into Language | Genre groups:
-  ```
-  python tools/bhoomtv/organize-playlist.py playlists/bhoomtv/all-channels-by-category.m3u playlists/bhoomtv/all-channels-by-language.m3u
-  ```
+| Tool | Does |
+|---|---|
+| `tools/bhoomtv/playlist-builder.user.js` | Tampermonkey panel on the site: pick categories, build and download a playlist |
+| `tools/bhoomtv/update-playlists.py` | Runs every step below in order and refreshes the stats table above |
+| `tools/bhoomtv/organize-playlist.py` | Regroups a playlist into `Language \| Genre`, cleans names, removes duplicates, adds TV-guide ids |
+| `tools/bhoomtv/rules.json` | **All grouping rules in one place**: languages, keywords, manual fixes (`overrides`) and TV-guide id fixes |
+| `tools/bhoomtv/sync-builder-rules.py` | Copies `rules.json` into the userscript — run after editing the rules, then update the script in Tampermonkey |
+
+### Fixing a channel's group or TV guide
+
+Edit `tools/bhoomtv/rules.json`:
+
+```json
+"overrides": { "Some Channel": {"language": "Telugu", "genre": "Music"} },
+"epg": { "ids": { "TV9 Telugu": "TV9.Telugu.News.in" } }
+```
+
+then run `python tools/bhoomtv/update-playlists.py` (and `sync-builder-rules.py` if you use the builder).
+
+## Common tools
+
+**Stream checker** — `tools/common/check-streams.py`
+
+```
+python tools/common/check-streams.py playlists/bhoomtv/all-channels-by-language.m3u          # report only
+python tools/common/check-streams.py playlists/bhoomtv/all-channels-by-language.m3u --fix    # remove dead streams
+```
+
+Each stream is **ok**, **dead** (404 / server gone — removed by `--fix`) or **unknown** (403, timeout — kept, because
+many servers simply refuse scripts; add `--strict` to remove these too). A full per-stream report goes to `tools/.cache/`.
+
+**Favourites** — edit `favorites.txt` (one channel per line, `## Section` for groups), then:
+
+```
+python tools/common/make-favorites.py
+```
 
 ## Using a playlist
 
-Open the `.m3u` in VLC, Kodi, TiviMate or any IPTV player. Stream links change over time; rebuild with the tools to refresh them.
+Open the `.m3u` in VLC, Kodi, TiviMate or any IPTV player. Stream links change over time; refresh with the steps above.
 
 ## Adding a new source
 
-1. Put playlists in `playlists/<source>/`.
-2. Put any build scripts in `tools/<source>/`.
+1. Put playlists in `playlists/<source>/` and source-specific scripts in `tools/<source>/`.
+2. Reuse `tools/common/` (`m3u.py`, `check-streams.py`, `make-favorites.py --source ... --out ...`).
 3. Add a section for it above.

@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         BhoomTV M3U Builder
 // @namespace    local.playlists
-// @version      2.0
+// @version      2.1
 // @description  Panel on bhoomtv.org that builds an organized M3U playlist (Language | Genre groups) from chosen categories.
 // @match        https://bhoomtv.org/*
 // @grant        none
@@ -18,44 +18,15 @@
   const saved = JSON.parse(localStorage.getItem(STORE) || '{}');
   const save = (patch) => localStorage.setItem(STORE, JSON.stringify(Object.assign(saved, patch)));
 
-  /* ================= classification (same rules as organize-playlist.py) ================= */
-  const LANGS = ['Telugu', 'Tamil', 'Hindi', 'Kannada', 'Malayalam', 'Bengali', 'Marathi', 'Gujarati', 'Punjabi',
-    'Odia', 'Bhojpuri', 'Rajasthani', 'Nepali', 'Sinhala', 'Urdu', 'English'];
-  const GENRES = ['News', 'Entertainment', 'Movies', 'Music', 'Kids', 'Devotional', 'Infotainment', 'Sports', 'Regional'];
-  // site category -> [language, genre]; null = infer from the channel name
-  const CAT_MAP = {
-    'Telugu TV': ['Telugu', null], 'Telugu News': ['Telugu', 'News'],
-    'Tamil TV': ['Tamil', null], 'Tamil News': ['Tamil', 'News'], 'Tamil Local TV': ['Tamil', 'Regional'],
-    'Hindi TV': ['Hindi', null], 'Hindi News': ['Hindi', 'News'], 'National News': ['Hindi', 'News'],
-    'Malayalam TV': ['Malayalam', null], 'Malayalam News': ['Malayalam', 'News'],
-    'Kannada TV': ['Kannada', null], 'Bengali TV': ['Bengali', null], 'Marathi TV': ['Marathi', null],
-    'Gujarati TV': ['Gujarati', null], 'Punjabi TV': ['Punjabi', null], 'Oriya TV': ['Odia', null],
-    'Bhojpuri TV': ['Bhojpuri', null], 'Rajasthan TV': ['Rajasthani', null], 'Nepali TV': ['Nepali', null],
-    'Sri Lankan TV': ['Sinhala', null], 'English TV': ['English', null], 'World News': ['English', 'News'],
-    'Kids': [null, 'Kids'], 'Movies': [null, 'Movies'], 'Music': [null, 'Music'], 'Sports': [null, 'Sports'],
-    'Devotional TV': [null, 'Devotional'], 'Infotainment': [null, 'Infotainment'], 'Entertainment': [null, 'Entertainment'],
-  };
-  const LANG_WORDS = [
-    ['Telugu', /telugu|gemini|\bmaa\b|star ?maa|\betv\b|tollywood|cinemalu|svbc|janapadalu|saptagiri|yadagiri/i],
-    ['Tamil', /tamil|\bsun (tv|music|news|life)|kollywood|vijay|polimer|kalaignar|thanthi|podhigai/i],
-    ['Malayalam', /malayalam|asianet|mazhavil|surya|\bkerala|manorama|mathrubhumi/i],
-    ['Kannada', /kannada|udaya|suvarna|sandalwood|chandana/i],
-    ['Bengali', /bangla|bengali|kolkata/i], ['Marathi', /marathi|maharashtra|sahyadri/i],
-    ['Gujarati', /gujarat|girnar/i], ['Punjabi', /punjab|\bptc\b/i], ['Odia', /odia|oriya|odisha/i],
-    ['Bhojpuri', /bhojpuri/i], ['Nepali', /nepal/i], ['Sinhala', /sinhala|sri lanka|sirasa|hiru|derana/i],
-    ['Urdu', /urdu/i],
-    ['Hindi', /hindi|\bdd (national|news)|bollywood|aaj tak|\bzee (tv|cinema|anmol)|sony (sab|max)|\bb4u/i],
-    ['English', /english|\bbbc|\bcnn|bloomberg|al jazeera|\bnhk|france 24|\bdw\b|euronews|sky news|\bcbc/i],
-  ];
-  const GENRE_WORDS = [
-    ['News', /news|samachar|\btv9\b|\bntv\b|\bv6\b|sakshi|\babn\b|\bhmtv|\btv5\b|10 ?tv|aaj tak/i],
-    ['Kids', /kids|cartoon|pogo|\bnick|disney|chintu|chutti|kochu|hungama|sonic|\bcn\b/i],
-    ['Devotional', /bhakt|bhakti|devotion|aastha|sanskar|\bsvbc|\bgod\b|darshan|keerthana|tirumala|shubh/i],
-    ['Movies', /movie|cinema|cinemalu|\bfilms?\b|multiplex|talkies/i],
-    ['Music', /music|musix|\bbeats|songs|\bhits\b|\b9xm|janapadalu|folk/i],
-    ['Sports', /sport|cricket|football|wwe/i],
-    ['Infotainment', /discovery|animal planet|nat ?geo|history|\bfood|health|travel|docu/i],
-  ];
+  /* ================= classification rules =================
+     Generated from tools/bhoomtv/rules.json by tools/bhoomtv/sync-builder-rules.py - edit rules.json, then run that script. */
+  // RULES-START
+  const RULES = {"languages": ["Telugu", "Tamil", "Hindi", "Kannada", "Malayalam", "Bengali", "Marathi", "Gujarati", "Punjabi", "Odia", "Bhojpuri", "Rajasthani", "Nepali", "Sinhala", "Urdu", "English"], "preferred_language": "Telugu", "genres": ["News", "Entertainment", "Movies", "Music", "Kids", "Devotional", "Infotainment", "Sports", "Regional"], "min_group_size": 3, "site_categories": {"Telugu TV": ["Telugu", null], "Telugu News": ["Telugu", "News"], "Tamil TV": ["Tamil", null], "Tamil News": ["Tamil", "News"], "Tamil Local TV": ["Tamil", "Regional"], "Hindi TV": ["Hindi", null], "Hindi News": ["Hindi", "News"], "National News": ["Hindi", "News"], "Malayalam TV": ["Malayalam", null], "Malayalam News": ["Malayalam", "News"], "Kannada TV": ["Kannada", null], "Bengali TV": ["Bengali", null], "Marathi TV": ["Marathi", null], "Gujarati TV": ["Gujarati", null], "Punjabi TV": ["Punjabi", null], "Oriya TV": ["Odia", null], "Bhojpuri TV": ["Bhojpuri", null], "Rajasthan TV": ["Rajasthani", null], "Nepali TV": ["Nepali", null], "Sri Lankan TV": ["Sinhala", null], "English TV": ["English", null], "World News": ["English", "News"], "Doordarshan TV": [null, null], "Kids": [null, "Kids"], "Movies": [null, "Movies"], "Music": [null, "Music"], "Sports": [null, "Sports"], "Devotional TV": [null, "Devotional"], "Infotainment": [null, "Infotainment"], "Entertainment": [null, "Entertainment"]}, "doordarshan_default_language": "Hindi", "language_keywords": [["Telugu", "telugu|gemini|\\bmaa\\b|star ?maa|\\betv\\b|tollywood|cinemalu|svbc|janapadalu|saptagiri|yadagiri"], ["Tamil", "tamil|\\bsun (tv|music|news|life)|kollywood|vijay|polimer|kalaignar|thanthi|podhigai"], ["Malayalam", "malayalam|asianet|mazhavil|surya|\\bkerala|manorama|mathrubhumi"], ["Kannada", "kannada|udaya|suvarna|sandalwood|chandana"], ["Bengali", "bangla|bengali|kolkata"], ["Marathi", "marathi|maharashtra|sahyadri"], ["Gujarati", "gujarat|girnar"], ["Punjabi", "punjab|\\bptc\\b"], ["Odia", "odia|oriya|odisha"], ["Bhojpuri", "bhojpuri"], ["Nepali", "nepal"], ["Sinhala", "sinhala|sri lanka|sirasa|hiru|derana"], ["Urdu", "urdu"], ["Hindi", "hindi|\\bdd (national|news)|bollywood|aaj tak|\\bzee (tv|cinema|anmol)|sony (sab|max)|\\bb4u"], ["English", "english|\\bbbc|\\bcnn|bloomberg|al jazeera|\\bnhk|france 24|\\bdw\\b|euronews|sky news|\\bcbc"]], "genre_keywords": [["News", "news|samachar|\\btv9\\b|\\bntv\\b|\\bv6\\b|sakshi|\\babn\\b|\\bhmtv|\\btv5\\b|10 ?tv|aaj tak"], ["Kids", "kids|cartoon|pogo|\\bnick|disney|chintu|chutti|kochu|hungama|sonic|\\bcn\\b"], ["Devotional", "bhakt|bhakti|devotion|aastha|sanskar|\\bsvbc|\\bgod\\b|darshan|keerthana|tirumala|shubh"], ["Movies", "movie|cinema|cinemalu|\\bfilms?\\b|multiplex|talkies"], ["Music", "music|musix|\\bbeats|songs|\\bhits\\b|\\b9xm|janapadalu|folk"], ["Sports", "sport|cricket|football|wwe"], ["Infotainment", "discovery|animal planet|nat ?geo|history|\\bfood|health|travel|docu"]], "overrides": {"Example Channel Name": {"language": "Telugu", "genre": "Music"}}, "epg": {"url": "https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz", "ids": {"TV9 Telugu": "TV9.Telugu.News.in", "SVBC Telugu": "SVBC.in"}}};
+  // RULES-END
+  const LANGS = RULES.languages, GENRES = RULES.genres, CAT_MAP = RULES.site_categories;
+  const LANG_WORDS = RULES.language_keywords.map(([l, rx]) => [l, new RegExp(rx, 'i')]);
+  const GENRE_WORDS = RULES.genre_keywords.map(([g, rx]) => [g, new RegExp(rx, 'i')]);
+  const OVERRIDES = Object.fromEntries(Object.entries(RULES.overrides || {}).filter(([k]) => !k.startsWith('Example')));
   const find = (table, text) => (table.find(([, rx]) => rx.test(text)) || [null])[0];
 
   function realName(channel, label) {
@@ -64,17 +35,18 @@
     const name = l && l.length > 2 && !/^stream \d+$/i.test(l) ? l : channel; // the stream's own label often names the real channel
     return { name: name.replace(/\s+/g, ' ').trim(), geo };
   }
-  function classify(cats, text) {
+  function classify(cats, text, name) {
     let lang = null, genre = null;
     for (const c of cats) {               // language categories win over genre categories
       const [l, g] = CAT_MAP[c] || [null, null];
       if (l && !lang) lang = l;
       if (g && (!genre || genre === 'Entertainment' || genre === 'Regional')) genre = g;
     }
-    if (cats.includes('Doordarshan TV')) lang = lang || find(LANG_WORDS, text) || 'Hindi';
+    if (cats.includes('Doordarshan TV')) lang = lang || find(LANG_WORDS, text) || RULES.doordarshan_default_language;
     lang = lang || find(LANG_WORDS, text);
     if (!genre || genre === 'Regional' || genre === 'Entertainment') genre = find(GENRE_WORDS, text) || genre || 'Entertainment';
-    return { lang, genre };
+    const o = OVERRIDES[name] || {};
+    return { lang: o.language || lang, genre: o.genre || genre };
   }
   const isDirect = (u) => /\.(m3u8|mpd)(\?|$)/i.test(u) && !/play(er)?\.php/i.test(u);
   const q = (s) => String(s).replace(/"/g, "'");
@@ -146,7 +118,7 @@
   window.__bhoomBuilder = { show };
 
   // restore options
-  const opts = { mode: 'org', pref: 'Telugu', direct: true, first: false, dedupe: true, real: true, par: '2', delay: '300', ...saved.opts };
+  const opts = { mode: 'org', pref: RULES.preferred_language, direct: true, first: false, dedupe: true, real: true, par: '2', delay: '300', ...saved.opts };
   $('bmb-mode').value = opts.mode; $('bmb-pref').value = opts.pref; $('bmb-direct').checked = opts.direct;
   $('bmb-first').checked = opts.first; $('bmb-dedupe').checked = opts.dedupe; $('bmb-real').checked = opts.real;
   $('bmb-par').value = opts.par; $('bmb-delay').value = opts.delay;
@@ -263,7 +235,7 @@
         const rn = o.real ? realName(ch.name, s.label) : { name: ch.name, geo: /geo ?lock/i.test(s.label) };
         let group;
         if (o.mode === 'org') {
-          const { lang, genre } = classify(cats, `${rn.name} ${ch.name}`);
+          const { lang, genre } = classify(cats, `${rn.name} ${ch.name}`, rn.name);
           group = lang ? `${lang} | ${genre}` : genre;
         } else group = cats.join(' · ');
         if (!isDirect(s.url)) group += ' (Web player)';
@@ -272,7 +244,7 @@
     }
     if (o.mode === 'org') { // fold tiny language sub-groups (<3 channels) into "<Lang> | Entertainment"
       const size = {}; rows.forEach((r) => { (size[r.group] ||= new Set()).add(r.name); });
-      rows.forEach((r) => { const [l, g] = r.group.split(' | '); if (g && !/^(News|Entertainment)/.test(g) && size[r.group].size < 3) r.group = `${l} | Entertainment`; });
+      rows.forEach((r) => { const [l, g] = r.group.split(' | '); if (g && !/^(News|Entertainment)/.test(g) && size[r.group].size < RULES.min_group_size) r.group = `${l} | Entertainment`; });
     }
     const langRank = (r) => { if (o.pref && r.lang === o.pref) return -1; const i = LANGS.indexOf(r.lang); return i < 0 ? 99 : i; };
     const genreRank = (r) => { const g = r.group.split(' | ').pop().replace(' (Web player)', ''); const i = GENRES.indexOf(g); return (i < 0 ? 50 : i) + (r.group.includes('(Web player)') ? 100 : 0); };
@@ -282,7 +254,7 @@
     // number backup streams of the same channel within a group
     const tally = {}, idx = {};
     rows.forEach((r) => { const k = r.group + '\u0000' + r.name; tally[k] = (tally[k] || 0) + 1; });
-    const lines = ['#EXTM3U'];
+    const lines = [];
     const groups = new Map();
     for (const r of rows) {
       const k = r.group + '\u0000' + r.name; idx[k] = (idx[k] || 0) + 1;
@@ -290,7 +262,9 @@
       lines.push(`#EXTINF:-1 tvg-name="${q(r.name)}" tvg-logo="${r.logo}" group-title="${q(r.group)}",${title}`, r.url);
       groups.set(r.group, (groups.get(r.group) || 0) + 1);
     }
-    return { text: lines.join('\n') + '\n', streams: rows.length, groups, dupes };
+    const channels = Object.keys(tally).length;
+    const stamp = `# Built ${new Date().toISOString().slice(0, 10)} · ${channels} channels · ${rows.length} streams · ${groups.size} groups`;
+    return { text: ['#EXTM3U', stamp, ...lines].join('\n') + '\n', streams: rows.length, groups, dupes };
   }
 
   $('bmb-go').onclick = async () => {
@@ -331,10 +305,21 @@
   $('bmb-dl').onclick = () => {
     const a = document.createElement('a');
     a.href = URL.createObjectURL(new Blob([result], { type: 'audio/x-mpegurl' }));
-    const sel = checked().map((i) => i.dataset.name.split(' ')[0].toLowerCase());
-    a.download = `bhoomtv_${sel.length > 3 ? 'mixed' : [...new Set(sel)].join('_')}_${new Date().toISOString().slice(0, 10)}.m3u`;
+    a.download = fileName();
     a.click();
   };
+  // File names match the repo: all-channels-by-language.m3u, telugu-tv-and-news.m3u, telugu-tv-only.m3u ...
+  function fileName() {
+    const slug = (s) => s.toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+    const all = $('bmb-cats').querySelectorAll('input').length;
+    const sel = checked().map((i) => slug(i.dataset.name));
+    const mode = $('bmb-mode').value;
+    if (sel.length >= all - 1) return mode === 'org' ? 'all-channels-by-language.m3u' : 'all-channels-by-category.m3u';
+    if (sel.length === 1) return `${sel[0]}-only.m3u`;
+    const first = sel[0].split('-')[0];                       // "telugu-tv" + "telugu-news" -> "telugu-tv-and-news"
+    if (sel.every((s) => s.startsWith(first + '-'))) return `${first}-${sel.map((s) => s.slice(first.length + 1)).join('-and-')}.m3u`;
+    return sel.length <= 3 ? `${sel.join('-and-')}.m3u` : 'mixed-channels.m3u';
+  }
   $('bmb-copy').onclick = async () => { await navigator.clipboard.writeText(result); status('Copied to clipboard'); };
 
   loadCategories().catch((e) => ($('bmb-cats').textContent = 'Failed to load categories: ' + e.message));

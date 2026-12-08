@@ -1,0 +1,4 @@
+# Store and check out text files with LF endings on every OS (stops the CRLF warnings).
+* text=auto eol=lf
+*.m3u text eol=lf
+*.gz binary
