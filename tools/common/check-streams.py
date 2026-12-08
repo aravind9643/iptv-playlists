@@ -2,7 +2,7 @@
 
 Usage:
   python tools/common/check-streams.py PLAYLIST.m3u                 # report only
-  python tools/common/check-streams.py PLAYLIST.m3u --fix           # rewrite the playlist without dead streams
+  python tools/common/check-streams.py PLAYLIST.m3u --fix           # drop dead streams, fastest working backup first
   python tools/common/check-streams.py PLAYLIST.m3u --fix --out clean.m3u
 Options: --workers 32  --timeout 10
 
@@ -70,7 +70,7 @@ def renumber(entries):
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("playlist")
-    ap.add_argument("--fix", action="store_true", help="remove dead streams")
+    ap.add_argument("--fix", action="store_true", help="remove dead streams and put each channel's fastest working stream first")
     ap.add_argument("--out", help="write the cleaned playlist here instead of overwriting")
     ap.add_argument("--strict", action="store_true", help="also remove 'unknown' streams (403, timeouts)")
     ap.add_argument("--workers", type=int, default=32)
@@ -100,8 +100,16 @@ def main():
         if not alive:
             dead_channels.append(f"{group} / {name}")
         keep.extend(alive)
-    order = {id(e): i for i, e in enumerate(entries)}
-    keep.sort(key=lambda e: order[id(e)])
+    # Channels keep their place in the playlist; inside a channel the best stream goes first:
+    # working ones fastest-first, then 'unknown', then anything else.
+    first_pos = {}
+    for i, e in enumerate(entries):
+        first_pos.setdefault((e.group, e.name), i)
+    def best_first(e):
+        status, why = results[e.url]
+        ms = int(why[:-2]) if status == "ok" and why.endswith("ms") else 10**9
+        return (first_pos[(e.group, e.name)], {"ok": 0, "unknown": 1}.get(status, 2), ms)
+    keep.sort(key=best_first)
 
     tally = defaultdict(int)
     for s, _ in results.values():
@@ -121,7 +129,7 @@ def main():
 
     if a.fix:
         renumber(keep)
-        comments = [m3u.stamp(keep, f" · checked {time.strftime('%Y-%m-%d')}: {len(entries) - len(keep)} dead streams removed")]
+        comments = [m3u.stamp(keep, f" · checked {time.strftime('%Y-%m-%d')}: {len(entries) - len(keep)} dead streams removed, fastest stream first")]
         m3u.write(a.out or a.playlist, keep, header, comments)
         print(f"Wrote {len(keep)} streams ({len(entries) - len(keep)} removed) ->", a.out or a.playlist)
 

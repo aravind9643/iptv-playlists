@@ -5,6 +5,7 @@ Usage:
                                         [--out playlists/bhoomtv/my-favorites.m3u]
 
 Every stream of each listed channel is kept (backups numbered), in the order of the list.
+Channels are numbered 1, 2, 3... in list order (tvg-chno), so you can jump to them with the remote.
 "## Section" lines in the list become the playlist groups. Names that aren't found are reported.
 """
 import argparse
@@ -40,16 +41,17 @@ def main():
     for e in entries:
         by_name.setdefault(m3u.norm(e.name), []).append(e)
 
-    out, missing = [], []
+    out, missing, number = [], [], 0
     for section, wanted in read_list(a.list):
         streams = by_name.get(m3u.norm(wanted))
         if not streams:
             missing.append(wanted)
             continue
+        number += 1                      # channel number = position in favorites.txt (type it on the remote)
         for i, e in enumerate(streams, 1):
             geo = " [Geo]" if "[Geo]" in e.title else ""
             title = e.name + (f" ({i})" if len(streams) > 1 else "") + geo
-            out.append(m3u.Entry(title, e.url, {**e.attrs, "group-title": section}))
+            out.append(m3u.Entry(title, e.url, {**e.attrs, "tvg-chno": str(number), "group-title": section}))
 
     m3u.write(a.out, out, header, [m3u.stamp(out, f" · from {os.path.basename(a.source)}")])
     print(m3u.stamp(out), "->", os.path.relpath(a.out, ROOT))

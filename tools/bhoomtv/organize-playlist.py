@@ -1,7 +1,7 @@
 """Regroup a BhoomTV playlist into "Language | Genre" groups, add TV-guide ids and a build stamp.
 
 Usage:
-  python tools/bhoomtv/organize-playlist.py [input.m3u] [output.m3u] [--no-epg]
+  python tools/bhoomtv/organize-playlist.py [input.m3u] [output.m3u] [--no-epg] [--no-logos]
 
 Defaults: playlists/bhoomtv/all-channels-by-category.m3u -> playlists/bhoomtv/all-channels-by-language.m3u
 Grouping rules and manual fixes live in tools/bhoomtv/rules.json.
@@ -17,6 +17,7 @@ ROOT = os.path.abspath(os.path.join(HERE, "..", ".."))
 sys.path.insert(0, os.path.join(HERE, "..", "common"))
 import m3u  # noqa: E402
 import epg  # noqa: E402
+import logos  # noqa: E402
 
 RULES = json.load(open(os.path.join(HERE, "rules.json"), encoding="utf-8"))
 LANGS, GENRES = RULES["languages"], RULES["genres"]
@@ -91,30 +92,40 @@ def main(argv):
         return (li, lang or "~", GENRES.index(genre) if genre in GENRES else len(GENRES), genre)
 
     use_epg = "--no-epg" not in argv
-    index, manual_ids, matched = {}, RULES["epg"].get("ids", {}), 0
-    if use_epg:
+    indexes, guides, manual_ids, matched = [], [], RULES["epg"].get("ids", {}), 0
+    if use_epg:                              # guides are optional; a failed download never blocks a rebuild
+        indexes, guides = epg.build_indexes(RULES["epg"]["urls"])
+        use_epg = bool(guides)
+    logo_index, better_logos = {}, 0
+    if "--no-logos" not in argv:
         try:
-            index = epg.build_index(epg.load_guide(RULES["epg"]["url"]))
-        except Exception as ex:  # guide is optional; never block a rebuild on it
-            print("EPG skipped:", ex)
-            use_epg = False
+            logo_index = logos.build_index()
+        except Exception as ex:
+            print("Logo database skipped:", ex)
 
     out = []
     for key in sorted(groups, key=order):
         group = f"{key[0]} | {key[1]}" if key[0] else key[1]
         for name in sorted(groups[key], key=str.casefold):
             streams = groups[key][name]
-            logo = next((e.attrs.get("tvg-logo") for e, _ in streams if e.attrs.get("tvg-logo")), "")
-            tvg_id = epg.match(name, index, manual_ids) if use_epg else ""
+            site_logo = next((e.attrs.get("tvg-logo") for e, _ in streams if e.attrs.get("tvg-logo")), "")
+            # try "NTV Telugu" before "NTV", and "ETV HD" (language word removed) after "ETV Telugu HD"
+            lang = key[0] or ""
+            names = [f"{name} {lang}", name, re.sub(r"\s*\b" + re.escape(lang) + r"\b", "", name).strip()] if lang else [name]
+            logo = next((u for n in names if (u := logos.match(n, logo_index))), None) if logo_index else None
+            better_logos += bool(logo)
+            logo = logo or site_logo             # square logo when known, else the site's poster
+            tvg_id = (manual_ids.get(name) or next((i for n in names if (i := epg.match(n, indexes))), "")) if use_epg else ""
             matched += bool(tvg_id)
             for i, (e, geo) in enumerate(streams, 1):
                 title = name + (f" ({i})" if len(streams) > 1 else "") + (" [Geo]" if geo else "")
                 out.append(m3u.Entry(title, e.url, {"tvg-id": tvg_id or "", "tvg-name": name, "tvg-logo": logo, "group-title": group}))
 
-    header = {"url-tvg": RULES["epg"]["url"]} if use_epg else {}
+    header = {"url-tvg": ",".join(guides)} if use_epg else {}
     channels = sum(len(v) for v in groups.values())
     m3u.write(dst, out, header, [m3u.stamp(out, f" · TV guide for {matched}/{channels} channels" if use_epg else "")])
-    print(m3u.stamp(out), f"· {dupes} duplicate URLs removed", f"· EPG matched {matched}/{channels}" if use_epg else "", "->", os.path.relpath(dst, ROOT))
+    print(m3u.stamp(out), f"· {dupes} duplicate URLs removed", f"· EPG matched {matched}/{channels}" if use_epg else "",
+          f"· square logos {better_logos}/{channels}", "->", dst)
 
 
 if __name__ == "__main__":

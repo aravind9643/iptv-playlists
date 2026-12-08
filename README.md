@@ -9,8 +9,21 @@ tools/common/            tools that work on any playlist (stream checker, favour
 tools/<source>/          tools specific to one source
 ```
 
-Every playlist starts with a `# Built <date> · N channels · N streams` line and, where available, a TV-guide link
-(`url-tvg`) plus `tvg-id` tags so players like TiviMate and Kodi can show what's on now.
+Every playlist starts with a `# Built <date> · N channels · N streams` line and, where available:
+
+- **Two TV guides** in `url-tvg` (iptv-epg.org + epgshare01) plus `tvg-id` tags, so TiviMate / Kodi show what's on now
+- **Square channel logos** from the [iptv-org](https://github.com/iptv-org/database) database
+- **Fastest working stream first** for channels with several streams (after a `--check` run)
+- **Channel numbers** (`tvg-chno`) in `my-favorites.m3u`, in the order of `favorites.txt`
+
+The playlists are **refreshed automatically every Monday** by a GitHub Action (dead streams removed, stats updated);
+every push is checked by CI (unit tests + playlist validation).
+
+> **Disclaimer:** this repository hosts no video. The playlists only contain links to streams that are already
+> publicly available on the internet, collected for personal use. All channel names, logos and content belong to
+> their owners. If you own a stream and want it removed, open an issue.
+>
+> The code is MIT-licensed — see [LICENSE](LICENSE).
 
 ## Sources
 
@@ -20,10 +33,10 @@ Every playlist starts with a `# Built <date> · N channels · N streams` line an
 | Playlist | Channels | Streams | Groups | Built | Link for IPTV apps |
 |---|---:|---:|---:|---|---|
 | [`all-channels-by-category.m3u`](playlists/bhoomtv/all-channels-by-category.m3u) | 1440 | 2247 | 29 | - | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/all-channels-by-category.m3u` |
-| [`all-channels-by-language.m3u`](playlists/bhoomtv/all-channels-by-language.m3u) | 1392 | 2071 | 49 | 2026-12-08 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/all-channels-by-language.m3u` |
+| [`all-channels-by-language.m3u`](playlists/bhoomtv/all-channels-by-language.m3u) | 1393 | 2070 | 49 | 2026-12-08 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/all-channels-by-language.m3u` |
 | [`my-favorites.m3u`](playlists/bhoomtv/my-favorites.m3u) | 30 | 78 | 5 | 2026-12-08 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/my-favorites.m3u` |
 | [`telugu-tv-and-news.m3u`](playlists/bhoomtv/telugu-tv-and-news.m3u) | 138 | 210 | 5 | 2026-12-08 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/telugu-tv-and-news.m3u` |
-| [`telugu-tv-only.m3u`](playlists/bhoomtv/telugu-tv-only.m3u) | 97 | 139 | 4 | 2026-12-08 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/telugu-tv-only.m3u` |
+| [`telugu-tv-only.m3u`](playlists/bhoomtv/telugu-tv-only.m3u) | 96 | 138 | 4 | 2026-12-08 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/telugu-tv-only.m3u` |
 <!-- /STATS:bhoomtv -->
 
 | Playlist | What's in it |
@@ -95,7 +108,21 @@ https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoo
 ```
 
 The app picks up every update pushed to this repo. The TV guide is linked inside each playlist (`url-tvg`); if your
-app doesn't read it, add this EPG URL manually: `https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz`.
+app doesn't read it, add these EPG URLs manually:
+
+```
+https://iptv-epg.org/files/epg-in.xml.gz
+https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz
+```
+
+## Development
+
+```
+python -m unittest discover tests      # run the tests
+```
+
+`.github/workflows/ci.yml` runs them on every push; `.github/workflows/update-playlists.yml` rebuilds the playlists
+weekly (or on demand from the Actions tab).
 
 ## Adding a new source
 

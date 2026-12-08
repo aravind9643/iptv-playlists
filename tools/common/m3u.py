@@ -37,7 +37,7 @@ def read(path):
     return header, entries
 
 
-ATTR_ORDER = ["tvg-id", "tvg-name", "tvg-logo", "group-title"]
+ATTR_ORDER = ["tvg-id", "tvg-chno", "tvg-name", "tvg-logo", "group-title"]
 
 
 def write(path, entries, header=None, comments=()):

@@ -1,4 +1,7 @@
-"""Match channel names to XMLTV guide ids so IPTV players can show 'now / next'."""
+"""Match channel names to XMLTV guide ids so IPTV players can show 'now / next'.
+
+Several guides can be combined: ids are looked up guide by guide, in the order given.
+"""
 import gzip
 import os
 import re
@@ -9,30 +12,36 @@ from m3u import norm
 
 CACHE_DIR = os.path.join(os.path.dirname(__file__), "..", ".cache")
 SUFFIXES = ["hd", "sd", "4k", "us", "usa", "uk", "in", "india", "international", "intl", "tv", "channel", "live"]
+PREFIXES = ["star", "sun"]          # "STAR MAA" ~ "Maa", "Sun Gemini" ~ "Gemini"
 
 
-def load_guide(url, max_age_hours=24):
-    """Return {epg_id: [display names]} from an XMLTV guide (cached for a day)."""
+def fetch(url, max_age_hours=24):
+    """Download url into tools/.cache (re-used for a day) and return the local path."""
     os.makedirs(CACHE_DIR, exist_ok=True)
-    path = os.path.join(CACHE_DIR, re.sub(r"[^\w.]", "_", url.rsplit("/", 1)[-1]))
+    path = os.path.join(CACHE_DIR, re.sub(r"[^\w.]", "_", url.split("://", 1)[-1]))
     if not os.path.exists(path) or time.time() - os.path.getmtime(path) > max_age_hours * 3600:
         req = urllib.request.Request(url, headers={"User-Agent": "iptv-playlists/1.0"})
-        with urllib.request.urlopen(req, timeout=120) as r, open(path, "wb") as f:
-            f.write(r.read())
-    opener = gzip.open if path.endswith(".gz") else open
+        with urllib.request.urlopen(req, timeout=180) as r:
+            data = r.read()
+        with open(path, "wb") as f:
+            f.write(data)
+    return path
+
+
+def load_guide(url):
+    """Return {epg_id: [display names]} from an XMLTV guide (gzip or plain)."""
+    raw = open(fetch(url), "rb").read()
+    text = (gzip.decompress(raw) if raw[:2] == b"\x1f\x8b" else raw).decode("utf-8", "replace")
     guide = {}
-    with opener(path, "rt", encoding="utf-8", errors="replace") as f:
-        text = f.read()
-    for cid, body in re.findall(r'<channel id="([^"]+)">(.*?)</channel>', text, re.S):
-        guide[cid] = re.findall(r"<display-name[^>]*>([^<]+)</display-name>", body)
+    for cid, body in re.findall(r'<channel id="([^"]+)"[^>]*>(.*?)</channel>', text, re.S):
+        names = re.findall(r"<display-name[^>]*>([^<]+)</display-name>", body)
+        guide[cid] = [re.sub(r"^[A-Z]{2} - ", "", n) for n in names]   # "IN - ZEE TELUGU" -> "ZEE TELUGU"
     return guide
 
 
 def _variants(name):
     n = norm(name)
-    out = [n]
-    stripped = n
-    changed = True
+    out, stripped, changed = [n], n, True
     while changed:                        # peel "hd", "tv", "usa"... off the end one at a time
         changed = False
         for s in SUFFIXES:
@@ -40,22 +49,40 @@ def _variants(name):
                 stripped = stripped[: -len(s)]
                 out.append(stripped)
                 changed = True
+    for v in list(out):
+        for p in PREFIXES:
+            if v.startswith(p) and len(v) > len(p) + 2:
+                out.append(v[len(p):])
     return out
 
 
 def build_index(guide):
     index = {}
     for cid, names in guide.items():
-        for n in names + [cid.rsplit(".", 1)[0].replace(".", " ")]:
+        id_name = re.sub(r"\.[a-z]{2}$", "", cid).replace(".", " ")
+        for n in names + [id_name]:
             for v in _variants(n):
                 index.setdefault(v, cid)  # first (most exact) wins
     return index
 
 
-def match(name, index, manual=None):
+def build_indexes(urls):
+    """One index per guide; a guide that fails to download is skipped (and reported)."""
+    indexes, used = [], []
+    for url in urls:
+        try:
+            indexes.append(build_index(load_guide(url)))
+            used.append(url)
+        except Exception as ex:
+            print(f"TV guide skipped ({url}): {ex}")
+    return indexes, used
+
+
+def match(name, indexes, manual=None):
     if manual and name in manual:
         return manual[name]
-    for v in _variants(name):
-        if v in index:
-            return index[v]
+    for variant in _variants(name):      # most exact name variant first, across all guides
+        for index in indexes:
+            if variant in index:
+                return index[variant]
     return None

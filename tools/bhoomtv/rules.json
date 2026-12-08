@@ -55,11 +55,18 @@
   },
 
   "epg": {
-    "url": "https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz",
+    "_urls_help": "TV guides, best first. All are written into the playlist's url-tvg (comma separated).",
+    "urls": [
+      "https://iptv-epg.org/files/epg-in.xml.gz",
+      "https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz"
+    ],
     "_ids_help": "Manual tvg-id fixes when automatic name matching misses: channel name -> EPG channel id.",
     "ids": {
       "TV9 Telugu": "TV9.Telugu.News.in",
-      "SVBC Telugu": "SVBC.in"
+      "SVBC Telugu": "SVBC.in",
+      "ETV Music": "ETVAbhiruchi.in",
+      "ETV Music US": "ETVAbhiruchi.in",
+      "ETV AP": "ETVAndhraPradesh.in"
     }
   }
 }
