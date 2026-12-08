@@ -1,9 +1,9 @@
 #EXTM3U url-tvg="https://iptv-epg.org/files/epg-in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz"
 # Built 2026-12-08 · 17 channels · 29 streams · 2 groups · cut from all-channels-by-language.m3u
 #EXTINF:-1 tvg-id="News18.Lokmat.in" tvg-name="News 18 Lokmat" tvg-logo="https://bhoomtv.org/wp-content/uploads/2021/04/NEWS18LOKM-200x300.webp" group-title="Marathi | News",News 18 Lokmat (1)
-https://nw18live.cdn.jio.com/bpk-tv/News18_Lokmat_NW18_MOB/output01/index.m3u8
-#EXTINF:-1 tvg-id="News18.Lokmat.in" tvg-name="News 18 Lokmat" tvg-logo="https://bhoomtv.org/wp-content/uploads/2021/04/NEWS18LOKM-200x300.webp" group-title="Marathi | News",News 18 Lokmat (2)
 https://n18syndication.akamaized.net/bpk-tv/News18_Lokmat_NW18_MOB/output01/index.m3u8
+#EXTINF:-1 tvg-id="News18.Lokmat.in" tvg-name="News 18 Lokmat" tvg-logo="https://bhoomtv.org/wp-content/uploads/2021/04/NEWS18LOKM-200x300.webp" group-title="Marathi | News",News 18 Lokmat (2)
+https://nw18live.cdn.jio.com/bpk-tv/News18_Lokmat_NW18_MOB/output01/index.m3u8
 #EXTINF:-1 tvg-name="News Marathi 24×7" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/06/ChatGPT-Image-Jun-27-2025-07_30_41-AM-200x300.png" group-title="Marathi | News",News Marathi 24×7
 https://live1.ottlive.co.in/newsmarathi/newsmarathi/index.m3u8
 #EXTINF:-1 tvg-id="Top.News.Marathi.in" tvg-name="Top News Marathi" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/topnewsmarathi.png" group-title="Marathi | News",Top News Marathi
@@ -13,13 +13,13 @@ https://tv9live.yuppcdn.net/vglive-sk-115561/v1/019e01a3ce881ea540a871e333265/01
 #EXTINF:-1 tvg-id="TV9Marathi.in" tvg-name="TV9 Marathi" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/TV9%20Marathi1.png" group-title="Marathi | News",TV9 Marathi (2)
 https://d2jguyssayopwj.cloudfront.net/v1/master/071c0467fcd02420cdf0d8a1ca3524b96c27a151/tv9_marathi/amg01106c7/hls.m3u8
 #EXTINF:-1 tvg-id="9x.Jhakaas.in" tvg-name="9X Jhakaas" tvg-logo="https://dtil.tmsimg.com/assets/s90012_ld_h15_aa.png?lock=720x540" group-title="Marathi | Entertainment",9X Jhakaas (1)
-https://yupplivegcp2.yuppcdn.net/28072023/smil:9xjhakaas.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
-#EXTINF:-1 tvg-id="9x.Jhakaas.in" tvg-name="9X Jhakaas" tvg-logo="https://dtil.tmsimg.com/assets/s90012_ld_h15_aa.png?lock=720x540" group-title="Marathi | Entertainment",9X Jhakaas (2)
-https://d1iwj24qiokrul.cloudfront.net/live/media/9X_Jhakaas/hls_fta/9X_Jhakaas.m3u8
-#EXTINF:-1 tvg-id="9x.Jhakaas.in" tvg-name="9X Jhakaas" tvg-logo="https://dtil.tmsimg.com/assets/s90012_ld_h15_aa.png?lock=720x540" group-title="Marathi | Entertainment",9X Jhakaas (3)
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:9xjhakaas.smil/index.m3u8
-#EXTINF:-1 tvg-id="9x.Jhakaas.in" tvg-name="9X Jhakaas" tvg-logo="https://dtil.tmsimg.com/assets/s90012_ld_h15_aa.png?lock=720x540" group-title="Marathi | Entertainment",9X Jhakaas (4)
+#EXTINF:-1 tvg-id="9x.Jhakaas.in" tvg-name="9X Jhakaas" tvg-logo="https://dtil.tmsimg.com/assets/s90012_ld_h15_aa.png?lock=720x540" group-title="Marathi | Entertainment",9X Jhakaas (2)
+https://yupplivegcp2.yuppcdn.net/28072023/smil:9xjhakaas.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
+#EXTINF:-1 tvg-id="9x.Jhakaas.in" tvg-name="9X Jhakaas" tvg-logo="https://dtil.tmsimg.com/assets/s90012_ld_h15_aa.png?lock=720x540" group-title="Marathi | Entertainment",9X Jhakaas (3)
 https://wiselp.wiseplayout.com/9X_Jhakaas/master.m3u8
+#EXTINF:-1 tvg-id="9x.Jhakaas.in" tvg-name="9X Jhakaas" tvg-logo="https://dtil.tmsimg.com/assets/s90012_ld_h15_aa.png?lock=720x540" group-title="Marathi | Entertainment",9X Jhakaas (4)
+https://d1iwj24qiokrul.cloudfront.net/live/media/9X_Jhakaas/hls_fta/9X_Jhakaas.m3u8
 #EXTINF:-1 tvg-id="9x.Jhakaas.in" tvg-name="9X Jhakaas" tvg-logo="https://dtil.tmsimg.com/assets/s90012_ld_h15_aa.png?lock=720x540" group-title="Marathi | Entertainment",9X Jhakaas (5)
 https://yupp-tv.keralive.workers.dev/28072023/smil:9xjhakaas.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="9x.Jhakaas.in" tvg-name="9X Jhakaas" tvg-logo="https://dtil.tmsimg.com/assets/s90012_ld_h15_aa.png?lock=720x540" group-title="Marathi | Entertainment",9X Jhakaas (6)

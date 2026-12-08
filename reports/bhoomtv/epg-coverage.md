@@ -1,7 +1,7 @@
 # TV guide & logo coverage
 
-- TV guide: **361 / 1391** channels (25%)
-- Logo: **1391 / 1391** channels
+- TV guide: **361 / 1390** channels (25%)
+- Logo: **1390 / 1390** channels
 
 Fix a missing guide by adding the channel to `epg.ids` in `tools/bhoomtv/rules.json` (look up the id in the guide files listed in `epg.urls`).
 
@@ -1096,7 +1096,7 @@ Fix a missing guide by adding the channel to `epg.ids` in `tools/bhoomtv/rules.j
 
 </details>
 
-<details><summary>Tamil | Regional (171)</summary>
+<details><summary>Tamil | Regional (170)</summary>
 
 - 7 Green 4K
 - 7Star Television
@@ -1188,7 +1188,6 @@ Fix a missing guide by adding the channel to `epg.ids` in `tools/bhoomtv/rules.j
 - Mathi TV
 - Mei Alai TV
 - Mullai TV
-- Nachiyaa TV
 - Naga TV
 - Nijam TV
 - Nila TV

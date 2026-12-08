@@ -1,13 +1,7 @@
 # Changes since the previous build
 
-1391 channels now · **3 added** · **2 removed**
-
-## Added
-- JRP TV HD
-- Nachiyaa TV
-- Satya Infocus
+1390 channels now · **0 added** · **1 removed**
 
 ## Removed
-- BCN Channel
-- Time TV
+- Nachiyaa TV
 

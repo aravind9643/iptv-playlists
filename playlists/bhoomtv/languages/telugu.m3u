@@ -1,17 +1,17 @@
 #EXTM3U url-tvg="https://iptv-epg.org/files/epg-in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz"
 # Built 2026-12-08 · 138 channels · 210 streams · 5 groups · cut from all-channels-by-language.m3u
 #EXTINF:-1 tvg-id="10TV.in" tvg-name="10 TV" tvg-logo="https://dtil.tmsimg.com/assets/s142495_ld_h15_aa.png?lock=720x540" group-title="Telugu | News",10 TV (1)
-https://yuppnimrestreammum.akamaized.net/181224/smil:10tv.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
-#EXTINF:-1 tvg-id="10TV.in" tvg-name="10 TV" tvg-logo="https://dtil.tmsimg.com/assets/s142495_ld_h15_aa.png?lock=720x540" group-title="Telugu | News",10 TV (2)
 https://d2gvyg6lvauoko.cloudfront.net/230226/10tv/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
+#EXTINF:-1 tvg-id="10TV.in" tvg-name="10 TV" tvg-logo="https://dtil.tmsimg.com/assets/s142495_ld_h15_aa.png?lock=720x540" group-title="Telugu | News",10 TV (2)
+https://yuppnimrestreammum.akamaized.net/181224/smil:10tv.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 #EXTINF:-1 tvg-name="19TV News Telugu" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/11/Glossy-Global-News-19-TV-Logo-1-200x300.png" group-title="Telugu | News",19TV News Telugu
 https://mumbai-edge.smartplaytv.in/19TVNews/index.m3u8
 #EXTINF:-1 tvg-id="6.TV.in" tvg-name="6TV" tvg-logo="https://i.imgur.com/l3EcRnZ.png" group-title="Telugu | News",6TV (1)
 https://cdn.pishow.tv/ott/live/232/master.m3u8
 #EXTINF:-1 tvg-id="6.TV.in" tvg-name="6TV" tvg-logo="https://i.imgur.com/l3EcRnZ.png" group-title="Telugu | News",6TV (2)
-https://yuppirecloriginvt.akamaized.net/181224/smil:6tv.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
-#EXTINF:-1 tvg-id="6.TV.in" tvg-name="6TV" tvg-logo="https://i.imgur.com/l3EcRnZ.png" group-title="Telugu | News",6TV (3)
 https://yuppnimrestreammum.akamaized.net/181224/smil:6tv.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
+#EXTINF:-1 tvg-id="6.TV.in" tvg-name="6TV" tvg-logo="https://i.imgur.com/l3EcRnZ.png" group-title="Telugu | News",6TV (3)
+https://yuppirecloriginvt.akamaized.net/181224/smil:6tv.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 #EXTINF:-1 tvg-id="99.TV.in" tvg-name="99 TV" tvg-logo="https://i.imgur.com/dZA4gel.png" group-title="Telugu | News",99 TV
 https://cdn.pishow.tv/ott/live/1211/master.m3u8
 #EXTINF:-1 tvg-id="ABN.Andhra.Jyothi.in" tvg-name="ABN Andhra Jyothi" tvg-logo="https://bhoomtv.org/wp-content/uploads/2020/01/ABN-ఆంధ్రజ్యోతి-Neon-Logo-1-200x300.png" group-title="Telugu | News",ABN Andhra Jyothi (1)
@@ -19,9 +19,9 @@ https://vglivessai.akamaized.net/ptnr-lg/title-ABN_Andhrajyothi_LGIndia/us/v1/ma
 #EXTINF:-1 tvg-id="ABN.Andhra.Jyothi.in" tvg-name="ABN Andhra Jyothi" tvg-logo="https://bhoomtv.org/wp-content/uploads/2020/01/ABN-ఆంధ్రజ్యోతి-Neon-Logo-1-200x300.png" group-title="Telugu | News",ABN Andhra Jyothi (2)
 https://cdn.pishow.tv//ott/live/407/master.m3u8
 #EXTINF:-1 tvg-id="Big.TV.in" tvg-name="Big TV" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/BIGTV%20Logo_2000_X_1125_Transpharent.png" group-title="Telugu | News",Big TV (1)
-https://vglivessai.akamaized.net/ptnr-lg/title-Big_TV/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/a94a6b78-b832-4ff3-8d1b-c6e7924fb6de/index.m3u8
-#EXTINF:-1 tvg-id="Big.TV.in" tvg-name="Big TV" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/BIGTV%20Logo_2000_X_1125_Transpharent.png" group-title="Telugu | News",Big TV (2)
 https://cdn.pishow.tv/ott/live/1059/master.m3u8
+#EXTINF:-1 tvg-id="Big.TV.in" tvg-name="Big TV" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/BIGTV%20Logo_2000_X_1125_Transpharent.png" group-title="Telugu | News",Big TV (2)
+https://vglivessai.akamaized.net/ptnr-lg/title-Big_TV/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/a94a6b78-b832-4ff3-8d1b-c6e7924fb6de/index.m3u8
 #EXTINF:-1 tvg-id="Big.TV.in" tvg-name="Big TV" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/BIGTV%20Logo_2000_X_1125_Transpharent.png" group-title="Telugu | News",Big TV (3)
 https://yuppnimresmum.akamaized.net/120723/smil:bigtv.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 #EXTINF:-1 tvg-id="Big.TV.in" tvg-name="Big TV" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/BIGTV%20Logo_2000_X_1125_Transpharent.png" group-title="Telugu | News",Big TV (4)
@@ -33,9 +33,9 @@ https://mumbai-edge.smartplaytv.in/CityNewsTelugu/index.m3u8
 #EXTINF:-1 tvg-id="CVR.News.in" tvg-name="CVR News" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_CVR_NEWS/images/LOGO_HD/LOGO_HD_image.png" group-title="Telugu | News",CVR News
 https://yuppnimrestreammum.akamaized.net/181224/smil:cvrtelugu.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 #EXTINF:-1 tvg-name="CVR News English" tvg-logo="https://bhoomtv.org/wp-content/uploads/2022/01/CVR-English-Neon-Poster-1-200x300.png" group-title="Telugu | News",CVR News English (1)
-https://cdn.pishow.tv/ott/live/425/master.m3u8
-#EXTINF:-1 tvg-name="CVR News English" tvg-logo="https://bhoomtv.org/wp-content/uploads/2022/01/CVR-English-Neon-Poster-1-200x300.png" group-title="Telugu | News",CVR News English (2)
 https://yuppnimrestreammum.akamaized.net/181224/smil:cvrnewseng.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
+#EXTINF:-1 tvg-name="CVR News English" tvg-logo="https://bhoomtv.org/wp-content/uploads/2022/01/CVR-English-Neon-Poster-1-200x300.png" group-title="Telugu | News",CVR News English (2)
+https://cdn.pishow.tv/ott/live/425/master.m3u8
 #EXTINF:-1 tvg-id="ETVAndhraPradesh.in" tvg-name="ETV AP" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/12/ETV-Andhra-Pradesh-Neon-Logo-1-200x300.png" group-title="Telugu | News",ETV AP (1)
 https://yuppparoriglin.akamaized.net/181224/smil:etvnews.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 #EXTINF:-1 tvg-id="ETVAndhraPradesh.in" tvg-name="ETV AP" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/12/ETV-Andhra-Pradesh-Neon-Logo-1-200x300.png" group-title="Telugu | News",ETV AP (2)
@@ -47,9 +47,9 @@ https://cc-3448kp65yhc5w.akamaized.net/WWBI/Amagi/ETV_News_IN/playlist.m3u8
 #EXTINF:-1 tvg-name="ETV News" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN4900001AQ_20250811T033458SQUARE.png" group-title="Telugu | News",ETV News (2)
 https://cc-3448kp65yhc5w.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-3448kp65yhc5w/WWBI/Amagi/ETV_News_IN/playlist.m3u8
 #EXTINF:-1 tvg-id="ETVTelangana.in" tvg-name="ETV Telangana" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/ETV%20Telengana.png" group-title="Telugu | News",ETV Telangana (1)
-https://dsfx2j049ew4p.cloudfront.net/v1/9c5e28cb0cfc44c4b533592a24e2e939/airtCITR1.m3u8
-#EXTINF:-1 tvg-id="ETVTelangana.in" tvg-name="ETV Telangana" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/ETV%20Telengana.png" group-title="Telugu | News",ETV Telangana (2)
 https://d2iclbsmm559pr.cloudfront.net/7dda7e8e5e4a49ff9ac6e6e78a5e6ae0/etv0NXKE.m3u8
+#EXTINF:-1 tvg-id="ETVTelangana.in" tvg-name="ETV Telangana" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/ETV%20Telengana.png" group-title="Telugu | News",ETV Telangana (2)
+https://dsfx2j049ew4p.cloudfront.net/v1/9c5e28cb0cfc44c4b533592a24e2e939/airtCITR1.m3u8
 #EXTINF:-1 tvg-id="ETVTelangana.in" tvg-name="ETV Telangana" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/ETV%20Telengana.png" group-title="Telugu | News",ETV Telangana (3)
 https://livegeoroueu.akamaized.net/120723/smil:etvtelangana.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 #EXTINF:-1 tvg-id="HMTV.in" tvg-name="HMTV" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/HM%20TV.png" group-title="Telugu | News",HMTV (1)
@@ -69,9 +69,9 @@ https://mumbai-edge.smartplaytv.in/JNews/index.m3u8
 #EXTINF:-1 tvg-name="KTV News" tvg-logo="https://i.imgur.com/erZ0Ol1.png" group-title="Telugu | News",KTV News
 https://mumbai-edge.smartplaytv.in/KTVNews/index.m3u8
 #EXTINF:-1 tvg-id="Mahaa.News.in" tvg-name="Mahaa News" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Mahaa-News-logo_2000_X_1125-Transpharent.png" group-title="Telugu | News",Mahaa News (1)
-https://yuppparoriglin.akamaized.net/181224/smil:mahatv.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
-#EXTINF:-1 tvg-id="Mahaa.News.in" tvg-name="Mahaa News" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Mahaa-News-logo_2000_X_1125-Transpharent.png" group-title="Telugu | News",Mahaa News (2)
 https://yuppnimrestreammum.akamaized.net/181224/smil:mahatv.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
+#EXTINF:-1 tvg-id="Mahaa.News.in" tvg-name="Mahaa News" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Mahaa-News-logo_2000_X_1125-Transpharent.png" group-title="Telugu | News",Mahaa News (2)
+https://yuppparoriglin.akamaized.net/181224/smil:mahatv.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 #EXTINF:-1 tvg-name="Mee News" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/10/ChatGPT-Image-Oct-22-2025-09_37_33-PM-1-200x300.png" group-title="Telugu | News",Mee News (1)
 https://mumbai-edge.smartplaytv.in/MeeNews/index.m3u8
 #EXTINF:-1 tvg-name="Mee News" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/10/ChatGPT-Image-Oct-22-2025-09_37_33-PM-1-200x300.png" group-title="Telugu | News",Mee News (2)
@@ -97,11 +97,11 @@ https://mumbai-edge.smartplaytv.in/PublicTV/index.m3u8
 #EXTINF:-1 tvg-name="S9 News Guntur" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/09/ChatGPT-Image-Oct-25-2025-08_35_05-AM-1-200x300.png" group-title="Telugu | News",S9 News Guntur
 https://mumbai-edge.smartplaytv.in/S9News/index.m3u8
 #EXTINF:-1 tvg-id="SakshiTV.in" tvg-name="Sakshi TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Sakshi_tv.jpg/960px-Sakshi_tv.jpg" group-title="Telugu | News",Sakshi TV (1)
-https://mumbai-edge.smartplaytv.in/Bomsak/index.m3u8
+https://yuppmedtaorire.akamaized.net/v1/master/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/sakshi_nim_https/240122/sakshi/playlist.m3u8
 #EXTINF:-1 tvg-id="SakshiTV.in" tvg-name="Sakshi TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Sakshi_tv.jpg/960px-Sakshi_tv.jpg" group-title="Telugu | News",Sakshi TV (2)
 https://vglivessai.akamaized.net/ptnr-lg/title-Sakshi_TV/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/54b361ab-0178-4d04-9f44-27005870baa1/index.m3u8
 #EXTINF:-1 tvg-id="SakshiTV.in" tvg-name="Sakshi TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Sakshi_tv.jpg/960px-Sakshi_tv.jpg" group-title="Telugu | News",Sakshi TV (3)
-https://yuppmedtaorire.akamaized.net/v1/master/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/sakshi_nim_https/240122/sakshi/playlist.m3u8
+https://mumbai-edge.smartplaytv.in/Bomsak/index.m3u8
 #EXTINF:-1 tvg-id="SakshiTV.in" tvg-name="Sakshi TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Sakshi_tv.jpg/960px-Sakshi_tv.jpg" group-title="Telugu | News",Sakshi TV (4)
 https://legitpro.co.in/sakshitv/index.m3u8
 #EXTINF:-1 tvg-name="Siti 24×7 News" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/06/Glossy-SITI-24X7-Neon-Emblem-1-200x300.png" group-title="Telugu | News",Siti 24×7 News
@@ -113,9 +113,9 @@ https://mumbai-edge.smartplaytv.in/SVNEWS/index.m3u8
 #EXTINF:-1 tvg-name="Swatantra TV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Swatantra_News.png" group-title="Telugu | News",Swatantra TV
 https://mumbai-edge.smartplaytv.in/SwatantraTV/index.m3u8
 #EXTINF:-1 tvg-id="TNews.in" tvg-name="T News" tvg-logo="https://dtil.tmsimg.com/assets/s143919_ld_h15_aa.png?lock=720x540" group-title="Telugu | News",T News (1)
-https://mumbai-edge.smartplaytv.in/TNews/index.m3u8
-#EXTINF:-1 tvg-id="TNews.in" tvg-name="T News" tvg-logo="https://dtil.tmsimg.com/assets/s143919_ld_h15_aa.png?lock=720x540" group-title="Telugu | News",T News (2)
 https://yuppnimresmum.akamaized.net/120723/smil:tnews.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
+#EXTINF:-1 tvg-id="TNews.in" tvg-name="T News" tvg-logo="https://dtil.tmsimg.com/assets/s143919_ld_h15_aa.png?lock=720x540" group-title="Telugu | News",T News (2)
+https://mumbai-edge.smartplaytv.in/TNews/index.m3u8
 #EXTINF:-1 tvg-id="TNews.in" tvg-name="T News" tvg-logo="https://dtil.tmsimg.com/assets/s143919_ld_h15_aa.png?lock=720x540" group-title="Telugu | News",T News (3)
 https://livegeoroueu.akamaized.net/120723/smil:tnews.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 #EXTINF:-1 tvg-name="TG5 News Telugu" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/02/ChatGPT-Image-Feb-7-2026-09_09_59-AM-1-200x300.png" group-title="Telugu | News",TG5 News Telugu
@@ -133,11 +133,11 @@ https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9telcmjhcs/liveabr/playlist.m3u8
 #EXTINF:-1 tvg-id="TV9.Telugu.News.in" tvg-name="TV9 Telugu" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/TV9%20Telugu1.png" group-title="Telugu | News",TV9 Telugu (3)
 https://d9bunlxvfduy3.cloudfront.net/v1/master/071c0467fcd02420cdf0d8a1ca3524b96c27a151/tv9_telugu/amg01106c4/hls.m3u8
 #EXTINF:-1 tvg-id="V6.News.in" tvg-name="V6 News" tvg-logo="https://dtil.tmsimg.com/assets/s144047_ld_h15_aa.png?lock=720x540" group-title="Telugu | News",V6 News (1)
-https://mumbai-edge.smartplaytv.in/V6News/index.m3u8
-#EXTINF:-1 tvg-id="V6.News.in" tvg-name="V6 News" tvg-logo="https://dtil.tmsimg.com/assets/s144047_ld_h15_aa.png?lock=720x540" group-title="Telugu | News",V6 News (2)
 https://yuppmedtaorire.akamaized.net/v1/master/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/v6news_nim_https/140622/v6news/playlist.m3u8
-#EXTINF:-1 tvg-id="V6.News.in" tvg-name="V6 News" tvg-logo="https://dtil.tmsimg.com/assets/s144047_ld_h15_aa.png?lock=720x540" group-title="Telugu | News",V6 News (3)
+#EXTINF:-1 tvg-id="V6.News.in" tvg-name="V6 News" tvg-logo="https://dtil.tmsimg.com/assets/s144047_ld_h15_aa.png?lock=720x540" group-title="Telugu | News",V6 News (2)
 https://segment.yuppcdn.net/140622/v6news_2500/chunks.m3u8
+#EXTINF:-1 tvg-id="V6.News.in" tvg-name="V6 News" tvg-logo="https://dtil.tmsimg.com/assets/s144047_ld_h15_aa.png?lock=720x540" group-title="Telugu | News",V6 News (3)
+https://mumbai-edge.smartplaytv.in/V6News/index.m3u8
 #EXTINF:-1 tvg-name="Vee9 News Telugu" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/02/VEE9-News-Glossy-Broadcast-Logo-1-200x300.png" group-title="Telugu | News",Vee9 News Telugu
 https://mumbai-edge.smartplaytv.in/Vee9/index.m3u8
 #EXTINF:-1 tvg-name="Vizag Local News" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/02/ChatGPT-Image-Feb-4-2026-08_33_32-AM-1-200x300.png" group-title="Telugu | News",Vizag Local News
@@ -163,9 +163,9 @@ https://95eryw39dwn4-hls-live.wmncdn.net/Ayushu/271ddf829afeece44d8732757fba1a66
 #EXTINF:-1 tvg-name="Bathukamma TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/10/ChatGPT-Image-Oct-28-2025-10_25_57-AM-1-200x300.png" group-title="Telugu | Entertainment",Bathukamma TV
 https://mumbai-edge.smartplaytv.in/BathukammaTV/video.m3u8
 #EXTINF:-1 tvg-id="CVR.Health.in" tvg-name="CVR Health" tvg-logo="https://i.imgur.com/bCyW32I.png" group-title="Telugu | Entertainment",CVR Health (1)
-https://mumbai-edge.smartplaytv.in/CVRHealth/index.m3u8
-#EXTINF:-1 tvg-id="CVR.Health.in" tvg-name="CVR Health" tvg-logo="https://i.imgur.com/bCyW32I.png" group-title="Telugu | Entertainment",CVR Health (2)
 https://yuppparoriglin.akamaized.net/181224/smil:cvrhealth.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
+#EXTINF:-1 tvg-id="CVR.Health.in" tvg-name="CVR Health" tvg-logo="https://i.imgur.com/bCyW32I.png" group-title="Telugu | Entertainment",CVR Health (2)
+https://mumbai-edge.smartplaytv.in/CVRHealth/index.m3u8
 #EXTINF:-1 tvg-id="DDYadagiri.in" tvg-name="DD Yadagiri" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/DD%20Yadagiri.png" group-title="Telugu | Entertainment",DD Yadagiri (1)
 https://cdn.pishow.tv/ott/live/21/master.m3u8
 #EXTINF:-1 tvg-id="DDYadagiri.in" tvg-name="DD Yadagiri" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/DD%20Yadagiri.png" group-title="Telugu | Entertainment",DD Yadagiri (2)
@@ -183,9 +183,9 @@ https://yupp-music.keralive.workers.dev/v1/master/a0d007312bfd99c47f76b77ae26b1c
 #EXTINF:-1 tvg-id="ETV.in" tvg-name="ETV HD US" tvg-logo="https://i.imgur.com/VgGbUdP.jpg" group-title="Telugu | Entertainment",ETV HD US (2)
 https://etv.keralive.workers.dev/100823/etvhd_2500/playlist.m3u8
 #EXTINF:-1 tvg-name="ETV Josh" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN4900004LP_20250811T033452SQUARE.png" group-title="Telugu | Entertainment",ETV Josh (1)
-https://cc-uyh1ow5zouoio.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-uyh1ow5zouoio/WWBI/Amagi/ETV_Josh_IN/playlist.m3u8
-#EXTINF:-1 tvg-name="ETV Josh" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN4900004LP_20250811T033452SQUARE.png" group-title="Telugu | Entertainment",ETV Josh (2)
 https://cc-uyh1ow5zouoio.akamaized.net/WWBI/Amagi/ETV_Josh_IN/playlist.m3u8
+#EXTINF:-1 tvg-name="ETV Josh" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN4900004LP_20250811T033452SQUARE.png" group-title="Telugu | Entertainment",ETV Josh (2)
+https://cc-uyh1ow5zouoio.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-uyh1ow5zouoio/WWBI/Amagi/ETV_Josh_IN/playlist.m3u8
 #EXTINF:-1 tvg-id="ETVLife.in" tvg-name="ETV Life" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/ETV_life-Logo_2000_X_1125_Transphrent.png" group-title="Telugu | Entertainment",ETV Life (1)
 https://dvzyzjgug9hl1.cloudfront.net/b149e4ea70324b9d9c1fbc11e09e6459/index.m3u8
 #EXTINF:-1 tvg-id="ETVLife.in" tvg-name="ETV Life" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/ETV_life-Logo_2000_X_1125_Transphrent.png" group-title="Telugu | Entertainment",ETV Life (2)
@@ -199,9 +199,9 @@ https://etv.keralive.workers.dev/100823/smil:etvlifeus.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="ETVPlus.in" tvg-name="ETV Plus" tvg-logo="https://dtil.tmsimg.com/assets/s143030_ld_h15_aa.png?lock=720x540" group-title="Telugu | Entertainment",ETV Plus
 https://etv.keralive.workers.dev/100823/smil:etvplus.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="ETVPlus.in" tvg-name="ETV Plus HD" tvg-logo="https://dtil.tmsimg.com/assets/s143030_ld_h15_aa.png?lock=720x540" group-title="Telugu | Entertainment",ETV Plus HD (1)
-https://d1qqzrxc7kpb0u.cloudfront.net/v1/50e3ae620bd6496cb3ac4294c877c36a/airtTA6RA.m3u8
-#EXTINF:-1 tvg-id="ETVPlus.in" tvg-name="ETV Plus HD" tvg-logo="https://dtil.tmsimg.com/assets/s143030_ld_h15_aa.png?lock=720x540" group-title="Telugu | Entertainment",ETV Plus HD (2)
 https://d2qbg25361k63d.cloudfront.net/7d95c8f44ab14e1196e5c2df9189b33a/etvL76H6.m3u8
+#EXTINF:-1 tvg-id="ETVPlus.in" tvg-name="ETV Plus HD" tvg-logo="https://dtil.tmsimg.com/assets/s143030_ld_h15_aa.png?lock=720x540" group-title="Telugu | Entertainment",ETV Plus HD (2)
+https://d1qqzrxc7kpb0u.cloudfront.net/v1/50e3ae620bd6496cb3ac4294c877c36a/airtTA6RA.m3u8
 #EXTINF:-1 tvg-id="ETVPlus.in" tvg-name="ETV Plus HD" tvg-logo="https://dtil.tmsimg.com/assets/s143030_ld_h15_aa.png?lock=720x540" group-title="Telugu | Entertainment",ETV Plus HD (3)
 https://d1uffhsps81sqa.cloudfront.net/v1/master/9d43eacaed199f8d5883927e7aef514a8a08e108/ETV_PLUS_H264-5_cloud_in/index.m3u8
 #EXTINF:-1 tvg-id="ETVPlus.in" tvg-name="ETV Plus US" tvg-logo="https://dtil.tmsimg.com/assets/s143030_ld_h15_aa.png?lock=720x540" group-title="Telugu | Entertainment",ETV Plus US
@@ -245,9 +245,9 @@ https://mumbai-edge.smartplaytv.in/KTVCOMEDY/index.m3u8
 #EXTINF:-1 tvg-name="KTV Hollywood" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/05/ChatGPT-Image-May-16-2026-12_10_48-PM-1-200x300.png" group-title="Telugu | Entertainment",KTV Hollywood
 https://mumbai-edge.smartplaytv.in/KTVHOLLYWOOD/index.m3u8
 #EXTINF:-1 tvg-id="Mahaa.Max.in" tvg-name="Mahaa Max" tvg-logo="https://objectstorage.ap-mumbai-1.oraclecloud.com/p/7Eg7LPw1gBcncVDrfwf__7yyrg13awaU6DmMk4gutavGYZgoAuAziv8e0aSEdU4G/n/bmaqqlwez184/b/GTPL_CHANNEL_LOGO/o/gtpl/MAHAA+MAX+LOGO.png" group-title="Telugu | Entertainment",Mahaa Max (1)
-https://vglivessai.akamaized.net/ptnr-lg/title-Mahaa_Maxx/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/98353709-3bdb-4f17-b63c-8ceb532385f9/index.m3u8
-#EXTINF:-1 tvg-id="Mahaa.Max.in" tvg-name="Mahaa Max" tvg-logo="https://objectstorage.ap-mumbai-1.oraclecloud.com/p/7Eg7LPw1gBcncVDrfwf__7yyrg13awaU6DmMk4gutavGYZgoAuAziv8e0aSEdU4G/n/bmaqqlwez184/b/GTPL_CHANNEL_LOGO/o/gtpl/MAHAA+MAX+LOGO.png" group-title="Telugu | Entertainment",Mahaa Max (2)
 https://d1msejlow1t3l4.cloudfront.net/fta/mahaamax/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
+#EXTINF:-1 tvg-id="Mahaa.Max.in" tvg-name="Mahaa Max" tvg-logo="https://objectstorage.ap-mumbai-1.oraclecloud.com/p/7Eg7LPw1gBcncVDrfwf__7yyrg13awaU6DmMk4gutavGYZgoAuAziv8e0aSEdU4G/n/bmaqqlwez184/b/GTPL_CHANNEL_LOGO/o/gtpl/MAHAA+MAX+LOGO.png" group-title="Telugu | Entertainment",Mahaa Max (2)
+https://vglivessai.akamaized.net/ptnr-lg/title-Mahaa_Maxx/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/98353709-3bdb-4f17-b63c-8ceb532385f9/index.m3u8
 #EXTINF:-1 tvg-id="Mahaa.Max.in" tvg-name="Mahaa Max" tvg-logo="https://objectstorage.ap-mumbai-1.oraclecloud.com/p/7Eg7LPw1gBcncVDrfwf__7yyrg13awaU6DmMk4gutavGYZgoAuAziv8e0aSEdU4G/n/bmaqqlwez184/b/GTPL_CHANNEL_LOGO/o/gtpl/MAHAA+MAX+LOGO.png" group-title="Telugu | Entertainment",Mahaa Max (3)
 https://mumbai-edge.smartplaytv.in/MahaMax/index.m3u8
 #EXTINF:-1 tvg-name="Mana Pithapuram" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/02/ChatGPT-Image-Feb-4-2026-08_15_49-AM-1-200x300.png" group-title="Telugu | Entertainment",Mana Pithapuram
@@ -261,19 +261,19 @@ https://yuppirecloriginvt.akamaized.net/120723/smil:manatvdev1.smil/playlist.m3u
 #EXTINF:-1 tvg-name="Mana TV International" tvg-logo="https://i.imgur.com/wkzwXFO.png" group-title="Telugu | Entertainment",Mana TV International (1)
 https://manatv.akamaized.net/090823/smil:manatvint.smil/index.m3u8
 #EXTINF:-1 tvg-name="Mana TV International" tvg-logo="https://i.imgur.com/wkzwXFO.png" group-title="Telugu | Entertainment",Mana TV International (2)
-https://yuppusacloriginvt.akamaized.net/090823/smil:manatvint.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
-#EXTINF:-1 tvg-name="Mana TV International" tvg-logo="https://i.imgur.com/wkzwXFO.png" group-title="Telugu | Entertainment",Mana TV International (3)
 https://yuppnimrestreammum.akamaized.net/090823/smil:manatvint.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
+#EXTINF:-1 tvg-name="Mana TV International" tvg-logo="https://i.imgur.com/wkzwXFO.png" group-title="Telugu | Entertainment",Mana TV International (3)
+https://yuppusacloriginvt.akamaized.net/090823/smil:manatvint.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 #EXTINF:-1 tvg-name="Mango Mobile TV" tvg-logo="https://dvvlqr1rtlak3.cloudfront.net/Mango/MANGOTVLOGO.jpg" group-title="Telugu | Entertainment",Mango Mobile TV (1)
-https://amg01911-mangotv-amg01911c1-xiaomi-in-1270.playouts.now.amagi.tv/playlist/amg01911-mangomassmedia-mangotv-xiaomiin/playlist.m3u8
-#EXTINF:-1 tvg-name="Mango Mobile TV" tvg-logo="https://dvvlqr1rtlak3.cloudfront.net/Mango/MANGOTVLOGO.jpg" group-title="Telugu | Entertainment",Mango Mobile TV (2)
 https://amg01911-mangotv-amg01911c1-lg-in-1340.playouts.now.amagi.tv/playlist/amg01911-mangomassmedia-mangotv-lgin/playlist.m3u8
+#EXTINF:-1 tvg-name="Mango Mobile TV" tvg-logo="https://dvvlqr1rtlak3.cloudfront.net/Mango/MANGOTVLOGO.jpg" group-title="Telugu | Entertainment",Mango Mobile TV (2)
+https://amg01911-mangotv-amg01911c1-xiaomi-in-1270.playouts.now.amagi.tv/playlist/amg01911-mangomassmedia-mangotv-xiaomiin/playlist.m3u8
 #EXTINF:-1 tvg-name="Media 10 Telugu" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/04/ChatGPT-Image-Apr-20-2026-07_49_05-PM-1-200x300.png" group-title="Telugu | Entertainment",Media 10 Telugu
 https://mumbai-edge.smartplaytv.in/Media10News/index.m3u8
 #EXTINF:-1 tvg-name="NSTV Telugu" tvg-logo="https://i.imgur.com/ES6xFAv.png" group-title="Telugu | Entertainment",NSTV Telugu (1)
-https://mumbai-edge.smartplaytv.in/NSTV/index.m3u8
-#EXTINF:-1 tvg-name="NSTV Telugu" tvg-logo="https://i.imgur.com/ES6xFAv.png" group-title="Telugu | Entertainment",NSTV Telugu (2)
 https://nstv.co.in/nstv/index.m3u8
+#EXTINF:-1 tvg-name="NSTV Telugu" tvg-logo="https://i.imgur.com/ES6xFAv.png" group-title="Telugu | Entertainment",NSTV Telugu (2)
+https://mumbai-edge.smartplaytv.in/NSTV/index.m3u8
 #EXTINF:-1 tvg-name="PCN HD" tvg-logo="https://i.imgur.com/zlBrg0i.png" group-title="Telugu | Entertainment",PCN HD
 https://mumbai-edge.smartplaytv.in/PCNHD/index.m3u8
 #EXTINF:-1 tvg-id="PMC.Telugu.in" tvg-name="PMC Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/PMC_Telugu.png" group-title="Telugu | Entertainment",PMC Telugu
@@ -281,9 +281,9 @@ https://mumbai-edge.smartplaytv.in/PMC/index.m3u8
 #EXTINF:-1 tvg-name="RK Gold" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/08/ChatGPT-Image-Aug-4-2026-09_43_33-AM-1-200x300.png" group-title="Telugu | Entertainment",RK Gold
 https://mumbai-edge.smartplaytv.in/RkGold/index.m3u8
 #EXTINF:-1 tvg-name="RK TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/11/ChatGPT-Image-Aug-4-2026-09_46_45-AM-1-200x300.png" group-title="Telugu | Entertainment",RK TV (1)
-https://mumbai-edge.smartplaytv.in/RKTV/index.m3u8
-#EXTINF:-1 tvg-name="RK TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/11/ChatGPT-Image-Aug-4-2026-09_46_45-AM-1-200x300.png" group-title="Telugu | Entertainment",RK TV (2)
 https://vvsolutions.in/rktv_347/rktv_347.m3u8
+#EXTINF:-1 tvg-name="RK TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/11/ChatGPT-Image-Aug-4-2026-09_46_45-AM-1-200x300.png" group-title="Telugu | Entertainment",RK TV (2)
+https://mumbai-edge.smartplaytv.in/RKTV/index.m3u8
 #EXTINF:-1 tvg-name="RV Digital TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/08/Glossy-RV-Digital-TV-Neon-Logo-1-200x300.png" group-title="Telugu | Entertainment",RV Digital TV
 https://srt.streamwell.in/rvdigital.m3u8
 #EXTINF:-1 tvg-id="Sai.TV.Telugu.in" tvg-name="Sai TV Telugu" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Sai_TV_Telugu.png" group-title="Telugu | Entertainment",Sai TV Telugu
@@ -301,17 +301,17 @@ https://mumbai-edge.smartplaytv.in/SSLCGold/index.m3u8
 #EXTINF:-1 tvg-name="SSLC Kathalu" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/10/Telugu-Tales-Jewel-Badge-1-200x300.png" group-title="Telugu | Entertainment",SSLC Kathalu
 https://mumbai-edge.smartplaytv.in/SSLCKathalu/index.m3u8
 #EXTINF:-1 tvg-name="Studio One Plus" tvg-logo="https://i.imgur.com/yOPB7JB.png" group-title="Telugu | Entertainment",Studio One Plus (1)
-https://cdn.pishow.tv/ott/live/276/master.m3u8
-#EXTINF:-1 tvg-name="Studio One Plus" tvg-logo="https://i.imgur.com/yOPB7JB.png" group-title="Telugu | Entertainment",Studio One Plus (2)
 https://d2gvyg6lvauoko.cloudfront.net/230226/studiooneplus/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
+#EXTINF:-1 tvg-name="Studio One Plus" tvg-logo="https://i.imgur.com/yOPB7JB.png" group-title="Telugu | Entertainment",Studio One Plus (2)
+https://cdn.pishow.tv/ott/live/276/master.m3u8
 #EXTINF:-1 tvg-name="Studio Yuva" tvg-logo="https://i.imgur.com/BOhgz2T.png" group-title="Telugu | Entertainment",Studio Yuva
 https://d2gvyg6lvauoko.cloudfront.net/230226/studioyuva/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 #EXTINF:-1 tvg-name="Telugu One" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN400058AF_20260311T004509SQUARE.png" group-title="Telugu | Entertainment",Telugu One (1)
-https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/4eda1f4a-c0ee-4273-adfe-17afc51977fc/playlist.m3u8
-#EXTINF:-1 tvg-name="Telugu One" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN400058AF_20260311T004509SQUARE.png" group-title="Telugu | Entertainment",Telugu One (2)
-https://cc-09yevxlxl4ehl.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-09yevxlxl4ehl/v1/019be9e3f04d1ea55784338b5c3e89/019be9e4474415fc60e93459e1e808/playlist.m3u8
-#EXTINF:-1 tvg-name="Telugu One" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN400058AF_20260311T004509SQUARE.png" group-title="Telugu | Entertainment",Telugu One (3)
 https://teluguone-yupptv.vgcdn.net/v1/019be9e3f04d1ea55784338b5c3e89/019be9e4474415fc60e93459e1e808/teluguone_2500k.m3u8
+#EXTINF:-1 tvg-name="Telugu One" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN400058AF_20260311T004509SQUARE.png" group-title="Telugu | Entertainment",Telugu One (2)
+https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/4eda1f4a-c0ee-4273-adfe-17afc51977fc/playlist.m3u8
+#EXTINF:-1 tvg-name="Telugu One" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN400058AF_20260311T004509SQUARE.png" group-title="Telugu | Entertainment",Telugu One (3)
+https://cc-09yevxlxl4ehl.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-09yevxlxl4ehl/v1/019be9e3f04d1ea55784338b5c3e89/019be9e4474415fc60e93459e1e808/playlist.m3u8
 #EXTINF:-1 tvg-name="Tollywood Plus" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/01/Tollywood-Plus-Neon-Poster-1-200x300.png" group-title="Telugu | Entertainment",Tollywood Plus
 https://smedia-tamil.keralive.workers.dev/riptv/live/GEMINI_TV/index.m3u8
 #EXTINF:-1 tvg-id="Vanitha.in" tvg-name="Vanitha TV" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/VANITHA-Logo--without-BG_2000_X_1125.png" group-title="Telugu | Entertainment",Vanitha TV (1)
@@ -327,9 +327,9 @@ https://mumbai-edge.smartplaytv.in/VedukaHD/index.m3u8
 #EXTINF:-1 tvg-name="WOW Kidz Telugu" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yupptvnew/content/common/channel/logos/mjvezt.png" group-title="Telugu | Entertainment",WOW Kidz Telugu
 https://yuppparoriglin.akamaized.net//181224//smil:wowkidztelgu.smil//playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 #EXTINF:-1 tvg-id="ZEETELUGU.in" tvg-name="Zee Telugu HD" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG0022S8HZ.png?lock=720x540" group-title="Telugu | Entertainment",Zee Telugu HD (1)
-https://da86m1sqpm3o0.cloudfront.net/260723/smil:zeetelugu.smil/index.m3u8
-#EXTINF:-1 tvg-id="ZEETELUGU.in" tvg-name="Zee Telugu HD" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG0022S8HZ.png?lock=720x540" group-title="Telugu | Entertainment",Zee Telugu HD (2)
 https://da86m1sqpm3o0.cloudfront.net/230822/zeetelugu.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="ZEETELUGU.in" tvg-name="Zee Telugu HD" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG0022S8HZ.png?lock=720x540" group-title="Telugu | Entertainment",Zee Telugu HD (2)
+https://da86m1sqpm3o0.cloudfront.net/260723/smil:zeetelugu.smil/index.m3u8
 #EXTINF:-1 tvg-id="ZEETELUGU.in" tvg-name="Zee Telugu HD" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG0022S8HZ.png?lock=720x540" group-title="Telugu | Entertainment",Zee Telugu HD (3)
 https://yupp-tv.keralive.workers.dev/260723/zeetelugu_2500/playlist.m3u8
 #EXTINF:-1 tvg-id="ZEETELUGU.in" tvg-name="Zee Telugu HD" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG0022S8HZ.png?lock=720x540" group-title="Telugu | Entertainment",Zee Telugu HD (4)
@@ -337,9 +337,9 @@ https://yupp-origin-vt.keralive.workers.dev/260723/zeetelugu_2500/chunklist.m3u8
 #EXTINF:-1 tvg-id="ETVCinema.in" tvg-name="ETV Cinema" tvg-logo="https://dtil.tmsimg.com/assets/s143026_ld_h15_aa.png?lock=720x540" group-title="Telugu | Movies",ETV Cinema
 https://etv.keralive.workers.dev/100823/smil:etvcinema.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="ETVCinema.in" tvg-name="ETV Cinema HD" tvg-logo="https://dtil.tmsimg.com/assets/s143026_ld_h15_aa.png?lock=720x540" group-title="Telugu | Movies",ETV Cinema HD (1)
-https://d19no2mbkwydgn.cloudfront.net/v1/9f4a4268999d4404bcc570f313620c28/airtAOW5A.m3u8
-#EXTINF:-1 tvg-id="ETVCinema.in" tvg-name="ETV Cinema HD" tvg-logo="https://dtil.tmsimg.com/assets/s143026_ld_h15_aa.png?lock=720x540" group-title="Telugu | Movies",ETV Cinema HD (2)
 https://d1z9okhs5q5o80.cloudfront.net/e8903f8e970841deb594cc7c7f11bc8a/etv6N316.m3u8
+#EXTINF:-1 tvg-id="ETVCinema.in" tvg-name="ETV Cinema HD" tvg-logo="https://dtil.tmsimg.com/assets/s143026_ld_h15_aa.png?lock=720x540" group-title="Telugu | Movies",ETV Cinema HD (2)
+https://d19no2mbkwydgn.cloudfront.net/v1/9f4a4268999d4404bcc570f313620c28/airtAOW5A.m3u8
 #EXTINF:-1 tvg-id="ETVCinema.in" tvg-name="ETV Cinema HD" tvg-logo="https://dtil.tmsimg.com/assets/s143026_ld_h15_aa.png?lock=720x540" group-title="Telugu | Movies",ETV Cinema HD (3)
 https://d9cjzj20aa5ed.cloudfront.net/v1/master/9d43eacaed199f8d5883927e7aef514a8a08e108/ETV_CINEMA_H264-5_cloud_in/index.m3u8
 #EXTINF:-1 tvg-id="ETVCinema.in" tvg-name="ETV Cinema US" tvg-logo="https://dtil.tmsimg.com/assets/s143026_ld_h15_aa.png?lock=720x540" group-title="Telugu | Movies",ETV Cinema US
@@ -368,10 +368,10 @@ https://bhoomtv.keralive.workers.dev/v1/master/a0d007312bfd99c47f76b77ae26b1ccda
 https://bhoomtv.keralive.workers.dev/v1/master/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/starmaa_us_https/index.m3u8
 #EXTINF:-1 tvg-name="SSLC Cinemalu" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/10/cineplex-200x300.png" group-title="Telugu | Movies",SSLC Cinemalu
 https://mumbai-edge.smartplaytv.in/SSLCCinemalu/index.m3u8
-#EXTINF:-1 tvg-name="Superfine Films" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/07/Golden-Superfine-Films-Telugu-Title-Card-1-200x300.png" group-title="Telugu | Movies",Superfine Films (1) [Geo]
-https://supflm-telugu.cdn.runn.tv/runntv/stream/suptel/playlist.m3u8
-#EXTINF:-1 tvg-name="Superfine Films" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/07/Golden-Superfine-Films-Telugu-Title-Card-1-200x300.png" group-title="Telugu | Movies",Superfine Films (2)
+#EXTINF:-1 tvg-name="Superfine Films" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/07/Golden-Superfine-Films-Telugu-Title-Card-1-200x300.png" group-title="Telugu | Movies",Superfine Films (1)
 https://runn-tv.keralive.workers.dev/runntv/stream/suptel/playlist.m3u8
+#EXTINF:-1 tvg-name="Superfine Films" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/07/Golden-Superfine-Films-Telugu-Title-Card-1-200x300.png" group-title="Telugu | Movies",Superfine Films (2) [Geo]
+https://supflm-telugu.cdn.runn.tv/runntv/stream/suptel/playlist.m3u8
 #EXTINF:-1 tvg-name="VV Movies" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/10/ChatGPT-Image-Oct-10-2025-09_02_36-AM-1-200x300.png" group-title="Telugu | Movies",VV Movies
 https://allchannels.in/live/vvmovies_100/index.m3u8
 #EXTINF:-1 tvg-name="Bathukamma TV Janapadalu" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/10/braktamaja-200x300.png" group-title="Telugu | Music",Bathukamma TV Janapadalu
@@ -381,15 +381,15 @@ https://mumbai-edge.smartplaytv.in/BCTMusic/index.m3u8
 #EXTINF:-1 tvg-name="ETV Beats" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ETVBeats1.png" group-title="Telugu | Music",ETV Beats (1) [Geo]
 https://amg00871-amg00871c3-amgplt0173.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg00871-amg00871c3-amgplt0173/playlist.m3u8
 #EXTINF:-1 tvg-name="ETV Beats" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ETVBeats1.png" group-title="Telugu | Music",ETV Beats (2)
-https://cc-szivnms4rlah6.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-szivnms4rlah6/WWBI/Amagi/ETV_Music_IN/playlist.m3u8
-#EXTINF:-1 tvg-name="ETV Beats" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ETVBeats1.png" group-title="Telugu | Music",ETV Beats (3)
 https://cc-szivnms4rlah6.akamaized.net/WWBI/Amagi/ETV_Music_IN/playlist.m3u8
+#EXTINF:-1 tvg-name="ETV Beats" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ETVBeats1.png" group-title="Telugu | Music",ETV Beats (3)
+https://cc-szivnms4rlah6.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-szivnms4rlah6/WWBI/Amagi/ETV_Music_IN/playlist.m3u8
 #EXTINF:-1 tvg-id="ETVAbhiruchi.in" tvg-name="ETV Music" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ETVMusic12.png" group-title="Telugu | Music",ETV Music (1)
 https://d3q3jhzdhmsx48.cloudfront.net/78e9244a64104ef48987207cea0cf20b/index.m3u8
 #EXTINF:-1 tvg-id="ETVAbhiruchi.in" tvg-name="ETV Music" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ETVMusic12.png" group-title="Telugu | Music",ETV Music (2)
-https://diy3vq1irs76a.cloudfront.net/78e9244a64104ef48987207cea0cf20b/index.m3u8
-#EXTINF:-1 tvg-id="ETVAbhiruchi.in" tvg-name="ETV Music" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ETVMusic12.png" group-title="Telugu | Music",ETV Music (3)
 https://d7exlqr5z2drf.cloudfront.net/v1/master/9d43eacaed199f8d5883927e7aef514a8a08e108/ETV_ABHIRUCHI_H264-5_cloud-in/index.m3u8
+#EXTINF:-1 tvg-id="ETVAbhiruchi.in" tvg-name="ETV Music" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ETVMusic12.png" group-title="Telugu | Music",ETV Music (3)
+https://diy3vq1irs76a.cloudfront.net/78e9244a64104ef48987207cea0cf20b/index.m3u8
 #EXTINF:-1 tvg-id="ETVAbhiruchi.in" tvg-name="ETV Music US" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ETVMusic12.png" group-title="Telugu | Music",ETV Music US
 https://etv.keralive.workers.dev/100823/smil:etvabhiruchius.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="K Music Telugu" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/11/Neon-Gold-K-Music-Poster-1-200x300.png" group-title="Telugu | Music",K Music Telugu
