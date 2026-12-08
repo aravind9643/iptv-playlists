@@ -13,16 +13,16 @@ tools/<source>/       scripts that build or clean up those playlists
 
 | File | Contents |
 |---|---|
-| `playlists/bhoomtv/bhoomtv_organized.m3u` | All channels, grouped as **Language \| Genre** (Telugu first), duplicates removed |
-| `playlists/bhoomtv/bhoomtv_playlist_all.m3u` | All channels, raw output grouped by site category |
-| `playlists/bhoomtv/bhoomtv_telugu.m3u` | Telugu TV + Telugu News only |
+| `playlists/bhoomtv/all-channels.m3u` | All channels, grouped as **Language \| Genre** (Telugu first), duplicates removed |
+| `playlists/bhoomtv/all-channels-by-site-category.m3u` | All channels, raw output grouped by site category |
+| `playlists/bhoomtv/telugu.m3u` | Telugu TV + Telugu News only |
 
 **Tools**
 
 - `tools/bhoomtv/bhoomtv-m3u-builder.user.js` — Tampermonkey userscript. Adds a panel on the source site to pick categories and download an organized playlist. Install it in Tampermonkey, open the site, choose categories, click **Build playlist**, then **Download .m3u**.
 - `tools/bhoomtv/organize_m3u.py` — regroups an existing playlist into Language | Genre groups:
   ```
-  python tools/bhoomtv/organize_m3u.py playlists/bhoomtv/bhoomtv_playlist_all.m3u playlists/bhoomtv/bhoomtv_organized.m3u
+  python tools/bhoomtv/organize_m3u.py playlists/bhoomtv/all-channels-by-site-category.m3u playlists/bhoomtv/all-channels.m3u
   ```
 
 ## Using a playlist

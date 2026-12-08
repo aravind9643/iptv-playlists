@@ -6,8 +6,8 @@ import re
 import sys
 from collections import defaultdict
 
-SRC = sys.argv[1] if len(sys.argv) > 1 else "bhoomtv_playlist_all.m3u"
-DST = sys.argv[2] if len(sys.argv) > 2 else "bhoomtv_organized.m3u"
+SRC = sys.argv[1] if len(sys.argv) > 1 else "all-channels-by-site-category.m3u"
+DST = sys.argv[2] if len(sys.argv) > 2 else "all-channels.m3u"
 
 # Language display order (Telugu first); anything else goes after, "Other" last.
 LANG_ORDER = ["Telugu", "Tamil", "Hindi", "Kannada", "Malayalam", "Bengali", "Marathi", "Gujarati",
