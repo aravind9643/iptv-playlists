@@ -18,7 +18,7 @@
   const saved = JSON.parse(localStorage.getItem(STORE) || '{}');
   const save = (patch) => localStorage.setItem(STORE, JSON.stringify(Object.assign(saved, patch)));
 
-  /* ================= classification (same rules as organize_m3u.py) ================= */
+  /* ================= classification (same rules as organize-playlist.py) ================= */
   const LANGS = ['Telugu', 'Tamil', 'Hindi', 'Kannada', 'Malayalam', 'Bengali', 'Marathi', 'Gujarati', 'Punjabi',
     'Odia', 'Bhojpuri', 'Rajasthani', 'Nepali', 'Sinhala', 'Urdu', 'English'];
   const GENRES = ['News', 'Entertainment', 'Movies', 'Music', 'Kids', 'Devotional', 'Infotainment', 'Sports', 'Regional'];

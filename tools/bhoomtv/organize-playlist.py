@@ -1,13 +1,13 @@
 """Reorganize a BhoomTV M3U into "Language | Genre" groups.
 
-Usage: python organize_m3u.py [input.m3u] [output.m3u]
+Usage: python organize-playlist.py [input.m3u] [output.m3u]
 """
 import re
 import sys
 from collections import defaultdict
 
-SRC = sys.argv[1] if len(sys.argv) > 1 else "all-channels-by-site-category.m3u"
-DST = sys.argv[2] if len(sys.argv) > 2 else "all-channels.m3u"
+SRC = sys.argv[1] if len(sys.argv) > 1 else "all-channels-by-category.m3u"
+DST = sys.argv[2] if len(sys.argv) > 2 else "all-channels-by-language.m3u"
 
 # Language display order (Telugu first); anything else goes after, "Other" last.
 LANG_ORDER = ["Telugu", "Tamil", "Hindi", "Kannada", "Malayalam", "Bengali", "Marathi", "Gujarati",
