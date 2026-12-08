@@ -16,7 +16,7 @@ Every playlist starts with a `# Built <date> · N channels · N streams` line an
 - **Fastest working stream first** for channels with several streams (after a `--check` run)
 - **Channel numbers** (`tvg-chno`) in `my-favorites.m3u`, in the order of `favorites.txt`
 
-The playlists are **refreshed automatically every Monday** by a GitHub Action (dead streams removed, stats updated);
+The playlists are **refreshed automatically every Monday** — and whenever a new raw download, `favorites.txt` or `rules.json` is pushed — by a GitHub Action (dead streams removed, stats updated);
 every push is checked by CI (unit tests + playlist validation).
 
 > **Disclaimer:** this repository hosts no video. The playlists only contain links to streams that are already
@@ -57,7 +57,7 @@ every push is checked by CI (unit tests + playlist validation).
    python tools/bhoomtv/update-playlists.py --check
    ```
    (`--check` also removes dead streams; leave it out for a quick rebuild.)
-3. Commit and push.
+3. Commit and push. (Or skip step 2: just push the new raw file and the GitHub Action rebuilds the rest.)
 
 **Tools**
 

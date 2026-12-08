@@ -2,7 +2,8 @@ name: Weekly playlist update
 
 # Every Monday: rebuild the playlists from the last raw download, refresh TV-guide ids and logos,
 # drop dead streams (404 / server gone), put the fastest working backup first, update README stats
-# and commit if anything changed. Can also be started by hand from the Actions tab.
+# and commit if anything changed. Also runs when a new raw download, favorites.txt or rules.json is
+# pushed, and can be started by hand from the Actions tab.
 #
 # Note: GitHub's servers are in the US. Many Indian streams refuse them (403 / timeout) - those are
 # reported as "unknown" and kept, so only streams that are really gone get removed.
@@ -10,6 +11,12 @@ on:
   schedule:
     - cron: "30 1 * * 1"   # Mondays 01:30 UTC = 07:00 IST
   workflow_dispatch:
+  push:                    # a new raw download from the builder was pushed
+    branches: [main]
+    paths:
+      - playlists/*/all-channels-by-category.m3u
+      - favorites.txt
+      - tools/*/rules.json
 
 permissions:
   contents: write
