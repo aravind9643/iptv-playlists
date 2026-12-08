@@ -1,0 +1,41 @@
+name: Publish short links (GitHub Pages)
+
+# Publishes every playlist under a short URL, e.g. https://aravind9643.github.io/iptv-playlists/telugu.m3u
+# Runs after each playlist update (the update workflow's own push doesn't trigger workflows, hence workflow_run).
+on:
+  push:
+    branches: [main]
+    paths: [playlists/**, tools/build-site.py]
+  workflow_run:
+    workflows: ["Weekly playlist update"]
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main          # workflow_run: take the commit the update just pushed
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python tools/build-site.py
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deploy
+        uses: actions/deploy-pages@v4

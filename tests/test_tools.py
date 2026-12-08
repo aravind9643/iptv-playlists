@@ -125,5 +125,33 @@ class RulesTest(unittest.TestCase):
         self.assertEqual(embedded, expected, "run: python tools/bhoomtv/sync-builder-rules.py")
 
 
+class ReportsAndSite(unittest.TestCase):
+    def test_changes_and_coverage(self):
+        sys.path.insert(0, os.path.join(ROOT, "tools", "bhoomtv"))
+        import reports
+        with tempfile.TemporaryDirectory() as d:
+            old, reports.OUT = reports.OUT, d
+            try:
+                added, gone = reports.changes({"A", "B"}, {"B", "C"})
+                self.assertEqual((added, gone), (["C"], ["A"]))
+                es = [m3u.Entry("X", "http://x", {"tvg-id": "X.in", "group-title": "Telugu | News"}),
+                      m3u.Entry("Y", "http://y", {"group-title": "Telugu | News"})]
+                self.assertEqual(reports.epg_coverage(es), (1, 2))
+                reports.history(es, 3)
+                reports.history(es, 0)
+                rows = [l for l in open(os.path.join(d, "history.md"), encoding="utf-8") if l.startswith("| 2")]
+                self.assertEqual(len(rows), 2)
+            finally:
+                reports.OUT = old
+
+    def test_site_short_names_are_unique(self):
+        spec = importlib.util.spec_from_file_location("build_site", os.path.join(ROOT, "tools", "build-site.py"))
+        site = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(site)
+        names = [n for n, _ in site.collect()]
+        self.assertEqual(len(names), len(set(names)))
+        self.assertIn("all.m3u", names)
+
+
 if __name__ == "__main__":
     unittest.main()

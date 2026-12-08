@@ -35,7 +35,7 @@ jobs:
 
       - name: Playlists are valid M3U
         run: |
-          for f in playlists/*/*.m3u; do
+          for f in $(find playlists -name '*.m3u'); do
             head -1 "$f" | grep -q '^#EXTM3U' || { echo "::error file=$f::missing #EXTM3U header"; exit 1; }
             n=$(grep -c '^#EXTINF' "$f"); u=$(grep -c '^http' "$f")
             [ "$n" = "$u" ] || { echo "::error file=$f::$n entries but $u URLs"; exit 1; }

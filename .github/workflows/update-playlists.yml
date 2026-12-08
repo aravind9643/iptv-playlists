@@ -19,7 +19,8 @@ on:
       - tools/*/rules.json
 
 permissions:
-  contents: write
+  contents: write   # commit the rebuilt playlists, create releases
+  issues: write     # open / close the "favourites with no stream" issue
 
 concurrency:
   group: update-playlists
@@ -42,13 +43,41 @@ jobs:
         run: python tools/bhoomtv/update-playlists.py --check
 
       - name: Commit changes
+        id: commit
         run: |
-          if git diff --quiet; then
+          git add -A playlists reports README.md
+          if git diff --cached --quiet; then
             echo "No changes."
             exit 0
           fi
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A playlists README.md
-          git commit -m "Weekly playlist update $(date -u +%Y-%m-%d)"
+          git commit -m "Playlist update $(date -u +%Y-%m-%d)"
           git push
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+
+      - name: Release with the list of added / removed channels
+        if: steps.commit.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          tag="bhoomtv-$(date -u +%Y-%m-%d-%H%M)"
+          gh release create "$tag" --target "$(git rev-parse HEAD)"             --title "BhoomTV playlists $(date -u +%Y-%m-%d)" --notes-file reports/bhoomtv/changes.md
+
+      - name: Issue when a favourite has no stream left
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          title="Favourite channels with no working stream"
+          f=reports/bhoomtv/missing-favorites.txt
+          open=$(gh issue list --state open --search "in:title \"$title\"" --json number --jq '.[0].number')
+          if [ -s "$f" ]; then
+            body=$(printf 'These channels from `favorites.txt` are no longer in the playlist (all streams dead or renamed):
+
+%s
+
+Fix the name in `favorites.txt` or remove it. This issue closes itself when they are back.' "$(sed 's/^/- /' "$f")")
+            if [ -n "$open" ]; then gh issue edit "$open" --body "$body"; else gh issue create --title "$title" --body "$body"; fi
+          elif [ -n "$open" ]; then
+            gh issue close "$open" --comment "All favourites have streams again."
+          fi

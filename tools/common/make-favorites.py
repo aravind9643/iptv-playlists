@@ -34,6 +34,7 @@ def main():
     ap.add_argument("--list", default=os.path.join(ROOT, "favorites.txt"))
     ap.add_argument("--source", default=os.path.join(ROOT, "playlists/bhoomtv/all-channels-by-language.m3u"))
     ap.add_argument("--out", default=os.path.join(ROOT, "playlists/bhoomtv/my-favorites.m3u"))
+    ap.add_argument("--missing-report", help="write the names that weren't found here (one per line; empty file = all found)")
     a = ap.parse_args()
 
     header, entries = m3u.read(a.source)
@@ -55,6 +56,10 @@ def main():
 
     m3u.write(a.out, out, header, [m3u.stamp(out, f" · from {os.path.basename(a.source)}")])
     print(m3u.stamp(out), "->", os.path.relpath(a.out, ROOT))
+    if a.missing_report:
+        os.makedirs(os.path.dirname(os.path.abspath(a.missing_report)), exist_ok=True)
+        with open(a.missing_report, "w", encoding="utf-8", newline="\n") as f:
+            f.writelines(m + "\n" for m in missing)
     if missing:
         print(f"Not found in {os.path.basename(a.source)} ({len(missing)}): " + ", ".join(missing))
 
