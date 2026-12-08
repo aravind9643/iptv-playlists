@@ -15,7 +15,8 @@ tools/<source>/       scripts that build or clean up those playlists
 |---|---|
 | `playlists/bhoomtv/all-channels.m3u` | All channels, grouped as **Language \| Genre** (Telugu first), duplicates removed |
 | `playlists/bhoomtv/all-channels-by-site-category.m3u` | All channels, raw output grouped by site category |
-| `playlists/bhoomtv/telugu.m3u` | Telugu TV + Telugu News only |
+| `playlists/bhoomtv/telugu.m3u` | Telugu TV + Telugu News |
+| `playlists/bhoomtv/telugu-tv.m3u` | Telugu TV only (no news), direct streams |
 
 **Tools**
 
