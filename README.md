@@ -17,13 +17,13 @@ Every playlist starts with a `# Built <date> · N channels · N streams` line an
 ### bhoomtv
 
 <!-- STATS:bhoomtv -->
-| Playlist | Channels | Streams | Groups | Built |
-|---|---:|---:|---:|---|
-| [`all-channels-by-category.m3u`](playlists/bhoomtv/all-channels-by-category.m3u) | 1440 | 2247 | 29 | - |
-| [`all-channels-by-language.m3u`](playlists/bhoomtv/all-channels-by-language.m3u) | 1392 | 2071 | 49 | 2026-12-08 |
-| [`my-favorites.m3u`](playlists/bhoomtv/my-favorites.m3u) | 30 | 78 | 5 | 2026-12-08 |
-| [`telugu-tv-and-news.m3u`](playlists/bhoomtv/telugu-tv-and-news.m3u) | 138 | 210 | 5 | 2026-12-08 |
-| [`telugu-tv-only.m3u`](playlists/bhoomtv/telugu-tv-only.m3u) | 97 | 139 | 4 | 2026-12-08 |
+| Playlist | Channels | Streams | Groups | Built | Link for IPTV apps |
+|---|---:|---:|---:|---|---|
+| [`all-channels-by-category.m3u`](playlists/bhoomtv/all-channels-by-category.m3u) | 1440 | 2247 | 29 | - | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/all-channels-by-category.m3u` |
+| [`all-channels-by-language.m3u`](playlists/bhoomtv/all-channels-by-language.m3u) | 1392 | 2071 | 49 | 2026-12-08 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/all-channels-by-language.m3u` |
+| [`my-favorites.m3u`](playlists/bhoomtv/my-favorites.m3u) | 30 | 78 | 5 | 2026-12-08 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/my-favorites.m3u` |
+| [`telugu-tv-and-news.m3u`](playlists/bhoomtv/telugu-tv-and-news.m3u) | 138 | 210 | 5 | 2026-12-08 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/telugu-tv-and-news.m3u` |
+| [`telugu-tv-only.m3u`](playlists/bhoomtv/telugu-tv-only.m3u) | 97 | 139 | 4 | 2026-12-08 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/telugu-tv-only.m3u` |
 <!-- /STATS:bhoomtv -->
 
 | Playlist | What's in it |
@@ -87,7 +87,15 @@ python tools/common/make-favorites.py
 
 ## Using a playlist
 
-Open the `.m3u` in VLC, Kodi, TiviMate or any IPTV player. Stream links change over time; refresh with the steps above.
+In TiviMate, Kodi (PVR IPTV Simple Client), OTT Navigator, VLC or any IPTV player, add a playlist **by URL** and paste
+the link from the table above, e.g.
+
+```
+https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/all-channels-by-language.m3u
+```
+
+The app picks up every update pushed to this repo. The TV guide is linked inside each playlist (`url-tvg`); if your
+app doesn't read it, add this EPG URL manually: `https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz`.
 
 ## Adding a new source
 

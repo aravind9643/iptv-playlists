@@ -34,13 +34,14 @@ def run(*args):
 
 
 def readme_stats():
-    rows = ["| Playlist | Channels | Streams | Groups | Built |", "|---|---:|---:|---:|---|"]
+    raw = "https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/"
+    rows = ["| Playlist | Channels | Streams | Groups | Built | Link for IPTV apps |", "|---|---:|---:|---:|---|---|"]
     for f in sorted(os.listdir(PL)):
         if f.endswith(".m3u"):
             path = os.path.join(PL, f)
             s = m3u.stats(m3u.read(path)[1])
             built = next((l.split("Built ", 1)[1].split(" ")[0] for l in open(path, encoding="utf-8") if l.startswith("# Built")), "-")
-            rows.append(f"| [`{f}`](playlists/bhoomtv/{f}) | {s['channels']} | {s['streams']} | {s['groups']} | {built} |")
+            rows.append(f"| [`{f}`](playlists/bhoomtv/{f}) | {s['channels']} | {s['streams']} | {s['groups']} | {built} | `{raw}{f}` |")
     readme = os.path.join(ROOT, "README.md")
     text = open(readme, encoding="utf-8").read()
     start, end = "<!-- STATS:bhoomtv -->", "<!-- /STATS:bhoomtv -->"
