@@ -72,12 +72,13 @@ jobs:
           f=reports/bhoomtv/missing-favorites.txt
           open=$(gh issue list --state open --search "in:title \"$title\"" --json number --jq '.[0].number')
           if [ -s "$f" ]; then
-            body=$(printf 'These channels from `favorites.txt` are no longer in the playlist (all streams dead or renamed):
-
-%s
-
-Fix the name in `favorites.txt` or remove it. This issue closes itself when they are back.' "$(sed 's/^/- /' "$f")")
-            if [ -n "$open" ]; then gh issue edit "$open" --body "$body"; else gh issue create --title "$title" --body "$body"; fi
+            { echo 'These channels from `favorites.txt` are no longer in the playlist (all streams dead or renamed):'
+              echo
+              sed 's/^/- /' "$f"
+              echo
+              echo 'Fix the name in `favorites.txt` or remove it. This issue closes itself when they are back.'
+            } > "$RUNNER_TEMP/body.md"
+            if [ -n "$open" ]; then gh issue edit "$open" --body-file "$RUNNER_TEMP/body.md"; else gh issue create --title "$title" --body-file "$RUNNER_TEMP/body.md"; fi
           elif [ -n "$open" ]; then
             gh issue close "$open" --comment "All favourites have streams again."
           fi
