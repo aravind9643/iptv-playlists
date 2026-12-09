@@ -55,6 +55,7 @@ jobs:
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "Playlist update $(date -u +%Y-%m-%d)"
+          git pull --rebase -X theirs origin main   # someone may have pushed while the check ran
           git push
           echo "changed=true" >> "$GITHUB_OUTPUT"
 
