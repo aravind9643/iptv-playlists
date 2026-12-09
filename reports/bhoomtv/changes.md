@@ -1,66 +1,8 @@
 # Changes since the previous build
 
-1552 channels now · **56 added** · **33 removed**
+1555 channels now · **36 added** · **33 removed**
 
 ## Added
-- ACN Cinema HD
-- Aalo TV Bangla
-- Archana TV
-- Arighni TV
-- Asoka TV
-- BSC Old
-- Bathukamma TV
-- Bhakti Play
-- Bhakti Sagar
-- Bollywood Movies
-- CNN-News18
-- City News Telugu
-- Daily Post TV
-- Dainik Asha
-- Darshan 24
-- Ekamra Cinema
-- Ekamra Musiq
-- Ekamra Paramatma
-- Firstpost
-- Free Movies Plus
-- Gujarat First News
-- IN 24 News
-- J News Telugu
-- Jayam TV Namakkal
-- Jayam TV Trichy
-- KC TV Coimbatore
-- KTV Folk
-- Kalki Channel
-- Kantipur TV
-- Laughter Shots
-- Lionsgate Network
-- MTV Chennai
-- Mathan TV
-- Mei Alai TV
-- Music Beats Kannada
-- NH Namo
-- Nation News
-- Nila TV
-- PCN HD
-- Padharo SA
-- Pulse 24
-- Rana Cable TV
-- Rock TV
-- Roja Movies
-- Roja TV
-- SS TV
-- Saang
-- Sailam TV
-- Suriya TV Tamil
-- TTN TV
-- The Bonus
-- Travelxp HD
-- Upohar Bangla
-- Veduka HD Channel
-- Vinayaga TV
-- Zillar Barta News
-
-## Removed
 - Adhyatm TV
 - Asian News
 - BCN Channel
@@ -72,21 +14,24 @@
 - ENT Family
 - FilmRise True Crime
 - Horror by ALTER
+- Hosanna TV Hindi
 - Hyder TV
 - JRP TV HD
+- Jayam TV Sivakasi
+- KC Music
 - KTV Hollywood
 - Kasaragod Vision
 - Laxmi TV Gujarati
+- Metro TV Telugu
 - Movies Now HD
 - Mr. Beast
 - Nascar
+- News 21
 - News 24
 - OuterSphere by Lionsgate
-- Periyar Vision
 - Prajavani TV
 - Prime TV
 - Sadvidya TV
-- TS9 News Telugu
 - TV45
 - TVi HD
 - TamilVision-TV
@@ -94,4 +39,39 @@
 - Thendral TV
 - Tunes 6
 - Veerali TV
+
+## Removed
+- ABC News (India)
+- Aadhavan TV
+- Aalo TV Bangla
+- Anand TV (India)
+- Archana TV
+- Bhakti Play
+- CNN-News18
+- CTV (India)
+- Ekamra Baiscope
+- Firstpost
+- Gujarat First News
+- Jayam TV Trichy
+- K Music Telugu
+- KTV Comedy
+- KTV News
+- Karnataka News Beat
+- Laughter Shots
+- Lionsgate Network
+- Live Times
+- NH Namo
+- Nam City TV
+- Namdhari TV
+- Nick Jr.
+- Powervision TV
+- Roja Movies
+- Roja TV
+- Shalwin TV HD
+- Swatantra TV
+- TV7 National
+- Travelxp HD
+- Upohar Bangla
+- Vajram TV
+- Zodiak TV
 
