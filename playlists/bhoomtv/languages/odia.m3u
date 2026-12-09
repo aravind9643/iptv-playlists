@@ -20,16 +20,16 @@ https://live.ekamraott.com/baiscope/baiscope/index.m3u8
 https://live.ekamraott.com/bharat/bharat/index.m3u8
 #EXTINF:-1 tvg-name="Ekamra Jatra" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/ekamra-jatra-a054d7b3.jpg" group-title="Odia",Ekamra Jatra
 https://live.ekamraott.com/jatra/jatra/index.m3u8
+#EXTINF:-1 tvg-id="Ekamra.Manoranjan.in" tvg-name="Ekamra Manoranjan" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Ekamra_Manoranjan.png" group-title="Odia",Ekamra Manoranjan
+https://live.ekamraott.com/manoranjan/manoranjan/index.m3u8
 #EXTINF:-1 tvg-id="Ekamra.Musiq.in" tvg-name="Ekamra Musiq" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Ekamra_Music.png" group-title="Odia",Ekamra Musiq
 https://live.ekamraott.com/musiq/musiq/index.m3u8
-#EXTINF:-1 tvg-id="Ekamra.Nilach.akra.in" tvg-name="Ekamra Nilachakra" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Ekamra_Nilach_akra.png" group-title="Odia",Ekamra Nilachakra
-https://live.ekamraott.com/nilachakra/nilachakra/index.m3u8
 #EXTINF:-1 tvg-name="Ekamra One Paschima" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/ekamra-one-paschima-0164638f.jpg" group-title="Odia",Ekamra One Paschima
 https://live.ekamraott.com/onepaschima/onepaschima/index.m3u8
 #EXTINF:-1 tvg-name="Ekamra Paramatma" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/ekamra-paramatma-382085a9.jpg" group-title="Odia",Ekamra Paramatma
 https://live.ekamraott.com/paramatma/paramatma/index.m3u8
 #EXTINF:-1 tvg-id="KalingaTV.in" tvg-name="Kalinga TV" tvg-logo="https://iptv-epg.org/images/QVRJtCgUpdj5ts7zZUtFxxuS3rLqxoTANyD1WcpPeS7O0mKKj8Se2pxJFc3IqZn_cO9a5TTH6UCPs6kXmnxcfJJaVUGi83_xlqskur87Gvsv" group-title="Odia",Kalinga TV
-https://server.thelegitpro.in/kalingatv/kalingatv/index.m3u8
+https://d1msejlow1t3l4.cloudfront.net/fta/kalingatv/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 #EXTINF:-1 tvg-id="MBC.in" tvg-name="MBC TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-arab-emirates/mbc-usa-ae.png" group-title="Odia",MBC TV
 https://cdn.pishow.tv/ott/live/1017/master.m3u8
 #EXTINF:-1 tvg-id="NandighoshaTV.in" tvg-name="Nandighosha TV" tvg-logo="https://iptv-epg.org/images/HqA3juqIAZjGI7Wo5_-QVuHK5sFGet8021QJ9RmuU79fQivjSVNjy4LhDnORelJalpA0RkRedYJ-zUk4N0NApqMi0El2qf0E2CBWmMdCQbnOhfhf7Q" group-title="Odia",Nandighosha TV

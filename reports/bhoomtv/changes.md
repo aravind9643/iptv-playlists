@@ -1,440 +1,97 @@
 # Changes since the previous build
 
-1620 channels now · **411 added** · **21 removed**
+1607 channels now · **39 added** · **50 removed**
 
 ## Added
-- 24 News HD
-- 365 News
-- 4TV News
-- 5AAB TV
-- 9 Plus News
-- ABC News (India)
-- ABN TV India
-- ABN Urdu
-- ABP Ganga
-- ABP Sanjha
-- AKD Calcutta News
-- ANB News
-- APN
-- ARY Musik
-- ARY News
-- ATN Bangla
-- Aakaash Aath
-- Aaseervatham TV
-- Aastha
-- Aik News SD
-- Akaal Channel
-- Akhon Kolkata
-- Anand TV (India)
-- Anand TV (United Kingdom)
-- Anand Wari TV
-- Ananda Barta
-- Andy Haryana
-- Angel TV
-- Angel TV America
-- Angel TV Indo-China
-- Angel TV Indonesia
-- Angel TV Nepal
-- Anjan TV
-- Anmol Cinema
-- Anmol Cinema 2
-- Aradana TV
-- Arputhar Yesu TV
-- Asian News
-- Asianet Cinema
-- Asianet Middle East
-- Asianet Suvarna News
-- Awaaz India TV
-- Ayush Next Communication Network
-- Azan TV
-- BSTV (India)
-- BTL TV (Netherlands)
-- Balle Balle HD
-- Bansal News
-- Berita RTM
-- Bhakti Dhara
-- Bharat AtoZ
-- Bharat Samachar
-- Big Magic
-- Big TV 24x7
-- Bol Entertainment HD
-- Bollywood HD Russia
-- CTV (India)
-- CVR OM Spiritual
-- Calvary TV
-- Cartoon Network (Pakistan)
-- Channel Divya
-- Channel S (Bangladesh)
-- Chhaya Chitram Telugu
-- Chintpurni Live
-- Cine Jomjomat
-- Cnews Bharat
-- Colors MENA HD
-- Colors Rishtey Americas
-- Cranganore TV
-- DD Himachal Pradesh
-- DD Kashir
-- DD Saptagiri
-- DD Sports HD
-- DD Yadagiri
-- DNN
-- Darshan 24
-- Deen TV
-- DesheBideshe TV
-- Deshi TV
-- Discover Pakistan
-- Divyavani TV
-- Diya TV
-- Doyel TV
-- Dukh Nivaran
-- Dunya News
-- ENT Channel
-- Eawaz TV
-- Ekushey TV
-- Epic Bhojpuri Digital
-- Epic Kids Digital
-- Epic Music Digital
-- Epic TV Digital
-- FGN Channel
-- Falak TV
-- Fast1
-- Filmax
-- First India News
-- Food Food
-- Foodxp
-- Friends TV
-- GS TV
-- Gaunda Punjab TV
-- Gee TV
-- Global India
-- Globe TV
-- GlobeON TV
-- Goldmines Action
-- Grace Network
-- Gujarat First
-- Gulistan News
-- GurSikh Sabha TV
-- Gyandarshan
-- HBO
-- HNN 24x7
-- HSTV
-- Har Khabar
-- Harin TV
-- Harvest TV
-- Headlines Tripura
-- Hebron TV
-- High News
-- Hindu Dharmam
-- History TV18 HD
-- Hosanna TV
-- Hum TV
-- IN 24 News
-- INH 24x7
-- ITN
-- Imam Hussein TV 4
-- Ind 24
-- India Daily Live
-- India News
-- India News Gujarati
-- India News Haryana
-- India News Madhya Pradesh/Chhattisgarh
-- India News Punjab/Himachal
-- India News Rajasthan
-- India News Uttar Pradesh
-- India Voice
-- Indigenous Television
-- Iqra Bangla
-- J News Telugu
-- JK 24x7 News
-- JTBS Classic
-- Jalsha Movies
-- Jan TV
-- Janta TV
-- Jeremiah TV
-- Jinvani Channel
-- JonmoBhumi TV
-- Joy TV
-- K News India
-- KBC News
-- KBP Times
-- KCN Kasaragod
-- KTV Bangla
-- KTV Bollywood
-- KTV Comedy
-- Kabaddi 24x7
-- Kadak
-- Kalaignar Seithigal
-- Kanak News
-- Kanshi TV
-- Kantipur Max
-- Kashish News
-- Kerala Vision
-- Khabrain Abhi Tak
-- Lahore News
-- Life TV (India)
-- Live Times
-- Living India News
-- Lokmat Bharat
-- M Nadu TV
-- M News
-- M3U World 4K
-- MBC Bollywood
-- MBC TV
-- MH One Shraddha
-- MTA4 Africa
-- MTA5 Africa
-- Madani Channel Bangla
-- Madani Channel Urdu
-- Madha TV
-- Maha Movie
-- Maha Punjabi
-- Mahimai TV
-- Mahotsav TV
-- Malappuram Cable Vision
-- Manasu TV
-- Mangalmay TV
-- Mango (India)
-- Manoranjan Movies
-- Matribhumi TV
-- Mazhavil Manorama
-- Media9
-- Mercy TV (India)
-- Mh 1 Music
-- Mh 1 News
-- Mh 1 Prime
-- Mithila Nepal TV
-- Mojo TV
-- Movie Bangla
-- Munsif TV
-- My TV (Bangladesh)
-- NAN TV
-- NDTV Good Times
-- NDTV Madhya Pradesh Chhattisgarh
-- NE News
-- NM Media Channel HD
-- NTC TV
-- Nambikkai TV
-- Namdhari TV
-- Nation News
-- Nepal 1
-- Network 10
-- News 1 India
-- News 11
-- News 21
-- News 24
-- News 24 MP & Chhattisgarh
-- News Capital Gujarat
-- News Daily 24
-- News Hour
-- News India 24x7
-- News Leader
-- News Live Bangla
-- News Marathi 24x7
-- News One
-- News State MP & CHG
-- News State Maharashtra Goa
-- News State Punjab Haryana Himachal
-- News State UP & UK
-- News TV India
-- News18 Bihar Jharkhand
-- News18 Delhi NCR JK
-- News18 Kerala
-- News18 Madhya Pradesh/Chhattisgarh
-- News18 Marathi
-- News18 Punjab/Haryana/Himachal
-- News18 Urdu
-- News18 Uttar Pradesh Uttarakhand
-- Nireekshana TV
-- Non Stop Bharat
-- Noor TV (United Kingdom)
-- Northeast Live
-- OM TV
-- Odisha TV
-- Okey
-- Om Shanti
-- Onkar News
-- PTC Chakde
-- PTC News
-- PTV Home
-- Padharo SA
-- Paigham Television
-- Pankh
-- Paras Gold
-- Peace TV Bangla
-- Peace TV Urdu
-- Peace of Mind TV
-- Periyar Vision
-- Potta-Divine TV USA
-- Powervision TV
-- Prameya News7
-- Prarthana Bhawan TV
-- Pratham News
-- Prime News
-- Probashi TV News
-- Public 4K TV HD
-- Public First
-- Public Movies
-- Public TV
-- Pudhari News
-- Pulse 24
-- Puthiya Thalaimurai Express
-- Q TV
-- Raftaar Media
-- Ragni
-- Raj Musix Kannada
-- Raj Musix Tamil
-- Raj News Kannada
-- Raj News Malayalam
-- Raj News Telugu
-- Rajdhani TV
-- Right TV
-- Rupavahini TV
-- SADA TV
-- SRK TV
-- STV Haryana News
-- SVBC
-- SVBC 2
-- SVBC 3
-- SVBC 4
-- Saam TV
-- Saang
-- Sach Bedhadak
-- Sadhna Plus News
-- Sadvidya TV
-- Sahana News
-- Sai TV
-- Sairam TV
-- Salaam TV
-- Samachar Plus 24x7
-- Sandesh News
-- Sankara TV
-- Santvani Channel
-- Sarv Dharm Sangam
-- Sathiyam TV
-- Shekinah TV
-- Shemaroo Filmi Gaane
-- Shree Hazur Sahibji
-- Shubhsandesh TV
-- Sikh Spiritual Centre Rexdale
-- Sindh TV (India)
-- Sindhura Music
-- Sirasa TV
-- Siri Kannada
-- Siri Kannada All Time
-- Sivan TV
-- Sivan Temple TV
-- Soham TV
-- Sonar Bangla
-- Soneri Cinema
-- Sony Max
-- Sristi TV
-- Star Sports Khel
-- Subhavaartha TV
-- Such TV
-- Sudarshan News
-- Sun Gemini
-- Suriyan TV
-- Surya Samachar
-- Swadesh News
-- Swaraj Express SMBC
-- Swarnavahini
-- TAG TV
-- TNL
-- TV 100 (India)
-- TV Derana
-- TV Today Janakpur
-- TV2 (Malaysia)
-- TV27 News
-- TV30 India
-- TV45
-- TV7 Bharat
-- TV7 National
-- TVN News
-- Taaza TV
-- Tamil Janam
-- Tarang Music
-- Tarang TV
-- Tehzeeb TV
-- Thanthi One
-- Thanthi TV
-- The Bonus
-- The Q India
-- The Voice TV
-- Thendral TV
-- Times Now Navbharat HD
-- Total TV Haryana
-- TravelXP 4K HDR
-- Travelxp HD
-- Trishul Broadcasting Network
-- UP NOW
-- Upohar Bangla
-- Utsav Bharat
-- Utsav Plus
-- V Tamil HD
-- VTV Entertainment
-- VTV News
-- Vaanam TV HD
-- Valam TV
-- Valam TV Dayro
-- Vedic
-- Verbum TV
-- Vii MEDIA
-- Vijay Takkar APAC
-- Village TV
-- Vision (India)
-- Vissa TV
-- Vistaar News
-- Vokta TV
-- YRF Music Nepal
-- YuppTV Veda
-- ZB Bhakti
-- ZB Cinema
-- ZB Music
-- Zainabia Channel
-- Zee 24 Ghanta
-- Zee 24 Kalak
-- Zee 24 Taas
-- Zee Action
-- Zee Bharat
-- Zee Bihar Jharkhand
-- Zee Business
-- Zee Cine Classic
-- Zee Cinema HD
-- Zee Comedy Nation
-- Zee Delhi NCR Haryana
-- Zee Dil Se
-- Zee Horror Nights
-- Zee Kannada News
-- Zee Madhya Pradesh Chhattisgarh
-- Zee News
-- Zee Punjab Haryana Himachal
-- Zee Rajasthan
-- Zee South Flix
-- Zee Telugu News
-- Zee Uttar Pradesh/Uttarakhand
-- Zindagi TV
-- meWATCH LIVE 1
-
-## Removed
 - A1TV Telugu
+- Aalo TV Bangla
+- Ananda TV
+- Apple TV Marthandam
 - Asoka TV
+- BVG
+- Boishakhi TV
+- C-10
+- CNBC Awaaz
+- Channel S (United Kingdom)
 - City Vision Kannur
+- Daily Post TV
 - ENT Family
 - Ekamra Manoranjan
-- Fort Channels
 - Free Movies Plus
+- Hosanna TV Hindi
+- Hyder TV
 - India Daily 24×7
 - Jayam TV Namakkal
-- KC Music
-- KCL Kozhikode
-- Kalki Channel
+- Laxmi TV Gujarati
+- Lokshahi News
+- M Sports
+- Nagara TV
 - National Geographic
 - Prajavani TV
+- RK Gold
+- Raga TV
 - Rock TV
 - Ruhasha TV
-- STV
+- Sadhna News Madhya Pradesh/Chhattisgarh
 - Sai Sayantika TV
+- Sony Aath
+- Sony Entertainment Television HD
 - Star Media
+- TVi HD
+- TamilVision-TV
+- Vajram TV
 - Whiplash
 - Zodiak TV
+
+## Removed
+- 9 Plus News
+- ATN TV
+- Aadhavan TV
+- Amma Channel
+- Amogha TV
+- Anand TV (United Kingdom)
+- Bangla Plus HD
+- CTV (India)
+- Channel S (Bangladesh)
+- Chintpurni Live
+- Cnews Bharat
+- Devi TV
+- Eagle TV
+- Ekamra Nilachakra
+- Firstpost
+- Gujarat First
+- Iqra Bangla
+- Jayam TV Trichy
+- Jogulamba TV
+- K Music Telugu
+- KTV Bangla
+- KTV Bhakthi
+- KTV News
+- Kadamba TV
+- Kantipur TV
+- King TV
+- Live Times
+- Maniway TV
+- Metro TV Telugu
+- N Media Channel
+- N Vision
+- NSR News
+- Nation News
+- News 21
+- News Hour
+- Periyar Vision
+- Prime Asia HD
+- Raatdin Bangla
+- Roja TV
+- SSS HD
+- Shreyas TV
+- Smart Sri TV
+- Sristi TV
+- TV27 News
+- TV7 Bharat
+- Travelxp HD
+- Vaagai TV
+- Vinodam HD
+- ZB Music
+- Zingabad
 

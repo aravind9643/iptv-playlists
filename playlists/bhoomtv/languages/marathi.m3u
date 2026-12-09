@@ -1,5 +1,7 @@
 #EXTM3U url-tvg="https://iptv-epg.org/files/epg-in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz"
-# Built 2026-12-09 · 24 channels · 24 streams · 1 groups · cut from all-channels-by-language.m3u
+# Built 2026-12-09 · 25 channels · 25 streams · 1 groups · cut from all-channels-by-language.m3u
+#EXTINF:-1 tvg-id="Lokshahi.News.in" tvg-name="Lokshahi News" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/channel/8b79487127bbb5d5342c2b8987732e2d.png" group-title="Marathi",Lokshahi News
+https://mumt05.tangotv.in/87NeALx2LOKSAAHI/index.m3u8
 #EXTINF:-1 tvg-id="News18.Lokmat.in" tvg-name="News 18 Lokmat" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/news-18-lokmat-in.png" group-title="Marathi",News 18 Lokmat
 https://n18syndication.akamaized.net/bpk-tv/News18_Lokmat_NW18_MOB/output01/index.m3u8
 #EXTINF:-1 tvg-id="News.Marathi.24x7.in" tvg-name="News Marathi 24x7" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/channel/cb84d7f7e19bcbfb9b6d664e7fb2adee.png" group-title="Marathi",News Marathi 24x7
@@ -19,11 +21,11 @@ https://amg01106-amg01106c7-amgplt0747.playout.now3.amagi.tv/amg01106c7/hls.m3u8
 #EXTINF:-1 tvg-id="Zee24Taas.in" tvg-name="Zee 24 Taas" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/zee-24-taas-in.png" group-title="Marathi",Zee 24 Taas
 https://dgrvlduwztkd4.cloudfront.net/index_5.m3u8
 #EXTINF:-1 tvg-id="9x.Jhakaas.in" tvg-name="9X Jhakaas" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/9x-jhakaas-in.png" group-title="Marathi",9X Jhakaas
-https://d1iwj24qiokrul.cloudfront.net/live/media/9X_Jhakaas/hls_fta/9X_Jhakaas.m3u8
+https://da86m1sqpm3o0.cloudfront.net/28072023/smil:9xjhakaas.smil/index.m3u8
 #EXTINF:-1 tvg-id="ABP.Majha.in" tvg-name="ABP Majha" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/abp-majha-in.png" group-title="Marathi",ABP Majha
-https://cdn.pishow.tv/ott/live/471/master.m3u8
+https://yupprestreamliveus.akamaized.net/vglive-sk-355289/majha/master.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 #EXTINF:-1 tvg-id="COLORSMARATHI.in" tvg-name="Colors Marathi HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/colors-marathi-hd-in.png" group-title="Marathi",Colors Marathi HD
-https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorsmarathihd.smil/chunklist.m3u8
+https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorsmarathihd.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="DD Goa" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/DD-Goa-Logo_2000_X_1125_Transpharent.png" group-title="Marathi",DD Goa
 https://fta.ektv.in/live/367/master.m3u8
 #EXTINF:-1 tvg-id="DDSahyadri.in" tvg-name="DD Sahyadri" tvg-logo="https://iptv-epg.org/images/M0BrdoFg_tlO7-X9FBjZrF8FBHm5mTbq7oBIG6xgcpwA0ZaLRMcnQChslhxBYRmV3EECmcLVZ1GqQgFRX4QN5x-v4iut4RTtlvIo_0xry-AZog" group-title="Marathi",DD Sahyadri
