@@ -1,5 +1,5 @@
 #EXTM3U url-tvg="https://iptv-epg.org/files/epg-in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz"
-# Built 2026-12-09 · 51 channels · 51 streams · 1 groups · cut from all-channels-by-language.m3u
+# Built 2026-12-09 · 52 channels · 52 streams · 1 groups · cut from all-channels-by-language.m3u
 #EXTINF:-1 tvg-id="AsianetSuvarnaNews.in" tvg-chno="4001" tvg-name="Asianet Suvarna News" tvg-logo="https://iptv-epg.org/images/Ye3NlPMrxTePopV3icsHJPsaObzyP3w5YwjOXG1XCK-pIuTzJbuhJm_JpLU5XrPGjd36Vs66LmCj0N5fq2_2PuglccL-2mZ4FktWEVJx_ofOGVGAc34V6OXE" group-title="Kannada",Asianet Suvarna News
 https://asianet-prasarbharati.vgcdn.net/out/v1/bd05c931d9d94d288bbe455cc0f7e229/playlist.m3u8
 #EXTINF:-1 tvg-chno="4002" tvg-name="C TV News" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/c-tv-news-d3e2d43c.jpg" group-title="Kannada",C TV News
@@ -39,9 +39,11 @@ https://yupp-geo-us.keralive.workers.dev/020424/colorskannadaus_1800/chunklist.m
 #EXTINF:-1 tvg-chno="4019" tvg-name="Colors Super" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_COLORS_SUPER/images/LOGO_HD/image.png" group-title="Kannada",Colors Super
 https://d1rc86nwwc9fag.cloudfront.net/260723/smil:colorssuper1.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 #EXTINF:-1 tvg-id="DDChandana.in" tvg-chno="4020" tvg-name="DD Chandana" tvg-logo="https://iptv-epg.org/images/C4waEPOMFpeHbJQRGPvPoCSTQNYweCZe25HQnTdtfVk5NLFEa-uXuY_vJ5TrZj1Hs4lNu1E4CiRRRMs6xfiO_aH-HA8L-hGAd3-rXWphiZZWmw" group-title="Kannada",DD Chandana
-https://cdn.pishow.tv/ott/live/28/master.m3u8
+https://d2lk5u59tns74c.cloudfront.net/out/v1/0c980455d2fb4b69bcc6235745ee6039/index.m3u8
 #EXTINF:-1 tvg-chno="4021" tvg-name="Freedom TV Kannada" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/freedom-tv-kannada-797bdffb.jpg" group-title="Kannada",Freedom TV Kannada
 https://freedomtv.in/live/freedomtv/index.m3u8
+#EXTINF:-1 tvg-chno="4052" tvg-name="Hoysala TV Kannada" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/hoysala-tv-kannada-c0e4749f.jpg" group-title="Kannada",Hoysala TV Kannada
+https://mumbai-edge.smartplaytv.in/Hoysala/index.m3u8
 #EXTINF:-1 tvg-chno="4022" tvg-name="Janataa TV Kannada" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/janataanews.png" group-title="Kannada",Janataa TV Kannada
 https://live1.ottlive.co.in/janataanews/index.m3u8
 #EXTINF:-1 tvg-chno="4023" tvg-name="JK TV Kannada" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/jk-tv-kannada-ac3f75d9.jpg" group-title="Kannada",JK TV Kannada
@@ -61,11 +63,11 @@ https://stream.ottlive.co.in/nammatv/index.m3u8
 #EXTINF:-1 tvg-chno="4030" tvg-name="Nandi TV" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/nandi-tv-37db548e.jpg" group-title="Kannada",Nandi TV
 https://vvsolutions-server11.in/nanditv_10/video.m3u8
 #EXTINF:-1 tvg-chno="4031" tvg-name="NKR TV Kannada" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/NKRTV.png" group-title="Kannada",NKR TV Kannada
-https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/bd25b31b-5ce2-453d-a544-d073555d85f3/index.m3u8
+https://stream.ottlive.co.in/nkrtv/index.m3u8
 #EXTINF:-1 tvg-id="PowerTV.in" tvg-chno="4032" tvg-name="Power TV" tvg-logo="https://iptv-epg.org/images/R2rwpA_JXE8Z2Rr89VlWqek4iyMNaahmVvEXh0nBQLugVOY3oWxwRyJ59om1Bx83o6Pav809oucNdoKafS0KnBsHy4UbLp_fQpyAP2f7Tw" group-title="Kannada",Power TV
-https://powertvkannada.com/hls/stream.m3u8
+https://cdn.pishow.tv/ott/live/247/master.m3u8
 #EXTINF:-1 tvg-id="REPUBLICTV.in" tvg-chno="4033" tvg-name="Republic Kannada" tvg-logo="https://iptv-epg.org/images/d31xwTbuaM7JKjVlym2VNmu3KtUV_wjAf-gAxO_wDG2498Hq3jpIIShrmHSvAJ7nDikVYBF6Ik2UtRfaOxsiLsHrbWjqIEiW4oQBJmUZH-r16w" group-title="Kannada",Republic Kannada
-https://amg01218-amg01218c4-amgplt0915.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg01218-amg01218c4-amgplt0915/playlist.m3u8?app_bundle=REPLACE_ME&app_name=REPLACE_ME&app_store_url=REPLACE_ME&channel_name=&content_livestream=REPLACE_ME&coppa=0&did=REPLACE_ME&dnt=REPLACE_ME&gdpr=REPLACE_ME&gdpr_consent=REPLACE_ME&ifa_type=REPLACE_ME&us_privacy=REPLACE_ME
+https://vg-republictvlive.akamaized.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/a9a3af5b-6656-4e97-8e96-0579d73465c7/playlist.m3u8?
 #EXTINF:-1 tvg-chno="4034" tvg-name="Sambrama TV" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/sambrama-tv-68709cd7.jpg" group-title="Kannada",Sambrama TV
 https://shashwatha.com/hls/shashwatha/sambrama.m3u8
 #EXTINF:-1 tvg-chno="4035" tvg-name="Samrudhi TV" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/samrudhi-tv-0137a640.jpg" group-title="Kannada",Samrudhi TV
@@ -89,7 +91,7 @@ https://fta.ektv.in/live/239/master.m3u8
 #EXTINF:-1 tvg-chno="4044" tvg-name="Music Beats Kannada" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/music-beats-kannada-4901c03f.jpg" group-title="Kannada",Music Beats Kannada
 https://mumbai-edge.smartplaytv.in/musicbeats/index.m3u8
 #EXTINF:-1 tvg-id="PublicMusic.in" tvg-chno="4045" tvg-name="Public Music" tvg-logo="https://iptv-epg.org/images/pZpgWSegoKfm2omftGMrhhYvGTOKFsWPCIfCTDEQEdWb4yPDcoFrbv_7ICCcZlt-_tTP1G_0bwv7ElxqccsGoWtmkFMrpCnbgj7D8jc1CjLPbSc" group-title="Kannada",Public Music
-https://fta.ektv.in/live/240/master.m3u8
+https://cdn.pishow.tv/ott/live/441/master.m3u8
 #EXTINF:-1 tvg-id="RajMusixKannada.in" tvg-chno="4046" tvg-name="Raj Musix Kannada" tvg-logo="https://iptv-epg.org/images/ZFEBrr8PyRJRpoxXZeQs9D3csNd2FJtqXt5piZGYLscKIXlVh8NtAvZizeTrXf7fa7VxfVQQyMjcI0lMtHwk5BK_3qUuCoCuyYK5_VjZKDLZ8aXHKGar" group-title="Kannada",Raj Musix Kannada
 https://mumt01.tangotv.in/O5aw8Zn3RAJMUSIXKANDA/index.m3u8
 #EXTINF:-1 tvg-chno="4047" tvg-name="Sindhura Music" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/sindhura-music-e0a48a00.jpg" group-title="Kannada",Sindhura Music

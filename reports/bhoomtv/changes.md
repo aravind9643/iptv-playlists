@@ -1,97 +1,94 @@
 # Changes since the previous build
 
-1554 channels now · **57 added** · **32 removed**
+1532 channels now · **32 added** · **54 removed**
 
 ## Added
-- 9 Plus News
-- A1TV Telugu
-- ATN TV
-- Aadvik TV
-- Asian News
-- Bangla Plus HD
-- Bhakthi Siri TV
-- Bhakti Play
-- Bhakti Sagar
-- Bollywood Movies
-- CVR English
-- Channel Win
-- Daily Post TV
-- Devi Cable Channel
-- Devi Kathalu
-- Devi TV
-- ETV Andhra Pradesh
-- Eagle TV
-- Firstpost
-- Hosanna TV Hindi
-- IBC Bakthi
-- K7 Keralam
-- KTV Folk
-- KTV Hollywood
-- Kantipur TV
-- Karnataka News Beat
-- LEGO Channel
-- Laughter Shots
-- MTV Chennai
-- Madurai Arasi TV
-- Maniway TV
-- Music Beats Kannada
-- NH Namo
-- News Hour
-- News Leader
-- Only Bharat
-- Pankh
-- Periyar Vision
-- Powervision TV
-- Powran TV
-- Prime TV
-- Roja Movies
-- Roja TV
-- SSS HD
-- Sadhna News Madhya Pradesh/Chhattisgarh
-- Suriya TV Tamil
-- TNP News
-- TS9 News Telugu
-- TV7 National
-- Travelxp HD
-- Trishul Broadcasting Network
-- Tunes 6
-- VCN HD
-- Vedant Swar Shree
-- Vinayaga TV
-- Vinodam HD
-- Zillar Barta News
-
-## Removed
-- Anand TV (India)
 - Apple TV Marthandam
 - Bharat AtoZ
 - CBC News
-- CVR News English
 - Cnews Bharat
 - Cold Case Files
 - Darshan 24
-- ETV AP
-- ETV Cinema
-- ETV Plus
+- Drisya News Pala
 - FilmRise True Crime
 - Gopuram TV
+- Gujarat First News
 - Horror by ALTER
 - Hoysala TV Kannada
 - Hyder TV
 - KBP Times
 - Laxmi TV Gujarati
-- Mathan TV
+- Moon TV HD
 - Movies Now HD
 - Mr. Beast
+- Mullai TV
 - Music EDM
 - Music Rising
 - Nascar
 - OuterSphere by Lionsgate
+- Padharo SA
 - Raagam TV
-- SVBC
+- Saang
+- Shreyas TV
 - TVi HD
 - TamilVision-TV
 - The Jack Hanna Channel
 - Tirumala HD
 - Zee Cinema HD
+
+## Removed
+- Aalo TV Bangla
+- Adhyatm TV
+- BVG
+- Bhakthi Siri TV
+- Bhakti Dhara
+- Bhakti Play
+- Bhakti Sagar
+- Channel Win
+- Dainik Asha
+- Ekamra Bharat
+- Ekamra Jatra
+- Firstpost
+- Fort Channels
+- Happy Kids TV
+- Harin TV
+- Hosanna TV Hindi
+- Jansetu News
+- K Music Telugu
+- KBC News
+- KC Music
+- KC TV Coimbatore
+- KTV Comedy
+- KTV News
+- King TV
+- Laughter Shots
+- MTV Chennai
+- Mathi TV
+- N Vision
+- NH Namo
+- Nation News
+- National Geographic
+- News 24
+- News Hour
+- Nila TV
+- Only Bharat
+- Powran TV
+- Prajavani TV
+- Roja Movies
+- Roja TV
+- SSLC Gold
+- Sach Bedhadak
+- Sankara TV
+- Sky Plus TV
+- TG5 News Telugu
+- TV7 Bharat
+- Tara TV
+- Travelxp HD
+- Tunes 6
+- VCN HD
+- Vajram TV
+- Vee9 News Telugu
+- Vinodam HD
+- Zingabad
+- Zodiak TV
 

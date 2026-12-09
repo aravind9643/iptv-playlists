@@ -9,9 +9,9 @@ https://cc-8hy4a26pz2uos.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da6
 #EXTINF:-1 tvg-id="Mahua.Khabar.in" tvg-chno="11004" tvg-name="Mahua Khabar" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/channel/a5f25741ddf46e8c129bd95e68784731.png" group-title="Bhojpuri",Mahua Khabar
 https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/8496acd8-702b-4d79-8987-9e7ea58192c9/index.m3u8
 #EXTINF:-1 tvg-id="Mahua.Play.in" tvg-chno="11005" tvg-name="Mahua Play" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/channel/fd04ec20185769bb8556e16421171975.png" group-title="Bhojpuri",Mahua Play
-https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/0ff8912e-d0e7-4e38-8c2b-6ba85413b484/index.m3u8
+https://stream.ottlive.co.in/mahuaplayjio/index.m3u8
 #EXTINF:-1 tvg-chno="11006" tvg-name="Manoranjan Prime" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjrGNUi4TMw8UslbIJF1ja-NrA1Ps656h9cxrj6aTfl3Cm-_C2gxtBBAKz-fLdPk7rJ0YrXfNvcQaBSDFTUdPgSYt8sBA0xn4aSMPnl-J2hiKa7P3Ybjd3BlE3XjoAJ0d7HNvhy8mZFDbf1JfAdMVBpdnPBuim3y3x0zMw1D3ryOw3NCoOsPA5fMMplPbU/s500/manoranjan-prime-tv-schedule-on-dd-freedish.jpg" group-title="Bhojpuri",Manoranjan Prime
-https://fta.ektv.in/live/345/master.m3u8
+https://cdn.pishow.tv/ott/live/1474/master.m3u8
 #EXTINF:-1 tvg-id="Pasand.in" tvg-chno="11007" tvg-name="Pasand TV" tvg-logo="https://iptv-epg.org/images/SeuHHEDD3V9bMdYQkbnsS6dY33dd0TgdOvQkbXXy_7vfYAsk7jA33kEeRnOFWGMtCzlbNuKZslQJS1oKIdBU2EU8TapmzpVnOnMh0JcV" group-title="Bhojpuri",Pasand TV
 https://d1msejlow1t3l4.cloudfront.net/fta/pasand/playlist.m3u8
 #EXTINF:-1 tvg-id="Sangeet.Bhojpuri.in" tvg-chno="11008" tvg-name="Sangeet Bhojpuri" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/channel/aa143d8e6edf2615385a5a37ee564464.png" group-title="Bhojpuri",Sangeet Bhojpuri
@@ -21,4 +21,4 @@ https://live-bhojpuri.akamaized.net/liveabr/playlist.m3u8
 #EXTINF:-1 tvg-chno="11010" tvg-name="Epic Bhojpuri Digital" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG0032BVJ8.png?lock=720x540" group-title="Bhojpuri",Epic Bhojpuri Digital
 https://cc-8hy4a26pz2uos.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-8hy4a26pz2uos/playlist.m3u8
 #EXTINF:-1 tvg-id="OscarMoviesBhojpuri.in" tvg-chno="11011" tvg-name="Oscar Movies" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/oscar-movies-in.png" group-title="Bhojpuri",Oscar Movies
-https://fta.ektv.in/live/348/master.m3u8
+https://cdn.pishow.tv/ott/live/233/master.m3u8
