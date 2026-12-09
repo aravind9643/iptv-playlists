@@ -1,5 +1,5 @@
 #EXTM3U url-tvg="https://iptv-epg.org/files/epg-in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz"
-# Built 2026-12-09 · 17 channels · 17 streams · 1 groups · cut from all-channels-by-language.m3u
+# Built 2026-12-09 · 16 channels · 16 streams · 1 groups · cut from all-channels-by-language.m3u
 #EXTINF:-1 tvg-name="Bagmati TV HD" tvg-logo="https://i.imgur.com/2K6qEvh.jpg" group-title="Nepali",Bagmati TV HD
 https://webott.viatv.com.np/v0t1/BagmatiTv.stream/playlist.m3u8
 #EXTINF:-1 tvg-name="Capital TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-arab-emirates/capital-tv-ae.png" group-title="Nepali",Capital TV
@@ -8,8 +8,6 @@ https://webott.viatv.com.np/v0t1/CapitalTv.stream/playlist.m3u8
 https://webott.viatv.com.np/v0t1/GlobalTv.stream/playlist.m3u8
 #EXTINF:-1 tvg-name="Himshikhar TV" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/himshikhar-tv-e1aa95d7.jpg" group-title="Nepali",Himshikhar TV
 https://webott.viatv.com.np/v0t1/HimshikharTv.stream/playlist.m3u8
-#EXTINF:-1 tvg-name="Kantipur TV" tvg-logo="https://i.imgur.com/HEVo2Gc.png" group-title="Nepali",Kantipur TV
-https://ktvhdsg.ekantipur.com:8443/high_quality_85840165/hd/playlist.m3u8
 #EXTINF:-1 tvg-name="Mukundasen TV HD" tvg-logo="https://i.imgur.com/rgozXd6.jpeg" group-title="Nepali",Mukundasen TV HD
 https://webott.viatv.com.np/v0t1/Mukundasen.stream/playlist.m3u8
 #EXTINF:-1 tvg-name="National Gold HD TV" tvg-logo="https://i.imgur.com/p0Wwf20.jpg" group-title="Nepali",National Gold HD TV
