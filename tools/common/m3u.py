@@ -1,4 +1,5 @@
 """Small helpers for reading and writing M3U playlists. Used by every tool in this repo."""
+import os
 import re
 from dataclasses import dataclass, field
 from datetime import date
@@ -48,6 +49,7 @@ def write(path, entries, header=None, comments=()):
         keys = [k for k in ATTR_ORDER if e.attrs.get(k)] + [k for k in e.attrs if k not in ATTR_ORDER and e.attrs[k]]
         attrs = "".join(f' {k}="{str(e.attrs[k]).replace(chr(34), chr(39))}"' for k in keys)
         lines += [f"#EXTINF:-1{attrs},{e.title}", e.url]
+    os.makedirs(os.path.dirname(os.path.abspath(path)), exist_ok=True)   # playlists/ isn't committed
     with open(path, "w", encoding="utf-8", newline="\n") as f:
         f.write("\n".join(lines) + "\n")
 
