@@ -1,5 +1,5 @@
 #EXTM3U url-tvg="https://iptv-epg.org/files/epg-in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz"
-# Built 2026-12-09 · 51 channels · 51 streams · 1 groups · cut from all-channels-by-language.m3u
+# Built 2026-12-09 · 50 channels · 50 streams · 1 groups · cut from all-channels-by-language.m3u
 #EXTINF:-1 tvg-id="AsianetSuvarnaNews.in" tvg-chno="4001" tvg-name="Asianet Suvarna News" tvg-logo="https://iptv-epg.org/images/Ye3NlPMrxTePopV3icsHJPsaObzyP3w5YwjOXG1XCK-pIuTzJbuhJm_JpLU5XrPGjd36Vs66LmCj0N5fq2_2PuglccL-2mZ4FktWEVJx_ofOGVGAc34V6OXE" group-title="Kannada",Asianet Suvarna News
 https://asianet-prasarbharati.vgcdn.net/out/v1/bd05c931d9d94d288bbe455cc0f7e229/playlist.m3u8
 #EXTINF:-1 tvg-chno="4002" tvg-name="C TV News" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/c-tv-news-d3e2d43c.jpg" group-title="Kannada",C TV News
@@ -11,9 +11,9 @@ https://guaranteenews.in:8443/live/gnews/index.m3u8
 #EXTINF:-1 tvg-chno="4005" tvg-name="Karnataka News Beat" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/newsbeatkarnataka.png" group-title="Kannada",Karnataka News Beat
 https://stream.ottlive.co.in/newsbeatkarnataka/index.m3u8
 #EXTINF:-1 tvg-id="News.18.India.in" tvg-chno="4006" tvg-name="News 18 Kannada" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/channel/b0ec63c158e0eff10054a8209158e471.png" group-title="Kannada",News 18 Kannada
-https://nw18live.cdn.jio.com/bpk-tv/News18_Kannada_NW18_MOB/output01/index.m3u8
+https://n18syndication.akamaized.net/bpk-tv/News18_Kannada_NW18_MOB/output01/index.m3u8
 #EXTINF:-1 tvg-id="News.First.in" tvg-chno="4007" tvg-name="News First Kannada" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/channel/9be1f09f2b631446ed213219e5f9d54f.png" group-title="Kannada",News First Kannada
-https://cdn.pishow.tv/ott/live/268/master.m3u8
+https://d1msejlow1t3l4.cloudfront.net/fta/News1st/playlist.m3u8
 #EXTINF:-1 tvg-id="PublicTV.in" tvg-chno="4008" tvg-name="Public TV" tvg-logo="https://iptv-epg.org/images/NGCpMOd7MrV5QSHZWgKP6CP9ip5L98wQjnRJnmE64Y-LqFMv4KE7VpazS6YdCK1ceUUfLug67KwN2qWak5YLjlECxS_1SM8IRwJrrsVVlY0" group-title="Kannada",Public TV
 https://cdn.pishow.tv/ott/live/439/master.m3u8
 #EXTINF:-1 tvg-id="RajNewsKannada.in" tvg-chno="4009" tvg-name="Raj News Kannada" tvg-logo="https://iptv-epg.org/images/9rRlxKlu9JdyECEqLgrezmH7-UQ_CtiQAS5E8fMUFxBphsA2B-Sq9rRpLvWAZ3gteRjHNrSx6Hgotzo9lv88CZk31CYqAoOPJrE0OBoHMUAmASR80uU" group-title="Kannada",Raj News Kannada
@@ -25,7 +25,7 @@ https://asianetnews.vgcdn.net/ptnr-lg/title-Suvarna_News-LGIndia/v1/master/611d7
 #EXTINF:-1 tvg-id="TV5Kannada.in" tvg-chno="4012" tvg-name="TV5 Kannada" tvg-logo="https://iptv-epg.org/images/fPyEklsXCBmv-ty-0uLaaPbwR1Kg0wjnBtKPhtjt7lHZG6_HFj8xRqwSOSetxfhuPJDhjfWUs_DPrEtdQ53Y23aMcNXS-FjadMerV1BmkjE8jg" group-title="Kannada",TV5 Kannada
 https://mumt07.tangotv.in/zHjX9OFlTV5KANNADA/index.m3u8
 #EXTINF:-1 tvg-chno="4013" tvg-name="TV9 Kannada" tvg-logo="https://dtil.tmsimg.com/assets/s144029_ld_h15_aa.png?lock=720x540" group-title="Kannada",TV9 Kannada
-https://tv9live.yuppcdn.net/vglive-sk-925915/v1/019e0190f22015fc600b774ea53d1/019e0191a34a15fc600b774ea53d4/main.m3u8
+https://amg01106-amg01106c5-amgplt0747.playout.now3.amagi.tv/amg01106c5/hls.m3u8
 #EXTINF:-1 tvg-id="ZeeKannadaNews.in" tvg-chno="4014" tvg-name="Zee Kannada News" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/zee-kannada-news-in.png" group-title="Kannada",Zee Kannada News
 https://d3vzwoqcbpfm8p.cloudfront.net/index_4.m3u8
 #EXTINF:-1 tvg-chno="4015" tvg-name="Amogha TV" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/amogha-tv-bd875206.jpg" group-title="Kannada",Amogha TV
@@ -33,13 +33,13 @@ https://mumbai-edge.smartplaytv.in/amogha/index.m3u8
 #EXTINF:-1 tvg-id="AyushTV.in" tvg-chno="4016" tvg-name="Ayush TV" tvg-logo="https://iptv-epg.org/images/C6HyUYp89AdOeRQcHWAfmitUBkmzm1D82CucUIqTjZSDzPajDh7sDLQ6bIOMv6NLESPx_K_mUCyQhzL-QA6YNqIIqqNmNgKz4VrqoIF5nQ" group-title="Kannada",Ayush TV
 http://d1msejlow1t3l4.cloudfront.net/fta/ayushtv/playlist.m3u8
 #EXTINF:-1 tvg-id="COLORSKANNADA.in" tvg-chno="4017" tvg-name="Colors Kannada HD" tvg-logo="https://iptv-epg.org/images/IZhy8phYfTouZ109UirATJ4TK7fh6rEzhRHtKt7tThw1pD13PfyTURM-8Zb3JvAPTT03wJ9b7IXT-K4TjvLxDE0saCVDWAXSTFgvZGf1orb2iADLmA" group-title="Kannada",Colors Kannada HD
-https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorskannadahd1.smil/chunklist.m3u8
+https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorskannadahd1.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="COLORSKANNADA.in" tvg-chno="4018" tvg-name="Colors Kannada USA" tvg-logo="https://iptv-epg.org/images/IZhy8phYfTouZ109UirATJ4TK7fh6rEzhRHtKt7tThw1pD13PfyTURM-8Zb3JvAPTT03wJ9b7IXT-K4TjvLxDE0saCVDWAXSTFgvZGf1orb2iADLmA" group-title="Kannada",Colors Kannada USA
 https://yupp-geo-us.keralive.workers.dev/020424/colorskannadaus_1800/chunklist.m3u8
 #EXTINF:-1 tvg-chno="4019" tvg-name="Colors Super" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_COLORS_SUPER/images/LOGO_HD/image.png" group-title="Kannada",Colors Super
-https://da86m1sqpm3o0.cloudfront.net/260723/smil:colorssuper1.smil/master.m3u8
+https://d1rc86nwwc9fag.cloudfront.net/260723/smil:colorssuper1.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 #EXTINF:-1 tvg-id="DDChandana.in" tvg-chno="4020" tvg-name="DD Chandana" tvg-logo="https://iptv-epg.org/images/C4waEPOMFpeHbJQRGPvPoCSTQNYweCZe25HQnTdtfVk5NLFEa-uXuY_vJ5TrZj1Hs4lNu1E4CiRRRMs6xfiO_aH-HA8L-hGAd3-rXWphiZZWmw" group-title="Kannada",DD Chandana
-https://cdn.pishow.tv/ott/live/28/master.m3u8
+https://d2lk5u59tns74c.cloudfront.net/out/v1/0c980455d2fb4b69bcc6235745ee6039/index.m3u8
 #EXTINF:-1 tvg-chno="4021" tvg-name="Freedom TV Kannada" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/freedom-tv-kannada-797bdffb.jpg" group-title="Kannada",Freedom TV Kannada
 https://freedomtv.in/live/freedomtv/index.m3u8
 #EXTINF:-1 tvg-chno="4052" tvg-name="Hoysala TV Kannada" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/hoysala-tv-kannada-c0e4749f.jpg" group-title="Kannada",Hoysala TV Kannada
@@ -50,8 +50,6 @@ https://live1.ottlive.co.in/janataanews/index.m3u8
 https://account18.livebox.co.in/jktvkannadahls/live.m3u8
 #EXTINF:-1 tvg-chno="4024" tvg-name="Kadamba TV" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/kadamba-tv-59ee45cd.jpg" group-title="Kannada",Kadamba TV
 https://mumbai-edge.smartplaytv.in/kadamba/index.m3u8
-#EXTINF:-1 tvg-chno="4025" tvg-name="Kalki Channel" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/kalki-channel-579e30bd.jpg" group-title="Kannada",Kalki Channel
-https://mumbai-edge.smartplaytv.in/kalki/index.m3u8
 #EXTINF:-1 tvg-chno="4026" tvg-name="Media TV" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/media-tv-e182cbe2.jpg" group-title="Kannada",Media TV
 https://cloud.dndcommunication.in/mediatv/mediatv/index.m3u8
 #EXTINF:-1 tvg-chno="4027" tvg-name="MM TV" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/mm-tv-74440efa.jpg" group-title="Kannada",MM TV
@@ -63,7 +61,7 @@ https://stream.ottlive.co.in/nammatv/index.m3u8
 #EXTINF:-1 tvg-chno="4030" tvg-name="Nandi TV" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/nandi-tv-37db548e.jpg" group-title="Kannada",Nandi TV
 https://vvsolutions-server11.in/nanditv_10/video.m3u8
 #EXTINF:-1 tvg-chno="4031" tvg-name="NKR TV Kannada" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/NKRTV.png" group-title="Kannada",NKR TV Kannada
-https://vglivessai.akamaized.net/ptnr-lg/title-NKR_TV/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/3e4833d1-e98f-4fc4-8868-6d31dc2ea843/index.m3u8
+https://stream.ottlive.co.in/nkrtv/index.m3u8
 #EXTINF:-1 tvg-id="PowerTV.in" tvg-chno="4032" tvg-name="Power TV" tvg-logo="https://iptv-epg.org/images/R2rwpA_JXE8Z2Rr89VlWqek4iyMNaahmVvEXh0nBQLugVOY3oWxwRyJ59om1Bx83o6Pav809oucNdoKafS0KnBsHy4UbLp_fQpyAP2f7Tw" group-title="Kannada",Power TV
 https://cdn.pishow.tv/ott/live/247/master.m3u8
 #EXTINF:-1 tvg-id="REPUBLICTV.in" tvg-chno="4033" tvg-name="Republic Kannada" tvg-logo="https://iptv-epg.org/images/d31xwTbuaM7JKjVlym2VNmu3KtUV_wjAf-gAxO_wDG2498Hq3jpIIShrmHSvAJ7nDikVYBF6Ik2UtRfaOxsiLsHrbWjqIEiW4oQBJmUZH-r16w" group-title="Kannada",Republic Kannada
@@ -88,16 +86,16 @@ https://mumbai-edge.smartplaytv.in/swastik/index.m3u8
 https://yuppnimresmum.akamaized.net/28072023/smil:zeekannadahd.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 #EXTINF:-1 tvg-id="PublicMovies.in" tvg-chno="4043" tvg-name="Public Movies" tvg-logo="https://iptv-epg.org/images/EnWLOmg-VJH77wsUs32mubJKex24LWaPosCqg9oSbL1HnddQq8btWPqP5OlacBEUacLy9nHDFCL0yhXcH9b7yv7uJBfBlUZOchWZZZbDG3vXWnTF" group-title="Kannada",Public Movies
 https://fta.ektv.in/live/239/master.m3u8
-#EXTINF:-1 tvg-chno="4044" tvg-name="Music Beats Kannada" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/music-beats-kannada-4901c03f.jpg" group-title="Kannada",Music Beats Kannada
-https://mumbai-edge.smartplaytv.in/musicbeats/index.m3u8
 #EXTINF:-1 tvg-id="PublicMusic.in" tvg-chno="4045" tvg-name="Public Music" tvg-logo="https://iptv-epg.org/images/pZpgWSegoKfm2omftGMrhhYvGTOKFsWPCIfCTDEQEdWb4yPDcoFrbv_7ICCcZlt-_tTP1G_0bwv7ElxqccsGoWtmkFMrpCnbgj7D8jc1CjLPbSc" group-title="Kannada",Public Music
 https://cdn.pishow.tv/ott/live/441/master.m3u8
 #EXTINF:-1 tvg-id="RajMusixKannada.in" tvg-chno="4046" tvg-name="Raj Musix Kannada" tvg-logo="https://iptv-epg.org/images/ZFEBrr8PyRJRpoxXZeQs9D3csNd2FJtqXt5piZGYLscKIXlVh8NtAvZizeTrXf7fa7VxfVQQyMjcI0lMtHwk5BK_3qUuCoCuyYK5_VjZKDLZ8aXHKGar" group-title="Kannada",Raj Musix Kannada
 https://mumt01.tangotv.in/O5aw8Zn3RAJMUSIXKANDA/index.m3u8
+#EXTINF:-1 tvg-chno="4047" tvg-name="Sindhura Music" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/sindhura-music-e0a48a00.jpg" group-title="Kannada",Sindhura Music
+https://mumbai-edge.smartplaytv.in/SindhuraTV/index.m3u8
 #EXTINF:-1 tvg-chno="4048" tvg-name="SNE Music Beats" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/sne-music-beats-42480a74.jpg" group-title="Kannada",SNE Music Beats
 https://mumbai-edge.smartplaytv.in/sne/index.m3u8
 #EXTINF:-1 tvg-id="Aastha.Kannada.in" tvg-chno="4049" tvg-name="Aastha Kannada" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/channel/f5000f49fd36890b38249874b52f6a06.png" group-title="Kannada",Aastha Kannada
-https://d2lk5u59tns74c.cloudfront.net/out/v1/6938ef4f35324389bf08c16b7e8cd1f7/index.m3u8
+https://aasthaott.akamaized.net/110923/smil:aasthakannada.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="SriSankaraTV.in" tvg-chno="4050" tvg-name="Sri Sankara Kannada" tvg-logo="https://iptv-epg.org/images/o-vCK_OT0E0_GHrXxc_atBR8_n1TYnfJYO9yuMozg17GhDDAHHNIOv9ey1ClwopgtFzLlSCpHh8Ex-f4xbTLndCJ_q-xJVL_-4Y5K3R_oIXoX41q" group-title="Kannada",Sri Sankara Kannada
 https://yuppparoriglin.akamaized.net/181224/smil:srisankarakan.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 #EXTINF:-1 tvg-id="SVBC3.in" tvg-chno="4051" tvg-name="SVBC 3" tvg-logo="https://iptv-epg.org/images/lCTL_ZTJNmww8NPGCly47T43oVQ_CgaX5WfRO8UqJCXdgRsPs25gbAQ_5nDTc7wJg-Nn1Jrptx04uY2uS0q5rAiwD7RFhyIGB7vv7fQ" group-title="Kannada",SVBC 3

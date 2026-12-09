@@ -1,5 +1,5 @@
 #EXTM3U url-tvg="https://iptv-epg.org/files/epg-in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz"
-# Built 2026-12-09 · 79 channels · 79 streams · 1 groups · cut from all-channels-by-language.m3u
+# Built 2026-12-09 · 80 channels · 80 streams · 1 groups · cut from all-channels-by-language.m3u
 #EXTINF:-1 tvg-id="ABP.Sanjha.in" tvg-chno="9001" tvg-name="ABP Sanjha" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/channel/ab47b5993d20f584c11620298e726316.png" group-title="Punjabi",ABP Sanjha
 https://fta.ektv.in/live/641/master.m3u8
 #EXTINF:-1 tvg-chno="9002" tvg-name="GTC News" tvg-logo="https://www.thegtcnetwork.com/gtc-news.png" group-title="Punjabi",GTC News
@@ -15,11 +15,11 @@ https://livingindia.ottlive.co.in/livingindia/index.m3u8
 #EXTINF:-1 tvg-chno="9007" tvg-name="Mh 1 News" tvg-logo="https://dtil.tmsimg.com/assets/s143540_ld_h15_aa.png?lock=720x540" group-title="Punjabi",Mh 1 News
 https://fta.ektv.in/live/643/master.m3u8
 #EXTINF:-1 tvg-id="News18.Punjab.Haryana.in" tvg-chno="9008" tvg-name="News 18 Punjab Haryana" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/news-18-punjab-haryana-in.png" group-title="Punjabi",News 18 Punjab Haryana
-https://nw18live.cdn.jio.com/bpk-tv/News18_Punjab_Haryana_HP_NW18_MOB/output01/index.m3u8
+https://n18syndication.akamaized.net/bpk-tv/News18_Punjab_Haryana_HP_NW18_MOB/output01/index.m3u8
 #EXTINF:-1 tvg-id="News.Nation.81.in" tvg-chno="9009" tvg-name="News Nation 81" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/channel/014f8fa519f0a488474ea8190ef4996f.png" group-title="Punjabi",News Nation 81
 https://newsnation18.akamaized.net/newsnation18/master.m3u8
 #EXTINF:-1 tvg-id="News.Only.in" tvg-chno="9010" tvg-name="News Only" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/channel/36e788b834ee7cf27d193c03a99d4e13.png" group-title="Punjabi",News Only
-https://newsonly.kableone.com/newsonly/master.m3u8
+http://livestream.unlimitedcdn.com/newsonly/index.m3u8
 #EXTINF:-1 tvg-id="PTCNews.in" tvg-chno="9011" tvg-name="PTC News" tvg-logo="https://iptv-epg.org/images/0ukKVVO4naAKbgJMryJbRuPUyeGVjtnrT9LDeEJ7Y2J0NeT4SLXjDyL3qr6Wk-SXR1c-79FR995zld0i7V2BoHQZ1MACJzw7ECQsq34AEw" group-title="Punjabi",PTC News
 https://fta.ektv.in/live/182/master.m3u8
 #EXTINF:-1 tvg-chno="9012" tvg-name="TV9 Punjabi" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/tv9-punjabi-c0379a56.jpg" group-title="Punjabi",TV9 Punjabi
@@ -30,6 +30,8 @@ https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zeepunjabharyanahima/v1/master
 http://158.69.124.9:1935/5aabtv/5aabtv/playlist.m3u8
 #EXTINF:-1 tvg-chno="9015" tvg-name="7x Punjabi TV" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/7x-punjabi-tv-6e2af971.jpg" group-title="Punjabi",7x Punjabi TV
 https://7xshreeshyam.akamaized.net/7XPunjabi/index.m3u8
+#EXTINF:-1 tvg-chno="9016" tvg-name="Apna Punjab TV" tvg-logo="https://www.apnapunjab.tv/images/logo.png" group-title="Punjabi",Apna Punjab TV
+https://plus.gigabitcdn.net/live-stream/apna-punjab-H3sE/playlist.m3u8
 #EXTINF:-1 tvg-chno="9017" tvg-name="Baaz TV" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/baaz-tv-c685855f.jpg" group-title="Punjabi",Baaz TV
 http://livestream.unlimitedcdn.com/hls/362f5e287d.ulive/_c/base/index.m3u8
 #EXTINF:-1 tvg-chno="9018" tvg-name="Chardikla Gurbaani TV" tvg-logo="https://i.imgur.com/NXD8CPq.png" group-title="Punjabi",Chardikla Gurbaani TV
@@ -40,8 +42,6 @@ https://chardikalagurbanitv.gigabitcdn.net/in-chardikala/chardikala-timetv/playl
 https://chardikalanorthamerica.gigabitcdn.net/in-chardikala/chardikala-north-usa/playlist.m3u8
 #EXTINF:-1 tvg-chno="9021" tvg-name="D5 Punjabiz TV" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/d5-punjabiz-tv-8219a1b0.jpg" group-title="Punjabi",D5 Punjabiz TV
 https://d5.tv360.ca:3453/live/cd5live.m3u8
-#EXTINF:-1 tvg-chno="9022" tvg-name="Daily Post TV" tvg-logo="https://papaji.freetvindia.com/media/Daily_post.png" group-title="Punjabi",Daily Post TV
-https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/103b8dd3-a888-4d1d-89a5-8a4bc25e48c1/index.m3u8
 #EXTINF:-1 tvg-id="DDPunjabi.in" tvg-chno="9023" tvg-name="DD Punjabi" tvg-logo="https://iptv-epg.org/images/ONF_M6tzTVFsOs4aopUtuH8F6lVxNGqKALO305f-tzoGBztND6vUxasXBJ5aZpu3tXTu7vC-tTRbrUTjdrBVWTlq2JES-BCcmhfxqgl6qnNs" group-title="Punjabi",DD Punjabi
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/da821c24a59d4e57960497aeaca8fb33/index.m3u8
 #EXTINF:-1 tvg-chno="9024" tvg-name="Des Pardes TV" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/des-pardes-tv-676400f0.jpg" group-title="Punjabi",Des Pardes TV
@@ -57,7 +57,7 @@ http://cdn6.live247stream.com/gaundapunjab/tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Ghaint.Punjab.in" tvg-chno="9029" tvg-name="Ghaint Punjab" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/channel/ebe2b5b3e2c9a4db0e478c98f69d4586.png" group-title="Punjabi",Ghaint Punjab
 https://kableone.keralive.workers.dev/hls/live/2111218/GhaintPunjab/master.m3u8
 #EXTINF:-1 tvg-id="Global.Punjab.in" tvg-chno="9030" tvg-name="Global Punjab TV" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/channel/03602affd9a3a7aa1d3674fbf0fa3c11.png" group-title="Punjabi",Global Punjab TV
-https://server.livelegitpro.in/globalpunjab/globalpunjab/index.m3u8
+https://holistic.ottlive.co.in/distroglobalpunjab/index.m3u8
 #EXTINF:-1 tvg-chno="9031" tvg-name="GTC Punjabi" tvg-logo="https://media.thegtcnetwork.com/uploads/gtc-pujabin-s.jpg" group-title="Punjabi",GTC Punjabi
 https://vglivessai.akamaized.net/ptnr-yupptv/title-GTC_Punjabi/in/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/0abf23f0-9db1-4879-9822-a414ae3a3ffa/index.m3u8
 #EXTINF:-1 tvg-chno="9032" tvg-name="Guntaas Radio & TV" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/guntaas-radio-tv-0e64e73d.jpg" group-title="Punjabi",Guntaas Radio & TV
@@ -65,33 +65,35 @@ https://yyz-tv.keralive.workers.dev/live/guntaas/index.m3u8
 #EXTINF:-1 tvg-id="Gurkibani.in" tvg-chno="9033" tvg-name="Gurkibani TV" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/channel/31e38a1ba3ae27e531ac398303bcf78b.png" group-title="Punjabi",Gurkibani TV
 https://livestream.unlimitedcdn.com/gurkibani/index.m3u8
 #EXTINF:-1 tvg-chno="9034" tvg-name="Hamdard TV" tvg-logo="https://i.ibb.co/JcD2xck/logo-hamda.png" group-title="Punjabi",Hamdard TV
-https://tv.hamdardtv.com/hamdard/index.m3u8
+https://yuppnimrestreammum.akamaized.net/181224/smil:hamdard.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 #EXTINF:-1 tvg-chno="9035" tvg-name="Knock TV Punjabi" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/knock-tv-punjabi-47b91a23.jpg" group-title="Punjabi",Knock TV Punjabi
 https://knocktv.wiseplayout.com/Knock_TV/master.m3u8
 #EXTINF:-1 tvg-chno="9036" tvg-name="Maha Punjabi" tvg-logo="https://i.imgur.com/AWUcSb8.png" group-title="Punjabi",Maha Punjabi
 https://cdn.pishow.tv/ott/live/1521/master.m3u8
 #EXTINF:-1 tvg-chno="9037" tvg-name="MH One" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/mh-one-in.png" group-title="Punjabi",MH One
 https://livestream.jswk.online/mhonenews/live/index.m3u8
+#EXTINF:-1 tvg-chno="9038" tvg-name="Nagara TV" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/nagara-tv-781d50ec.jpg" group-title="Punjabi",Nagara TV
+https://nagaratv.gigabitcdn.net/in-nagara-tv/nagara-tv-SP/playlist.m3u8
 #EXTINF:-1 tvg-chno="9039" tvg-name="Panjab TV" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/panjab-tv-cf994a4a.jpg" group-title="Punjabi",Panjab TV
 https://panjabtv.akamaized.net/panjabtv/panjabtvhlsout/playlist.m3u8
 #EXTINF:-1 tvg-chno="9040" tvg-name="Parvasi TV HD" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yupptvnew/content/common/channel/logos/ajzsbi.png" group-title="Punjabi",Parvasi TV HD
 https://yuppnimrestreammum.akamaized.net/181224/smil:pravasi.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 #EXTINF:-1 tvg-chno="9041" tvg-name="Pitaara Comedy" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/PitaaraComedy.png" group-title="Punjabi",Pitaara Comedy
-https://pitaaratv.cdn.runn.tv/ptnr-RunnTV/title-Pitaara_Comedy/v1/vglive-sk-217489/playlist.m3u8
+https://vglivessai.akamaized.net/ptnr-lgtv/title-Pitaara_Comedy_LG/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/5a5410c0-1b79-4adc-9243-0139b249798b/playlist.m3u8
 #EXTINF:-1 tvg-id="Prime.Asia.HD.in" tvg-chno="9042" tvg-name="Prime Asia HD" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/channel/ba8abfd2de6ef8e55ccd3fbc086fd1e3.png" group-title="Punjabi",Prime Asia HD
 https://stream.ottlive.co.in/primeasia/index.m3u8
 #EXTINF:-1 tvg-id="PTCPunjabi.in" tvg-chno="9043" tvg-name="PTC Punjabi" tvg-logo="https://iptv-epg.org/images/E8w6bZPvadu_vnZvMmCj90MXIIKPJ0lwOVTurp3E4EqtrL0BtdChnU12FAy2ZRm-plEjMn1eA9Jr-DM7ulHNUaf1dB0a0TURvM2uExRDRbD8Pg" group-title="Punjabi",PTC Punjabi
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/3e22a9c278db4e3eb779afd42e41b0a6/index.m3u8
 #EXTINF:-1 tvg-chno="9044" tvg-name="PTC Punjabi Canada" tvg-logo="https://upload.wikimedia.org/wikipedia/en/8/88/PTC_Punjabi.png" group-title="Punjabi",PTC Punjabi Canada
-https://stream.ottlive.co.in/ptccanada/index.m3u8
+https://neotv.ottlive.co.in/ptccanada/index.m3u8
 #EXTINF:-1 tvg-id="PTCPunjabiGold.in" tvg-chno="9045" tvg-name="PTC Punjabi Gold" tvg-logo="https://iptv-epg.org/images/IAtaobb9RSppcoAhD5Fqx9Li_X00RoCJyYJztJ1-HOtmgBInhIi_hHioM_qF-j1cuwI7ZCXTIf_OhwVHqLqmSCuNJASihjUp3DUN1CutGtmjuzND3-M" group-title="Punjabi",PTC Punjabi Gold
-https://ptc.cdn.runn.tv/ptc_punjabi_goldCDN/master/playlist.m3u8
+https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/6e14bac6d0384e129521a4d005188bfb/index.m3u8
 #EXTINF:-1 tvg-id="PTCSimran.in" tvg-chno="9046" tvg-name="PTC Simran" tvg-logo="https://iptv-epg.org/images/VbZhHJqSKziI9Gwyo5BBh5Bap96S2DCtAqSa8R0aGy2XLRCRwBhPSxo_1vvK-srFKSIfxZOIAk7ls7-8FVDYMoJRqVo9cJb2yS_myosmf6fF" group-title="Punjabi",PTC Simran
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/3bc92ffb55814535801f929a1ac96c57/index.m3u8
 #EXTINF:-1 tvg-id="Punjab.Plus.in" tvg-chno="9047" tvg-name="Punjab Plus" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/channel/b2030dd962d37fe79f2640fc66e9d1a4.png" group-title="Punjabi",Punjab Plus
 https://punjabplustv.akamaized.net/punjabplustv/master.m3u8
 #EXTINF:-1 tvg-chno="9048" tvg-name="Punjabi Shorts" tvg-logo="https://www.thegtcnetwork.com/punjabi-shorts.jpg" group-title="Punjabi",Punjabi Shorts
-https://vglivessai.akamaized.net/ptnr-yupptv/title-Punjabi_Shorts/in/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/27c3fd7a-b01f-4b00-ac03-557ac77acd47/index.m3u8
+https://gtc.ottlive.co.in/punjabshort/index.m3u8
 #EXTINF:-1 tvg-chno="9049" tvg-name="Punjabi TV" tvg-logo="https://papaji.freetvindia.com/media/PunjabiTV.png" group-title="Punjabi",Punjabi TV
 https://samitaorigin.tangotv.in/PUNJABITV/SAMITAORIGIN/index.m3u8
 #EXTINF:-1 tvg-chno="9050" tvg-name="Pure Pink Punjabi" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/pure-pink-punjabi-5ea63dfc.jpg" group-title="Punjabi",Pure Pink Punjabi
@@ -99,19 +101,19 @@ https://knocktv1.wiseplayout.com/PurePink/master.m3u8
 #EXTINF:-1 tvg-chno="9051" tvg-name="Pure Punjabi HD" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/pure-punjabi-hd-97c38364.jpg" group-title="Punjabi",Pure Punjabi HD
 https://livestream.unlimitedcdn.com/agm-pp/pure-punjabi/index.m3u8
 #EXTINF:-1 tvg-chno="9052" tvg-name="Rozana Spokesman" tvg-logo="https://www.rozanaspokesman.in/images/logospokesman.png" group-title="Punjabi",Rozana Spokesman
-https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/3db47599-d666-4cfd-93a1-f424aa0f444f/index.m3u8
+https://live1.ottlive.co.in/spokesman/spokesman/index.m3u8
 #EXTINF:-1 tvg-chno="9053" tvg-name="SADA TV" tvg-logo="https://i.ibb.co/cXPzpGp/SADA-CHANNEL-HBN-global-Punjabi-Satellite-TV.png" group-title="Punjabi",SADA TV
 http://cdn12.henico.net:8080/live/sadatv/index.m3u8
 #EXTINF:-1 tvg-chno="9054" tvg-name="Sadda TV USA" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/sadda-tv-usa-9bc4345c.jpg" group-title="Punjabi",Sadda TV USA
 https://livestream.unlimitedcdn.com/agm/sada-TV/index.m3u8
 #EXTINF:-1 tvg-id="Sanjha.TV.in" tvg-chno="9055" tvg-name="Sanjha TV" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/channel/a0e2b5c719dcfb3fa6d1e71807905512.png" group-title="Punjabi",Sanjha TV
-https://sanjhatv.kableone.com/sanjhatv/master.m3u8
+https://livestream.unlimitedcdn.com/sanjhatv/index.m3u8
 #EXTINF:-1 tvg-id="Sikh.Ratnavali.in" tvg-chno="9056" tvg-name="Sikh Ratnavali" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/channel/9b43911f42d41a830545872837ac58a2.png" group-title="Punjabi",Sikh Ratnavali
 https://ssai.aniview.com/api/v1/hls/stream.m3u8?cb=[CACHEBUSTER]&AV_WIDTH=[ADS.W]&AV_HEIGHT=[ADS.H]&AV_APPNAME=[ADS.APP_NAME]&AV_APPSTOREURL=[ADS.APP_STORE_URL]&AV_APPPKGNAME=[ADS.APP_BUNDLE]&AV_IDFA=[ADS.IFA]&AV_IFA_TYPE=[ADS.IFA_TYPE]&AV_CCPA=[ADS.US_PRIVACY]&AV_GDPR=[ADS.GDPR]&AV_CONSENT=[ADS.GDPR_CONSENT]&AV_CONTENT_URL=&AV_CONTENT_TITLE=&AV_CONTENT_EPISODE=&AV_CONTENT_SERIES=&AV_CONTENT_SEASON=&AV_CONTENT_KEYWORDS=&AV_CONTENT_NETWORK=&AV_CONTENT_ID=[ADS.VIDAA_ADS_CONTENTID]&AV_CONTENT_CHANNEL=&AV_CONTENT_CONTEXT=&AV_CONTENT_LENGTH=&AV_VAUTH=[ADS.VAUTH]&AV_DNT=[ADS.DNT]&Content_Id=[ADS.ADS_CONTENTID]&AV_LANGUAGE=[ADS.DEVICE_LANGUAGE]&AV_RTB_DEVICE_TYPE=[ADS.DEVICE_TYPE]&AV_OSVERS=[ADS.DEVICE_OSV]&AVS_SSAIID=689c3bde5f1792f0bd0480eb&AV_CONTENT_LANGUAGE=pa&AV_CONTENT_GENRE=Music&AV_CONTENT_CAT=IAB1-6&AV_CONTENT_RATING=TV-PG&AV_CLIENT_SECTION=SevenColorsBroadcasting_SikhRatnavali&content_channel_name=Sikh%20Ratnavali&content_livestream=1&AV_CONTENT_PROVIDER=Seven%20Colors%20Broadcasting%20Pvt%20Ltd&ads.vidaa_ads_param=1190602996
 #EXTINF:-1 tvg-chno="9057" tvg-name="Sikh Spiritual Centre Rexdale" tvg-logo="https://i.imgur.com/YKXoIsr.png" group-title="Punjabi",Sikh Spiritual Centre Rexdale
 https://cdn12.henico.net:8443/live/ssct/index.m3u8
 #EXTINF:-1 tvg-id="The.Unmute.in" tvg-chno="9058" tvg-name="The Unmute" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/channel/65cf01bad0f7c4090d5c206d33ad09f4.png" group-title="Punjabi",The Unmute
-https://unmute.akamaized.net/unmute/index.m3u8
+https://stream.ottlive.co.in/unmute/index.m3u8
 #EXTINF:-1 tvg-chno="9059" tvg-name="TV Punjab" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/tv-punjab-18eedb0a.jpg" group-title="Punjabi",TV Punjab
 https://932y483pdjv8-hls-live.5centscdn.com/stream/deb10bae362f810630ec3abedcae5894.sdp/playlist.m3u8
 #EXTINF:-1 tvg-chno="9060" tvg-name="Vision Punjab Gurbani" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/vision-punjab-gurbani-d406acd0.jpg" group-title="Punjabi",Vision Punjab Gurbani
@@ -119,11 +121,11 @@ https://visionbeats.keralive.workers.dev/Visionpunjabgurbani/index.m3u8
 #EXTINF:-1 tvg-chno="9061" tvg-name="Vision Punjab TV HD" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/vision-punjab-tv-hd-44b997d5.jpg" group-title="Punjabi",Vision Punjab TV HD
 https://visionbeats.keralive.workers.dev/Visionpunjabtv/index.m3u8
 #EXTINF:-1 tvg-id="Wah.Punjabi.in" tvg-chno="9062" tvg-name="Wah Punjabi" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/channel/a2b48bc8153dbd35035aad12c02ccb1f.png" group-title="Punjabi",Wah Punjabi
-https://yuppnimrestreammum.akamaized.net/181224/smil:wahpunjabi.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
+https://yuppparoriglin.akamaized.net/181224/smil:wahpunjabi.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 #EXTINF:-1 tvg-chno="9063" tvg-name="Watno Dur Television" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/watno-dur-television-40095e23.jpg" group-title="Punjabi",Watno Dur Television
 https://yyz-tv.keralive.workers.dev/live/wtdur/index.m3u8
 #EXTINF:-1 tvg-chno="9064" tvg-name="World Punjabi TV" tvg-logo="https://papaji.freetvindia.com/media/World_Punjabi_TV.png" group-title="Punjabi",World Punjabi TV
-https://live1.ottlive.co.in/worldpunjabitv/worldpunjabitv/index.m3u8
+https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/1cd73d38-bbd2-4d81-9ba7-58293f2e65a8/index.m3u8
 #EXTINF:-1 tvg-chno="9065" tvg-name="Manoranjan Movies" tvg-logo="https://dtil.tmsimg.com/assets/s143303_ld_h15_aa.png?lock=720x540" group-title="Punjabi",Manoranjan Movies
 https://fta.ektv.in/live/47/47_0.m3u8
 #EXTINF:-1 tvg-chno="9066" tvg-name="Movie Punjab" tvg-logo="https://papaji.freetvindia.com/media/900_FreeTV_Movie_punjab.png" group-title="Punjabi",Movie Punjab

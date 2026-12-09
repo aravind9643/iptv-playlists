@@ -1,111 +1,88 @@
 # Changes since the previous build
 
-1557 channels now · **64 added** · **39 removed**
+1529 channels now · **26 added** · **54 removed**
 
 ## Added
-- Aalo TV Bangla
-- Adhyatm TV
-- Anand TV (India)
-- BVG
-- Bhakthi Siri TV
-- Bhakti Dhara
-- Bhakti Play
-- Bhakti Sagar
-- Boogle Bollywood
-- CTN
-- Channel Win
-- Dainik Asha
-- Ekamra Bharat
-- Ekamra Jatra
-- Firstpost
-- Fort Channels
-- Good News Today
-- Happy Kids TV
-- Harin TV
-- Hosanna TV Hindi
-- Ishwar Bhakti TV
-- Jansetu News
-- K Music Telugu
-- KBC News
-- KC TV Coimbatore
-- KTV Comedy
-- KTV News
-- Kalaignar Murasu
-- Kite Victers
-- Laughter Shots
-- Lionsgate Network
-- MTV Chennai
-- Mathan TV
-- Mathi TV
-- N Vision
-- NH Namo
-- Nation News
-- National Geographic
-- News 24
-- News Hour
-- News Malayalam 24x7
-- Nila TV
-- Only Bharat
-- Powran TV
-- Prajavani TV
-- Raj Musix Malayalam
-- Roja Movies
-- Roja TV
-- SSLC Gold
-- Sach Bedhadak
-- Silver Sat Media
-- Sky Plus TV
-- TV7 Bharat
-- Tara TV
-- Times Now Navbharat
-- Travelxp HD
-- Ultimate TV
-- VCN HD
-- Vajram TV
-- Vee9 News Telugu
-- Vinodam HD
-- Vistaar News
-- Zingabad
-- Zodiak TV
-
-## Removed
 - Abnaz TV
 - Apna Punjab TV
 - Big TV 24x7
-- Boogle Bolly
 - CBC News
 - Cold Case Files
 - Drisya TV
 - FilmRise True Crime
-- Free Movies Plus
-- GNT
 - Horror by ALTER
 - Hyder TV
-- Jayam TV Namakkal
+- King TV
 - Laxmi TV Gujarati
-- Mazhavil SD
 - Movies Now HD
 - Mr. Beast
-- Mullai TV
-- Murasu
 - Nagara TV
 - Nascar
-- Navbharat
-- News Malayalam
 - OuterSphere by Lionsgate
-- Padharo SA
 - Raagam TV
-- Raj Music Malayalam
-- Rana Cable TV
-- Saang
+- Sankara TV
 - Sindhura Music
+- TG5 News Telugu
 - TNP News
 - TV7 National
 - TamilVision-TV
 - The Jack Hanna Channel
-- Times Now Navbharat HD
-- UTV HD
-- Veduka HD Channel
-- Victers Channel
+- Tunes 6
 - Zee Cinema HD
+
+## Removed
+- Aalo TV Bangla
+- Archana TV
+- Arighni TV
+- Asoka TV
+- Bathukamma TV
+- Bhakti Play
+- Bhakti Sagar
+- Bollywood Movies
+- City News Telugu
+- Daily Post TV
+- Dainik Asha
+- Darshan 24
+- Ekamra Cinema
+- Ekamra Musiq
+- Ekamra Paramatma
+- Firstpost
+- Gujarat First News
+- Hosanna TV Hindi
+- IN 24 News
+- J News Telugu
+- Jayam TV Sivakasi
+- Jayam TV Trichy
+- KC TV Coimbatore
+- KTV Folk
+- Kalki Channel
+- Kantipur TV
+- Laughter Shots
+- Lionsgate Network
+- MTV Chennai
+- Mathan TV
+- Mei Alai TV
+- Metro TV Telugu
+- Music Beats Kannada
+- N Vision
+- NH Namo
+- Nation News
+- News 21
+- Nila TV
+- PCN HD
+- Powran TV
+- Pulse 24
+- Rock TV
+- Roja Movies
+- Roja TV
+- SS TV
+- Sailam TV
+- Suriya TV Tamil
+- TTN TV
+- TV7 Bharat
+- The Bonus
+- Travelxp HD
+- Upohar Bangla
+- Vinayaga TV
+- Zillar Barta News
 
