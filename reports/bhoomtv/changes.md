@@ -1,53 +1,84 @@
 # Changes since the previous build
 
-1229 channels now · **20 added** · **25 removed**
+1203 channels now · **25 added** · **51 removed**
 
 ## Added
-- A1TV Telugu
-- Aaj Ki khabar
-- Bright Simrose TV
-- Drisya TV
-- India Daily 24×7
-- KM Television
-- KTV Bollywood
-- KTV News
-- Kasaragod Vision
-- Madurai Arasi TV
-- Mana Pithapuram
-- Media 10 Telugu
-- Music Beats Kannada
-- Nattuvartha TV
-- PCN HD
-- RK Gold
-- SSLC Gold
-- Sadda TV USA
-- TS9 News Telugu
-- TVi HD
-
-## Removed
 - Apna Punjab TV
-- Daily Post TV
+- CBC News
+- Cold Case Files
 - Devi Kathalu
 - ENT Family
 - Ekamra Cinema
+- FilmRise True Crime
 - Fort Channels
 - Free Movies Plus
-- Hansitha TV
-- Hindi Hits HD
-- Hitz Entertainment
+- Horror by ALTER
 - IBC Bakthi
-- IBC Tamil
 - Jayam TV Namakkal
 - Jith TV
 - Karnataka News Beat
 - Manasu TV
-- Matha TV
 - Mei Alai TV
+- Mr. Beast
+- Nascar
+- National Geographic
+- OuterSphere by Lionsgate
 - Rana Cable TV
-- Rang Rangoli TV
 - Shalom Global
 - Star Media
-- Tamil Oli TV
+- The Jack Hanna Channel
 - VRM Media
-- Vaanam TV HD
+
+## Removed
+- Aaj Ki khabar
+- Adhyatm TV
+- Amogha TV
+- B Prime Bangla
+- Bangla Plus HD
+- Bhakti Sagor
+- CNBC Awaaz
+- Channel Win
+- City News Telugu
+- DD Bharati
+- Dainik Asha
+- Devi Cable Channel
+- Devi TV
+- Ekamra Jatra
+- Ekamra Manoranjan
+- Emperor TV
+- Firstpost
+- Gopuram TV
+- JRP TV HD
+- Jayam TV Sivakasi
+- KC Music
+- KCN Kasaragod
+- KTV Hollywood
+- Kantipur TV
+- Laughter Shots
+- Lionsgate Network
+- Metro TV Telugu
+- Moon TV HD
+- N Vision
+- NH Namo
+- Nattuvartha TV
+- Prime TV
+- Punjabi Shorts
+- RK Gold
+- Rock TV
+- Roja Movies
+- Roja TV
+- Ruhasha TV
+- SV News Telugu
+- Sailam TV
+- Santhiya TV Kumbakonam
+- Shakthi Channel
+- Shalwin TV HD
+- Shreyas TV
+- Suriya TV Tamil
+- TCN Trikaripur
+- TS9 News Telugu
+- Upohar Bangla
+- VTV Entertainment
+- Vajram TV
+- Vinodam HD
 
