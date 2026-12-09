@@ -25,6 +25,7 @@ RULES = json.load(open(os.path.join(HERE, "rules.json"), encoding="utf-8"))
 LANGS, GENRES = RULES["languages"], RULES["genres"]
 SUBCONTINENT = {"IN", "LK", "NP", "BD", "PK", "AE"}   # where Indian-language channels may take iptv-org logos from
 NL = chr(10)
+RENAMES = {k: v for k, v in RULES.get("renames", {}).items() if not k.startswith("_")}
 OTHER = "Other"                              # group for channels whose language is unknown (Kids, Sports...)
 CATS = RULES["site_categories"]
 LANG_RX = [(l, re.compile(rx, re.I)) for l, rx in RULES["language_keywords"]]
@@ -82,6 +83,7 @@ def main(argv):
             continue
         seen.add(e.url)
         name, geo = real_name(e)
+        name = RENAMES.get(name, name)
         lang, genre = classify(name, e)
         groups[(lang, genre)][name].append((e, geo))
 
@@ -97,6 +99,11 @@ def main(argv):
                     for v in epg._variants(n):
                         known.setdefault((lang, v), (lang, genre, name))
         for lang, genre, name, geo, e in iptv_org.load(extra["languages"]):
+            if name in RENAMES:
+                name = RENAMES[name]
+                e.attrs["tvg-name"] = name
+            o = RULES.get("overrides", {}).get(name, {})
+            lang, genre = o.get("language", lang), o.get("genre", genre)
             if e.url in seen:
                 continue
             seen.add(e.url)

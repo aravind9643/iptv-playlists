@@ -15,13 +15,13 @@ https://streams.tangotv.in/PUDHARINEWS/ORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="Top.News.Marathi.in" tvg-name="Top News Marathi" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/channel/0213682eb2c1d0307b16328d8b4dc17f.png" group-title="Marathi",Top News Marathi
 https://live1.ottlive.co.in/topnewsmarathi/topnewsmarathi/index.m3u8
 #EXTINF:-1 tvg-id="TV9Marathi.in" tvg-name="TV9 Marathi" tvg-logo="https://iptv-epg.org/images/4yr8j2mKv1NbJSfBMTvlbMvGVaFSUrBZdSgDAGgeP3ZpmJ0ZxZ4q3KtA2OUzid5o4aVk26G5Ptr2bJxPUSeH-kK9gMiuOo2sYiSGrgPDhXcVFQ" group-title="Marathi",TV9 Marathi
-https://amg01106-amg01106c7-amgplt0747.playout.now3.amagi.tv/amg01106c7/hls.m3u8
+https://tv9live.yuppcdn.net/vglive-sk-115561/v1/019e01a3ce881ea540a871e333265/019e01a42abd15fc600b774ea53d5/main.m3u8
 #EXTINF:-1 tvg-id="Zee24Taas.in" tvg-name="Zee 24 Taas" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/zee-24-taas-in.png" group-title="Marathi",Zee 24 Taas
 https://dgrvlduwztkd4.cloudfront.net/index_5.m3u8
 #EXTINF:-1 tvg-id="9x.Jhakaas.in" tvg-name="9X Jhakaas" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/9x-jhakaas-in.png" group-title="Marathi",9X Jhakaas
-https://yupplivegcp2.yuppcdn.net/28072023/smil:9xjhakaas.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
+https://d1iwj24qiokrul.cloudfront.net/live/media/9X_Jhakaas/hls_fta/9X_Jhakaas.m3u8
 #EXTINF:-1 tvg-id="ABP.Majha.in" tvg-name="ABP Majha" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/abp-majha-in.png" group-title="Marathi",ABP Majha
-https://yupprestreamliveus.akamaized.net/vglive-sk-355289/majha/master.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
+https://cdn.pishow.tv/ott/live/471/master.m3u8
 #EXTINF:-1 tvg-id="COLORSMARATHI.in" tvg-name="Colors Marathi HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/colors-marathi-hd-in.png" group-title="Marathi",Colors Marathi HD
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorsmarathihd.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="DD Goa" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/DD-Goa-Logo_2000_X_1125_Transpharent.png" group-title="Marathi",DD Goa
@@ -29,9 +29,9 @@ https://fta.ektv.in/live/367/master.m3u8
 #EXTINF:-1 tvg-id="DDSahyadri.in" tvg-name="DD Sahyadri" tvg-logo="https://iptv-epg.org/images/M0BrdoFg_tlO7-X9FBjZrF8FBHm5mTbq7oBIG6xgcpwA0ZaLRMcnQChslhxBYRmV3EECmcLVZ1GqQgFRX4QN5x-v4iut4RTtlvIo_0xry-AZog" group-title="Marathi",DD Sahyadri
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/66dcc3ebe182447ba42837e746cf0c7c/index.m3u8
 #EXTINF:-1 tvg-id="FaktMarathi.in" tvg-name="Fakt Marathi" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/fakt-marathi-in.png" group-title="Marathi",Fakt Marathi
-https://cdn.pishow.tv/ott/live/10002/master.m3u8
+https://fta.ektv.in/live/188/master.m3u8
 #EXTINF:-1 tvg-id="JaiMaharashtra.in" tvg-name="Jai Maharashtra" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/jai-maharashtra-in.png" group-title="Marathi",Jai Maharashtra
-https://d1msejlow1t3l4.cloudfront.net/fta/jaimaharashtra/playlist.m3u8
+https://d1msejlow1t3l4.cloudfront.net/fta/jaimaharashtra/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 #EXTINF:-1 tvg-name="Jallosh" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/jallosh-b3cceb1b.jpg" group-title="Marathi",Jallosh
 https://amg30584-amg30584c1-amgplt0173.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg30584-amg30584c1-amgplt0173/playlist.m3u8
 #EXTINF:-1 tvg-id="NDTVMARATHI.in" tvg-name="NDTV Marathi" tvg-logo="https://iptv-epg.org/images/blJI1V98dU-klylDa7_S9oKsBCNC0v40q-sJCQrUAACyaNsaC-e25z5_4T-OZyhZbLSd-jZq7-hKzafUYsDrIciDGhhf8j42R_vHyzJmuB59e10" group-title="Marathi",NDTV Marathi

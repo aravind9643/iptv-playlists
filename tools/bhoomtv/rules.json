@@ -251,6 +251,18 @@
     "Example Channel Name": {
       "language": "Telugu",
       "genre": "Music"
+    },
+    "Gemini TV": {
+      "language": "Telugu",
+      "genre": "Entertainment"
+    },
+    "Surya TV": {
+      "language": "Malayalam",
+      "genre": "Entertainment"
+    },
+    "Sun Neo HD": {
+      "language": "Hindi",
+      "genre": "Entertainment"
     }
   },
   "epg": {
@@ -300,5 +312,12 @@
         "sin": "Sinhala"
       }
     }
+  },
+  "renames": {
+    "_help": "Channel name -> real name, for channels a source lists under another name (checked from the stream address). Applied to every source before grouping.",
+    "Tollywood Plus": "Gemini TV",
+    "Sun Gemini": "Gemini TV",
+    "Mollywood Plus": "Surya TV",
+    "Sun Surya HD": "Surya TV"
   }
 }

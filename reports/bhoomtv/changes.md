@@ -1,48 +1,12 @@
 # Changes since the previous build
 
-1533 channels now · **33 added** · **53 removed**
+1551 channels now · **57 added** · **39 removed**
 
 ## Added
-- Amrit Gurbani
-- Bright Simrose TV
-- CBC News
-- Cold Case Files
-- Divine TV
-- Ekamra Paramatma
-- FilmRise True Crime
-- Horror by ALTER
-- Hyder TV
-- Jayam TV Namakkal
-- KTV Bollywood
-- Kasaragod Vision
-- King TV
-- Laxmi TV Gujarati
-- Moon TV HD
-- Mr. Beast
-- Music Beats Kannada
-- Nachiyaa TV
-- Nagara TV
-- Nascar
-- News Marathi 24x7
-- OuterSphere by Lionsgate
-- Prameya News7
-- RK Bhakthi TV
-- SSS HD
-- Saang
-- Sankara TV
-- Sky Plus TV
-- TVi HD
-- TamilVision-TV
-- The Jack Hanna Channel
-- Veerali TV
-- WE Baduga TV
-
-## Removed
-- 9 Plus News
 - Aadvik TV
 - Amma Channel
 - Amogha TV
-- BCN Channel
+- BVG
 - CTN
 - CTV (India)
 - Dainik Asha
@@ -50,10 +14,11 @@
 - Ekamra Cinema
 - Ekamra Musiq
 - Firstpost
-- Gujarat First News
+- Gemini TV
 - Happy Kids TV
 - Hosanna TV Hindi
 - IN 24 News
+- Ishwar Bhakti TV
 - J News Telugu
 - JRP TV HD
 - Jayam TV Trichy
@@ -61,7 +26,9 @@
 - KC Music
 - KM Television
 - Laughter Shots
+- Lionsgate Network
 - Mahotsav TV
+- Mullai TV
 - N Media Channel
 - NE Bharat24
 - NH Namo
@@ -70,25 +37,68 @@
 - News Hour
 - Nila TV
 - Northeast Live
-- Only Bharat
 - PCN HD
-- Prime Asia HD
+- Periyar Vision
 - Punjabi Shorts
 - Rang Rangoli TV
 - Roja Movies
 - Roja TV
 - SNE Music Beats
-- SS TV
+- STV
+- Sailam TV
 - Sudarshan News
 - Suriya TV Tamil
+- Surya TV
 - Swastik TV
+- TCN Trikaripur
 - TV45
+- TV7 Bharat
 - TV7 National
 - Tara TV
 - The Bonus
 - Travelxp HD
 - Tunes 6
 - Upohar Bangla
-- VRM Media
 - Veduka HD Channel
+
+## Removed
+- Anjali TV
+- Apna Punjab TV
+- Asian News
+- BHI Channel
+- Bhakti Dhara
+- CBC News
+- Cinemax
+- Cold Case Files
+- Divine TV
+- Durai Melodies
+- Eagle TV
+- FilmRise True Crime
+- Gee TV
+- Horror by ALTER
+- Hyder TV
+- Jayam TV Namakkal
+- K7 Keralam
+- Laxmi TV Gujarati
+- Mango (India)
+- Mollywood Plus
+- Mr. Beast
+- Nachiyaa TV
+- Namma Bengaluru
+- Nascar
+- OuterSphere by Lionsgate
+- Padharo SA
+- Ragni
+- Rana Cable Movie
+- SSLC Gold
+- Saang
+- Sadhna News Madhya Pradesh/Chhattisgarh
+- Sankara TV
+- Sony Entertainment Television HD
+- Sun Gemini
+- TS9 News Telugu
+- TVi HD
+- The Jack Hanna Channel
+- Tollywood Plus
+- Zodiak TV
 
