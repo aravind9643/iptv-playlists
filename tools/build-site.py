@@ -17,10 +17,7 @@ BASE = "https://aravind9643.github.io/iptv-playlists/"
 # long file name -> short name (anything not listed keeps its own name)
 SHORT = {
     "all-channels-by-language.m3u": "all.m3u",
-    "all-channels-by-category.m3u": "all-by-category.m3u",
     "my-favorites.m3u": "favorites.m3u",
-    "telugu-tv-and-news.m3u": "telugu-tv-and-news.m3u",
-    "telugu-tv-only.m3u": "telugu-tv.m3u",
 }
 
 

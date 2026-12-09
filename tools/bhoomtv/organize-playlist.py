@@ -1,9 +1,9 @@
-"""Regroup a BhoomTV playlist into "Language | Genre" groups, add TV-guide ids and a build stamp.
+"""Regroup a BhoomTV playlist into one group per language (Telugu first), add TV-guide ids and a build stamp.
 
 Usage:
   python tools/bhoomtv/organize-playlist.py [input.m3u] [output.m3u] [--no-epg] [--no-logos]
 
-Defaults: playlists/bhoomtv/all-channels-by-category.m3u -> playlists/bhoomtv/all-channels-by-language.m3u
+Defaults: sources/bhoomtv/all-channels-by-category.m3u -> playlists/bhoomtv/all-channels-by-language.m3u
 Grouping rules and manual fixes live in tools/bhoomtv/rules.json.
 """
 import json
@@ -21,6 +21,7 @@ import logos  # noqa: E402
 
 RULES = json.load(open(os.path.join(HERE, "rules.json"), encoding="utf-8"))
 LANGS, GENRES = RULES["languages"], RULES["genres"]
+OTHER = "Other"                              # group for channels whose language is unknown (Kids, Sports...)
 CATS = RULES["site_categories"]
 LANG_RX = [(l, re.compile(rx, re.I)) for l, rx in RULES["language_keywords"]]
 GENRE_RX = [(g, re.compile(rx, re.I)) for g, rx in RULES["genre_keywords"]]
@@ -65,7 +66,7 @@ def classify(name, e):
 
 def main(argv):
     args = [a for a in argv if not a.startswith("--")]
-    src = args[0] if args else os.path.join(ROOT, "playlists/bhoomtv/all-channels-by-category.m3u")
+    src = args[0] if args else os.path.join(ROOT, "sources/bhoomtv/all-channels-by-category.m3u")
     dst = args[1] if len(args) > 1 else os.path.join(ROOT, "playlists/bhoomtv/all-channels-by-language.m3u")
     _, entries = m3u.read(src)
 
@@ -80,16 +81,22 @@ def main(argv):
         lang, genre = classify(name, e)
         groups[(lang, genre)][name].append((e, geo))
 
-    small = RULES["min_group_size"]          # fold tiny language sub-groups into "<Lang> | Entertainment"
-    for key in [k for k in groups if k[0] and k[1] not in ("News", "Entertainment") and len(groups[k]) < small]:
-        for name, streams in groups.pop(key).items():
-            groups[(key[0], "Entertainment")][name].extend(streams)
+    # One group per language: genre only decides the order inside it (news, entertainment, movies...).
+    by_lang = defaultdict(lambda: defaultdict(list))
+    genre_of = {}
+    for (lang, genre), chans in groups.items():
+        for name, streams in chans.items():
+            by_lang[lang or OTHER][name].extend(streams)
+            genre_of.setdefault((lang or OTHER, name), genre)
+    groups = by_lang
 
     pref = RULES.get("preferred_language")
-    def order(k):
-        lang, genre = k
-        li = -1 if lang == pref else (LANGS.index(lang) if lang in LANGS else len(LANGS))
-        return (li, lang or "~", GENRES.index(genre) if genre in GENRES else len(GENRES), genre)
+    def order(lang):
+        return (-1 if lang == pref else (LANGS.index(lang) if lang in LANGS else len(LANGS)), lang == OTHER, lang)
+
+    def channel_order(lang, name):
+        g = genre_of[(lang, name)]
+        return (GENRES.index(g) if g in GENRES else len(GENRES), name.casefold())
 
     use_epg = "--no-epg" not in argv
     indexes, guides, manual_ids, matched = [], [], RULES["epg"].get("ids", {}), 0
@@ -105,20 +112,22 @@ def main(argv):
 
     out = []
     for key in sorted(groups, key=order):
-        group = f"{key[0]} | {key[1]}" if key[0] else key[1]
-        for name in sorted(groups[key], key=str.casefold):
+        group = key
+        for name in sorted(groups[key], key=lambda n: channel_order(key, n)):
             streams = groups[key][name]
             site_logo = next((e.attrs.get("tvg-logo") for e, _ in streams if e.attrs.get("tvg-logo")), "")
             # try "NTV Telugu" before "NTV", and "ETV HD" (language word removed) after "ETV Telugu HD"
-            lang = key[0] or ""
+            lang = key if key != OTHER else ""
             names = [f"{name} {lang}", name, re.sub(r"\s*\b" + re.escape(lang) + r"\b", "", name).strip()] if lang else [name]
             logo = next((u for n in names if (u := logos.match(n, logo_index))), None) if logo_index else None
             better_logos += bool(logo)
             logo = logo or site_logo             # square logo when known, else the site's poster
             tvg_id = (manual_ids.get(name) or next((i for n in names if (i := epg.match(n, indexes))), "")) if use_epg else ""
             matched += bool(tvg_id)
-            for i, (e, geo) in enumerate(streams, 1):
-                title = name + (f" ({i})" if len(streams) > 1 else "") + (" [Geo]" if geo else "")
+            # every stream is written under the plain channel name; check-streams.py --best-only (or
+            # update-playlists.py) then keeps just the best one, so players show each channel once
+            for e, geo in streams:
+                title = name + (" [Geo]" if geo else "")
                 out.append(m3u.Entry(title, e.url, {"tvg-id": tvg_id or "", "tvg-name": name, "tvg-logo": logo, "group-title": group}))
 
     header = {"url-tvg": ",".join(guides)} if use_epg else {}

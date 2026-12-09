@@ -1,132 +1,110 @@
 # TV guide & logo coverage
 
-- TV guide: **361 / 1390** channels (25%)
-- Logo: **1390 / 1390** channels
+- TV guide: **361 / 1387** channels (26%)
+- Logo: **1387 / 1387** channels
 
 Fix a missing guide by adding the channel to `epg.ids` in `tools/bhoomtv/rules.json` (look up the id in the guide files listed in `epg.urls`).
 
 ## Channels without a TV guide, by group
 
-<details><summary>Telugu | Devotional (4)</summary>
+<details><summary>Telugu (92)</summary>
 
-- BCT Keerthana
-- KTV Bhakthi
-- RK Bhakthi TV
-- Tirumala HD
-
-</details>
-
-<details><summary>Telugu | Entertainment (49)</summary>
-
+- 19TV News Telugu
 - 2 Telugu
 - 4Sides TV
 - A1TV Telugu
 - AVN TV Telugu
 - Anjali TV
+- BCN Channel
+- BCT Keerthana
+- BCT Music
 - Bathukamma TV
+- Bathukamma TV Janapadalu
+- CVR News English
+- City News Telugu
 - Devi Cable Channel
 - Devi Kathalu
+- ETV Beats
 - ETV Comedy
 - ETV Josh
+- ETV News
 - Food & Health
 - GS Grameeena
 - Gee TV
+- J News Telugu
 - Jee TV
 - Jogulamba TV
+- K Music Telugu
 - KCN
 - KCN Banjara
 - KCN Classic
 - KCN Fun
+- KCN Movies
+- KCN Music
 - KCN Prathyaksha
 - KPS TV
 - KRS TV
+- KTV Bhakthi
 - KTV Bollywood
 - KTV Comedy
+- KTV Folk
 - KTV Hollywood
+- KTV Music
+- KTV New Movies
+- KTV News
+- Maa Gold USA
+- Maa Movies HD
+- Maa Movies HD USA
+- Maa Music USA
 - Mana Pithapuram
 - Mana TV
 - Mana TV International
 - Mango Mobile TV
 - Media 10 Telugu
-- NSTV Telugu
-- PCN HD
-- RK Gold
-- RK TV
-- RV Digital TV
-- SS TV HD
-- SSLC Banjara Dolu
-- SSLC Gold
-- SSLC Kathalu
-- Satya Infocus
-- Shreyas TV
-- Studio One Plus
-- Studio Yuva
-- Telugu One
-- Tollywood Plus
-- VCN HD
-- Vedha Sri
-- Veduka HD Channel
-- WOW Kidz Telugu
-
-</details>
-
-<details><summary>Telugu | Movies (9)</summary>
-
-- KCN Movies
-- KTV New Movies
-- Maa Gold USA
-- Maa Movies HD
-- Maa Movies HD USA
-- Maa Music USA
-- SSLC Cinemalu
-- Superfine Films
-- VV Movies
-
-</details>
-
-<details><summary>Telugu | Music (9)</summary>
-
-- BCT Music
-- Bathukamma TV Janapadalu
-- ETV Beats
-- K Music Telugu
-- KCN Music
-- KTV Folk
-- KTV Music
-- Public TV Folk Music
-- SSLC Janapadalu
-
-</details>
-
-<details><summary>Telugu | News (23)</summary>
-
-- 19TV News Telugu
-- CVR News English
-- City News Telugu
-- ETV News
-- J News Telugu
-- KTV News
 - Mee News
 - Metro TV Telugu
 - NSR News
+- NSTV Telugu
 - News Adda Telugu
+- PCN HD
 - Prajavani TV
+- Public TV Folk Music
 - Public TV News
+- RK Bhakthi TV
+- RK Gold
+- RK TV
+- RV Digital TV
 - S9 News Guntur
+- SS TV HD
+- SSLC Gold
+- SSLC Janapadalu
 - SV News Telugu
+- Satya Infocus
+- Shreyas TV
 - Siti 24×7 News
 - Sree News
+- Studio One Plus
+- Studio Yuva
+- Superfine Films
 - Swatantra TV
 - TG5 News Telugu
 - TS9 News Telugu
 - TV 7 Telugu
+- Telugu One
+- Tirumala HD
+- Tollywood Plus
+- VCN HD
 - VRM Media
+- VV Movies
+- Vedha Sri
+- Veduka HD Channel
 - Vee9 News Telugu
 - Vizag Local News
+- WOW Kidz Telugu
 
 </details>
 
-<details><summary>Bengali | Entertainment (14)</summary>
+<details><summary>Bengali (20)</summary>
 
 - 24 Hours TV
 - Aalo TV Bangla
@@ -134,93 +112,68 @@ Fix a missing guide by adding the channel to `epg.ids` in `tools/bhoomtv/rules.j
 - Bangla Plus HD
 - Bhakti Sagor
 - D24 Entertainment
+- Dhoom Music
 - NE Bharat24
+- News 18 Bangla
 - Orange Bangla
 - R Plus Gold
+- R Plus News
 - Raatdin Bangla
 - Rana Cable Movie
+- Rana Cable Music
 - Rana Cable TV
+- SGCN Music
 - Upohar Bangla
+- Zillar Barta News
 - Zodiak TV
 
 </details>
 
-<details><summary>Bengali | Music (3)</summary>
-
-- Dhoom Music
-- Rana Cable Music
-- SGCN Music
-
-</details>
-
-<details><summary>Bengali | News (3)</summary>
-
-- News 18 Bangla
-- R Plus News
-- Zillar Barta News
-
-</details>
-
-<details><summary>Bhojpuri | Entertainment (2)</summary>
+<details><summary>Bhojpuri (2)</summary>
 
 - B4U Bhojpuri Plus
 - Manoranjan Prime
 
 </details>
 
-<details><summary>Devotional (26)</summary>
-
-- Aashirvad TV
-- Aastha Prime
-- Adhyatm TV
-- Astroscience
-- Bhakthi TV
-- Bhakti Play
-- Darshanam Bakthi
-- Dharm Sandesh
-- Dharma Live
-- Divine TV
-- Divya Bhajan
-- Mahaa Bhakti
-- Matha TV
-- NH Namo
-- Salvation TV
-- Sanskar Digital
-- Satsang Digital
-- Shalom Global
-- Shree Sanatan TV
-- Shri Shyam TV
-- Shubh Cinema
-- Swastik Stories
-- Total Bhakti
-- Valam Dayro TV
-- Vedant Swar Shree
-- Word to World
-
-</details>
-
-<details><summary>English | Entertainment (133)</summary>
+<details><summary>English (202)</summary>
 
 - 00s Replay
 - 50 Cent Action
+- 70s Cinema
 - 90s Throwback
 - A-Z B-Flix
 - A-Z Classic Flix
 - AMC Thrillers
 - AVA Family
 - AVA Series
+- Action Hollywood Movies
 - Action Plus
+- Africa News English
+- Artflix - Movie Classics
+- At The Movies
 - BBC Earth
+- BBC World News
+- BET Cinema
 - Best Action
 - Best Thriller
+- Bloomberg Originals
+- Bloomberg TV
+- CBC News
+- CBSN
+- CNN Headlines
+- CNN Originals
+- CTV Movies
 - CW Forever
 - CW Gold
 - Charge TV
+- Cinemax
 - Cinevault
 - Cinevault Classics
 - Cinevault Westerns
 - Cinevault: 80’s
 - Comedy Plus
+- Cowboy Movie Channel
 - Crime Flix
 - Crime ThrillHer
 - Dark Matter TV
@@ -237,20 +190,31 @@ Fix a missing guide by adding the channel to `epg.ids` in `tools/bhoomtv/rules.j
 - FilmRise Horror
 - Filmbox+ Comedy
 - Filmbox+ Emotion
+- Filmbox+ Hits
 - Filmbox+ Love & Crime
+- Filmrise Free Movies
 - Flick Stream
+- France 24 French
+- Free Movies Plus
 - GAGS
+- Global News Canada
+- Grand Cinema
 - Grit
 - Grit Xtra
+- Grjngo - Western Movies
 - Guinness World Records
 - HBO
 - Hallmark Channel
 - Hallmark Family
+- Hallmark Movies & More
 - Hallmark Mystery
 - Heart Land TV
 - Hi-Yah!
+- Hollywood Action Hits
+- Hollywood Comedy Hits
 - Hollywood Comedy TV
 - Hollywood Faves
+- Hollywood Movies
 - Hollywood Thriller TV
 - Hong Kong Fight Club
 - Horror Machine
@@ -260,6 +224,7 @@ Fix a missing guide by adding the channel to `epg.ids` in `tools/bhoomtv/rules.j
 - ION
 - ION Mystery
 - ION Plus
+- Icon Film Channel Classics
 - K Drama Plus
 - K-Content by CJ ENM
 - K-POP by CJ ENM
@@ -267,8 +232,11 @@ Fix a missing guide by adding the channel to `epg.ids` in `tools/bhoomtv/rules.j
 - LG 1
 - LG 1: Action
 - LG 1: Classic
+- LG 1: Film
 - LG 1: Spotlight
 - Lifetime
+- Lifetime Movie Favorites
+- Lifetime Movie Network
 - Lionsgate Network
 - Love 2 Hate TV
 - MGM Presents
@@ -280,84 +248,8 @@ Fix a missing guide by adding the channel to `epg.ids` in `tools/bhoomtv/rules.j
 - MeTV+
 - Midnight Pulp
 - Midsomer Murders
-- Mission Impossible
-- Mr. Beast
-- Mysterious Worlds
-- Newflix
-- OuterSphere by Lionsgate
-- Persiana Series
-- PixL TV
-- Pluto TV 80’s Action
-- Pluto TV Action
-- Pluto TV Action Drama
-- Pluto TV Crime Thrillers
-- Pluto TV Drama
-- Pluto TV Erotica
-- Pluto TV Fantastic
-- Pluto TV Fantasy & Horror
-- Pluto TV Horror
-- Pluto TV Horror - Stream
-- Pluto TV Retro Crime Action
-- Pluto TV Retro Crime Drama
-- Pluto TV Romance
-- Pluto TV Sci-Fi
-- Pluto TV Terror
-- Pluto TV Thrillers
-- Pluto TV Trending Now
-- Pop Flix
-- Popcorn Flix
-- Reelz
-- Romance 365
-- Scares by Shudder
-- Scream Factory TV
-- Scream IN
-- Screambox TV
-- Screams TV
-- Series K BY MBC
-- Stories by AMC
-- Studio Genie K Drama
-- TCL Horror
-- TCL Romance
-- The Asylum
-- The Bold and Beautiful
-- The Incredible Hulk
-- The Outer Limits by MGM
-- The Walking Dead Universe
-- Thrillers 365
-- Trace Urban
-- Universal Action
-- Universal Crime
-- Universal Monsters
-- Universal Westerns
-- Warner TV
-- Watch it Scream
-- Whiplash
-- Whiplash 2
-- Z One
-
-</details>
-
-<details><summary>English | Movies (46)</summary>
-
-- 70s Cinema
-- Action Hollywood Movies
-- Artflix - Movie Classics
-- At The Movies
-- BET Cinema
-- CTV Movies
-- Cinemax
-- Cowboy Movie Channel
-- Filmrise Free Movies
-- Free Movies Plus
-- Grand Cinema
-- Grjngo - Western Movies
-- Hallmark Movies & More
-- Hollywood Movies
-- Icon Film Channel Classics
-- LG 1: Film
-- Lifetime Movie Favorites
-- Lifetime Movie Network
 - Miramax
+- Mission Impossible
 - Movie Box
 - Movie Dome
 - Movie Dome Family
@@ -369,81 +261,112 @@ Fix a missing guide by adding the channel to `epg.ids` in `tools/bhoomtv/rules.j
 - Movies Action
 - Movies Thriller
 - Movies!
-- New K Movies
-- Out Flix Movies
-- Paramount Movie Channel
-- Pluto TV Comedy Movies
-- Pluto TV Crime Movies
-- Pluto TV Cult Films
-- Pluto TV Family Movie Club
-- Pluto TV Movies
-- Pluto TV Retro Action Movies
-- Pluto TV Slasher Movies
-- Shout! Movies
-- Sparkle Movies
-- Studio Genie K Movie
-- Superfine Films English
-- Wedo Movies
-- Whiplash Cinema
-
-</details>
-
-<details><summary>English | Music (5)</summary>
-
-- Filmbox+ Hits
-- Hollywood Action Hits
-- Hollywood Comedy Hits
+- Mr. Beast
 - Music EDM
 - Music Rising
-
-</details>
-
-<details><summary>English | News (18)</summary>
-
-- Africa News English
-- BBC World News
-- Bloomberg Originals
-- Bloomberg TV
-- CBC News
-- CBSN
-- CNN Headlines
-- CNN Originals
-- France 24 French
-- Global News Canada
+- Mysterious Worlds
 - NBC News Now
 - NHK World
+- New K Movies
+- Newflix
 - Newsmax 2
+- Out Flix Movies
+- OuterSphere by Lionsgate
+- Paramount Movie Channel
+- Persiana Series
+- PixL TV
+- Pluto TV 80’s Action
+- Pluto TV Action
+- Pluto TV Action Drama
+- Pluto TV Comedy Movies
+- Pluto TV Crime Movies
+- Pluto TV Crime Thrillers
+- Pluto TV Cult Films
+- Pluto TV Drama
+- Pluto TV Erotica
+- Pluto TV Family Movie Club
+- Pluto TV Fantastic
+- Pluto TV Fantasy & Horror
+- Pluto TV Horror
+- Pluto TV Horror - Stream
+- Pluto TV Movies
+- Pluto TV Retro Action Movies
+- Pluto TV Retro Crime Action
+- Pluto TV Retro Crime Drama
+- Pluto TV Romance
+- Pluto TV Sci-Fi
+- Pluto TV Slasher Movies
+- Pluto TV Terror
+- Pluto TV Thrillers
+- Pluto TV Trending Now
+- Pop Flix
+- Popcorn Flix
 - Press TV
+- Reelz
 - Reuters
+- Romance 365
+- Scares by Shudder
+- Scream Factory TV
+- Scream IN
+- Screambox TV
+- Screams TV
+- Series K BY MBC
+- Shout! Movies
 - Sky News UK
+- Sparkle Movies
+- Stories by AMC
+- Studio Genie K Drama
+- Studio Genie K Movie
+- Superfine Films English
+- TCL Horror
+- TCL Romance
 - TRT World
+- The Asylum
+- The Bold and Beautiful
+- The Incredible Hulk
+- The Outer Limits by MGM
+- The Walking Dead Universe
+- Thrillers 365
+- Trace Urban
 - USA Today
+- Universal Action
+- Universal Crime
+- Universal Monsters
+- Universal Westerns
+- Warner TV
+- Watch it Scream
+- Wedo Movies
+- Whiplash
+- Whiplash 2
+- Whiplash Cinema
+- Z One
 
 </details>
 
-<details><summary>Gujarati | Entertainment (3)</summary>
+<details><summary>Gujarati (4)</summary>
 
 - CNBC Bajar
+- Gujarat First News
 - JOJO TV
 - TV13 Gujarati
 
 </details>
 
-<details><summary>Gujarati | News (1)</summary>
-
-- Gujarat First News
-
-</details>
-
-<details><summary>Hindi | Entertainment (69)</summary>
+<details><summary>Hindi (114)</summary>
 
 - 8XM
+- 9X Music
 - Alright!
 - Big Star Bollywood
 - BollyGold
 - Bollywood 4U
 - Bollywood Clasic
+- Bollywood Movies
 - Bollywood TV
+- Boogle Bolly
+- Business Today TV
+- CNBC Awaaz
+- CNBC TV18
 - Cineshorts
 - Colors APAC
 - Colors AU
@@ -466,18 +389,32 @@ Fix a missing guide by adding the channel to `epg.ids` in `tools/bhoomtv/rules.j
 - DD Tripura
 - DD Uttarakhand
 - Dice Media
+- Dishoom Films
 - Epic Bharat
 - Epic Crimes
+- Epic Kids
+- Epic Music
+- Erose Bollywood Cinema
 - Erose Entertainment
 - Filmi Gaane
 - Filtercopy
+- Foodie Hub
+- GNT
 - Goldmines 2
 - Goldmines Bollywood
+- Goldmines Movies
 - Green Gold TV
+- Hindi Hits HD
+- History Connect
 - Hitz Entertainment
 - Hollywood Desi
+- Hooray Kids
 - House of Crime
+- IBC 24 News
+- India Daily 24×7
+- India Talkies
 - Jalwa TV
+- Joo Music
 - Kido Matix
 - Kings Of Comedy
 - Korean TV
@@ -487,336 +424,107 @@ Fix a missing guide by adding the channel to `epg.ids` in `tools/bhoomtv/rules.j
 - MH One Dil Se
 - Manoranjan Grand
 - Minimax
-- NH BollyFlix
-- NH BollyGold
-- NH BollyRaga
-- Runn TV Action
-- Runn Thrillers
-- Shemaroo Comedy
-- Shemaroo Josh
-- Sony Kal
-- South Station
-- Sun Neo HD
-- The Jungle Book
-- WOW Kidz
-- Wild Flix
-- XXTreme Jobs Hindi
-- YYZ TV
-- Zee TV HD APAC
-- Zee TV HD DE
-- Zee TV SD APAC
-- Zingabad
-
-</details>
-
-<details><summary>Hindi | Infotainment (3)</summary>
-
-- Foodie Hub
-- History Connect
-- Only My Health
-
-</details>
-
-<details><summary>Hindi | Kids (4)</summary>
-
-- Epic Kids
-- Hooray Kids
-- Powerkids Kartoon Channel
-- Shemaroo Kids
-
-</details>
-
-<details><summary>Hindi | Movies (11)</summary>
-
-- Bollywood Movies
-- Dishoom Films
-- Erose Bollywood Cinema
-- Goldmines Movies
-- India Talkies
-- Shemaroo Movies
-- Short Films
-- The Movie Club
-- The Movie Club+2
-- Zee Cinema HD APAC
-- Zee Cinema ME - Geo Lock
-
-</details>
-
-<details><summary>Hindi | Music (7)</summary>
-
-- 9X Music
-- Boogle Bolly
-- Epic Music
-- Hindi Hits HD
-- Joo Music
-- Shemaroo Music Hits
-- Vision Beats
-
-</details>
-
-<details><summary>Hindi | News (20)</summary>
-
-- Business Today TV
-- CNBC Awaaz
-- CNBC TV18
-- GNT
-- IBC 24 News
-- India Daily 24×7
 - NDTV MP Chhattisgarh
 - NDTV World
 - NDTV World - UK
 - NDTV World - US
+- NH BollyFlix
+- NH BollyGold
+- NH BollyRaga
 - Navbharat
 - News 18 Bihar & Jharkhand
 - News 18 MP & Chhattisgarh
 - News 18 UP & Uttarakhand
 - News Nine
+- Only My Health
+- Powerkids Kartoon Channel
+- Runn TV Action
+- Runn Thrillers
 - Sansani
+- Shemaroo Comedy
+- Shemaroo Josh
+- Shemaroo Kids
+- Shemaroo Movies
+- Shemaroo Music Hits
+- Short Films
+- Sony Kal
+- South Station
+- Sun Neo HD
 - TOI Global
 - Tak 360
+- The Jungle Book
 - The Lallantop
+- The Movie Club
+- The Movie Club+2
+- Vision Beats
+- WOW Kidz
+- Wild Flix
+- XXTreme Jobs Hindi
+- YYZ TV
+- Zee Cinema HD APAC
+- Zee Cinema ME - Geo Lock
+- Zee TV HD APAC
+- Zee TV HD DE
+- Zee TV SD APAC
+- Zingabad
 - cliQ India
 
 </details>
 
-<details><summary>Infotainment (80)</summary>
-
-- 4K Travel TV
-- A&E Crime 360
-- Adventure Earth
-- Air and Space Channel
-- Alone By History
-- Autentic History
-- Autentic Travel
-- Ax Men
-- Brave Wilderness
-- CGTN Documentary
-- Car Chase
-- China Travel
-- Cold Case Files
-- Combat War Channel
-- Crime Cults Killers
-- Crime Scene TV
-- Crime+ Investigation
-- Danger TV
-- Dinos 24/7
-- Discovering China
-- DocuBox HD
-- Documentary +
-- Earth Touch TV
-- Earth Touch TV - Stream
-- Earth Xtra
-- EarthDay 365
-- Evolution Earth
-- Fawesome Crime
-- Fear Factor
-- FilmRise True Crime
-- Forensic Files
-- Go Wild
-- HOW TO by WB TV
-- Highway Thru Hell
-- History
-- History & Warfare
-- History 2
-- History Hit
-- Ice Pilots
-- Ice Road Truckers
-- Love Nature 4K
-- Love the Planet
-- Mayday: Air Disaster
-- Military History
-- Modern Innovations by History
-- Modern Marvels
-- National Geographic
-- Nature Moments
-- Nature Time
-- Nature Time - Stream
-- Oxygen True Crime Archives
-- PBS History
-- PBS Science
-- Popular Science
-- Real Crime
-- Real Disaster Channel
-- Sci-Fi World
-- Space Series
-- TV One Crime & Justice
-- The Cube
-- The FBI Files
-- The Jack Hanna Channel
-- The Sorry Girls TV
-- TravelXP 4K HDR
-- True Crime Now
-- True Crime UK
-- True History
-- Unsolved Mysteries
-- Watch Mojo
-- Weather Spy
-- Wheel World
-- Wild Planet
-- Wild Stuff
-- Wipeout Xtra
-- World War TV
-- World's Most Evil Killers
-- World’s Wildest Police Videos
-- Xtreme Outdoor By History
-- Xumo Free Travel & Lifestyle TV
-- Xumo Nature & Wildlife TV
-
-</details>
-
-<details><summary>Kannada | Entertainment (23)</summary>
+<details><summary>Kannada (33)</summary>
 
 - Amogha TV
+- C TV News
 - Colors Super
 - DTV Kannada
+- E News TV
 - Freedom TV Kannada
+- Guarantee News
 - Hoysala TV Kannada
 - JK TV Kannada
 - Janataa TV Kannada
 - Kadamba TV
 - Kalki Channel
+- Karnataka News Beat
 - MM TV
 - Media TV
+- Music Beats Kannada
 - NKR TV Kannada
 - Nam City TV
 - Namma Bengaluru
 - Nandi TV
 - RCN Channel
+- RCN Music
+- SNE Music Beats
 - Sambrama TV
 - Samrudhi TV
 - Sharavega TV
 - Shine Kannada TV
+- Sindhura Music
+- Sindhura News
 - Suvarna TV HD
 - Swastik TV
 - TV23 Kannada
-
-</details>
-
-<details><summary>Kannada | Music (4)</summary>
-
-- Music Beats Kannada
-- RCN Music
-- SNE Music Beats
-- Sindhura Music
-
-</details>
-
-<details><summary>Kannada | News (6)</summary>
-
-- C TV News
-- E News TV
-- Guarantee News
-- Karnataka News Beat
-- Sindhura News
 - TV9 Kannada
 
 </details>
 
-<details><summary>Kids (90)</summary>
+<details><summary>Malayalam (64)</summary>
 
-- ABC Kids
-- Afro Kiddos
-- All Babies Channel
-- Anime x HIDIVE
-- Arthur
-- Baby Einstein
-- Baby Shark TV
-- Babyfirst
-- Barbie And Friends
-- Battery POP
-- Bob the Builder
-- Camp Spoopy
-- Cartoon TV
-- Cocobi
-- Dennis and Gnasher
-- Duck TV
-- Duck TV Plus
-- Family Jr.
-- Filmrise Anime
-- Gross Out TV
-- Happy Kids TV
-- He-Man and the Masters of the Universe
-- Hooray Rhymes
-- Hot Wheels Action
-- Idhayam Kids
-- Kartoon Channel
-- Kiddo
-- Kids Movie Club
-- Kids TV USA
-- Knowledge Kids
-- Kongsuni
-- LEGO Channel
-- Like Nastya
-- Lingo Toons TV
-- Little Stars Universe
-- LooLoo Kids TV
-- Mattel Jr.
-- MeTV Toons
-- Moonbug
-- Mr.Bean
-- My Little Pony
-- Naruto
-- Nick Jr.
-- Nick Jr. Pluto TV
-- Ninja Kidz
-- NuNu TV
-- PBS Kids
-- POP
-- Peppa Pig
-- Pokémon
-- Power Rangers
-- Purple Turtle Kids
-- Rainbow Ruby
-- Retro Crush Anime
-- Rev and Roll
-- Robocar Poli
-- Sailor Moon
-- Sensical Jr
-- Slugterra
-- Smurf TV
-- Sonic the Hedgehog
-- Sparkle Power
-- Strawberry Shortcake
-- Super Mario Brothers
-- Super Simple Songs
-- Super Toons TV
-- TCL Anime
-- TG Junior
-- TVO Kids
-- Tayo TV
-- Teletubbies
-- Tiny POP
-- Tobot
-- Toon Goggles
-- Transformers
-- Tulnit Kids 1
-- Tulnit Kids 10
-- Tulnit Kids 11
-- Tulnit Kids 12
-- Tulnit Kids 2
-- Tulnit Kids 3
-- Tulnit Kids 4
-- Tulnit Kids 5
-- Tulnit Kids 6
-- Tulnit Kids 7
-- Tulnit Kids 8
-- Tulnit Kids 9
-- Watchit Kid!
-- Xumo Free Kids TV
-- Zoo Moo
-
-</details>
-
-<details><summary>Malayalam | Entertainment (54)</summary>
-
+- 24 News
+- Asianet Movies HD
+- Asianet Movies HD USA
+- Asianet Movies SD
 - Bigg Boss Live 24x7
 - C Malayalam TV
 - CCTV Kunnamkulam
+- Cinema
 - City Channel Kasargod
 - City Vision Kannur
 - Cranganore TV
 - Darshana TV
 - Drishya TV
+- Drisya News Pala
 - Drisya TV
 - Garshom TV
 - GlobeON TV
@@ -846,9 +554,11 @@ Fix a missing guide by adding the channel to `epg.ids` in `tools/bhoomtv/rules.j
 - Mollywood Plus
 - N Media Channel
 - N Vision
+- NTV UAE HD
 - Nattuvartha TV
 - Network Payyanur
 - New Vision Mundakayam
+- News 18 Keralam
 - Periyar Vision
 - Powran TV
 - Pravasi Channel HD
@@ -858,75 +568,26 @@ Fix a missing guide by adding the channel to `epg.ids` in `tools/bhoomtv/rules.j
 - TCN Trikaripur
 - UTV Palakkad
 - UTV Utsav
+- VBC News Thodupuzha
 - VTV Entertainment
 - Vibgyor TV
 - Victers Channel
 - Wayanad Vision
+- Wayanad Vision Movies
 - Wayanad Vision Plus
 
 </details>
 
-<details><summary>Malayalam | Movies (5)</summary>
-
-- Asianet Movies HD
-- Asianet Movies HD USA
-- Asianet Movies SD
-- Cinema
-- Wayanad Vision Movies
-
-</details>
-
-<details><summary>Malayalam | News (5)</summary>
-
-- 24 News
-- Drisya News Pala
-- NTV UAE HD
-- News 18 Keralam
-- VBC News Thodupuzha
-
-</details>
-
-<details><summary>Marathi | Entertainment (3)</summary>
+<details><summary>Marathi (4)</summary>
 
 - Jallosh
+- News Marathi 24×7
 - Star Pravah HD
 - Think TV Marathi
 
 </details>
 
-<details><summary>Marathi | News (1)</summary>
-
-- News Marathi 24×7
-
-</details>
-
-<details><summary>Movies (10)</summary>
-
-- BCT Movies
-- ME TV HD
-- MH One Movies
-- Roja Movies
-- SSLC Multiplex
-- Saga Hits HD
-- Thalaa TV
-- Thalaivar Hits
-- Tolly TV
-- Vinodam HD
-
-</details>
-
-<details><summary>Music (6)</summary>
-
-- 7S Music
-- Gee TV Music
-- KC Music
-- Prime Music HD
-- SSLC Music
-- VV Music
-
-</details>
-
-<details><summary>Nepali | Entertainment (15)</summary>
+<details><summary>Nepali (15)</summary>
 
 - Bagmati TV HD
 - Capital TV
@@ -946,7 +607,7 @@ Fix a missing guide by adding the channel to `epg.ids` in `tools/bhoomtv/rules.j
 
 </details>
 
-<details><summary>Odia | Entertainment (12)</summary>
+<details><summary>Odia (11)</summary>
 
 - Alankar TV
 - Dainik Asha
@@ -958,12 +619,234 @@ Fix a missing guide by adding the channel to `epg.ids` in `tools/bhoomtv/rules.j
 - Prarthana Life
 - RCN Odia
 - Rang Rangoli TV
-- STV
 - Sooriyan TV Cinema
 
 </details>
 
-<details><summary>Punjabi | Entertainment (32)</summary>
+<details><summary>Other (218)</summary>
+
+- 4K Travel TV
+- 7S Music
+- A&E Crime 360
+- ABC Kids
+- Aashirvad TV
+- Aastha Prime
+- Adhyatm TV
+- Adventure Earth
+- Afro Kiddos
+- Air and Space Channel
+- All Babies Channel
+- Alone By History
+- Anime x HIDIVE
+- Arthur
+- Astroscience
+- Autentic History
+- Autentic Travel
+- Ax Men
+- BCT Movies
+- Baby Einstein
+- Baby Shark TV
+- Babyfirst
+- Barbie And Friends
+- Battery POP
+- Bhakthi TV
+- Bhakti Play
+- Bob the Builder
+- Brave Wilderness
+- CGTN Documentary
+- Camp Spoopy
+- Car Chase
+- Cartoon TV
+- China Travel
+- Cocobi
+- Cold Case Files
+- Combat War Channel
+- Cricket Gold
+- Crime Cults Killers
+- Crime Scene TV
+- Crime+ Investigation
+- Danger TV
+- Darshanam Bakthi
+- Dennis and Gnasher
+- Dharm Sandesh
+- Dharma Live
+- Dinos 24/7
+- Discovering China
+- Divine TV
+- Divya Bhajan
+- DocuBox HD
+- Documentary +
+- Duck TV
+- Duck TV Plus
+- Earth Touch TV
+- Earth Touch TV - Stream
+- Earth Xtra
+- EarthDay 365
+- Evolution Earth
+- FIFA+ Women
+- Family Jr.
+- Fawesome Crime
+- Fear Factor
+- FilmRise True Crime
+- Filmrise Anime
+- Forensic Files
+- Gee TV Music
+- Go Wild
+- Gross Out TV
+- HOW TO by WB TV
+- Happy Kids TV
+- He-Man and the Masters of the Universe
+- Highway Thru Hell
+- History
+- History & Warfare
+- History 2
+- History Hit
+- Hooray Rhymes
+- Hot Wheels Action
+- Ice Pilots
+- Ice Road Truckers
+- Idhayam Kids
+- KC Music
+- Kartoon Channel
+- Kiddo
+- Kids Movie Club
+- Kids TV USA
+- Knowledge Kids
+- Kongsuni
+- LEGO Channel
+- Like Nastya
+- Lingo Toons TV
+- Little Stars Universe
+- LooLoo Kids TV
+- Love Nature 4K
+- Love the Planet
+- ME TV HD
+- MH One Movies
+- MN Music
+- Mahaa Bhakti
+- Matha TV
+- Mattel Jr.
+- Mayday: Air Disaster
+- MeTV Toons
+- Military History
+- Modern Innovations by History
+- Modern Marvels
+- Moonbug
+- Mr.Bean
+- My Little Pony
+- NH Namo
+- Naruto
+- Nascar
+- National Geographic
+- Nature Moments
+- Nature Time
+- Nature Time - Stream
+- Nick Jr.
+- Nick Jr. Pluto TV
+- Ninja Kidz
+- NuNu TV
+- Oxygen True Crime Archives
+- PBS History
+- PBS Kids
+- PBS Science
+- POP
+- Peppa Pig
+- Pokémon
+- Popular Science
+- Power Rangers
+- Prime Music HD
+- Purple Turtle Kids
+- Rainbow Ruby
+- Rally.TV FAST+
+- Real Crime
+- Real Disaster Channel
+- Realmadrid TV
+- Retro Crush Anime
+- Rev and Roll
+- Robocar Poli
+- Roja Movies
+- SSLC Multiplex
+- Saga Hits HD
+- Sailor Moon
+- Salvation TV
+- Sanskar Digital
+- Satsang Digital
+- Sci-Fi World
+- Sensical Jr
+- Shalom Global
+- Shree Sanatan TV
+- Shri Shyam TV
+- Shubh Cinema
+- Slugterra
+- Smurf TV
+- Sonic the Hedgehog
+- Space Series
+- Sparkle Power
+- Strawberry Shortcake
+- Strongman Champions League
+- Super Mario Brothers
+- Super Simple Songs
+- Super Toons TV
+- Swastik Stories
+- TCL Anime
+- TG Junior
+- TV One Crime & Justice
+- TVO Kids
+- Tayo TV
+- Teletubbies
+- Thalaa TV
+- Thalaivar Hits
+- The Cube
+- The FBI Files
+- The Jack Hanna Channel
+- The Sorry Girls TV
+- Tiny POP
+- Tobot
+- Tolly TV
+- Toon Goggles
+- Total Bhakti
+- Transformers
+- TravelXP 4K HDR
+- True Crime Now
+- True Crime UK
+- True History
+- Tulnit Kids 1
+- Tulnit Kids 10
+- Tulnit Kids 11
+- Tulnit Kids 12
+- Tulnit Kids 2
+- Tulnit Kids 3
+- Tulnit Kids 4
+- Tulnit Kids 5
+- Tulnit Kids 6
+- Tulnit Kids 7
+- Tulnit Kids 8
+- Tulnit Kids 9
+- Unsolved Mysteries
+- VV Music
+- Valam Dayro TV
+- Vedant Swar Shree
+- Vinodam HD
+- Watch Mojo
+- Watchit Kid!
+- Weather Spy
+- Wheel World
+- Wild Planet
+- Wild Stuff
+- Wipeout Xtra
+- Word to World
+- World War TV
+- World's Most Evil Killers
+- World’s Wildest Police Videos
+- Xtreme Outdoor By History
+- Xumo Free Kids TV
+- Xumo Free Travel & Lifestyle TV
+- Xumo Nature & Wildlife TV
+- Zoo Moo
+
+</details>
+
+<details><summary>Punjabi (36)</summary>
 
 - 7x Punjabi TV
 - Apna Punjab TV
@@ -974,10 +857,12 @@ Fix a missing guide by adding the channel to `epg.ids` in `tools/bhoomtv/rules.j
 - Daily Post TV
 - Des Pardes TV
 - Desh Punjab TV
+- GTC News
 - GTC Punjabi
 - Guntaas Radio & TV
 - Hamdard TV
 - Knock Bhakti Punjabi
+- Knock News Punjabi
 - Knock TV Punjabi
 - MH One
 - Movie Punjab
@@ -993,34 +878,22 @@ Fix a missing guide by adding the channel to `epg.ids` in `tools/bhoomtv/rules.j
 - Rozana Spokesman
 - Sadda TV USA
 - TV Punjab
+- TV9 Punjabi
 - Vision Punjab Gurbani
+- Vision Punjab Music HD
 - Vision Punjab TV HD
 - Watno Dur Television
 - World Punjabi TV
 
 </details>
 
-<details><summary>Punjabi | Music (1)</summary>
-
-- Vision Punjab Music HD
-
-</details>
-
-<details><summary>Punjabi | News (3)</summary>
-
-- GTC News
-- Knock News Punjabi
-- TV9 Punjabi
-
-</details>
-
-<details><summary>Rajasthani | Entertainment (1)</summary>
+<details><summary>Rajasthani (1)</summary>
 
 - Kittu TV
 
 </details>
 
-<details><summary>Sinhala | Entertainment (22)</summary>
+<details><summary>Sinhala (22)</summary>
 
 - Ada Derana 24
 - Channel Eye
@@ -1047,59 +920,11 @@ Fix a missing guide by adding the channel to `epg.ids` in `tools/bhoomtv/rules.j
 
 </details>
 
-<details><summary>Sports (6)</summary>
-
-- Cricket Gold
-- FIFA+ Women
-- Nascar
-- Rally.TV FAST+
-- Realmadrid TV
-- Strongman Champions League
-
-</details>
-
-<details><summary>Tamil | Entertainment (9)</summary>
-
-- Chithiram TV
-- Darshan TV
-- Dheeran TV
-- IBC Bakthi
-- IBC Tamil
-- Mediacorp Entertainment – Tamil
-- TVi HD
-- Tamilan TV
-- WOW Kidz Tamil
-
-</details>
-
-<details><summary>Tamil | Movies (2)</summary>
-
-- Diamond Talkies HD
-- NH Tamil Gold
-
-</details>
-
-<details><summary>Tamil | Music (4)</summary>
-
-- Diamond Music
-- JCV Musix
-- SR Musix HD
-- Sachin TV Music
-
-</details>
-
-<details><summary>Tamil | News (3)</summary>
-
-- A1 Media News
-- MNadu News
-- NTV Nellai
-
-</details>
-
-<details><summary>Tamil | Regional (170)</summary>
+<details><summary>Tamil (188)</summary>
 
 - 7 Green 4K
 - 7Star Television
+- A1 Media News
 - ATN Media
 - ATN TV
 - AVS TV
@@ -1112,7 +937,6 @@ Fix a missing guide by adding the channel to `epg.ids` in `tools/bhoomtv/rules.j
 - Aathi TV
 - Abnaz TV
 - Adhiyaman TV
-- Agam TV
 - Agaram TV
 - Agasham TV
 - Akilam TV
@@ -1129,16 +953,22 @@ Fix a missing guide by adding the channel to `epg.ids` in `tools/bhoomtv/rules.j
 - Arunan TV
 - Ashoka TV
 - Asoka TV
+- BSC Old
 - Bhagyam TV
 - Bigil TV
 - Bright Simrose TV
 - CITI Channel
 - CTN
+- Chithiram TV
 - Dark TV
+- Darshan TV
 - Devathai TV
 - Devi TV
 - Dharani TV
+- Dheeran TV
+- Diamond Music
 - Diamond TV
+- Diamond Talkies HD
 - Durai Melodies
 - Duresh TV
 - EET TV
@@ -1154,12 +984,14 @@ Fix a missing guide by adding the channel to `epg.ids` in `tools/bhoomtv/rules.j
 - Hai TV
 - Hansitha TV
 - Harin TV
+- IBC Bakthi
+- IBC Tamil
 - Idhayam TV
 - Irattaipaathai TV
 - JC TV
 - JCV
+- JCV Musix
 - JRP TV HD
-- Jayam TV Karur
 - Jayam TV Namakkal
 - Jayam TV Sivakasi
 - Jayam TV Trichy
@@ -1176,6 +1008,7 @@ Fix a missing guide by adding the channel to `epg.ids` in `tools/bhoomtv/rules.j
 - Lion TV
 - MCN HD
 - MM TV Valliyur
+- MNadu News
 - MS Mathan TV
 - MTV Chennai
 - Maa TV Tirunelveli
@@ -1186,8 +1019,12 @@ Fix a missing guide by adding the channel to `epg.ids` in `tools/bhoomtv/rules.j
 - Maniway TV
 - Mathan TV
 - Mathi TV
+- Mediacorp Entertainment – Tamil
 - Mei Alai TV
 - Mullai TV
+- NH Tamil Gold
+- NTV Nellai
+- Nachiyaa TV
 - Naga TV
 - Nijam TV
 - Nila TV
@@ -1217,8 +1054,9 @@ Fix a missing guide by adding the channel to `epg.ids` in `tools/bhoomtv/rules.j
 - S Max Tamil
 - S Media Puducherry
 - SJ Surya TV
-- SS TV
+- SR Musix HD
 - STN TV
+- Sachin TV Music
 - Sailam TV
 - Sakthi TV HD
 - Sana Plus HD
@@ -1249,13 +1087,16 @@ Fix a missing guide by adding the channel to `epg.ids` in `tools/bhoomtv/rules.j
 - TNSE Tamil
 - TOP TV
 - TTN TV
+- TVi HD
 - Tamil Oli TV
 - Tamil View TV
+- Tamilan TV
 - Thaai TV
 - Thalapathy TV
 - Thendral TV Alangulam
 - Thirai Isai
 - Thirai TV
+- Time TV
 - V Tamil
 - V Tamil HD
 - Vaagai TV
@@ -1268,5 +1109,6 @@ Fix a missing guide by adding the channel to `epg.ids` in `tools/bhoomtv/rules.j
 - Vidiyal TV
 - Vinayaga TV
 - WE Baduga TV
+- WOW Kidz Tamil
 
 </details>

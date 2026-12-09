@@ -1,48 +1,46 @@
 #EXTM3U url-tvg="https://iptv-epg.org/files/epg-in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz"
-# Built 2026-12-08 · 22 channels · 23 streams · 1 groups · cut from all-channels-by-language.m3u
-#EXTINF:-1 tvg-name="Ada Derana 24" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/03/ChatGPT-Image-Apr-14-2025-02_21_28-PM-200x300.png" group-title="Sinhala | Entertainment",Ada Derana 24
+# Built 2026-12-09 · 22 channels · 22 streams · 1 groups · cut from all-channels-by-language.m3u
+#EXTINF:-1 tvg-name="Ada Derana 24" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/03/ChatGPT-Image-Apr-14-2025-02_21_28-PM-200x300.png" group-title="Sinhala",Ada Derana 24
 https://edge2-moblive.yuppcdn.net/drm/smil:adaderana24drm.smil/manifest.m3u8
-#EXTINF:-1 tvg-name="Channel Eye" tvg-logo="https://i.imgur.com/spOanQ5.png" group-title="Sinhala | Entertainment",Channel Eye
+#EXTINF:-1 tvg-name="Channel Eye" tvg-logo="https://i.imgur.com/spOanQ5.png" group-title="Sinhala",Channel Eye
 https://edge2-moblive.yuppcdn.net/trans1sd/smil:nettv15.smil/playlist.m3u8
-#EXTINF:-1 tvg-name="Charana TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2024/06/ChatGPT-Image-Apr-14-2025-02_52_27-PM-200x300.png" group-title="Sinhala | Entertainment",Charana TV
+#EXTINF:-1 tvg-name="Charana TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2024/06/ChatGPT-Image-Apr-14-2025-02_52_27-PM-200x300.png" group-title="Sinhala",Charana TV
 https://edge2-moblive.yuppcdn.net/transhd2/smil:chtv05.smil/index.m3u8
-#EXTINF:-1 tvg-name="Event TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/03/ChatGPT-Image-Apr-13-2025-10_14_54-PM-200x300.png" group-title="Sinhala | Entertainment",Event TV
+#EXTINF:-1 tvg-name="Event TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/03/ChatGPT-Image-Apr-13-2025-10_14_54-PM-200x300.png" group-title="Sinhala",Event TV
 https://edge2-moblive.yuppcdn.net/drm/smil:eventtvdrm.smil/manifest.m3u8
-#EXTINF:-1 tvg-name="Hiru TV" tvg-logo="https://i.imgur.com/M66UqPB.png" group-title="Sinhala | Entertainment",Hiru TV
+#EXTINF:-1 tvg-name="Hiru TV" tvg-logo="https://i.imgur.com/M66UqPB.png" group-title="Sinhala",Hiru TV
 https://tv.hiruhost.com:1936/8012/8012/playlist.m3u8
-#EXTINF:-1 tvg-name="Imai TV" tvg-logo="https://i.imgur.com/9tODclu.png" group-title="Sinhala | Entertainment",Imai TV
+#EXTINF:-1 tvg-name="Imai TV" tvg-logo="https://i.imgur.com/9tODclu.png" group-title="Sinhala",Imai TV
 https://live20.bozztv.com/akamaissh101/ssh101/imaitv/playlist.m3u8
-#EXTINF:-1 tvg-name="ITN Srilanka" tvg-logo="https://bhoomtv.org/wp-content/uploads/2024/06/ChatGPT-Image-Apr-14-2025-02_32_10-PM-200x300.png" group-title="Sinhala | Entertainment",ITN Srilanka (1)
+#EXTINF:-1 tvg-name="ITN Srilanka" tvg-logo="https://bhoomtv.org/wp-content/uploads/2024/06/ChatGPT-Image-Apr-14-2025-02_32_10-PM-200x300.png" group-title="Sinhala",ITN Srilanka
 https://edge2-moblive.yuppcdn.net/transsd/smil:itn43.smil/playlist.m3u8
-#EXTINF:-1 tvg-name="ITN Srilanka" tvg-logo="https://bhoomtv.org/wp-content/uploads/2024/06/ChatGPT-Image-Apr-14-2025-02_32_10-PM-200x300.png" group-title="Sinhala | Entertainment",ITN Srilanka (2)
-https://222103-hls.akamaized.net/668828a00bf80aa436254876/live_aabd3d003af211efadcf7986aa245789/rewind-3600.m3u8
-#EXTINF:-1 tvg-name="Jaya TV Srilanka" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/03/Apr-14-2025-02_23_13-PM-200x300.png" group-title="Sinhala | Entertainment",Jaya TV Srilanka
+#EXTINF:-1 tvg-name="Jaya TV Srilanka" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/03/Apr-14-2025-02_23_13-PM-200x300.png" group-title="Sinhala",Jaya TV Srilanka
 https://live.jayatv.lk/hls/stream.m3u8
-#EXTINF:-1 tvg-name="Nethra TV" tvg-logo="https://i.imgur.com/vSrIN1U.jpg" group-title="Sinhala | Entertainment",Nethra TV
+#EXTINF:-1 tvg-name="Nethra TV" tvg-logo="https://i.imgur.com/vSrIN1U.jpg" group-title="Sinhala",Nethra TV
 https://edge2-moblive.yuppcdn.net/transsd/smil:chii02.smil/playlist.m3u8?dvr
-#EXTINF:-1 tvg-name="Rupavahini TV" tvg-logo="https://i.imgur.com/vgHTfR0.png" group-title="Sinhala | Entertainment",Rupavahini TV
+#EXTINF:-1 tvg-name="Rupavahini TV" tvg-logo="https://i.imgur.com/vgHTfR0.png" group-title="Sinhala",Rupavahini TV
 https://edge2-moblive.yuppcdn.net/transsd/smil:runi01.smil/playlist.m3u8?dvr
-#EXTINF:-1 tvg-name="Shraddha TV" tvg-logo="https://i.imgur.com/sZ3fEMi.png" group-title="Sinhala | Entertainment",Shraddha TV
+#EXTINF:-1 tvg-name="Shraddha TV" tvg-logo="https://i.imgur.com/sZ3fEMi.png" group-title="Sinhala",Shraddha TV
 https://edge2-moblive.yuppcdn.net/drm1/smil:shraddhatvdrm.smil/manifest.m3u8
-#EXTINF:-1 tvg-name="Sirasa TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Sirasa_TV_Logo.png/500px-Sirasa_TV_Logo.png" group-title="Sinhala | Entertainment",Sirasa TV
+#EXTINF:-1 tvg-name="Sirasa TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Sirasa_TV_Logo.png/500px-Sirasa_TV_Logo.png" group-title="Sinhala",Sirasa TV
 https://edge2-moblive.yuppcdn.net/transsd/smil:sirtv09.smil/playlist.m3u8?dvr
-#EXTINF:-1 tvg-name="Siyatha TV" tvg-logo="https://i.imgur.com/9Zc8G7i.png" group-title="Sinhala | Entertainment",Siyatha TV
+#EXTINF:-1 tvg-name="Siyatha TV" tvg-logo="https://i.imgur.com/9Zc8G7i.png" group-title="Sinhala",Siyatha TV
 https://rtmp01.voaplus.com/hls/6x6ik312qk4grfxocfcv.m3u8
-#EXTINF:-1 tvg-name="Swarnawahini" tvg-logo="https://bhoomtv.org/wp-content/uploads/2024/06/ChatGPT-Image-Apr-14-2025-02_44_21-PM-300x300.png" group-title="Sinhala | Entertainment",Swarnawahini
+#EXTINF:-1 tvg-name="Swarnawahini" tvg-logo="https://bhoomtv.org/wp-content/uploads/2024/06/ChatGPT-Image-Apr-14-2025-02_44_21-PM-300x300.png" group-title="Sinhala",Swarnawahini
 https://jk3lz8xklw79-hls-live.5centscdn.com/live/6226f7cbe59e99a90b5cef6f94f966fd.sdp/chunks.m3u8
-#EXTINF:-1 tvg-name="The Buddhist" tvg-logo="https://i.imgur.com/DUzOKWM.png" group-title="Sinhala | Entertainment",The Buddhist
+#EXTINF:-1 tvg-name="The Buddhist" tvg-logo="https://i.imgur.com/DUzOKWM.png" group-title="Sinhala",The Buddhist
 https://edge2-moblive.yuppcdn.net/drm1/smil:thebuddhistdrm.smil/manifest.m3u8
-#EXTINF:-1 tvg-name="Three Vision" tvg-logo="https://i.imgur.com/5DNOL4s.png" group-title="Sinhala | Entertainment",Three Vision
+#EXTINF:-1 tvg-name="Three Vision" tvg-logo="https://i.imgur.com/5DNOL4s.png" group-title="Sinhala",Three Vision
 https://edge2-moblive.yuppcdn.net/drm/smil:knowledgetvdrm.smil/manifest.m3u8
-#EXTINF:-1 tvg-name="TNL" tvg-logo="https://i.imgur.com/UWsxPJK.png" group-title="Sinhala | Entertainment",TNL
+#EXTINF:-1 tvg-name="TNL" tvg-logo="https://i.imgur.com/UWsxPJK.png" group-title="Sinhala",TNL
 https://edge2-moblive.yuppcdn.net/transsd/smil:tnl12.smil/playlist.m3u8?dvr
-#EXTINF:-1 tvg-name="TV Derana" tvg-logo="https://i.imgur.com/vToOI2s.png" group-title="Sinhala | Entertainment",TV Derana
+#EXTINF:-1 tvg-name="TV Derana" tvg-logo="https://i.imgur.com/vToOI2s.png" group-title="Sinhala",TV Derana
 https://edge2-moblive.yuppcdn.net/transhd2/smil:detv04.smil/index.m3u8
-#EXTINF:-1 tvg-name="TV One" tvg-logo="https://i.imgur.com/RZtVUJR.png" group-title="Sinhala | Entertainment",TV One
+#EXTINF:-1 tvg-name="TV One" tvg-logo="https://i.imgur.com/RZtVUJR.png" group-title="Sinhala",TV One
 https://edge2-moblive.yuppcdn.net/trans1sd/smil:tv111.smil/playlist.m3u8
-#EXTINF:-1 tvg-name="Verbum TV" tvg-logo="https://i.imgur.com/YEKEaB4.png" group-title="Sinhala | Entertainment",Verbum TV
+#EXTINF:-1 tvg-name="Verbum TV" tvg-logo="https://i.imgur.com/YEKEaB4.png" group-title="Sinhala",Verbum TV
 https://edge2-moblive.yuppcdn.net/drm1/smil:verbumtvdrm.smil/manifest.m3u8
-#EXTINF:-1 tvg-name="Videsa DP Grade 6-8" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/03/ChatGPT-Image-Apr-13-2025-10_09_34-PM-200x300.png" group-title="Sinhala | Entertainment",Videsa DP Grade 6-8
+#EXTINF:-1 tvg-name="Videsa DP Grade 6-8" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/03/ChatGPT-Image-Apr-13-2025-10_09_34-PM-200x300.png" group-title="Sinhala",Videsa DP Grade 6-8
 https://edge2-moblive.yuppcdn.net/drm1/smil:videsa10-11drm.smil/manifest.m3u8
-#EXTINF:-1 tvg-name="Videsa DP Grade 9-OL" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/03/ChatGPT-Image-Apr-13-2025-10_02_49-PM-200x300.png" group-title="Sinhala | Entertainment",Videsa DP Grade 9-OL
+#EXTINF:-1 tvg-name="Videsa DP Grade 9-OL" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/03/ChatGPT-Image-Apr-13-2025-10_02_49-PM-200x300.png" group-title="Sinhala",Videsa DP Grade 9-OL
 https://edge2-moblive.yuppcdn.net/drm1/smil:videsadpeddrm.smil/manifest.m3u8

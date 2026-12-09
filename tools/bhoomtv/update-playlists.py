@@ -1,13 +1,13 @@
 """Rebuild every BhoomTV playlist from the raw by-category download, in one go.
 
 Usage:
-  python tools/bhoomtv/update-playlists.py            # organize + TV guide + subsets + favourites + README stats
+  python tools/bhoomtv/update-playlists.py            # organize + TV guide + one stream per channel + languages + favourites + README stats
   python tools/bhoomtv/update-playlists.py --check    # ...and also remove dead streams first (takes ~2 min)
 
 Steps:
-  1. all-channels-by-category.m3u  -> all-channels-by-language.m3u   (organize-playlist.py, adds TV-guide ids)
-  2. --check: drop dead streams from all-channels-by-language.m3u     (common/check-streams.py --fix)
-  3. telugu-tv-and-news.m3u / telugu-tv-only.m3u cut from the organized playlist
+  1. sources/bhoomtv/all-channels-by-category.m3u -> all-channels-by-language.m3u  (one group per language)
+  2. one stream per channel: --check keeps the fastest working one (check-streams.py --fix --best-only),
+     without --check the first one
   4. my-favorites.m3u from favorites.txt                              (common/make-favorites.py)
   4b. languages/<language>.m3u - one playlist per language (with at least MIN_LANGUAGE_CHANNELS channels)
   5. the stats tables in README.md
@@ -29,10 +29,6 @@ ALL = os.path.join(PL, "all-channels-by-language.m3u")
 LANG_DIR = os.path.join(PL, "languages")
 MIN_LANGUAGE_CHANNELS = 10
 RAW = "https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/"
-SUBSETS = {  # file -> which groups of the organized playlist go in it
-    "telugu-tv-and-news.m3u": lambda g: g.startswith("Telugu |"),
-    "telugu-tv-only.m3u": lambda g: g.startswith("Telugu |") and g != "Telugu | News",
-}
 
 
 def run(*args):
@@ -44,8 +40,8 @@ def language_playlists(header, entries):
     """languages/<lang>.m3u for every language group; drops files of languages that fell below the minimum."""
     by_lang = {}
     for e in entries:
-        if " | " in e.group:
-            by_lang.setdefault(e.group.split(" | ", 1)[0], []).append(e)
+        if e.group != "Other":
+            by_lang.setdefault(e.group, []).append(e)
     os.makedirs(LANG_DIR, exist_ok=True)
     keep = set()
     for lang, sub in by_lang.items():
@@ -93,13 +89,14 @@ def main():
     run(os.path.join(HERE, "organize-playlist.py"))
     if "--check" in sys.argv:
         organized = len(m3u.read(ALL)[1])
-        run(os.path.join(ROOT, "tools", "common", "check-streams.py"), ALL, "--fix")
+        run(os.path.join(ROOT, "tools", "common", "check-streams.py"), ALL, "--fix", "--best-only")
+    else:                                    # no check: keep each channel's first stream
+        header, entries = m3u.read(ALL)
+        seen = set()
+        entries = [e for e in entries if not ((e.group, e.name) in seen or seen.add((e.group, e.name)))]
+        m3u.write(ALL, entries, header, [m3u.stamp(entries, " · first stream per channel (not checked)")])
 
     header, entries = m3u.read(ALL)
-    for name, keep in SUBSETS.items():
-        sub = [e for e in entries if keep(e.group)]
-        m3u.write(os.path.join(PL, name), sub, header, [m3u.stamp(sub, " · cut from all-channels-by-language.m3u")])
-        print(f"\n{name}: {m3u.stamp(sub)}")
 
     language_playlists(header, entries)
 

@@ -1,7 +1,11 @@
 # Changes since the previous build
 
-1390 channels now · **0 added** · **1 removed**
+1387 channels now · **1 added** · **2 removed**
+
+## Added
+- Shiksha TV
 
 ## Removed
-- Nachiyaa TV
+- Bada Khabar
+- SS TV
 

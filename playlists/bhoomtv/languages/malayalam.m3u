@@ -1,276 +1,184 @@
 #EXTM3U url-tvg="https://iptv-epg.org/files/epg-in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz"
-# Built 2026-12-08 · 91 channels · 137 streams · 3 groups · cut from all-channels-by-language.m3u
-#EXTINF:-1 tvg-name="24 News" tvg-logo="https://sund-images.sunnxt.com/202222/300x300_24News_202222_d63feca0-79ae-47ea-b75a-66c17d456f4c.png" group-title="Malayalam | News",24 News (1)
+# Built 2026-12-09 · 91 channels · 91 streams · 1 groups · cut from all-channels-by-language.m3u
+#EXTINF:-1 tvg-name="24 News" tvg-logo="https://sund-images.sunnxt.com/202222/300x300_24News_202222_d63feca0-79ae-47ea-b75a-66c17d456f4c.png" group-title="Malayalam",24 News
 https://segment.yuppcdn.net/110322/channel24/playlist.m3u8
-#EXTINF:-1 tvg-name="24 News" tvg-logo="https://sund-images.sunnxt.com/202222/300x300_24News_202222_d63feca0-79ae-47ea-b75a-66c17d456f4c.png" group-title="Malayalam | News",24 News (2)
-https://d1rc86nwwc9fag.cloudfront.net/110322/channel24dev/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
-#EXTINF:-1 tvg-name="24 News" tvg-logo="https://sund-images.sunnxt.com/202222/300x300_24News_202222_d63feca0-79ae-47ea-b75a-66c17d456f4c.png" group-title="Malayalam | News",24 News (3)
-https://yupprestreamliveus.akamaized.net/110322/channel24dev/playlist.m3u8
-#EXTINF:-1 tvg-name="24 News" tvg-logo="https://sund-images.sunnxt.com/202222/300x300_24News_202222_d63feca0-79ae-47ea-b75a-66c17d456f4c.png" group-title="Malayalam | News",24 News (4)
-https://yuppmedtaorire.akamaized.net/v1/master/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/24_nim_https/110322/channel24/playlist.m3u8
-#EXTINF:-1 tvg-id="Asianet.News.in" tvg-name="Asianet News" tvg-logo="https://dtil.tmsimg.com/assets/s142679_ld_h15_aa.png?lock=720x540" group-title="Malayalam | News",Asianet News (1)
-https://yuppmedtaorire.akamaized.net/v1/master/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/asianetnews_nim_https/240122/asianetnews/playlist.m3u8
-#EXTINF:-1 tvg-id="Asianet.News.in" tvg-name="Asianet News" tvg-logo="https://dtil.tmsimg.com/assets/s142679_ld_h15_aa.png?lock=720x540" group-title="Malayalam | News",Asianet News (2)
-https://asianet-samsung.vgcdn.net/ptnr-monitoring/vglive-sk-906908/playlist.m3u8
-#EXTINF:-1 tvg-id="Asianet.News.in" tvg-name="Asianet News" tvg-logo="https://dtil.tmsimg.com/assets/s142679_ld_h15_aa.png?lock=720x540" group-title="Malayalam | News",Asianet News (3)
-https://janya-asianet.vgcdn.net/ptnr-monitoring/title-AsianetNews_POC/vglive-sk-917600/playlist.m3u8
-#EXTINF:-1 tvg-id="Asianet.News.in" tvg-name="Asianet News" tvg-logo="https://dtil.tmsimg.com/assets/s142679_ld_h15_aa.png?lock=720x540" group-title="Malayalam | News",Asianet News (4)
+#EXTINF:-1 tvg-id="Asianet.News.in" tvg-name="Asianet News" tvg-logo="https://dtil.tmsimg.com/assets/s142679_ld_h15_aa.png?lock=720x540" group-title="Malayalam",Asianet News
 https://asianetnews.vgcdn.net/ptnr-lg/title-Asianet_News-LGIndia/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/83e2cbbe-21b5-4a8b-a52e-553a9c77663a/playlist.m3u8
-#EXTINF:-1 tvg-id="Asianet.News.in" tvg-name="Asianet News" tvg-logo="https://dtil.tmsimg.com/assets/s142679_ld_h15_aa.png?lock=720x540" group-title="Malayalam | News",Asianet News (5)
-https://asianetnews.vgcdn.net/ptnr-Embed/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/1c19363c-e4a0-4e4d-ba28-771d5615b88e/playlist.m3u8
-#EXTINF:-1 tvg-id="Asianet.News.in" tvg-name="Asianet News" tvg-logo="https://dtil.tmsimg.com/assets/s142679_ld_h15_aa.png?lock=720x540" group-title="Malayalam | News",Asianet News (6)
-https://d3kdywbtdfbp9z.cloudfront.net/v1/master/93ce20f0f52760bf38be911ff4c91ed02aa2fd92/dff423e0-3c82-46d6-9ecb-3baa96b5694a/playlist.m3u8?aws.sessionId=cd07630c-72d8-42de-a927-68dc301ed947
-#EXTINF:-1 tvg-id="Asianet.News.in" tvg-name="Asianet News" tvg-logo="https://dtil.tmsimg.com/assets/s142679_ld_h15_aa.png?lock=720x540" group-title="Malayalam | News",Asianet News (7)
-https://asianetnews.vgcdn.net/ptnr-yupptv/title-Asianet_News/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/26f4b1f3-41c6-4a57-b7f2-759f8b319ac8/main.m3u8
-#EXTINF:-1 tvg-id="Asianet.News.in" tvg-name="Asianet News" tvg-logo="https://dtil.tmsimg.com/assets/s142679_ld_h15_aa.png?lock=720x540" group-title="Malayalam | News",Asianet News (8)
-https://asianet-yupptv.vgcdn.net/ptnr-yupptv/title-Asianet_News/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/26f4b1f3-41c6-4a57-b7f2-759f8b319ac8/main.m3u8?
-#EXTINF:-1 tvg-id="Big.TV.in" tvg-name="Big TV Malayalam" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/BIGTV%20Logo_2000_X_1125_Transpharent.png" group-title="Malayalam | News",Big TV Malayalam (1)
+#EXTINF:-1 tvg-id="Big.TV.in" tvg-name="Big TV Malayalam" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/BIGTV%20Logo_2000_X_1125_Transpharent.png" group-title="Malayalam",Big TV Malayalam
 https://d2gvyg6lvauoko.cloudfront.net/230226/bigtvmalyalam/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
-#EXTINF:-1 tvg-id="Big.TV.in" tvg-name="Big TV Malayalam" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/BIGTV%20Logo_2000_X_1125_Transpharent.png" group-title="Malayalam | News",Big TV Malayalam (2)
-https://ssai.aniview.com/api/v1/hls/stream.m3u8?&AVS_SSAIID=6a018358bef4d2cefe00ad63
-#EXTINF:-1 tvg-name="Drisya News Pala" tvg-logo="https://play-lh.googleusercontent.com/9HetsKoBEAixDgC6P9kKuy7EqiPmd2wUewuaD0-DuDbBxrHmQPTGIsc6DtZd5nmj5pod-mHLlIWJMOFlsC0XPWA" group-title="Malayalam | News",Drisya News Pala
+#EXTINF:-1 tvg-name="Drisya News Pala" tvg-logo="https://play-lh.googleusercontent.com/9HetsKoBEAixDgC6P9kKuy7EqiPmd2wUewuaD0-DuDbBxrHmQPTGIsc6DtZd5nmj5pod-mHLlIWJMOFlsC0XPWA" group-title="Malayalam",Drisya News Pala
 https://live.skystream.in/live/DrisyaPala2924/index.m3u8?hls_ctx=351ad30d
-#EXTINF:-1 tvg-id="JaihindTV.in" tvg-name="Jaihind TV" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Jaihind%20TV.png" group-title="Malayalam | News",Jaihind TV (1)
+#EXTINF:-1 tvg-id="JaihindTV.in" tvg-name="Jaihind TV" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Jaihind%20TV.png" group-title="Malayalam",Jaihind TV
 https://yuppnimrestreammum.akamaized.net/260723/smil:jaihind1.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
-#EXTINF:-1 tvg-id="JaihindTV.in" tvg-name="Jaihind TV" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Jaihind%20TV.png" group-title="Malayalam | News",Jaihind TV (2)
-https://yuppmumfta1.vgcdn.net/211125/jaihind/manifest.mpd
-#EXTINF:-1 tvg-id="JaihindTV.in" tvg-name="Jaihind TV" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Jaihind%20TV.png" group-title="Malayalam | News",Jaihind TV (3)
-https://livegeoroueu.akamaized.net/260723/smil:jaihind1.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
-#EXTINF:-1 tvg-id="JanamTV.in" tvg-name="Janam TV" tvg-logo="https://dtil.tmsimg.com/assets/s143221_ld_h15_aa.png?lock=720x540" group-title="Malayalam | News",Janam TV (1)
-https://d1rc86nwwc9fag.cloudfront.net/140622/janamtvdev/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
-#EXTINF:-1 tvg-id="JanamTV.in" tvg-name="Janam TV" tvg-logo="https://dtil.tmsimg.com/assets/s143221_ld_h15_aa.png?lock=720x540" group-title="Malayalam | News",Janam TV (2)
+#EXTINF:-1 tvg-id="JanamTV.in" tvg-name="Janam TV" tvg-logo="https://dtil.tmsimg.com/assets/s143221_ld_h15_aa.png?lock=720x540" group-title="Malayalam",Janam TV
 https://yupprestreamliveus.akamaized.net/140622/janamtvdev/playlist.m3u8
-#EXTINF:-1 tvg-id="JanamTV.in" tvg-name="Janam TV" tvg-logo="https://dtil.tmsimg.com/assets/s143221_ld_h15_aa.png?lock=720x540" group-title="Malayalam | News",Janam TV (3)
-https://yuppmedtaorire.akamaized.net/v1/master/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/janamtv_nim_https/140622/janamtv/playlist.m3u8
-#EXTINF:-1 tvg-id="KairaliNews.in" tvg-name="Kairali News" tvg-logo="https://dtil.tmsimg.com/assets/s143246_ld_h15_aa.png?lock=720x540" group-title="Malayalam | News",Kairali News
+#EXTINF:-1 tvg-id="KairaliNews.in" tvg-name="Kairali News" tvg-logo="https://dtil.tmsimg.com/assets/s143246_ld_h15_aa.png?lock=720x540" group-title="Malayalam",Kairali News
 https://cdn.pishow.tv/ott/live/1469/master.m3u8
-#EXTINF:-1 tvg-id="ManoramaNews.in" tvg-name="Manorama News" tvg-logo="https://dvdh7g0f0hwck.cloudfront.net/assets/images/channel/ManoramaNews_Transparent_51fe619b-b5fb-43ab-b231-63f2a6b39950.png" group-title="Malayalam | News",Manorama News (1)
+#EXTINF:-1 tvg-id="ManoramaNews.in" tvg-name="Manorama News" tvg-logo="https://dvdh7g0f0hwck.cloudfront.net/assets/images/channel/ManoramaNews_Transparent_51fe619b-b5fb-43ab-b231-63f2a6b39950.png" group-title="Malayalam",Manorama News
 https://segment.yuppcdn.net/240122/manoramanews/playlist.m3u8
-#EXTINF:-1 tvg-id="ManoramaNews.in" tvg-name="Manorama News" tvg-logo="https://dvdh7g0f0hwck.cloudfront.net/assets/images/channel/ManoramaNews_Transparent_51fe619b-b5fb-43ab-b231-63f2a6b39950.png" group-title="Malayalam | News",Manorama News (2)
-https://yuppmedtaorire.akamaized.net/v1/master/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/manoramanews_nim_https/240122/manoramanews/playlist.m3u8
-#EXTINF:-1 tvg-id="ManoramaNews.in" tvg-name="Manorama News" tvg-logo="https://dvdh7g0f0hwck.cloudfront.net/assets/images/channel/ManoramaNews_Transparent_51fe619b-b5fb-43ab-b231-63f2a6b39950.png" group-title="Malayalam | News",Manorama News (3)
-https://mmtvnews1.akamaized.net/v1/master/673630b269b766886555eebfddd4f27f3de3ab50/mmtvNewsCampaign1/index.m3u8
-#EXTINF:-1 tvg-id="ManoramaNews.in" tvg-name="Manorama News" tvg-logo="https://dvdh7g0f0hwck.cloudfront.net/assets/images/channel/ManoramaNews_Transparent_51fe619b-b5fb-43ab-b231-63f2a6b39950.png" group-title="Malayalam | News",Manorama News (4)
-https://mmtvlive3.akamaized.net/v1/master/673630b269b766886555eebfddd4f27f3de3ab50/mmtvAdCampaign3/index.m3u8
-#EXTINF:-1 tvg-id="MathrubhumiNews.in" tvg-name="Mathrubhumi News" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Mathrubhumi%20News.png" group-title="Malayalam | News",Mathrubhumi News (1)
+#EXTINF:-1 tvg-id="MathrubhumiNews.in" tvg-name="Mathrubhumi News" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Mathrubhumi%20News.png" group-title="Malayalam",Mathrubhumi News
 https://d1rc86nwwc9fag.cloudfront.net/110322/mathrubhuminews/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
-#EXTINF:-1 tvg-id="MathrubhumiNews.in" tvg-name="Mathrubhumi News" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Mathrubhumi%20News.png" group-title="Malayalam | News",Mathrubhumi News (2)
-https://yupprestreamliveus.akamaized.net/110322/mathrubhuminews/playlist.m3u8
-#EXTINF:-1 tvg-id="MathrubhumiNews.in" tvg-name="Mathrubhumi News" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Mathrubhumi%20News.png" group-title="Malayalam | News",Mathrubhumi News (3)
-https://yuppmedtaorire.akamaized.net/v1/master/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/mathrubhuminews_nim_https/110322/mathrubhuminews/playlist.m3u8
-#EXTINF:-1 tvg-id="MediaOne.in" tvg-name="Media One" tvg-logo="https://dtil.tmsimg.com/assets/s143345_ld_h15_aa.png?lock=720x540" group-title="Malayalam | News",Media One (1)
+#EXTINF:-1 tvg-id="MediaOne.in" tvg-name="Media One" tvg-logo="https://dtil.tmsimg.com/assets/s143345_ld_h15_aa.png?lock=720x540" group-title="Malayalam",Media One
 https://cdn.pishow.tv/ott/live/1481/master.m3u8
-#EXTINF:-1 tvg-id="MediaOne.in" tvg-name="Media One" tvg-logo="https://dtil.tmsimg.com/assets/s143345_ld_h15_aa.png?lock=720x540" group-title="Malayalam | News",Media One (2)
-https://livegeoroueu.akamaized.net/120723/smil:mediaone3.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
-#EXTINF:-1 tvg-name="News 18 Keralam" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/News18%20Kerala.png" group-title="Malayalam | News",News 18 Keralam (1)
-https://n18syndication.akamaized.net/bpk-tv/News18_Kerala_NW18_MOB/output01/index.m3u8
-#EXTINF:-1 tvg-name="News 18 Keralam" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/News18%20Kerala.png" group-title="Malayalam | News",News 18 Keralam (2)
-https://yuppparoriglin.akamaized.net/181224/smil:news18kerala.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
-#EXTINF:-1 tvg-name="News 18 Keralam" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/News18%20Kerala.png" group-title="Malayalam | News",News 18 Keralam (3)
+#EXTINF:-1 tvg-name="News 18 Keralam" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/News18%20Kerala.png" group-title="Malayalam",News 18 Keralam
 https://nw18live.cdn.jio.com/bpk-tv/News18_Kerala_NW18_MOB/output01/index.m3u8
-#EXTINF:-1 tvg-id="News.Malayalam.in" tvg-name="News Malayalam" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/NewsIndiaTV.png" group-title="Malayalam | News",News Malayalam (1)
-https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/cdb96065-b754-4c59-93c0-fe73f482439e/index.m3u8
-#EXTINF:-1 tvg-id="News.Malayalam.in" tvg-name="News Malayalam" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/NewsIndiaTV.png" group-title="Malayalam | News",News Malayalam (2)
+#EXTINF:-1 tvg-id="News.Malayalam.in" tvg-name="News Malayalam" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/NewsIndiaTV.png" group-title="Malayalam",News Malayalam
 https://vglivessai.akamaized.net/ptnr-lg/title-News_Malayalam_LGIndia/us/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/23b1b63f-0419-4eb7-8816-d502a77d3f50/index.m3u8
-#EXTINF:-1 tvg-id="News.Malayalam.in" tvg-name="News Malayalam" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/NewsIndiaTV.png" group-title="Malayalam | News",News Malayalam (3)
-https://cdn.pishow.tv/ott/live/1629/master.m3u8
-#EXTINF:-1 tvg-id="News.Malayalam.in" tvg-name="News Malayalam" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/NewsIndiaTV.png" group-title="Malayalam | News",News Malayalam (4)
-https://lg.ottlive.co.in/newsmalayalam/index.m3u8
-#EXTINF:-1 tvg-name="NTV UAE HD" tvg-logo="https://play-lh.googleusercontent.com/YwH6c1AqIM7LFOIBx0taFOmdHeoyIhLChk8PZCEHMtdm06-fK4fmpmsTl9tMjDRHSvOtz6gFKQygccgXQgAVSTE" group-title="Malayalam | News",NTV UAE HD
+#EXTINF:-1 tvg-name="NTV UAE HD" tvg-logo="https://play-lh.googleusercontent.com/YwH6c1AqIM7LFOIBx0taFOmdHeoyIhLChk8PZCEHMtdm06-fK4fmpmsTl9tMjDRHSvOtz6gFKQygccgXQgAVSTE" group-title="Malayalam",NTV UAE HD
 https://stream.logichost.in/NTV/live/playlist.m3u8
-#EXTINF:-1 tvg-id="Real.News.Kerala.in" tvg-name="Real News Kerala" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/REAL-NEWS_-logo-Transperent.png" group-title="Malayalam | News",Real News Kerala
+#EXTINF:-1 tvg-id="Real.News.Kerala.in" tvg-name="Real News Kerala" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/REAL-NEWS_-logo-Transperent.png" group-title="Malayalam",Real News Kerala
 https://bk7l298nyx53-hls-live.5centscdn.com/realnews/e7dee419f91aa9e65939d3677fb9c4f5.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="ReporterTV.in" tvg-name="Reporter TV" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/REPORTER-logo_2000_X_1125-Transpharent.png" group-title="Malayalam | News",Reporter TV (1)
-https://yuppnimresmum.akamaized.net/050522/reporter/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
-#EXTINF:-1 tvg-id="ReporterTV.in" tvg-name="Reporter TV" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/REPORTER-logo_2000_X_1125-Transpharent.png" group-title="Malayalam | News",Reporter TV (2)
+#EXTINF:-1 tvg-id="ReporterTV.in" tvg-name="Reporter TV" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/REPORTER-logo_2000_X_1125-Transpharent.png" group-title="Malayalam",Reporter TV
 https://cdn.pishow.tv/ott/live/1510/master.m3u8
-#EXTINF:-1 tvg-id="ReporterTV.in" tvg-name="Reporter TV" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/REPORTER-logo_2000_X_1125-Transpharent.png" group-title="Malayalam | News",Reporter TV (3)
-https://yuppnimresmum.akamaized.net/050522/reporterdev/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
-#EXTINF:-1 tvg-name="VBC News Thodupuzha" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/09/VBC-News-Neon-Glow-Poster-1-200x300.png" group-title="Malayalam | News",VBC News Thodupuzha
+#EXTINF:-1 tvg-name="VBC News Thodupuzha" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/09/VBC-News-Neon-Glow-Poster-1-200x300.png" group-title="Malayalam",VBC News Thodupuzha
 https://live.skystream.in/live/vbcthdpza/index.m3u8
-#EXTINF:-1 tvg-id="AmritaTV.in" tvg-name="Amrita TV" tvg-logo="https://dtil.tmsimg.com/assets/s142632_ld_h15_aa.png?lock=720x540" group-title="Malayalam | Entertainment",Amrita TV
+#EXTINF:-1 tvg-id="AmritaTV.in" tvg-name="Amrita TV" tvg-logo="https://dtil.tmsimg.com/assets/s142632_ld_h15_aa.png?lock=720x540" group-title="Malayalam",Amrita TV
 https://ddash74r36xqp.cloudfront.net/master.m3u8
-#EXTINF:-1 tvg-id="Anand.TV.in" tvg-name="Anand TV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Anand_TV.png" group-title="Malayalam | Entertainment",Anand TV
+#EXTINF:-1 tvg-id="Anand.TV.in" tvg-name="Anand TV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Anand_TV.png" group-title="Malayalam",Anand TV
 https://live-anandtv.anandmedia.net/anandtvapp/anandtv/index.m3u8?token=D693400
-#EXTINF:-1 tvg-id="ASIANET.in" tvg-name="Asianet HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/Asianet_2023_logo.png" group-title="Malayalam | Entertainment",Asianet HD (1)
+#EXTINF:-1 tvg-id="ASIANET.in" tvg-name="Asianet HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/Asianet_2023_logo.png" group-title="Malayalam",Asianet HD
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starasianet.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="ASIANET.in" tvg-name="Asianet HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/Asianet_2023_logo.png" group-title="Malayalam | Entertainment",Asianet HD (2)
-https://bhoomtv.keralive.workers.dev/v1/master/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/asianettv_live_https/index.m3u8
-#EXTINF:-1 tvg-id="ASIANET.in" tvg-name="Asianet HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/Asianet_2023_logo.png" group-title="Malayalam | Entertainment",Asianet HD (3)
-https://bhoomtv.keralive.workers.dev/v1/master/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/starasianet1_live_https/index.m3u8
-#EXTINF:-1 tvg-id="ASIANET.in" tvg-name="Asianet HD USA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/Asianet_2023_logo.png" group-title="Malayalam | Entertainment",Asianet HD USA
+#EXTINF:-1 tvg-id="ASIANET.in" tvg-name="Asianet HD USA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/Asianet_2023_logo.png" group-title="Malayalam",Asianet HD USA
 https://bhoomtv.keralive.workers.dev/v1/master/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/asianet_us_https/index.m3u8
-#EXTINF:-1 tvg-id="AsianetPlus.in" tvg-name="Asianet Plus" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Asianet%20Plus.png" group-title="Malayalam | Entertainment",Asianet Plus
+#EXTINF:-1 tvg-id="AsianetPlus.in" tvg-name="Asianet Plus" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Asianet%20Plus.png" group-title="Malayalam",Asianet Plus
 https://bhoomtv.keralive.workers.dev/v1/master/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/asianetplus_live_https/index.m3u8
-#EXTINF:-1 tvg-id="AsianetPlus.in" tvg-name="Asianet Plus UK" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Asianet%20Plus.png" group-title="Malayalam | Entertainment",Asianet Plus UK
+#EXTINF:-1 tvg-id="AsianetPlus.in" tvg-name="Asianet Plus UK" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Asianet%20Plus.png" group-title="Malayalam",Asianet Plus UK
 https://bhoomtv.keralive.workers.dev/v1/master/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/asianetplus_uk_https/index.m3u8
-#EXTINF:-1 tvg-id="AsianetPlus.in" tvg-name="Asianet Plus USA" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Asianet%20Plus.png" group-title="Malayalam | Entertainment",Asianet Plus USA
+#EXTINF:-1 tvg-id="AsianetPlus.in" tvg-name="Asianet Plus USA" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Asianet%20Plus.png" group-title="Malayalam",Asianet Plus USA
 https://bhoomtv.keralive.workers.dev/v1/master/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/asianetplus_US_https/index.m3u8
-#EXTINF:-1 tvg-name="Bigg Boss Live 24x7" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/05/Mollywood-TV-Dynamic-Swoosh-Logo-1-200x300.png" group-title="Malayalam | Entertainment",Bigg Boss Live 24x7
+#EXTINF:-1 tvg-name="Bigg Boss Live 24x7" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/05/Mollywood-TV-Dynamic-Swoosh-Logo-1-200x300.png" group-title="Malayalam",Bigg Boss Live 24x7
 https://bb.keralive.workers.dev/?url=https://cllive.duckdns.org/mystream/index.m3u8
-#EXTINF:-1 tvg-name="C Malayalam TV" tvg-logo="https://i.imgur.com/rpg0bQA.png" group-title="Malayalam | Entertainment",C Malayalam TV
+#EXTINF:-1 tvg-name="C Malayalam TV" tvg-logo="https://i.imgur.com/rpg0bQA.png" group-title="Malayalam",C Malayalam TV
 https://2-fss-2.streamhoster.com/pl_120/206508-3261972-1/playlist.m3u8
-#EXTINF:-1 tvg-name="CCTV Kunnamkulam" tvg-logo="https://i.ibb.co/ndPywxZ/cctv-logo.jpg" group-title="Malayalam | Entertainment",CCTV Kunnamkulam
+#EXTINF:-1 tvg-name="CCTV Kunnamkulam" tvg-logo="https://i.ibb.co/ndPywxZ/cctv-logo.jpg" group-title="Malayalam",CCTV Kunnamkulam
 https://96vd9q4kyxq7-hls-live.5centscdn.com/livestream/f25aeb3e9210967d546a077de6e105e4.sdp/playlist.m3u8
-#EXTINF:-1 tvg-name="City Channel Kasargod" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/11/Neon-City-Channel-Logo-Poster-1-200x300.png" group-title="Malayalam | Entertainment",City Channel Kasargod
+#EXTINF:-1 tvg-name="City Channel Kasargod" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/11/Neon-City-Channel-Logo-Poster-1-200x300.png" group-title="Malayalam",City Channel Kasargod
 https://live.skystream.in/live/citytv2924/index.m3u8
-#EXTINF:-1 tvg-name="City Vision Kannur" tvg-logo="https://play-lh.googleusercontent.com/eO1Si1pAb0f-4E5ZTHqOCvIrcVEtNBOgex-Y6lRQTYaV04mbjQpm4oJKmv42CIM5L12bdbmH6Voh7dXZk6ZW=w240-h480" group-title="Malayalam | Entertainment",City Vision Kannur
+#EXTINF:-1 tvg-name="City Vision Kannur" tvg-logo="https://play-lh.googleusercontent.com/eO1Si1pAb0f-4E5ZTHqOCvIrcVEtNBOgex-Y6lRQTYaV04mbjQpm4oJKmv42CIM5L12bdbmH6Voh7dXZk6ZW=w240-h480" group-title="Malayalam",City Vision Kannur
 https://live.skystream.in/live/citykannurcity/index.m3u8
-#EXTINF:-1 tvg-name="Cranganore TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/09/Cranganore-HD-Neon-Energy-Poster-1-200x300.png" group-title="Malayalam | Entertainment",Cranganore TV
+#EXTINF:-1 tvg-name="Cranganore TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/09/Cranganore-HD-Neon-Energy-Poster-1-200x300.png" group-title="Malayalam",Cranganore TV
 https://live.applelive.in/cranganorechannel/cranganorechannel/index.m3u8
-#EXTINF:-1 tvg-name="Darshana TV" tvg-logo="https://dtil.tmsimg.com/assets/s142774_ld_h15_aa.png?lock=720x540" group-title="Malayalam | Entertainment",Darshana TV (1)
-https://cdn.pishow.tv/ott/live/1453/master.m3u8
-#EXTINF:-1 tvg-name="Darshana TV" tvg-logo="https://dtil.tmsimg.com/assets/s142774_ld_h15_aa.png?lock=720x540" group-title="Malayalam | Entertainment",Darshana TV (2)
-https://yuppnimrestreammum.akamaized.net/181224/smil:darshanatv.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
-#EXTINF:-1 tvg-id="DDMalayalam.in" tvg-name="DD Malayalam" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/DD%20Malayalam.png" group-title="Malayalam | Entertainment",DD Malayalam (1)
+#EXTINF:-1 tvg-id="DDMalayalam.in" tvg-name="DD Malayalam" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/DD%20Malayalam.png" group-title="Malayalam",DD Malayalam
 https://d2lk5u59tns74c.cloudfront.net/out/v1/c313674ffced4c9a90f1bba436df2b9b/index.m3u8
-#EXTINF:-1 tvg-id="DDMalayalam.in" tvg-name="DD Malayalam" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/DD%20Malayalam.png" group-title="Malayalam | Entertainment",DD Malayalam (2)
-https://cdn.pishow.tv/ott/live/27/master.m3u8
-#EXTINF:-1 tvg-id="DDMalayalam.in" tvg-name="DD Malayalam" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/DD%20Malayalam.png" group-title="Malayalam | Entertainment",DD Malayalam (3)
-https://d3eyhgoylams0m.cloudfront.net/v1/manifest/93ce20f0f52760bf38be911ff4c91ed02aa2fd92/ed7bd2c7-8d10-4051-b397-2f6b90f99acb/562ee8f9-9950-48a0-ba1d-effa00cf0478/2.m3u8
-#EXTINF:-1 tvg-name="Drishya TV" tvg-logo="https://play-lh.googleusercontent.com/P1gCOSlZjwEzxi6wy4zcvqYwBf6SdTXiGhnuIAIW8lNu9Ka-v28vXz2vUFqwFXQH6mCeFkQdphJVjYK0Qj30hQ=w240-h480-rw" group-title="Malayalam | Entertainment",Drishya TV
+#EXTINF:-1 tvg-name="Drishya TV" tvg-logo="https://play-lh.googleusercontent.com/P1gCOSlZjwEzxi6wy4zcvqYwBf6SdTXiGhnuIAIW8lNu9Ka-v28vXz2vUFqwFXQH6mCeFkQdphJVjYK0Qj30hQ=w240-h480-rw" group-title="Malayalam",Drishya TV
 https://live.skystream.in/live/drishya5060/index.m3u8
-#EXTINF:-1 tvg-name="Drisya TV" tvg-logo="https://play-lh.googleusercontent.com/8O2ugQ2n4Y3Mt8j4sfTd52RizgIJwbu7U1mtF3Fk1hDbXc3yIGgvFqriLoO2InOX0ajgwaITdnGJV_w6HRac0Q" group-title="Malayalam | Entertainment",Drisya TV
+#EXTINF:-1 tvg-name="Drisya TV" tvg-logo="https://play-lh.googleusercontent.com/8O2ugQ2n4Y3Mt8j4sfTd52RizgIJwbu7U1mtF3Fk1hDbXc3yIGgvFqriLoO2InOX0ajgwaITdnGJV_w6HRac0Q" group-title="Malayalam",Drisya TV
 https://live.skystream.in/live/drishyakarunagapally/index.m3u8?hls_ctx=64s22r57
-#EXTINF:-1 tvg-id="Flowers.in" tvg-name="Flowers TV USA" tvg-logo="https://upload.wikimedia.org/wikipedia/ml/1/1c/Flowers-Onam.png" group-title="Malayalam | Entertainment",Flowers TV USA
+#EXTINF:-1 tvg-id="Flowers.in" tvg-name="Flowers TV USA" tvg-logo="https://upload.wikimedia.org/wikipedia/ml/1/1c/Flowers-Onam.png" group-title="Malayalam",Flowers TV USA
 https://yuppmedtaorire.akamaized.net/v1/master/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/flowers_nim_https/050522/flowers/playlist.m3u8
-#EXTINF:-1 tvg-name="Garshom TV" tvg-logo="https://i.imgur.com/KnbwUyb.png" group-title="Malayalam | Entertainment",Garshom TV
+#EXTINF:-1 tvg-name="Garshom TV" tvg-logo="https://i.imgur.com/KnbwUyb.png" group-title="Malayalam",Garshom TV
 https://yuppparoriglin.akamaized.net//181224//smil:garshomtv.smil//playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
-#EXTINF:-1 tvg-name="GlobeON TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/09/GlobeON-Television-Neon-Logo-1-200x300.png" group-title="Malayalam | Entertainment",GlobeON TV
+#EXTINF:-1 tvg-name="GlobeON TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/09/GlobeON-Television-Neon-Logo-1-200x300.png" group-title="Malayalam",GlobeON TV
 https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/a601fea1-61b5-4728-9b35-3d94f236e1f5/index.m3u8
-#EXTINF:-1 tvg-name="Harvest TV Keralam" tvg-logo="https://i.imgur.com/1DyPuIt.png" group-title="Malayalam | Entertainment",Harvest TV Keralam
-https://7mbd4ogkr3gx-hls-live.wmncdn.net/harvestenglish/d1796a22d24e8696c7d5d0b5c349fdd2.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="JeevanTV.in" tvg-name="Jeevan TV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Jeevan_TV.png" group-title="Malayalam | Entertainment",Jeevan TV (1)
+#EXTINF:-1 tvg-id="JeevanTV.in" tvg-name="Jeevan TV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Jeevan_TV.png" group-title="Malayalam",Jeevan TV
 https://cdn.pishow.tv/ott/live/1467/master.m3u8
-#EXTINF:-1 tvg-id="JeevanTV.in" tvg-name="Jeevan TV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Jeevan_TV.png" group-title="Malayalam | Entertainment",Jeevan TV (2)
-https://livegeoroueu.akamaized.net/120723/smil:jeevan.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
-#EXTINF:-1 tvg-id="JeevanTV.in" tvg-name="Jeevan TV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Jeevan_TV.png" group-title="Malayalam | Entertainment",Jeevan TV (3)
-https://yupp-tv.keralive.workers.dev/120723/smil:jeevan.smil/playlist.m3u8
-#EXTINF:-1 tvg-name="K7 Keralam" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9HJ1d-xOsWKg7ZYyU7algdOhJspVrXQUvQnCxqKfsrw&s=10" group-title="Malayalam | Entertainment",K7 Keralam
+#EXTINF:-1 tvg-name="K7 Keralam" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9HJ1d-xOsWKg7ZYyU7algdOhJspVrXQUvQnCxqKfsrw&s=10" group-title="Malayalam",K7 Keralam
 https://live.skystream.in/live/keralam2742/index.m3u8
-#EXTINF:-1 tvg-name="Kairali Arabia" tvg-logo="https://i.imgur.com/BBEfplL.png" group-title="Malayalam | Entertainment",Kairali Arabia
+#EXTINF:-1 tvg-name="Kairali Arabia" tvg-logo="https://i.imgur.com/BBEfplL.png" group-title="Malayalam",Kairali Arabia
 https://mumt03.tangotv.in/Dsly5z3HKAIRALIARABIA/index.m3u8
-#EXTINF:-1 tvg-name="Kairali TV" tvg-logo="https://dtil.tmsimg.com/assets/s143247_ld_h15_aa.png?lock=720x540" group-title="Malayalam | Entertainment",Kairali TV
+#EXTINF:-1 tvg-name="Kairali TV" tvg-logo="https://dtil.tmsimg.com/assets/s143247_ld_h15_aa.png?lock=720x540" group-title="Malayalam",Kairali TV
 https://streams.tangotv.in/KAIRALI/ORIGIN/index.m3u8
-#EXTINF:-1 tvg-id="Kairali.WE.TV.in" tvg-name="Kairali We" tvg-logo="https://dtil.tmsimg.com/assets/s143248_ld_h15_aa.png?lock=720x540" group-title="Malayalam | Entertainment",Kairali We (1)
+#EXTINF:-1 tvg-id="Kairali.WE.TV.in" tvg-name="Kairali We" tvg-logo="https://dtil.tmsimg.com/assets/s143248_ld_h15_aa.png?lock=720x540" group-title="Malayalam",Kairali We
 https://cdn.pishow.tv/ott/live/1530/master.m3u8
-#EXTINF:-1 tvg-id="Kairali.WE.TV.in" tvg-name="Kairali We" tvg-logo="https://dtil.tmsimg.com/assets/s143248_ld_h15_aa.png?lock=720x540" group-title="Malayalam | Entertainment",Kairali We (2)
-https://streams.tangotv.in/WETV/ORIGIN/index.m3u8
-#EXTINF:-1 tvg-name="Kannur Vision" tvg-logo="https://i.imgur.com/FCXqPer.png" group-title="Malayalam | Entertainment",Kannur Vision
+#EXTINF:-1 tvg-name="Kannur Vision" tvg-logo="https://i.imgur.com/FCXqPer.png" group-title="Malayalam",Kannur Vision
 https://stream.logichost.in/kannurvision/live/playlist.m3u8
-#EXTINF:-1 tvg-id="Kappa.TV.in" tvg-name="Kappa TV" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Kappa%20TV.png" group-title="Malayalam | Entertainment",Kappa TV (1)
-https://d1msejlow1t3l4.cloudfront.net/fta/kappatv/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
-#EXTINF:-1 tvg-id="Kappa.TV.in" tvg-name="Kappa TV" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Kappa%20TV.png" group-title="Malayalam | Entertainment",Kappa TV (2)
+#EXTINF:-1 tvg-id="Kappa.TV.in" tvg-name="Kappa TV" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Kappa%20TV.png" group-title="Malayalam",Kappa TV
 https://cdn.pishow.tv/ott/live/1123/master.m3u8
-#EXTINF:-1 tvg-name="Kasaragod Vision" tvg-logo="https://coakerala.com/wp-content/uploads/2014/11/KSD-VISION-district-channel.jpg" group-title="Malayalam | Entertainment",Kasaragod Vision
+#EXTINF:-1 tvg-name="Kasaragod Vision" tvg-logo="https://coakerala.com/wp-content/uploads/2014/11/KSD-VISION-district-channel.jpg" group-title="Malayalam",Kasaragod Vision
 https://live.skystream.in/live/kasaragodvsn/index.m3u8
-#EXTINF:-1 tvg-id="KaumudyTV.in" tvg-name="Kaumudy TV" tvg-logo="https://dtil.tmsimg.com/assets/s143259_ld_h15_aa.png?lock=720x540" group-title="Malayalam | Entertainment",Kaumudy TV
+#EXTINF:-1 tvg-id="KaumudyTV.in" tvg-name="Kaumudy TV" tvg-logo="https://dtil.tmsimg.com/assets/s143259_ld_h15_aa.png?lock=720x540" group-title="Malayalam",Kaumudy TV
 https://oqgdrkxby4rm-hls-live.5centscdn.com/kaumudytv/live.stream/chunks.m3u8
-#EXTINF:-1 tvg-name="KCL Kozhikode" tvg-logo="https://bhoomtv.org/wp-content/uploads/2023/02/Neon-KCL-Logo-Poster-1-200x300.png" group-title="Malayalam | Entertainment",KCL Kozhikode
+#EXTINF:-1 tvg-name="KCL Kozhikode" tvg-logo="https://bhoomtv.org/wp-content/uploads/2023/02/Neon-KCL-Logo-Poster-1-200x300.png" group-title="Malayalam",KCL Kozhikode
 https://kcltv.livebox.co.in/kclhls/live.m3u8
-#EXTINF:-1 tvg-name="KCN Kasaragod" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/11/KCN-Neon-Streak-Logo-Poster-1-200x300.png" group-title="Malayalam | Entertainment",KCN Kasaragod
+#EXTINF:-1 tvg-name="KCN Kasaragod" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/11/KCN-Neon-Streak-Logo-Poster-1-200x300.png" group-title="Malayalam",KCN Kasaragod
 https://live.skystream.in/live/kcnksrgod/index.m3u8
-#EXTINF:-1 tvg-name="Kerala GTPL TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/08/Kerala-GTPL-HD-Neon-Logo-1-200x300.png" group-title="Malayalam | Entertainment",Kerala GTPL TV
+#EXTINF:-1 tvg-name="Kerala GTPL TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/08/Kerala-GTPL-HD-Neon-Logo-1-200x300.png" group-title="Malayalam",Kerala GTPL TV
 https://proxy.b4uplay.com/http://keralagtpltv.stream.nellaiiptv.com/keralagtpltv/keralagtpltv/index.m3u8
-#EXTINF:-1 tvg-name="Kerala Today" tvg-logo="https://play-lh.googleusercontent.com/JpdLqTP2IiQDuLkr_jw0QeeDHfHOPd-vk00pnPF06f95Jca01t7v2BbrSENDeNuHktB2t0EbSfk_XyXvvUAumQ" group-title="Malayalam | Entertainment",Kerala Today
+#EXTINF:-1 tvg-name="Kerala Today" tvg-logo="https://play-lh.googleusercontent.com/JpdLqTP2IiQDuLkr_jw0QeeDHfHOPd-vk00pnPF06f95Jca01t7v2BbrSENDeNuHktB2t0EbSfk_XyXvvUAumQ" group-title="Malayalam",Kerala Today
 https://live.skystream.in/live/krlatoday/index.m3u8?hls_ctx=o3048q5j
-#EXTINF:-1 tvg-name="Kerala Vision" tvg-logo="https://i.imgur.com/SWNjyyp.png" group-title="Malayalam | Entertainment",Kerala Vision (1)
-https://yuppparoriglin.akamaized.net/181224/smil:keralavision.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
-#EXTINF:-1 tvg-name="Kerala Vision" tvg-logo="https://i.imgur.com/SWNjyyp.png" group-title="Malayalam | Entertainment",Kerala Vision (2)
+#EXTINF:-1 tvg-name="Kerala Vision" tvg-logo="https://i.imgur.com/SWNjyyp.png" group-title="Malayalam",Kerala Vision
 https://yuppnimrestreammum.akamaized.net/181224/smil:keralavision.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
-#EXTINF:-1 tvg-name="KVTV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/05/ChatGPT-Image-May-8-2026-03_47_28-PM-1-200x300.png" group-title="Malayalam | Entertainment",KVTV
+#EXTINF:-1 tvg-name="KVTV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/05/ChatGPT-Image-May-8-2026-03_47_28-PM-1-200x300.png" group-title="Malayalam",KVTV
 https://2-fss-2.themediacdn.com/pl_138/206324-3157542-1/chunklist.m3u8
-#EXTINF:-1 tvg-name="Magnavision TV" tvg-logo="https://i.imgur.com/mUHixbi.png" group-title="Malayalam | Entertainment",Magnavision TV (1)
-https://yupplivegcp1.yuppcdn.net/120723/smil:magnavision.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
-#EXTINF:-1 tvg-name="Magnavision TV" tvg-logo="https://i.imgur.com/mUHixbi.png" group-title="Malayalam | Entertainment",Magnavision TV (2)
+#EXTINF:-1 tvg-name="Magnavision TV" tvg-logo="https://i.imgur.com/mUHixbi.png" group-title="Malayalam",Magnavision TV
 https://d1taaads3ztvmu.cloudfront.net//120723//smil:magnavision.smil//playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
-#EXTINF:-1 tvg-name="Malabar Channel" tvg-logo="https://i.imgur.com/Un2gxt4.png" group-title="Malayalam | Entertainment",Malabar Channel
+#EXTINF:-1 tvg-name="Malabar Channel" tvg-logo="https://i.imgur.com/Un2gxt4.png" group-title="Malayalam",Malabar Channel
 https://logichost.keralive.workers.dev/live/malabarnews/index.m3u8
-#EXTINF:-1 tvg-name="Malabar Plus" tvg-logo="https://i.ibb.co/p6kf0FfH/1000151556.png" group-title="Malayalam | Entertainment",Malabar Plus
+#EXTINF:-1 tvg-name="Malabar Plus" tvg-logo="https://i.ibb.co/p6kf0FfH/1000151556.png" group-title="Malayalam",Malabar Plus
 https://logichost.keralive.workers.dev/live/mplus/index.m3u8
-#EXTINF:-1 tvg-name="Mazhavil HD" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/01/Mollywood-Max-Neon-Logo-1-1-200x300.png" group-title="Malayalam | Entertainment",Mazhavil HD (1)
+#EXTINF:-1 tvg-name="Mazhavil HD" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/01/Mollywood-Max-Neon-Logo-1-1-200x300.png" group-title="Malayalam",Mazhavil HD
 https://ddozob4sbfsmt.cloudfront.net/out/v1/51aaeddf56854312add90dfa8df07e39/index.m3u8
-#EXTINF:-1 tvg-name="Mazhavil HD" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/01/Mollywood-Max-Neon-Logo-1-1-200x300.png" group-title="Malayalam | Entertainment",Mazhavil HD (2)
-https://mmtv-vglivessai.akamaized.net/v1/master/673630b269b766886555eebfddd4f27f3de3ab50/f8a0827f-030f-4a0d-b7e5-338996c09a5b/index.m3u8
-#EXTINF:-1 tvg-name="Mazhavil HD" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/01/Mollywood-Max-Neon-Logo-1-1-200x300.png" group-title="Malayalam | Entertainment",Mazhavil HD (3)
-https://mumt07.tangotv.in/zHjX9OFlMAZHAVILMANORAMAHD/index.m3u8
-#EXTINF:-1 tvg-name="Mazhavil HD" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/01/Mollywood-Max-Neon-Logo-1-1-200x300.png" group-title="Malayalam | Entertainment",Mazhavil HD (4)
-https://mmtv-mazhavil.vgcdn.net/vglive-sk-268476/index.m3u8
-#EXTINF:-1 tvg-name="Mazhavil M HD" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/08/Manorama-HD-Rainbow-Logo-Poster-1-200x300.png" group-title="Malayalam | Entertainment",Mazhavil M HD
+#EXTINF:-1 tvg-name="Mazhavil M HD" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/08/Manorama-HD-Rainbow-Logo-Poster-1-200x300.png" group-title="Malayalam",Mazhavil M HD
 https://mazhavil.keralive.workers.dev/v1/master/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/mm_https/index.m3u8
-#EXTINF:-1 tvg-name="Mazhavil SD" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/01/Mollywood-Max-Neon-Logo-1-1-200x300.png" group-title="Malayalam | Entertainment",Mazhavil SD (1)
-https://yuppmedtaorire.akamaized.net/v1/master/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/mazhavilmanorama_nim_https/050522/mazhavilmanorama/playlist.m3u8
-#EXTINF:-1 tvg-name="Mazhavil SD" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/01/Mollywood-Max-Neon-Logo-1-1-200x300.png" group-title="Malayalam | Entertainment",Mazhavil SD (2)
+#EXTINF:-1 tvg-name="Mazhavil SD" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/01/Mollywood-Max-Neon-Logo-1-1-200x300.png" group-title="Malayalam",Mazhavil SD
 https://cdn.pishow.tv/ott/live/1479/master.m3u8
-#EXTINF:-1 tvg-name="Mazhavil SD" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/01/Mollywood-Max-Neon-Logo-1-1-200x300.png" group-title="Malayalam | Entertainment",Mazhavil SD (3)
-https://d3kdywbtdfbp9z.cloudfront.net/v1/manifest/93ce20f0f52760bf38be911ff4c91ed02aa2fd92/dff423e0-3c82-46d6-9ecb-3baa96b5694a/652f0902-bc4f-4ab9-99b6-5e5a846a306e/2.m3u8
-#EXTINF:-1 tvg-name="Media Plus" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/01/Media-Plus-Neon-Tech-Logo-1-200x300.png" group-title="Malayalam | Entertainment",Media Plus
+#EXTINF:-1 tvg-name="Media Plus" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/01/Media-Plus-Neon-Tech-Logo-1-200x300.png" group-title="Malayalam",Media Plus
 https://live.applelive.in/mediaplus/mediaplus/index.m3u8
-#EXTINF:-1 tvg-name="Media Today" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/11/Media-Today-News-Poster-1-200x300.png" group-title="Malayalam | Entertainment",Media Today
+#EXTINF:-1 tvg-name="Media Today" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/11/Media-Today-News-Poster-1-200x300.png" group-title="Malayalam",Media Today
 https://live.skystream.in/live/mediatday/index.m3u8?hls_ctx=p080313v
-#EXTINF:-1 tvg-name="Media Vision TV" tvg-logo="https://iptv.mediavisionlive.in/image/Media-Vision-TV.png" group-title="Malayalam | Entertainment",Media Vision TV
+#EXTINF:-1 tvg-name="Media Vision TV" tvg-logo="https://iptv.mediavisionlive.in/image/Media-Vision-TV.png" group-title="Malayalam",Media Vision TV
 https://iptv.mediavisionlive.in/jalworld/mvtv/playlist.m3u8
-#EXTINF:-1 tvg-name="Metro Live" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Metro_TV.png" group-title="Malayalam | Entertainment",Metro Live
+#EXTINF:-1 tvg-name="Metro Live" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Metro_TV.png" group-title="Malayalam",Metro Live
 https://kcnsdhlsapp.ylivestream.com/kcnsdapphls/index.m3u8
-#EXTINF:-1 tvg-name="Middle East" tvg-logo="https://i.imgur.com/oKU5KeW.png" group-title="Malayalam | Entertainment",Middle East
+#EXTINF:-1 tvg-name="Middle East" tvg-logo="https://i.imgur.com/oKU5KeW.png" group-title="Malayalam",Middle East
 https://mumt03.tangotv.in/Dsly5z3HASIANETMIDDLEEAST/index.m3u8
-#EXTINF:-1 tvg-name="Mollywood Plus" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/01/Neon-Mollywood-Plus-Logo-1-200x300.png" group-title="Malayalam | Entertainment",Mollywood Plus
+#EXTINF:-1 tvg-name="Mollywood Plus" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/01/Neon-Mollywood-Plus-Logo-1-200x300.png" group-title="Malayalam",Mollywood Plus
 https://d3dt6rg724ecr3.cloudfront.net/SuryaTv/SuryaTV-HDR10-IN-index.m3u8
-#EXTINF:-1 tvg-name="N Media Channel" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/09/Neon-Media-Channel-Logo-Poster-1-200x300.png" group-title="Malayalam | Entertainment",N Media Channel
+#EXTINF:-1 tvg-name="N Media Channel" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/09/Neon-Media-Channel-Logo-Poster-1-200x300.png" group-title="Malayalam",N Media Channel
 https://live.skystream.in/live/newmedia2924/index.m3u8?hls_ctx=4483yu96
-#EXTINF:-1 tvg-name="N Vision" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1739890627_WhatsApp_Image_2025-02-18_at_8.25.19_PM__1_-removebg-preview.png" group-title="Malayalam | Entertainment",N Vision
+#EXTINF:-1 tvg-name="N Vision" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1739890627_WhatsApp_Image_2025-02-18_at_8.25.19_PM__1_-removebg-preview.png" group-title="Malayalam",N Vision
 https://ipcloud.live/nvision/nvisionhd/index.m3u8
-#EXTINF:-1 tvg-name="Nattuvartha TV" tvg-logo="https://play-lh.googleusercontent.com/JE-7AIjcXGkR-Mx9aeKdqXcwOScBGKSS7HdQmr6lOEpeU7Xle8SwY59Vv0iH4YyhW7CjySJaHJyN1iky2zun" group-title="Malayalam | Entertainment",Nattuvartha TV
+#EXTINF:-1 tvg-name="Nattuvartha TV" tvg-logo="https://play-lh.googleusercontent.com/JE-7AIjcXGkR-Mx9aeKdqXcwOScBGKSS7HdQmr6lOEpeU7Xle8SwY59Vv0iH4YyhW7CjySJaHJyN1iky2zun" group-title="Malayalam",Nattuvartha TV
 https://live.skystream.in/live/nattuvartha5945/index.m3u8
-#EXTINF:-1 tvg-name="Network Payyanur" tvg-logo="https://play-lh.googleusercontent.com/xIfTwT6zDR2ZIXzHQww22f4pf6uahuDe_f0qexCJfKgvf4QD34g-RPAEPj5BVW6HjCldWcO9d8af93mDZAX0" group-title="Malayalam | Entertainment",Network Payyanur
+#EXTINF:-1 tvg-name="Network Payyanur" tvg-logo="https://play-lh.googleusercontent.com/xIfTwT6zDR2ZIXzHQww22f4pf6uahuDe_f0qexCJfKgvf4QD34g-RPAEPj5BVW6HjCldWcO9d8af93mDZAX0" group-title="Malayalam",Network Payyanur
 https://live.skystream.in/live/networkpayyanur/index.m3u8
-#EXTINF:-1 tvg-name="New Vision Mundakayam" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/11/New-Vision-Satellite-Logo-1-200x300.png" group-title="Malayalam | Entertainment",New Vision Mundakayam
+#EXTINF:-1 tvg-name="New Vision Mundakayam" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/11/New-Vision-Satellite-Logo-1-200x300.png" group-title="Malayalam",New Vision Mundakayam
 https://live.skystream.in/live/newvision2924/index.m3u8
-#EXTINF:-1 tvg-name="Periyar Vision" tvg-logo="https://play-lh.googleusercontent.com/Oh0y8uEVV7LIlMBig3mi5xthzsUeOMWXxkHh6CpNf8uousEVwTCCEgLnNIYPPOd5aWw5f7lAWOqPqP93y2H7" group-title="Malayalam | Entertainment",Periyar Vision
+#EXTINF:-1 tvg-name="Periyar Vision" tvg-logo="https://play-lh.googleusercontent.com/Oh0y8uEVV7LIlMBig3mi5xthzsUeOMWXxkHh6CpNf8uousEVwTCCEgLnNIYPPOd5aWw5f7lAWOqPqP93y2H7" group-title="Malayalam",Periyar Vision
 https://stream.onecloudlive.in/periyarvision/periyarvision/index.m3u8
-#EXTINF:-1 tvg-name="Powran TV" tvg-logo="https://i.ibb.co/XrBb1DNZ/1000153157.png" group-title="Malayalam | Entertainment",Powran TV
+#EXTINF:-1 tvg-name="Powran TV" tvg-logo="https://i.ibb.co/XrBb1DNZ/1000153157.png" group-title="Malayalam",Powran TV
 https://stream.onecloudlive.in/powranmedia/livestream/index.m3u8
-#EXTINF:-1 tvg-name="Pravasi Channel HD" tvg-logo="https://i.imgur.com/1dHarb7.png" group-title="Malayalam | Entertainment",Pravasi Channel HD
+#EXTINF:-1 tvg-name="Pravasi Channel HD" tvg-logo="https://i.imgur.com/1dHarb7.png" group-title="Malayalam",Pravasi Channel HD
 https://m6gdavepdn93-hls-live.5centscdn.com/indialife/d0dbe915091d400bd8ee7f27f0791303.sdp/playlist.m3u8
-#EXTINF:-1 tvg-name="Pulari TV" tvg-logo="https://i.imgur.com/v5urG30.png" group-title="Malayalam | Entertainment",Pulari TV
+#EXTINF:-1 tvg-name="Pulari TV" tvg-logo="https://i.imgur.com/v5urG30.png" group-title="Malayalam",Pulari TV
 https://royalstarindia.co.in/pularitv_hls/pularitv.m3u8
-#EXTINF:-1 tvg-id="Raj.Music.Malayalam.in" tvg-name="Raj Music Malayalam" tvg-logo="https://bhoomtv.org/wp-content/uploads/2020/01/Neon-Raj-Musix-Malayalam-Logo-1-200x300.png" group-title="Malayalam | Entertainment",Raj Music Malayalam
-https://cdn.pishow.tv/ott/live/1073/master.m3u8
-#EXTINF:-1 tvg-id="SafariTV.in" tvg-name="Safari TV" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Safari%20TV.png" group-title="Malayalam | Entertainment",Safari TV (1)
-https://da86m1sqpm3o0.cloudfront.net/120723/smil:safaritv1.smil/index.m3u8
-#EXTINF:-1 tvg-id="SafariTV.in" tvg-name="Safari TV" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Safari%20TV.png" group-title="Malayalam | Entertainment",Safari TV (2)
+#EXTINF:-1 tvg-id="SafariTV.in" tvg-name="Safari TV" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Safari%20TV.png" group-title="Malayalam",Safari TV
 https://cdn.pishow.tv/ott/live/1513/master.m3u8
-#EXTINF:-1 tvg-id="SafariTV.in" tvg-name="Safari TV" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Safari%20TV.png" group-title="Malayalam | Entertainment",Safari TV (3)
-https://j78dp346yq5r-hls-live.5centscdn.com/safari/live.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="Shekinah.TV.in" tvg-name="Shekinah TV" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/SHEKINAH-LOGO_2000_X_1125_Transpharent.png" group-title="Malayalam | Entertainment",Shekinah TV
+#EXTINF:-1 tvg-id="Shekinah.TV.in" tvg-name="Shekinah TV" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/SHEKINAH-LOGO_2000_X_1125_Transpharent.png" group-title="Malayalam",Shekinah TV
 https://livetv.timeiptv.in/ShekinahNewsIndia/955ad3298db330b5ee880c2c9e6f23a0.sdp/chunks.m3u8
-#EXTINF:-1 tvg-name="South Vision" tvg-logo="https://play-lh.googleusercontent.com/R8Z8juih4xjZthHZeKnFqJTLFmf-GZfRLvcVHdeX7VNw568mvI6mES5LVbvTlPOSO8qoAjDE01fGy93XKkliyg=w512-h512" group-title="Malayalam | Entertainment",South Vision
+#EXTINF:-1 tvg-name="South Vision" tvg-logo="https://play-lh.googleusercontent.com/R8Z8juih4xjZthHZeKnFqJTLFmf-GZfRLvcVHdeX7VNw568mvI6mES5LVbvTlPOSO8qoAjDE01fGy93XKkliyg=w512-h512" group-title="Malayalam",South Vision
 https://live.skystream.in/live/southvsnklm/index.m3u8
-#EXTINF:-1 tvg-name="Swantham Channel" tvg-logo="https://i.imgur.com/ye6v4GP.png" group-title="Malayalam | Entertainment",Swantham Channel
+#EXTINF:-1 tvg-name="Swantham Channel" tvg-logo="https://i.imgur.com/ye6v4GP.png" group-title="Malayalam",Swantham Channel
 https://logichost.keralive.workers.dev/SWANTHAM/live/index.m3u8
-#EXTINF:-1 tvg-name="TCN Trikaripur" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/11/TCN-Rainbow-Satellite-Logo-Poster-1-200x300.png" group-title="Malayalam | Entertainment",TCN Trikaripur
+#EXTINF:-1 tvg-name="TCN Trikaripur" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/11/TCN-Rainbow-Satellite-Logo-Poster-1-200x300.png" group-title="Malayalam",TCN Trikaripur
 https://live.skystream.in/live/tcn8909/index.m3u8
-#EXTINF:-1 tvg-name="UTV Palakkad" tvg-logo="https://utvpkd.in/assets/img/logo.png" group-title="Malayalam | Entertainment",UTV Palakkad
+#EXTINF:-1 tvg-name="UTV Palakkad" tvg-logo="https://utvpkd.in/assets/img/logo.png" group-title="Malayalam",UTV Palakkad
 https://em4qj6nedyvg-hls-live.wmncdn.net/utv/ab2de115318ae40bdd434e193a2f2e7f.sdp/playlist.m3u8
-#EXTINF:-1 tvg-name="UTV Utsav" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/11/Utsav-TV-HD-Neon-Logo-1-200x300.png" group-title="Malayalam | Entertainment",UTV Utsav
+#EXTINF:-1 tvg-name="UTV Utsav" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/11/Utsav-TV-HD-Neon-Logo-1-200x300.png" group-title="Malayalam",UTV Utsav
 https://em4qj6nedyvg-hls-live.wmncdn.net/liveunit/89b1e919eed04e59383cf820d644c20e.sdp/chunks.m3u8
-#EXTINF:-1 tvg-name="Vibgyor TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/09/VIBGYOR-Neon-Angular-Glow-1-200x300.png" group-title="Malayalam | Entertainment",Vibgyor TV
+#EXTINF:-1 tvg-name="Vibgyor TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/09/VIBGYOR-Neon-Angular-Glow-1-200x300.png" group-title="Malayalam",Vibgyor TV
 https://livestream.vibgyortv.com/hls/stream.m3u8
-#EXTINF:-1 tvg-name="Victers Channel" tvg-logo="https://bhoomtv.org/wp-content/uploads/2020/01/Neon-KITE-VICTERS-Logo-Poster-1-200x300.png" group-title="Malayalam | Entertainment",Victers Channel
+#EXTINF:-1 tvg-name="Victers Channel" tvg-logo="https://bhoomtv.org/wp-content/uploads/2020/01/Neon-KITE-VICTERS-Logo-Poster-1-200x300.png" group-title="Malayalam",Victers Channel
 https://932y4x26ljv8-hls-live.5centscdn.com/victers/tv.stream/playlist.m3u8
-#EXTINF:-1 tvg-name="VTV Entertainment" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/11/Neon-VTV-Entertainment-Logo-1-200x300.png" group-title="Malayalam | Entertainment",VTV Entertainment
+#EXTINF:-1 tvg-name="VTV Entertainment" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/11/Neon-VTV-Entertainment-Logo-1-200x300.png" group-title="Malayalam",VTV Entertainment
 https://live-stream.in/vtv/vtv/index.m3u8
-#EXTINF:-1 tvg-name="Wayanad Vision" tvg-logo="https://i.imgur.com/yF2C4Dt.png" group-title="Malayalam | Entertainment",Wayanad Vision
+#EXTINF:-1 tvg-name="Wayanad Vision" tvg-logo="https://i.imgur.com/yF2C4Dt.png" group-title="Malayalam",Wayanad Vision
 https://online.wayanadvision.in/hls/wayanadvision.m3u8
-#EXTINF:-1 tvg-name="Wayanad Vision Plus" tvg-logo="https://i.ibb.co/zTZk83Z3/wayand-vision-plus.jpg" group-title="Malayalam | Entertainment",Wayanad Vision Plus
+#EXTINF:-1 tvg-name="Wayanad Vision Plus" tvg-logo="https://i.ibb.co/zTZk83Z3/wayand-vision-plus.jpg" group-title="Malayalam",Wayanad Vision Plus
 https://online.wayanadvision.in/hls/streaming1.m3u8
-#EXTINF:-1 tvg-name="Asianet Movies HD" tvg-logo="https://dtil.tmsimg.com/assets/s142677_ld_h15_aa.png?lock=720x540" group-title="Malayalam | Movies",Asianet Movies HD
+#EXTINF:-1 tvg-name="Asianet Movies HD" tvg-logo="https://dtil.tmsimg.com/assets/s142677_ld_h15_aa.png?lock=720x540" group-title="Malayalam",Asianet Movies HD
 https://bhoomtv.keralive.workers.dev/v1/master/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/asianetmovies_live_https/index.m3u8
-#EXTINF:-1 tvg-name="Asianet Movies HD USA" tvg-logo="https://dtil.tmsimg.com/assets/s142677_ld_h15_aa.png?lock=720x540" group-title="Malayalam | Movies",Asianet Movies HD USA
+#EXTINF:-1 tvg-name="Asianet Movies HD USA" tvg-logo="https://dtil.tmsimg.com/assets/s142677_ld_h15_aa.png?lock=720x540" group-title="Malayalam",Asianet Movies HD USA
 https://bhoomtv.keralive.workers.dev/v1/master/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/asianetmovies_us_https/index.m3u8
-#EXTINF:-1 tvg-name="Asianet Movies SD" tvg-logo="https://dtil.tmsimg.com/assets/s142677_ld_h15_aa.png?lock=720x540" group-title="Malayalam | Movies",Asianet Movies SD
+#EXTINF:-1 tvg-name="Asianet Movies SD" tvg-logo="https://dtil.tmsimg.com/assets/s142677_ld_h15_aa.png?lock=720x540" group-title="Malayalam",Asianet Movies SD
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:asianetmovies.smil/playlist.m3u8
-#EXTINF:-1 tvg-name="Cinema" tvg-logo="https://i.imgur.com/zhXkh8C.png" group-title="Malayalam | Movies",Cinema
+#EXTINF:-1 tvg-name="Cinema" tvg-logo="https://i.imgur.com/zhXkh8C.png" group-title="Malayalam",Cinema
 https://p-tr1.planetcast.in/asianet/master.m3u8
-#EXTINF:-1 tvg-name="Wayanad Vision Movies" tvg-logo="https://play-lh.googleusercontent.com/UxJ6sG6LdpaAXZOvR8EJyYa9PVx3gZWzetMe6MKHeguGSyyDHBDzKX5gN6Z75cQCni609w3YyuLSlE5qWPhG-Q" group-title="Malayalam | Movies",Wayanad Vision Movies
+#EXTINF:-1 tvg-name="Wayanad Vision Movies" tvg-logo="https://play-lh.googleusercontent.com/UxJ6sG6LdpaAXZOvR8EJyYa9PVx3gZWzetMe6MKHeguGSyyDHBDzKX5gN6Z75cQCni609w3YyuLSlE5qWPhG-Q" group-title="Malayalam",Wayanad Vision Movies
 https://online.wayanadvision.in/hls/wvmovies.m3u8
+#EXTINF:-1 tvg-id="Raj.Music.Malayalam.in" tvg-name="Raj Music Malayalam" tvg-logo="https://bhoomtv.org/wp-content/uploads/2020/01/Neon-Raj-Musix-Malayalam-Logo-1-200x300.png" group-title="Malayalam",Raj Music Malayalam
+https://cdn.pishow.tv/ott/live/1073/master.m3u8
+#EXTINF:-1 tvg-name="Darshana TV" tvg-logo="https://dtil.tmsimg.com/assets/s142774_ld_h15_aa.png?lock=720x540" group-title="Malayalam",Darshana TV
+https://cdn.pishow.tv/ott/live/1453/master.m3u8
+#EXTINF:-1 tvg-name="Harvest TV Keralam" tvg-logo="https://i.imgur.com/1DyPuIt.png" group-title="Malayalam",Harvest TV Keralam
+https://7mbd4ogkr3gx-hls-live.wmncdn.net/harvestenglish/d1796a22d24e8696c7d5d0b5c349fdd2.sdp/playlist.m3u8

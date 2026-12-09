@@ -13,7 +13,7 @@ Every playlist starts with a `# Built <date> · N channels · N streams` line an
 
 - **Two TV guides** in `url-tvg` (iptv-epg.org + epgshare01) plus `tvg-id` tags, so TiviMate / Kodi show what's on now
 - **Square channel logos** from the [iptv-org](https://github.com/iptv-org/database) database
-- **Fastest working stream first** for channels with several streams (after a `--check` run)
+- **Each channel once** — of a channel's streams only the best one is kept: the fastest working one after a `--check` run
 - **Channel numbers** (`tvg-chno`) in `my-favorites.m3u`, in the order of `favorites.txt`
 
 The playlists are **refreshed automatically every Monday** — and whenever a new raw download, `favorites.txt` or `rules.json` is pushed — by a GitHub Action (dead streams removed, stats updated);
@@ -32,19 +32,13 @@ every push is checked by CI (unit tests + playlist validation).
 <!-- STATS:bhoomtv -->
 | Playlist | Channels | Streams | Groups | Built | Link for IPTV apps |
 |---|---:|---:|---:|---|---|
-| [`all-channels-by-category.m3u`](playlists/bhoomtv/all-channels-by-category.m3u) | 1440 | 2247 | 29 | - | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/all-channels-by-category.m3u` |
-| [`all-channels-by-language.m3u`](playlists/bhoomtv/all-channels-by-language.m3u) | 1393 | 2071 | 49 | 2026-12-08 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/all-channels-by-language.m3u` |
-| [`my-favorites.m3u`](playlists/bhoomtv/my-favorites.m3u) | 30 | 78 | 5 | 2026-12-08 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/my-favorites.m3u` |
-| [`telugu-tv-and-news.m3u`](playlists/bhoomtv/telugu-tv-and-news.m3u) | 138 | 210 | 5 | 2026-12-08 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/telugu-tv-and-news.m3u` |
-| [`telugu-tv-only.m3u`](playlists/bhoomtv/telugu-tv-only.m3u) | 96 | 138 | 4 | 2026-12-08 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/telugu-tv-only.m3u` |
+| [`all-channels-by-language.m3u`](playlists/bhoomtv/all-channels-by-language.m3u) | 1390 | 1390 | 17 | 2026-12-09 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/all-channels-by-language.m3u` |
+| [`my-favorites.m3u`](playlists/bhoomtv/my-favorites.m3u) | 30 | 30 | 5 | 2026-12-09 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/my-favorites.m3u` |
 <!-- /STATS:bhoomtv -->
 
 | Playlist | What's in it |
 |---|---|
-| `all-channels-by-language.m3u` | **Main playlist.** Every channel, grouped `Telugu \| News`, `Telugu \| Movies`, … (Telugu first) |
-| `all-channels-by-category.m3u` | Raw download from the builder, grouped by the site's own categories. Input for the tools |
-| `telugu-tv-and-news.m3u` | All Telugu groups |
-| `telugu-tv-only.m3u` | Telugu groups without news |
+| `all-channels-by-language.m3u` | **Main playlist.** Every channel once, grouped by language (Telugu first, `Other` for channels with no language) |
 | `my-favorites.m3u` | Only the channels listed in `favorites.txt` |
 | `languages/<language>.m3u` | One playlist per language (languages with 10+ channels), table below |
 
@@ -53,20 +47,20 @@ every push is checked by CI (unit tests + playlist validation).
 <!-- LANGUAGES:bhoomtv -->
 | Language | Channels | Streams | Link for IPTV apps |
 |---|---:|---:|---|
-| Bengali | 41 | 58 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/languages/bengali.m3u` |
-| Bhojpuri | 10 | 22 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/languages/bhojpuri.m3u` |
-| English | 210 | 301 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/languages/english.m3u` |
-| Gujarati | 14 | 21 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/languages/gujarati.m3u` |
-| Hindi | 205 | 402 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/languages/hindi.m3u` |
-| Kannada | 48 | 63 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/languages/kannada.m3u` |
-| Malayalam | 91 | 137 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/languages/malayalam.m3u` |
-| Marathi | 17 | 29 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/languages/marathi.m3u` |
+| Bengali | 41 | 41 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/languages/bengali.m3u` |
+| Bhojpuri | 10 | 10 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/languages/bhojpuri.m3u` |
+| English | 210 | 210 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/languages/english.m3u` |
+| Gujarati | 14 | 14 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/languages/gujarati.m3u` |
+| Hindi | 205 | 205 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/languages/hindi.m3u` |
+| Kannada | 48 | 48 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/languages/kannada.m3u` |
+| Malayalam | 91 | 91 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/languages/malayalam.m3u` |
+| Marathi | 17 | 17 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/languages/marathi.m3u` |
 | Nepali | 17 | 17 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/languages/nepali.m3u` |
-| Odia | 21 | 22 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/languages/odia.m3u` |
-| Punjabi | 57 | 82 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/languages/punjabi.m3u` |
-| Sinhala | 22 | 23 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/languages/sinhala.m3u` |
-| Tamil | 225 | 264 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/languages/tamil.m3u` |
-| Telugu | 138 | 210 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/languages/telugu.m3u` |
+| Odia | 20 | 20 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/languages/odia.m3u` |
+| Punjabi | 57 | 57 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/languages/punjabi.m3u` |
+| Sinhala | 22 | 22 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/languages/sinhala.m3u` |
+| Tamil | 225 | 225 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/languages/tamil.m3u` |
+| Telugu | 136 | 136 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/languages/telugu.m3u` |
 <!-- /LANGUAGES:bhoomtv -->
 
 **Reports** (updated by every rebuild, in [`reports/bhoomtv/`](reports/bhoomtv/))
@@ -82,7 +76,7 @@ every push is checked by CI (unit tests + playlist validation).
 
 1. Install `tools/bhoomtv/playlist-builder.user.js` in Tampermonkey, open the site, tick all categories,
    choose *Group by: Site category*, click **Build playlist**, then **Download .m3u**.
-   It saves `all-channels-by-category.m3u` — put it in `playlists/bhoomtv/`.
+   It saves `all-channels-by-category.m3u` — put it in `sources/bhoomtv/` (raw input, not a playlist to watch).
 2. Rebuild everything else:
    ```
    python tools/bhoomtv/update-playlists.py --check
@@ -96,7 +90,7 @@ every push is checked by CI (unit tests + playlist validation).
 |---|---|
 | `tools/bhoomtv/playlist-builder.user.js` | Tampermonkey panel on the site: pick categories, build and download a playlist |
 | `tools/bhoomtv/update-playlists.py` | Runs every step below in order and refreshes the stats table above |
-| `tools/bhoomtv/organize-playlist.py` | Regroups a playlist into `Language \| Genre`, cleans names, removes duplicates, adds TV-guide ids |
+| `tools/bhoomtv/organize-playlist.py` | Regroups a playlist into one group per language, cleans names, removes duplicates, adds TV-guide ids |
 | `tools/bhoomtv/rules.json` | **All grouping rules in one place**: languages, keywords, manual fixes (`overrides`) and TV-guide id fixes |
 | `tools/bhoomtv/sync-builder-rules.py` | Copies `rules.json` into the userscript and bumps its version — after you push, Tampermonkey updates the script by itself (it checks the repo via `@updateURL`) |
 | `tools/bhoomtv/reports.py` | Writes the reports above |

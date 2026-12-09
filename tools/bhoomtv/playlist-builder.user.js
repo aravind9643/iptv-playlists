@@ -2,7 +2,7 @@
 // @name         BhoomTV M3U Builder
 // @namespace    local.playlists
 // @version      2.2
-// @description  Panel on bhoomtv.org that builds an organized M3U playlist (Language | Genre groups) from chosen categories.
+// @description  Panel on bhoomtv.org that builds an organized M3U playlist (one group per language) from chosen categories.
 // @match        https://bhoomtv.org/*
 // @grant        none
 // @updateURL    https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/tools/bhoomtv/playlist-builder.user.js
@@ -89,7 +89,7 @@
 
     <h4>2 · Options</h4>
     <div class="row">Group by <select id="bmb-mode">
-      <option value="org">Language | Genre (organized)</option><option value="site">Site category</option></select></div>
+      <option value="org">Language (organized)</option><option value="site">Site category</option></select></div>
     <div class="row">Show first <select id="bmb-pref"><option value="">(default order)</option>${LANGS.map((l) => `<option>${l}</option>`).join('')}</select></div>
     <label class="row"><input type="checkbox" id="bmb-direct"> Only direct streams (.m3u8 / .mpd)</label>
     <label class="row"><input type="checkbox" id="bmb-first"> Only first stream per channel</label>
@@ -238,10 +238,10 @@
         let group;
         if (o.mode === 'org') {
           const { lang, genre } = classify(cats, `${rn.name} ${ch.name}`, rn.name);
-          group = lang ? `${lang} | ${genre}` : genre;
+          group = lang || 'Other';   // one group per language (genre only orders channels inside it)
         } else group = cats.join(' · ');
         if (!isDirect(s.url)) group += ' (Web player)';
-        rows.push({ group, name: rn.name, geo: rn.geo, logo: ch.logo, url: s.url, lang: group.split(' | ')[0] });
+        rows.push({ group, name: rn.name, geo: rn.geo, logo: ch.logo, url: s.url, lang: group.replace(' (Web player)', ''), genre: o.mode === 'org' ? classify(cats, `${rn.name} ${ch.name}`, rn.name).genre : '' });
       }
     }
     if (o.mode === 'org') { // fold tiny language sub-groups (<3 channels) into "<Lang> | Entertainment"
@@ -249,7 +249,7 @@
       rows.forEach((r) => { const [l, g] = r.group.split(' | '); if (g && !/^(News|Entertainment)/.test(g) && size[r.group].size < RULES.min_group_size) r.group = `${l} | Entertainment`; });
     }
     const langRank = (r) => { if (o.pref && r.lang === o.pref) return -1; const i = LANGS.indexOf(r.lang); return i < 0 ? 99 : i; };
-    const genreRank = (r) => { const g = r.group.split(' | ').pop().replace(' (Web player)', ''); const i = GENRES.indexOf(g); return (i < 0 ? 50 : i) + (r.group.includes('(Web player)') ? 100 : 0); };
+    const genreRank = (r) => { const g = r.genre || ''; const i = GENRES.indexOf(g); return (i < 0 ? 50 : i) + (r.group.includes('(Web player)') ? 100 : 0); };
     rows.sort((a, b) => o.mode === 'org'
       ? langRank(a) - langRank(b) || genreRank(a) - genreRank(b) || a.group.localeCompare(b.group) || a.name.localeCompare(b.name, undefined, { sensitivity: 'base' })
       : a.group.localeCompare(b.group) || a.name.localeCompare(b.name, undefined, { sensitivity: 'base' }));

@@ -44,7 +44,7 @@ def main():
 
     out, missing, number = [], [], 0
     for section, wanted in read_list(a.list):
-        streams = by_name.get(m3u.norm(wanted))
+        streams = by_name.get(m3u.norm(wanted), [])[:1]   # one stream per channel (the playlist's best one)
         if not streams:
             missing.append(wanted)
             continue

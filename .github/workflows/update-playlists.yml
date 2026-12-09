@@ -14,7 +14,7 @@ on:
   push:                    # a new raw download from the builder was pushed
     branches: [main]
     paths:
-      - playlists/*/all-channels-by-category.m3u
+      - sources/*/all-channels-by-category.m3u
       - favorites.txt
       - tools/*/rules.json
 

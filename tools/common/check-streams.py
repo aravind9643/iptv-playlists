@@ -72,6 +72,7 @@ def main():
     ap.add_argument("playlist")
     ap.add_argument("--fix", action="store_true", help="remove dead streams and put each channel's fastest working stream first")
     ap.add_argument("--out", help="write the cleaned playlist here instead of overwriting")
+    ap.add_argument("--best-only", action="store_true", help="with --fix: keep only each channel's best stream (fastest working)")
     ap.add_argument("--strict", action="store_true", help="also remove 'unknown' streams (403, timeouts)")
     ap.add_argument("--workers", type=int, default=32)
     ap.add_argument("--timeout", type=float, default=10)
@@ -128,6 +129,9 @@ def main():
     print("Full report:", os.path.normpath(report))
 
     if a.fix:
+        if a.best_only:                                  # keep sorted first = fastest ok, else first unknown
+            seen = set()
+            keep = [e for e in keep if not ((e.group, e.name) in seen or seen.add((e.group, e.name)))]
         renumber(keep)
         comments = [m3u.stamp(keep, f" · checked {time.strftime('%Y-%m-%d')}: {len(entries) - len(keep)} dead streams removed, fastest stream first")]
         m3u.write(a.out or a.playlist, keep, header, comments)
