@@ -61,7 +61,14 @@ def _variants(name):
         for p in PREFIXES:
             if v.startswith(p) and len(v) > len(p) + 2:
                 out.append(v[len(p):])
+    # Telugu/Hindi spellings vary: "Bhakthi" = "Bhakti", "Jyothi" = "Jyoti", "Subhavaartha" = "Subhavartha"
+    out += [_spelling(v) for v in out if _spelling(v) != v]
     return [out[0]] + [v for v in dict.fromkeys(out[1:]) if v not in GENERIC and len(v) >= 3]
+
+
+def _spelling(v):
+    v = v.replace("th", "t").replace("dh", "d").replace("bh", "b").replace("sh", "s")
+    return re.sub(r"([aeiou])" + chr(92) + "1+", chr(92) + "1", v)
 
 
 def build_index(guide):

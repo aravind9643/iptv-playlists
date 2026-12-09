@@ -18,11 +18,13 @@ sys.path.insert(0, os.path.join(HERE, "..", "common"))
 import m3u  # noqa: E402
 import epg  # noqa: E402
 import logos  # noqa: E402
+import iptv_org  # noqa: E402
 import poster_logos  # noqa: E402
 
 RULES = json.load(open(os.path.join(HERE, "rules.json"), encoding="utf-8"))
 LANGS, GENRES = RULES["languages"], RULES["genres"]
 SUBCONTINENT = {"IN", "LK", "NP", "BD", "PK", "AE"}   # where Indian-language channels may take iptv-org logos from
+NL = chr(10)
 OTHER = "Other"                              # group for channels whose language is unknown (Kids, Sports...)
 CATS = RULES["site_categories"]
 LANG_RX = [(l, re.compile(rx, re.I)) for l, rx in RULES["language_keywords"]]
@@ -83,6 +85,33 @@ def main(argv):
         lang, genre = classify(name, e)
         groups[(lang, genre)][name].append((e, geo))
 
+    # Second source: iptv-org. A channel we already have gets its streams as extra backups (the checker keeps
+    # the best); a channel we don't have is added. Matching is per language, on the usual name variants.
+    added_from_iptv_org = extra_streams = 0
+    extra = RULES.get("extra_sources", {}).get("iptv-org", {})
+    if extra.get("languages") and "--no-iptv-org" not in argv:
+        known = {}                                    # (lang, name variant) -> (lang, genre, channel name)
+        for (lang, genre), chans in groups.items():
+            for name in chans:
+                for n in ([name, f"{name} {lang}"] if lang else [name]):
+                    for v in epg._variants(n):
+                        known.setdefault((lang, v), (lang, genre, name))
+        for lang, genre, name, geo, e in iptv_org.load(extra["languages"]):
+            if e.url in seen:
+                continue
+            seen.add(e.url)
+            hit = next((known[(lang, v)] for v in epg._variants(name) if (lang, v) in known), None)
+            if hit:
+                groups[hit[:2]][hit[2]].append((e, geo))
+                extra_streams += 1
+            else:
+                genre = genre or find(GENRE_RX, name) or "Entertainment"
+                groups[(lang, genre)][name].append((e, geo))
+                for v in epg._variants(name):
+                    known.setdefault((lang, v), (lang, genre, name))
+                added_from_iptv_org += 1
+        print(f"iptv-org: {extra_streams} extra streams for existing channels, {added_from_iptv_org} new streams")
+
     # One group per language: genre only decides the order inside it (news, entertainment, movies...).
     by_lang = defaultdict(lambda: defaultdict(list))
     genre_of = {}
@@ -120,7 +149,7 @@ def main(argv):
         if use_epg:
             guide_icon = epg.guide_icons(guides)
     use_posters = RULES.get("logos", {}).get("use_site_posters", False)
-    logo_from, poster_icons = defaultdict(int), set()
+    logo_from, poster_icons, to_check = defaultdict(int), set(), []
 
     out = []
     for key in sorted(groups, key=order):
@@ -129,7 +158,8 @@ def main(argv):
             streams = groups[key][name]
             # A site post can carry other channels' streams ("Tollywood TV (Maa TV HD)"): its poster only
             # belongs to the channel the post is about, never to the channels it borrows streams from.
-            own = lambda e: m3u.norm(name) in m3u.norm(e.attrs.get("tvg-name") or e.name)
+            own = lambda e: not e.attrs.get("x-source") and m3u.norm(name) in m3u.norm(e.attrs.get("tvg-name") or e.name)
+            stream_logo = next((e.attrs.get("tvg-logo") for e, _ in streams if e.attrs.get("x-source") and e.attrs.get("tvg-logo")), None)
             site_logo = next((e.attrs.get("tvg-logo") for e, _ in streams if own(e) and e.attrs.get("tvg-logo")), "")
             # try "NTV Telugu" before "NTV", and "ETV HD" (language word removed) after "ETV Telugu HD"
             lang = key if key != OTHER else ""
@@ -145,6 +175,7 @@ def main(argv):
                           ("tv-logos", next((u for n in logo_names if (u := logos.match(n, tv_logos))), None)),
                           ("guide", guide_icon.get(tvg_id)),
                           ("iptv-org", next((u for n in logo_names if (u := logos.match(n, logo_index, countries))), None)),
+                          ("iptv-org stream", stream_logo),
                           ("site poster", site_logo if use_posters else None)]
             src, logo = next(((k, u) for k, u in candidates[:-1] if u), (None, None))
             if not src and "--no-logos" not in argv:      # local channel: square icon cut from the site's poster
@@ -153,12 +184,31 @@ def main(argv):
             if not src:
                 src, logo = next(((k, u) for k, u in candidates[-1:] if u), ("none", ""))
             logo_from[src] += 1
+            # a logo found only through a shortened name ("Aaj Tak SD" -> "aajtak") goes in the logo-check report
+            index = {"tv-logos": tv_logos, "iptv-org": logo_index}.get(src)
+            if index is not None and not any(m3u.norm(n) in index for n in logo_names):
+                to_check.append((key, name, src, logo))
             better_logos += src not in ("site poster", "none", "poster icon")
             # every stream is written under the plain channel name; check-streams.py --best-only (or
             # update-playlists.py) then keeps just the best one, so players show each channel once
             for e, geo in streams:
                 title = name + (" [Geo]" if geo else "")
                 out.append(m3u.Entry(title, e.url, {"tvg-id": tvg_id or "", "tvg-name": name, "tvg-logo": logo, "group-title": group}))
+
+    if to_check:
+        os.makedirs(os.path.join(ROOT, "reports", "bhoomtv"), exist_ok=True)
+        rows = [f"| {g} | {n} | {src} | <img src=\"{u}\" height=\"40\"> |" for g, n, src, u in to_check]
+        text = ("# Logos to check" + NL + NL + "These logos were found through a shortened name (HD, TV, USA removed), so "
+                "they are usually right but worth a glance. Fix a wrong one with `logos.urls` in "
+                "`tools/bhoomtv/rules.json`." + NL + NL + "| Group | Channel | From | Logo |" + NL + "|---|---|---|---|" + NL
+                + NL.join(rows) + NL)
+        with open(os.path.join(ROOT, "reports", "bhoomtv", "logo-check.md"), "w", encoding="utf-8", newline=NL) as f:
+            f.write(text)
+
+    # genre of every channel, for genre playlists (update-playlists.py) - groups themselves are language-only
+    os.makedirs(os.path.join(ROOT, "tools", ".cache"), exist_ok=True)
+    with open(os.path.join(ROOT, "tools", ".cache", "bhoomtv-genres.json"), "w", encoding="utf-8") as f:
+        json.dump({f"{lang}|{name}": g for (lang, name), g in genre_of.items()}, f, ensure_ascii=False)
 
     header = {"url-tvg": ",".join(guides)} if use_epg else {}
     channels = sum(len(v) for v in groups.values())

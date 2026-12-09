@@ -153,5 +153,17 @@ class ReportsAndSite(unittest.TestCase):
         self.assertIn("all.m3u", names)
 
 
+class IptvOrgAndSpelling(unittest.TestCase):
+    def test_clean_name(self):
+        import iptv_org
+        self.assertEqual(iptv_org.clean_name("6 TV Telugu (576p) [Not 24/7]"), ("6 TV Telugu", False))
+        self.assertEqual(iptv_org.clean_name("Zee News (1080p) [Geo-blocked]"), ("Zee News", True))
+
+    def test_spelling_variants_meet(self):
+        a, b = set(epg._variants("Mahaa Bhakti")), set(epg._variants("Mahaa Bhakthi"))
+        self.assertTrue(a & b)
+        self.assertNotIn("news", epg._variants("Star News"))      # generic leftovers are never used
+
+
 if __name__ == "__main__":
     unittest.main()

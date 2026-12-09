@@ -7,7 +7,7 @@ on:
     branches: [main]
     paths: [playlists/**, tools/build-site.py]
   workflow_run:
-    workflows: ["Weekly playlist update"]
+    workflows: ["Daily playlist update"]
     types: [completed]
   workflow_dispatch:
 

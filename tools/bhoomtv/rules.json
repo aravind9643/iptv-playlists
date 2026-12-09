@@ -265,7 +265,13 @@
       "SVBC Telugu": "SVBC.in",
       "ETV Music": "ETVAbhiruchi.in",
       "ETV Music US": "ETVAbhiruchi.in",
-      "ETV AP": "ETVAndhraPradesh.in"
+      "ETV AP": "ETVAndhraPradesh.in",
+      "ABN Andhra Jyoti": "ABN.Andhra.Jyothi.in",
+      "CVR News English": "CVR.English.in",
+      "Swatantra TV": "Swatantra.News.in",
+      "Bhakthi TV": "BhaktiTV.in",
+      "Mahaa Bhakti": "Mahaa.Bhakthi.in",
+      "Subhavaartha TV": "Subhavartha.TV.in"
     }
   },
   "logos": {
@@ -274,6 +280,27 @@
     "urls": {
       "ETV Music": "https://jiotvimages.cdn.jio.com/dare_images/images/ETVMusic12.png",
       "ETV Music US": "https://jiotvimages.cdn.jio.com/dare_images/images/ETVMusic12.png"
+    }
+  },
+  "extra_sources": {
+    "_help": "Extra stream sources merged in by organize-playlist.py. iptv-org: language code (as in https://iptv-org.github.io/iptv/languages/<code>.m3u) -> our language. Matching channels get extra backup streams; others are added.",
+    "iptv-org": {
+      "languages": {
+        "tel": "Telugu",
+        "tam": "Tamil",
+        "hin": "Hindi",
+        "kan": "Kannada",
+        "mal": "Malayalam",
+        "ben": "Bengali",
+        "mar": "Marathi",
+        "guj": "Gujarati",
+        "pan": "Punjabi",
+        "ori": "Odia",
+        "bho": "Bhojpuri",
+        "nep": "Nepali",
+        "sin": "Sinhala",
+        "urd": "Urdu"
+      }
     }
   }
 }

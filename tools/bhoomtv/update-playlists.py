@@ -36,6 +36,38 @@ def run(*args):
     subprocess.run([sys.executable, *args], check=True, env={**os.environ, "PYTHONIOENCODING": "utf-8"})
 
 
+GENRE_PLAYLISTS = ["News", "Movies"]          # extra playlists for the preferred language: telugu-news.m3u ...
+
+
+def favourites_first(entries):
+    """Channels listed in favorites.txt go to the top of their language group, in list order."""
+    fav = []
+    for line in open(os.path.join(ROOT, "favorites.txt"), encoding="utf-8"):
+        line = line.strip()
+        if line and not line.startswith("#"):
+            fav.append(m3u.norm(line))
+    rank = {n: i for i, n in enumerate(dict.fromkeys(fav))}
+    group_pos = {}
+    for i, e in enumerate(entries):
+        group_pos.setdefault(e.group, i)
+    keyed = [(group_pos[e.group], rank.get(m3u.norm(e.name), len(rank)), i, e) for i, e in enumerate(entries)]
+    return [k[-1] for k in sorted(keyed, key=lambda k: k[:3])]
+
+
+def genre_playlists(header, entries):
+    import json
+    path = os.path.join(ROOT, "tools", ".cache", "bhoomtv-genres.json")
+    if not os.path.exists(path):
+        return
+    genres = json.load(open(path, encoding="utf-8"))
+    pref = json.load(open(os.path.join(HERE, "rules.json"), encoding="utf-8")).get("preferred_language", "Telugu")
+    for g in GENRE_PLAYLISTS:
+        sub = [e for e in entries if e.group == pref and genres.get(f"{pref}|{e.name}") == g]
+        fn = f"{pref.lower()}-{g.lower()}.m3u"
+        m3u.write(os.path.join(LANG_DIR, fn), sub, header, [m3u.stamp(sub, f" · {pref} {g} from all-channels-by-language.m3u")])
+        print(f"languages/{fn}: {len(sub)} channels")
+
+
 def language_playlists(header, entries):
     """languages/<lang>.m3u for every language group; drops files of languages that fell below the minimum."""
     by_lang = {}
@@ -99,8 +131,12 @@ def main():
         m3u.write(ALL, entries, header, [m3u.stamp(entries, " · first stream per channel (not checked)")])
 
     header, entries = m3u.read(ALL)
-
+    entries = favourites_first(entries)
+    with open(ALL, encoding="utf-8") as f:
+        comments = [l[2:].rstrip() for l in f if l.startswith("# ")]
+    m3u.write(ALL, entries, header, comments)
     language_playlists(header, entries)
+    genre_playlists(header, entries)
 
     run(os.path.join(ROOT, "tools", "common", "make-favorites.py"),
         "--missing-report", os.path.join(reports.OUT, "missing-favorites.txt"))

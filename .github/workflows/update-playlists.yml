@@ -1,6 +1,6 @@
-name: Weekly playlist update
+name: Daily playlist update
 
-# Every Monday: rebuild the playlists from the last raw download, refresh TV-guide ids and logos,
+# Every day: rebuild the playlists from the last raw download, refresh TV-guide ids and logos,
 # drop dead streams (404 / server gone), put the fastest working backup first, update README stats
 # and commit if anything changed. Also runs when a new raw download, favorites.txt or rules.json is
 # pushed, and can be started by hand from the Actions tab.
@@ -9,7 +9,7 @@ name: Weekly playlist update
 # reported as "unknown" and kept, so only streams that are really gone get removed.
 on:
   schedule:
-    - cron: "30 1 * * 1"   # Mondays 01:30 UTC = 07:00 IST
+    - cron: "30 1 * * *"   # every day 01:30 UTC = 07:00 IST: hidden channels come back the day they work again
   workflow_dispatch:
   push:                    # a new raw download from the builder was pushed
     branches: [main]
@@ -67,6 +67,9 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
+          if grep -q '\*\*0 added\*\* · \*\*0 removed\*\*' reports/bhoomtv/changes.md; then
+            echo "Channel list unchanged - no release."; exit 0
+          fi
           tag="bhoomtv-$(date -u +%Y-%m-%d-%H%M)"
           gh release create "$tag" --target "$(git rev-parse HEAD)"             --title "BhoomTV playlists $(date -u +%Y-%m-%d)" --notes-file reports/bhoomtv/changes.md
 
