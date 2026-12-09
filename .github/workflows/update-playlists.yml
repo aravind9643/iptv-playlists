@@ -39,6 +39,9 @@ jobs:
       - name: Tests
         run: python -m unittest discover -s tests
 
+      - name: Install Pillow (square icons from site posters)
+        run: pip install pillow
+
       - name: Rebuild playlists
         env:
           GITHUB_TOKEN: ${{ github.token }}
@@ -47,7 +50,7 @@ jobs:
       - name: Commit changes
         id: commit
         run: |
-          git add -A playlists reports README.md
+          git add -A playlists reports logos README.md
           if git diff --cached --quiet; then
             echo "No changes."
             exit 0

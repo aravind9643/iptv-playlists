@@ -1,73 +1,55 @@
 # Changes since the previous build
 
-1203 channels now · **25 added** · **51 removed**
+1239 channels now · **59 added** · **23 removed**
 
 ## Added
-- Apna Punjab TV
-- CBC News
-- Cold Case Files
-- Devi Kathalu
-- ENT Family
-- Ekamra Cinema
-- FilmRise True Crime
-- Fort Channels
-- Free Movies Plus
-- Horror by ALTER
-- IBC Bakthi
-- Jayam TV Namakkal
-- Jith TV
-- Karnataka News Beat
-- Manasu TV
-- Mei Alai TV
-- Mr. Beast
-- Nascar
-- National Geographic
-- OuterSphere by Lionsgate
-- Rana Cable TV
-- Shalom Global
-- Star Media
-- The Jack Hanna Channel
-- VRM Media
-
-## Removed
 - Aaj Ki khabar
+- Abnaz TV
 - Adhyatm TV
 - Amogha TV
 - B Prime Bangla
 - Bangla Plus HD
+- Bhakthi Siri TV
 - Bhakti Sagor
 - CNBC Awaaz
-- Channel Win
 - City News Telugu
 - DD Bharati
+- Daily Post TV
 - Dainik Asha
 - Devi Cable Channel
 - Devi TV
+- Drishya TV
+- Durai Melodies
 - Ekamra Jatra
 - Ekamra Manoranjan
 - Emperor TV
 - Firstpost
 - Gopuram TV
+- Hansitha TV
 - JRP TV HD
 - Jayam TV Sivakasi
 - KC Music
-- KCN Kasaragod
 - KTV Hollywood
 - Kantipur TV
 - Laughter Shots
 - Lionsgate Network
+- Matha TV
 - Metro TV Telugu
 - Moon TV HD
-- N Vision
 - NH Namo
+- NKR TV Kannada
+- Nachiyaa TV
 - Nattuvartha TV
+- Periyar Vision
 - Prime TV
 - Punjabi Shorts
 - RK Gold
+- Rang Rangoli TV
 - Rock TV
 - Roja Movies
 - Roja TV
-- Ruhasha TV
+- S9 News Guntur
+- STV
 - SV News Telugu
 - Sailam TV
 - Santhiya TV Kumbakonam
@@ -75,10 +57,34 @@
 - Shalwin TV HD
 - Shreyas TV
 - Suriya TV Tamil
-- TCN Trikaripur
 - TS9 News Telugu
 - Upohar Bangla
 - VTV Entertainment
 - Vajram TV
 - Vinodam HD
+
+## Removed
+- Amma Vision
+- Apple TV Marthandam
+- Arunan TV
+- Bathukamma TV
+- CBC News
+- Cold Case Files
+- Devi Kathalu
+- Drisya News Pala
+- Drisya TV
+- Eagle TV
+- FilmRise True Crime
+- Horror by ALTER
+- Kerala Today
+- King TV
+- Media Today
+- Mr. Beast
+- Nascar
+- OuterSphere by Lionsgate
+- Red Bull TV
+- Suriyan TV
+- TVi HD
+- The Jack Hanna Channel
+- Whiplash 2
 

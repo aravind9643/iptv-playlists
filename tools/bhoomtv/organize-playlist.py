@@ -18,6 +18,7 @@ sys.path.insert(0, os.path.join(HERE, "..", "common"))
 import m3u  # noqa: E402
 import epg  # noqa: E402
 import logos  # noqa: E402
+import poster_logos  # noqa: E402
 
 RULES = json.load(open(os.path.join(HERE, "rules.json"), encoding="utf-8"))
 LANGS, GENRES = RULES["languages"], RULES["genres"]
@@ -104,7 +105,7 @@ def main(argv):
         indexes, guides = epg.build_indexes(RULES["epg"]["urls"])
         use_epg = bool(guides)
     # Logos, best first: tv-logo/tv-logos (transparent PNGs) -> the TV guide's own channel icon -> iptv-org.
-    # The site's posters (portrait cards with gradient backgrounds) are only used if rules.json allows it.
+    # Channels with none of those get a square icon cut from the middle of the site's poster (logos/bhoomtv/).
     tv_logos, guide_icon, logo_index, better_logos = {}, {}, {}, 0
     if "--no-logos" not in argv:
         for label, load in (("tv-logos", logos.build_tv_logos_index), ("iptv-org", logos.build_index)):
@@ -118,7 +119,7 @@ def main(argv):
         if use_epg:
             guide_icon = epg.guide_icons(guides)
     use_posters = RULES.get("logos", {}).get("use_site_posters", False)
-    logo_from = defaultdict(int)
+    logo_from, poster_icons = defaultdict(int), set()
 
     out = []
     for key in sorted(groups, key=order):
@@ -137,9 +138,14 @@ def main(argv):
                           ("guide", guide_icon.get(tvg_id)),
                           ("iptv-org", next((u for n in names if (u := logos.match(n, logo_index))), None)),
                           ("site poster", site_logo if use_posters else None)]
-            src, logo = next(((k, u) for k, u in candidates if u), ("none", ""))
+            src, logo = next(((k, u) for k, u in candidates[:-1] if u), (None, None))
+            if not src and "--no-logos" not in argv:      # local channel: square icon cut from the site's poster
+                logo = poster_logos.make("bhoomtv", name, site_logo, poster_icons)
+                src = "poster icon" if logo else None
+            if not src:
+                src, logo = next(((k, u) for k, u in candidates[-1:] if u), ("none", ""))
             logo_from[src] += 1
-            better_logos += src not in ("site poster", "none")
+            better_logos += src not in ("site poster", "none", "poster icon")
             # every stream is written under the plain channel name; check-streams.py --best-only (or
             # update-playlists.py) then keeps just the best one, so players show each channel once
             for e, geo in streams:
@@ -151,6 +157,8 @@ def main(argv):
     m3u.write(dst, out, header, [m3u.stamp(out, f" · TV guide for {matched}/{channels} channels" if use_epg else "")])
     print(m3u.stamp(out), f"· {dupes} duplicate URLs removed", f"· EPG matched {matched}/{channels}" if use_epg else "",
           f"· clean logos {better_logos}/{channels}", "->", dst)
+    if poster_icons:
+        poster_logos.prune("bhoomtv", poster_icons)
     print("Logos from:", ", ".join(f"{k} {v}" for k, v in sorted(logo_from.items(), key=lambda kv: -kv[1])))
 
 

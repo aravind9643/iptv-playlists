@@ -2,16 +2,16 @@
 # Built 2026-12-09 · 17 channels · 17 streams · 1 groups · cut from all-channels-by-language.m3u
 #EXTINF:-1 tvg-id="News18.Lokmat.in" tvg-name="News 18 Lokmat" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/news-18-lokmat-in.png" group-title="Marathi",News 18 Lokmat
 https://n18syndication.akamaized.net/bpk-tv/News18_Lokmat_NW18_MOB/output01/index.m3u8
-#EXTINF:-1 tvg-name="News Marathi 24×7" group-title="Marathi",News Marathi 24×7
+#EXTINF:-1 tvg-name="News Marathi 24×7" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/news-marathi-24-7-8702b334.jpg" group-title="Marathi",News Marathi 24×7
 https://live1.ottlive.co.in/newsmarathi/newsmarathi/index.m3u8
 #EXTINF:-1 tvg-id="Top.News.Marathi.in" tvg-name="Top News Marathi" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/channel/0213682eb2c1d0307b16328d8b4dc17f.png" group-title="Marathi",Top News Marathi
 https://live1.ottlive.co.in/topnewsmarathi/topnewsmarathi/index.m3u8
 #EXTINF:-1 tvg-id="TV9Marathi.in" tvg-name="TV9 Marathi" tvg-logo="https://iptv-epg.org/images/4yr8j2mKv1NbJSfBMTvlbMvGVaFSUrBZdSgDAGgeP3ZpmJ0ZxZ4q3KtA2OUzid5o4aVk26G5Ptr2bJxPUSeH-kK9gMiuOo2sYiSGrgPDhXcVFQ" group-title="Marathi",TV9 Marathi
 https://tv9live.yuppcdn.net/vglive-sk-115561/v1/019e01a3ce881ea540a871e333265/019e01a42abd15fc600b774ea53d5/main.m3u8
 #EXTINF:-1 tvg-id="9x.Jhakaas.in" tvg-name="9X Jhakaas" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/9x-jhakaas-in.png" group-title="Marathi",9X Jhakaas
-https://yupplivegcp2.yuppcdn.net/28072023/smil:9xjhakaas.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
+https://da86m1sqpm3o0.cloudfront.net/28072023/smil:9xjhakaas.smil/index.m3u8
 #EXTINF:-1 tvg-id="ABP.Majha.in" tvg-name="ABP Majha" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/abp-majha-in.png" group-title="Marathi",ABP Majha
-https://yupprestreamliveus.akamaized.net/vglive-sk-355289/majha/master.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
+https://janya-abplive.vgcdn.net/vglive-sk-488392/majha/master.m3u8
 #EXTINF:-1 tvg-id="COLORSMARATHI.in" tvg-name="Colors Marathi HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/colors-marathi-hd-in.png" group-title="Marathi",Colors Marathi HD
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorsmarathihd.smil/chunklist.m3u8
 #EXTINF:-1 tvg-id="DDSahyadri.in" tvg-name="DD Sahyadri" tvg-logo="https://iptv-epg.org/images/M0BrdoFg_tlO7-X9FBjZrF8FBHm5mTbq7oBIG6xgcpwA0ZaLRMcnQChslhxBYRmV3EECmcLVZ1GqQgFRX4QN5x-v4iut4RTtlvIo_0xry-AZog" group-title="Marathi",DD Sahyadri
@@ -20,7 +20,7 @@ https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/66dcc3ebe182447ba42837e746cf0c7c/in
 https://cdn.pishow.tv/ott/live/10002/master.m3u8
 #EXTINF:-1 tvg-id="JaiMaharashtra.in" tvg-name="Jai Maharashtra" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/jai-maharashtra-in.png" group-title="Marathi",Jai Maharashtra
 https://d1msejlow1t3l4.cloudfront.net/fta/jaimaharashtra/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
-#EXTINF:-1 tvg-name="Jallosh" group-title="Marathi",Jallosh
+#EXTINF:-1 tvg-name="Jallosh" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/jallosh-b3cceb1b.jpg" group-title="Marathi",Jallosh
 https://amg30584-amg30584c1-amgplt0173.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg30584-amg30584c1-amgplt0173/playlist.m3u8
 #EXTINF:-1 tvg-id="NDTVMARATHI.in" tvg-name="NDTV Marathi" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/ndtv-india-in.png" group-title="Marathi",NDTV Marathi
 https://web-ndtv-marathi.akamaized.net//hls//live//2110470//ndtvmarathi//master_1.m3u8
@@ -30,7 +30,7 @@ https://cdn.pishow.tv/ott/live/1229/master.m3u8
 https://airtelapp.shemaroo.com/marathibana/smil:marathibanaadp.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="Star Pravah HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/star-pravah-hd-in.png" group-title="Marathi",Star Pravah HD
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starpravah.smil/playlist.m3u8
-#EXTINF:-1 tvg-name="Think TV Marathi" group-title="Marathi",Think TV Marathi
+#EXTINF:-1 tvg-name="Think TV Marathi" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/think-tv-marathi-cfab87a4.jpg" group-title="Marathi",Think TV Marathi
 https://vg-vedbiz-incable.vgcdn.net/vglive-sk-394347/v1/01a06ba0e10315fc60e956c6f40cc/01a0c3feed2c1567ee931e109fa3f6/stream.m3u8
 #EXTINF:-1 tvg-id="ZeeMarathi.in" tvg-name="Zee Marathi HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/zee-marathi-hd-in.png" group-title="Marathi",Zee Marathi HD
 https://yupp-origin-vt.keralive.workers.dev/260723/zeemarathi_2500/chunklist.m3u8

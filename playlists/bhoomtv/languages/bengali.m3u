@@ -1,28 +1,32 @@
 #EXTM3U url-tvg="https://iptv-epg.org/files/epg-in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz"
-# Built 2026-12-09 · 36 channels · 36 streams · 1 groups · cut from all-channels-by-language.m3u
+# Built 2026-12-09 · 40 channels · 40 streams · 1 groups · cut from all-channels-by-language.m3u
 #EXTINF:-1 tvg-id="CalcuttaNews.in" tvg-name="Calcutta News" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/calcutta-news-in.png" group-title="Bengali",Calcutta News
-https://d1msejlow1t3l4.cloudfront.net/fta/calcuttanews/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
+https://legitpro.co.in/cnnnews/index.m3u8
 #EXTINF:-1 tvg-name="News 18 Bangla" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/News18%20Bangla.png" group-title="Bengali",News 18 Bangla
 https://n18syndication.akamaized.net/bpk-tv/News18_Bangla_NW18_MOB/output01/index.m3u8
-#EXTINF:-1 tvg-name="R Plus News" group-title="Bengali",R Plus News
-https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e5dcc9dc-3a33-4b19-a361-5a5b3aa022f7/index.m3u8
+#EXTINF:-1 tvg-name="R Plus News" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/r-plus-news-e44f1287.jpg" group-title="Bengali",R Plus News
+https://thelegitpro.in/pntv/rplusnews24x7/index.m3u8
 #EXTINF:-1 tvg-id="TV9Bangla.in" tvg-name="TV9 Bangla" tvg-logo="https://iptv-epg.org/images/qhomU3RYd8zqD6o-WIEuBzgv4sk09Xkb7tQAjbjKvy7gJYG_a8tWxr9QQnSftRR_drnZPF64zvDz7wenN4_k3eYJgtRFHwgpPIuH_IxtXSFl" group-title="Bengali",TV9 Bangla
 https://tv9live.yuppcdn.net/vglive-sk-349214/v1/019dfcc139501567ee93770f7da98/019dfcc65a271ea55784752988543/main.m3u8
 #EXTINF:-1 tvg-name="Zillar Barta News" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/zillarbarta.png" group-title="Bengali",Zillar Barta News
 https://server.zillarbarta.com/zillarbarta/index.m3u8
-#EXTINF:-1 tvg-name="24 Hours TV" group-title="Bengali",24 Hours TV
+#EXTINF:-1 tvg-name="24 Hours TV" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/24-hours-tv-739fb4c3.jpg" group-title="Bengali",24 Hours TV
 https://stream4you.store/24hrstv/index.m3u8
-#EXTINF:-1 tvg-name="Aalo TV Bangla" group-title="Bengali",Aalo TV Bangla
+#EXTINF:-1 tvg-name="Aalo TV Bangla" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/aalo-tv-bangla-366ef86c.jpg" group-title="Bengali",Aalo TV Bangla
 https://ranacable.duckdns.org/AloTv/video.m3u8
 #EXTINF:-1 tvg-id="ABPAnanda.in" tvg-name="ABP Ananda" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/abp-ananda-in.png" group-title="Bengali",ABP Ananda
-https://d1rc86nwwc9fag.cloudfront.net/vglive-sk-664562/ananda/master.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
+https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/ananda-livetv/master.m3u8
+#EXTINF:-1 tvg-name="B Prime Bangla" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/b-prime-bangla-660f7834.jpg" group-title="Bengali",B Prime Bangla
+https://ranacable.duckdns.org/Bprimebangla/index.m3u8
 #EXTINF:-1 tvg-id="Bangla.Jago.in" tvg-name="Bangla Jago TV" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/channel/abbde0feebf87638b8ff5d6c3dbc23b2.png" group-title="Bengali",Bangla Jago TV
 https://banglajagotv.livebox.co.in/banglajagohls/24x7.m3u8
+#EXTINF:-1 tvg-name="Bangla Plus HD" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/bangla-plus-hd-713208d4.jpg" group-title="Bengali",Bangla Plus HD
+https://live-stream.utkalbongo.com/hls/livebanglatvstream.m3u8
 #EXTINF:-1 tvg-id="BHI.Channel.in" tvg-name="BHI Channel" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/channel/5b88d305f39fb8601e0bf5eb74df6a04.png" group-title="Bengali",BHI Channel
 https://server.thelegitpro.in/bhichannel/bhichannel/index.m3u8
 #EXTINF:-1 tvg-id="Ctvn.Akd.Plus.in" tvg-name="CTVN AKD Plus" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/channel/e70fef551276105f2782923689908e29.png" group-title="Bengali",CTVN AKD Plus
-https://d1msejlow1t3l4.cloudfront.net/fta/ctvnakdplus/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
-#EXTINF:-1 tvg-name="D24 Entertainment" group-title="Bengali",D24 Entertainment
+https://legitpro.co.in/ctvnakdplus/index.m3u8
+#EXTINF:-1 tvg-name="D24 Entertainment" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/d24-entertainment-bc680b0c.jpg" group-title="Bengali",D24 Entertainment
 https://uttar-purbanewsmedia.cloud/hls/d24/d24live/index.m3u8
 #EXTINF:-1 tvg-id="DD.Bangla.in" tvg-name="DD Bangla" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/channel/0204f3336527ae60d4eb0ce6dbc1bb02.png" group-title="Bengali",DD Bangla
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/7ff57cc9046b4c188b51a0d506f36e7f/index.m3u8
@@ -39,15 +43,15 @@ https://d2gvyg6lvauoko.cloudfront.net/230226/nktv/playlist.m3u8?hdnts=st=1735898
 #EXTINF:-1 tvg-name="Orange Bangla" tvg-logo="https://i.imgur.com/wjSaHj5.png" group-title="Bengali",Orange Bangla
 https://cdn.pishow.tv/ott/live/1499/master.m3u8
 #EXTINF:-1 tvg-name="R Plus Gold" tvg-logo="https://i.imgur.com/dpI7XPC.png" group-title="Bengali",R Plus Gold
-https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/cf883da3-f9f5-4c70-b0ef-b3ac2e2ad1e3/index.m3u8
+https://stream.ottlive.co.in/rplusgold/index.m3u8
 #EXTINF:-1 tvg-name="Raatdin Bangla" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/raatdinbangla.png" group-title="Bengali",Raatdin Bangla
 https://server.playontv.in/raatdinbangla/index.m3u8
-#EXTINF:-1 tvg-name="Rana Cable TV" group-title="Bengali",Rana Cable TV
+#EXTINF:-1 tvg-name="Rana Cable TV" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/rana-cable-tv-f4b98c01.jpg" group-title="Bengali",Rana Cable TV
 https://ranacable.duckdns.org/RanaCableTV/index.m3u8
 #EXTINF:-1 tvg-id="RepublicBangla.in" tvg-name="Republic Bangla" tvg-logo="https://iptv-epg.org/images/e3s7vnSbGH1yqLuyzFTEeuWqCCrq9AalZm1c9-0fxdADYoEhMy9PM8PE3Jo69ISzbszGcoXEpjFaNjvYgvRdTbok81EJ-6tDIqbdz5myAG3p34UWmfk" group-title="Bengali",Republic Bangla
-https://amg01218-amg01218c5-amgplt0915.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg01218-amg01218c5-amgplt0915/playlist.m3u8?app_bundle=REPLACE_ME&app_name=REPLACE_ME&app_store_url=REPLACE_ME&channel_name=&content_livestream=REPLACE_ME&coppa=0&did=REPLACE_ME&dnt=REPLACE_ME&gdpr=REPLACE_ME&gdpr_consent=REPLACE_ME&ifa_type=REPLACE_ME&us_privacy=REPLACE_ME
+https://vg-republictvlive.akamaized.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/73776a5e-e64c-44a4-9199-9e7e21e940fc/playlist.m3u8
 #EXTINF:-1 tvg-id="RongeenTV.in" tvg-name="Rongeen TV" tvg-logo="https://iptv-epg.org/images/JlDr9zowBm5PK6LkCiNHEX1GKvocCh84ea-46vPkBDCdJn6DC_RdJGomtTpF5r7_ikdThRSH8_jFBVCuyKFr_PDnkQEGklu3oAYG2WLOJcOy" group-title="Bengali",Rongeen TV
-https://server.thelegitpro.in/rongeentv/rongeentv/index.m3u8
+https://mumbai-edge.smartplaytv.in/RongeenTV/index.m3u8
 #EXTINF:-1 tvg-id="Rupashi.Bangla.in" tvg-name="Rupashi Bangla" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/channel/bd5a27d1e6fb3e21b3f1d9afe5ae11b2.png" group-title="Bengali",Rupashi Bangla
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:rupashibangla.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="SangeetBangla.in" tvg-name="Sangeet Bangla" tvg-logo="https://iptv-epg.org/images/8sXRNQUoVKKiN3q6Zu_1qByJVJxE2wQXEubt1D_w3EUus35kWbNxTcZGFH9nOcGvu-krTh_6_ycVi3E_DkG7rs_KXv3APBSHcec5ECU5vGsm0h-TpA" group-title="Bengali",Sangeet Bangla
@@ -60,15 +64,19 @@ https://bhoomtv.keralive.workers.dev/v1/master/a0d007312bfd99c47f76b77ae26b1ccda
 https://legitpro.co.in/taratv/taratv/index.m3u8
 #EXTINF:-1 tvg-id="U.Bangla.in" tvg-name="U Bangla TV" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/channel/543296955aea0c120c4197f42e6ad3bb.png" group-title="Bengali",U Bangla TV
 https://stream.ottlive.co.in/ubangla/index.m3u8
+#EXTINF:-1 tvg-name="Upohar Bangla" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/upohar-bangla-da708f39.jpg" group-title="Bengali",Upohar Bangla
+https://ranacable.duckdns.org/UpoharBangla/video.m3u8
 #EXTINF:-1 tvg-id="ZEEBANGLA.in" tvg-name="Zee Bangla HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/zee-bangla-hd-in.png" group-title="Bengali",Zee Bangla HD
 https://da86m1sqpm3o0.cloudfront.net/260723/smil:zeebangla.smil/index.m3u8
 #EXTINF:-1 tvg-name="Zodiak TV" tvg-logo="https://i.imgur.com/gE166hZ.jpeg" group-title="Bengali",Zodiak TV
 https://ranacable.duckdns.org/ZodiakTv/index.m3u8
-#EXTINF:-1 tvg-name="Rana Cable Movie" group-title="Bengali",Rana Cable Movie
+#EXTINF:-1 tvg-name="Rana Cable Movie" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/rana-cable-movie-b5057df3.jpg" group-title="Bengali",Rana Cable Movie
 https://ranacable.duckdns.org/RanaMovie/index.m3u8
 #EXTINF:-1 tvg-name="Dhoom Music" tvg-logo="https://dtil.tmsimg.com/assets/s142882_ld_h15_aa.png?lock=720x540" group-title="Bengali",Dhoom Music
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:dhoom.smil/playlist.m3u8
-#EXTINF:-1 tvg-name="Rana Cable Music" group-title="Bengali",Rana Cable Music
+#EXTINF:-1 tvg-name="Rana Cable Music" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/rana-cable-music-1f02df92.jpg" group-title="Bengali",Rana Cable Music
 https://ranacable.duckdns.org/RanaCableMusic/playlist.m3u8
-#EXTINF:-1 tvg-name="SGCN Music" group-title="Bengali",SGCN Music
+#EXTINF:-1 tvg-name="SGCN Music" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/sgcn-music-8c5c4459.jpg" group-title="Bengali",SGCN Music
 https://ethersoftwaresolution.com/live/sgcnmusic/index.m3u8
+#EXTINF:-1 tvg-name="Bhakti Sagor" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/bhakti-sagor-f3240d1d.jpg" group-title="Bengali",Bhakti Sagor
+https://ranacable.duckdns.org/BhaktiSagor/index.m3u8
