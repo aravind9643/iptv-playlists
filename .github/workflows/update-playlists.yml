@@ -16,6 +16,7 @@ on:
     paths:
       - sources/*/all-channels-by-category.m3u
       - favorites.txt
+      - hide.txt
       - tools/*/rules.json
 
 permissions:
@@ -50,7 +51,7 @@ jobs:
       - name: Commit changes
         id: commit
         run: |
-          git add -A playlists reports logos README.md
+          git add -A playlists reports logos README.md tools/bhoomtv/channel-numbers.json
           if git diff --cached --quiet; then
             echo "No changes."
             exit 0

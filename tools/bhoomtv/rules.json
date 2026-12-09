@@ -277,13 +277,26 @@
       "SVBC Telugu": "SVBC.in",
       "ETV Music": "ETVAbhiruchi.in",
       "ETV Music US": "ETVAbhiruchi.in",
-      "ETV AP": "ETVAndhraPradesh.in",
       "ABN Andhra Jyoti": "ABN.Andhra.Jyothi.in",
-      "CVR News English": "CVR.English.in",
       "Swatantra TV": "Swatantra.News.in",
       "Bhakthi TV": "BhaktiTV.in",
       "Mahaa Bhakti": "Mahaa.Bhakthi.in",
-      "Subhavaartha TV": "Subhavartha.TV.in"
+      "Subhavaartha TV": "Subhavartha.TV.in",
+      "ETV Andhra Pradesh": "ETVAndhraPradesh.in",
+      "CVR English": "CVR.English.in",
+      "Sankara TV": "SriSankaraTV.in",
+      "India Daily 24×7": "IndiaDaily24x7.in",
+      "Khabrain Abhi Tak": "KhabarainAbhiTak.in",
+      "News State MP & CHG": "News.State.MPCG..in",
+      "Zee Madhya Pradesh Chhattisgarh": "ZeeMadhyaPradeshChattisgarh.in",
+      "Sarv Dharm Sangam": "Sarv.Dharam.Sangam.in",
+      "Maha Movie": "Maha.Movies.in",
+      "Shemaroo Filmi Gaane": "Shemaroo.Filmy.Gaane.in",
+      "Boogle Bolly": "Boogle.Bollywood.in",
+      "Dharm Sandesh": "DharmaSandesh.in",
+      "Gyandarshan": "DDGyanDarshan.in",
+      "Zee Cine Classic": "ZeeClassic.in",
+      "News18 Punjab/Haryana/Himachal": "News18.Punjab.Haryana.in"
     }
   },
   "logos": {
@@ -318,6 +331,11 @@
     "Tollywood Plus": "Gemini TV",
     "Sun Gemini": "Gemini TV",
     "Mollywood Plus": "Surya TV",
-    "Sun Surya HD": "Surya TV"
+    "Sun Surya HD": "Surya TV",
+    "SVBC": "SVBC Telugu",
+    "ETV Plus": "ETV Plus HD",
+    "ETV Cinema": "ETV Cinema HD",
+    "ETV AP": "ETV Andhra Pradesh",
+    "CVR News English": "CVR English"
   }
 }

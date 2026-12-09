@@ -1,16 +1,18 @@
 # TV guide & logo coverage
 
-- TV guide: **502 / 1529** channels (32%)
-- Logo: **1492 / 1529** channels
+- TV guide: **518 / 1554** channels (33%)
+- Logo: **1517 / 1554** channels
 
 Fix a missing guide by adding the channel to `epg.ids` in `tools/bhoomtv/rules.json` (look up the id in the guide files listed in `epg.urls`).
 
 ## Channels without a TV guide, by group
 
-<details><summary>Telugu (81)</summary>
+<details><summary>Telugu (88)</summary>
 
 - 2 Telugu
 - 4Sides TV
+- 9 Plus News
+- A1TV Telugu
 - AVN TV Telugu
 - Anjali TV
 - BCN Channel
@@ -19,6 +21,8 @@ Fix a missing guide by adding the channel to `epg.ids` in `tools/bhoomtv/rules.j
 - Bathukamma TV Janapadalu
 - Chhaya Chitram Telugu
 - City News Telugu
+- Devi Cable Channel
+- Devi Kathalu
 - ETV Beats
 - ETV Comedy
 - ETV Josh
@@ -42,6 +46,8 @@ Fix a missing guide by adding the channel to `epg.ids` in `tools/bhoomtv/rules.j
 - KTV Bhakthi
 - KTV Bollywood
 - KTV Comedy
+- KTV Folk
+- KTV Hollywood
 - KTV Music
 - KTV New Movies
 - KTV News
@@ -79,10 +85,11 @@ Fix a missing guide by adding the channel to `epg.ids` in `tools/bhoomtv/rules.j
 - Studio Yuva
 - Superfine Films
 - TG5 News Telugu
+- TS9 News Telugu
 - TV 7 Telugu
 - Telugu One
-- Tirumala HD
 - Tolly TV
+- VCN HD
 - VRM Media
 - VV Movies
 - Veduka HD Channel
@@ -93,11 +100,12 @@ Fix a missing guide by adding the channel to `epg.ids` in `tools/bhoomtv/rules.j
 
 </details>
 
-<details><summary>Bengali (18)</summary>
+<details><summary>Bengali (20)</summary>
 
 - 24 Hours TV
 - Aalo TV Bangla
 - B Prime Bangla
+- Bangla Plus HD
 - Bhakti Sagor
 - D24 Entertainment
 - Dhoom Music
@@ -112,6 +120,7 @@ Fix a missing guide by adding the channel to `epg.ids` in `tools/bhoomtv/rules.j
 - Rana Cable TV
 - SGCN Music
 - Upohar Bangla
+- Zillar Barta News
 - Zodiak TV
 
 </details>
@@ -123,7 +132,7 @@ Fix a missing guide by adding the channel to `epg.ids` in `tools/bhoomtv/rules.j
 
 </details>
 
-<details><summary>English (196)</summary>
+<details><summary>English (190)</summary>
 
 - 00s Replay
 - 50 Cent Action
@@ -145,7 +154,6 @@ Fix a missing guide by adding the channel to `epg.ids` in `tools/bhoomtv/rules.j
 - Best Thriller
 - Bloomberg Originals
 - Bloomberg TV
-- CBC News
 - CBSN
 - CNN Headlines
 - CNN Originals
@@ -203,7 +211,6 @@ Fix a missing guide by adding the channel to `epg.ids` in `tools/bhoomtv/rules.j
 - Hong Kong Fight Club
 - Horror Machine
 - Horror TV
-- Horror by ALTER
 - INSP
 - ION
 - ION Mystery
@@ -243,16 +250,12 @@ Fix a missing guide by adding the channel to `epg.ids` in `tools/bhoomtv/rules.j
 - Movies Action
 - Movies Thriller
 - Movies!
-- Mr. Beast
-- Music EDM
-- Music Rising
 - Mysterious Worlds
 - NBC News Now
 - NHK World
 - New K Movies
 - Newsmax 2
 - Out Flix Movies
-- OuterSphere by Lionsgate
 - Paramount Movie Channel
 - Persiana Series
 - PixL TV
@@ -324,12 +327,11 @@ Fix a missing guide by adding the channel to `epg.ids` in `tools/bhoomtv/rules.j
 
 </details>
 
-<details><summary>Gujarati (9)</summary>
+<details><summary>Gujarati (8)</summary>
 
 - CNBC Bajar
 - Gujarat First
 - JOJO TV
-- Laxmi TV Gujarati
 - Shree Sanatan TV
 - Shri Shyam TV
 - TV13 Gujarati
@@ -338,7 +340,7 @@ Fix a missing guide by adding the channel to `epg.ids` in `tools/bhoomtv/rules.j
 
 </details>
 
-<details><summary>Hindi (188)</summary>
+<details><summary>Hindi (181)</summary>
 
 - 8XM
 - 9X Music
@@ -356,8 +358,8 @@ Fix a missing guide by adding the channel to `epg.ids` in `tools/bhoomtv/rules.j
 - Bollywood 4U
 - Bollywood Clasic
 - Bollywood HD Russia
+- Bollywood Movies
 - Bollywood TV
-- Boogle Bolly
 - Business Today TV
 - C-10
 - CNBC Awaaz
@@ -387,7 +389,6 @@ Fix a missing guide by adding the channel to `epg.ids` in `tools/bhoomtv/rules.j
 - DD Nagaland
 - DD Tripura
 - DD Uttarakhand
-- Dharm Sandesh
 - Dice Media
 - Dishoom Films
 - Diya TV
@@ -411,32 +412,27 @@ Fix a missing guide by adding the channel to `epg.ids` in `tools/bhoomtv/rules.j
 - Goldmines Movies
 - Green Gold TV
 - GurSikh Sabha TV
-- Gyandarshan
 - HSTV
 - Hindi Hits HD
 - History Connect
 - Hitz Entertainment
 - Hooray Kids
 - House of Crime
-- Hyder TV
 - IBC 24 News
-- India Daily 24×7
 - India News Madhya Pradesh/Chhattisgarh
 - India News Uttar Pradesh
 - India Talkies
 - Jalwa TV
 - Joo Music
-- KBP Times
 - Kadak
 - Kanshi TV
-- Khabrain Abhi Tak
 - Korean TV
 - Kutingg
+- Laughter Shots
 - Lokmat Bharat
 - M Tunes HD
 - MBC Bollywood
 - MH One Dil Se
-- Maha Movie
 - Mahotsav TV
 - Mango (India)
 - Manoranjan Grand
@@ -458,16 +454,16 @@ Fix a missing guide by adding the channel to `epg.ids` in `tools/bhoomtv/rules.j
 - News 18 UP & Uttarakhand
 - News 24 MP & Chhattisgarh
 - News Daily 24
+- News Leader
 - News Nine
-- News State MP & CHG
 - News State UP & UK
 - News TV India
 - News18 Bihar Jharkhand
 - News18 Delhi NCR JK
 - News18 Madhya Pradesh/Chhattisgarh
-- News18 Punjab/Haryana/Himachal
 - News18 Uttar Pradesh Uttarakhand
 - Non Stop Bharat
+- Only Bharat
 - Only My Health
 - Paras Gold
 - Powerkids Kartoon Channel
@@ -476,12 +472,11 @@ Fix a missing guide by adding the channel to `epg.ids` in `tools/bhoomtv/rules.j
 - Runn TV Action
 - Runn Thrillers
 - SRK TV
+- Sadhna News Madhya Pradesh/Chhattisgarh
 - Sahana News
 - Samachar Plus 24x7
 - Sansani
-- Sarv Dharm Sangam
 - Shemaroo Comedy
-- Shemaroo Filmi Gaane
 - Shemaroo Josh
 - Shemaroo Kids
 - Shemaroo Movies
@@ -498,6 +493,7 @@ Fix a missing guide by adding the channel to `epg.ids` in `tools/bhoomtv/rules.j
 - TOI Global
 - TV30 India
 - TV7 Bharat
+- TV7 National
 - TVN News
 - The Bonus
 - The Jungle Book
@@ -505,6 +501,7 @@ Fix a missing guide by adding the channel to `epg.ids` in `tools/bhoomtv/rules.j
 - The Movie Club
 - The Movie Club+2
 - The Voice TV
+- Trishul Broadcasting Network
 - UP NOW
 - Utsav Bharat
 - Utsav Plus
@@ -516,13 +513,11 @@ Fix a missing guide by adding the channel to `epg.ids` in `tools/bhoomtv/rules.j
 - YRF Music Nepal
 - YYZ TV
 - Zee Action
-- Zee Cine Classic
 - Zee Cinema HD APAC
 - Zee Cinema ME - Geo Lock
 - Zee Comedy Nation
 - Zee Dil Se
 - Zee Horror Nights
-- Zee Madhya Pradesh Chhattisgarh
 - Zee South Flix
 - Zee TV HD APAC
 - Zee TV HD DE
@@ -531,7 +526,7 @@ Fix a missing guide by adding the channel to `epg.ids` in `tools/bhoomtv/rules.j
 
 </details>
 
-<details><summary>Kannada (27)</summary>
+<details><summary>Kannada (28)</summary>
 
 - Amogha TV
 - C TV News
@@ -539,13 +534,14 @@ Fix a missing guide by adding the channel to `epg.ids` in `tools/bhoomtv/rules.j
 - E News TV
 - Freedom TV Kannada
 - Guarantee News
-- Hoysala TV Kannada
 - JK TV Kannada
 - Janataa TV Kannada
 - Kadamba TV
 - Kalki Channel
+- Karnataka News Beat
 - MM TV
 - Media TV
+- Music Beats Kannada
 - NKR TV Kannada
 - Nam City TV
 - Namma Bengaluru
@@ -563,7 +559,7 @@ Fix a missing guide by adding the channel to `epg.ids` in `tools/bhoomtv/rules.j
 
 </details>
 
-<details><summary>Malayalam (67)</summary>
+<details><summary>Malayalam (70)</summary>
 
 - 24 News
 - Anand TV (United Kingdom)
@@ -586,6 +582,7 @@ Fix a missing guide by adding the channel to `epg.ids` in `tools/bhoomtv/rules.j
 - Garshom TV
 - Harvest TV
 - Harvest TV Keralam
+- K7 Keralam
 - KCN Kasaragod
 - KVTV
 - Kairali Arabia
@@ -615,7 +612,9 @@ Fix a missing guide by adding the channel to `epg.ids` in `tools/bhoomtv/rules.j
 - Network Payyanur
 - New Vision Mundakayam
 - News 18 Keralam
+- Periyar Vision
 - Potta-Divine TV USA
+- Powran TV
 - Pravasi Channel HD
 - Pulari TV
 - South Vision
@@ -645,7 +644,7 @@ Fix a missing guide by adding the channel to `epg.ids` in `tools/bhoomtv/rules.j
 
 </details>
 
-<details><summary>Nepali (19)</summary>
+<details><summary>Nepali (20)</summary>
 
 - Angel TV Nepal
 - Bagmati TV HD
@@ -654,6 +653,7 @@ Fix a missing guide by adding the channel to `epg.ids` in `tools/bhoomtv/rules.j
 - Himshikhar TV
 - Indigenous Television
 - Kantipur Max
+- Kantipur TV
 - Mithila Nepal TV
 - Mukundasen TV HD
 - National Gold HD TV
@@ -688,7 +688,7 @@ Fix a missing guide by adding the channel to `epg.ids` in `tools/bhoomtv/rules.j
 
 </details>
 
-<details><summary>Other (188)</summary>
+<details><summary>Other (190)</summary>
 
 - 4K Travel TV
 - 7S Music
@@ -713,13 +713,13 @@ Fix a missing guide by adding the channel to `epg.ids` in `tools/bhoomtv/rules.j
 - Babyfirst
 - Barbie And Friends
 - Battery POP
+- Bhakti Play
 - Brave Wilderness
 - Camp Spoopy
 - Car Chase
 - Cartoon TV
 - China Travel
 - Cocobi
-- Cold Case Files
 - Cricket Gold
 - Crime Cults Killers
 - Crime Scene TV
@@ -742,7 +742,6 @@ Fix a missing guide by adding the channel to `epg.ids` in `tools/bhoomtv/rules.j
 - Family Jr.
 - Fawesome Crime
 - Fear Factor
-- FilmRise True Crime
 - Filmrise Anime
 - Forensic Files
 - Gee TV Music
@@ -768,6 +767,7 @@ Fix a missing guide by adding the channel to `epg.ids` in `tools/bhoomtv/rules.j
 - Kids TV USA
 - Knowledge Kids
 - Kongsuni
+- LEGO Channel
 - Like Nastya
 - Lingo Toons TV
 - Little Stars Universe
@@ -785,8 +785,8 @@ Fix a missing guide by adding the channel to `epg.ids` in `tools/bhoomtv/rules.j
 - Moonbug
 - Mr.Bean
 - My Little Pony
+- NH Namo
 - Naruto
-- Nascar
 - National Geographic
 - Nature Time
 - Nature Time - Stream
@@ -812,6 +812,7 @@ Fix a missing guide by adding the channel to `epg.ids` in `tools/bhoomtv/rules.j
 - Retro Crush Anime
 - Rev and Roll
 - Robocar Poli
+- Roja Movies
 - Saga Hits HD
 - Sailor Moon
 - Salvation TV
@@ -838,7 +839,6 @@ Fix a missing guide by adding the channel to `epg.ids` in `tools/bhoomtv/rules.j
 - Thalaivar Hits
 - The Cube
 - The FBI Files
-- The Jack Hanna Channel
 - The Sorry Girls TV
 - Tiny POP
 - Tobot
@@ -863,6 +863,8 @@ Fix a missing guide by adding the channel to `epg.ids` in `tools/bhoomtv/rules.j
 - Unsolved Mysteries
 - VV Music
 - Valam Dayro TV
+- Vedant Swar Shree
+- Vinodam HD
 - Watch Mojo
 - Watchit Kid!
 - Weather Spy
@@ -881,7 +883,7 @@ Fix a missing guide by adding the channel to `epg.ids` in `tools/bhoomtv/rules.j
 
 </details>
 
-<details><summary>Punjabi (52)</summary>
+<details><summary>Punjabi (54)</summary>
 
 - 5AAB TV
 - 7x Punjabi TV
@@ -893,6 +895,7 @@ Fix a missing guide by adding the channel to `epg.ids` in `tools/bhoomtv/rules.j
 - Chardikla Gurbaani TV
 - Chardikla Time TV North America
 - D5 Punjabiz TV
+- Daily Post TV
 - Des Pardes TV
 - Divya Bhajan
 - Dukh Nivaran
@@ -916,6 +919,7 @@ Fix a missing guide by adding the channel to `epg.ids` in `tools/bhoomtv/rules.j
 - Namdhari TV
 - PTC Punjabi Canada
 - Panjab TV
+- Pankh
 - Parvasi TV HD
 - Pitaara Comedy
 - Punjabi Shorts
@@ -959,13 +963,15 @@ Fix a missing guide by adding the channel to `epg.ids` in `tools/bhoomtv/rules.j
 
 </details>
 
-<details><summary>Tamil (150)</summary>
+<details><summary>Tamil (155)</summary>
 
 - 7 Green 4K
 - 7Star Television
 - A1 Media News
+- ATN TV
 - Aadhavan TV
 - Aadhavan Tamil TV
+- Aadvik TV
 - Aalayam TV
 - Aaron TV
 - Aaryaa TV
@@ -982,7 +988,6 @@ Fix a missing guide by adding the channel to `epg.ids` in `tools/bhoomtv/rules.j
 - Annai TV
 - Annai TV Thoothukudi
 - Anu TV
-- Apple TV Marthandam
 - Archana TV
 - Arighni TV
 - Arputhar Yesu TV
@@ -993,19 +998,21 @@ Fix a missing guide by adding the channel to `epg.ids` in `tools/bhoomtv/rules.j
 - Bright Simrose TV
 - Chithiram TV
 - Darshan TV
+- Devi TV
 - Dharani TV
 - Dheeran TV
 - Duresh TV
 - EET TV
+- Eagle TV
 - Emperor TV
 - Eye TV HD
 - Eye Tamil
 - Fort Channels
 - Gem TV
-- Gopuram TV
 - Hansitha TV
 - Harin TV
 - Hebron TV
+- IBC Bakthi
 - IBC Tamil
 - Idhayam TV
 - Irattaipaathai TV
@@ -1026,11 +1033,13 @@ Fix a missing guide by adding the channel to `epg.ids` in `tools/bhoomtv/rules.j
 - MM TV Valliyur
 - MNadu News
 - MS Mathan TV
+- MTV Chennai
 - Maa TV Tirunelveli
+- Madurai Arasi TV
 - Mahimai TV
 - Manasu TV
 - Mangalam TV Tirunelveli
-- Mathan TV
+- Maniway TV
 - Mathi TV
 - Mei Alai TV
 - NDTV Good Times
@@ -1050,21 +1059,21 @@ Fix a missing guide by adding the channel to `epg.ids` in `tools/bhoomtv/rules.j
 - Punnagai Desam TV
 - Puthiya Thalaimurai Express
 - RK TV Tenkasi
-- Raagam TV
 - Ragam TV
 - Raja TV Valliyur
 - Retro TV
 - Right TV
 - Rock TV
+- Roja TV
 - Roja TV Coimbatore
 - Ruhasha TV
 - S Media Puducherry
 - SS TV
+- SSS HD
 - Sailam TV
 - Sairam TV
 - Sana Plus HD
 - Sana TV HD
-- Sankara TV
 - Santhiya TV Kumbakonam
 - Sar TV
 - Sarvik TV
@@ -1082,14 +1091,13 @@ Fix a missing guide by adding the channel to `epg.ids` in `tools/bhoomtv/rules.j
 - Sri TV
 - Star Media
 - Subash TV Tenkasi
+- Suriya TV Tamil
 - Suriyan TV
 - TNSE Tamil
 - TOP TV
 - TTN TV
 - TV2 (Malaysia)
-- TVi HD
 - Tamil View TV
-- TamilVision-TV
 - Tamilan TV
 - Thaai TV
 - Thalaa TV
@@ -1109,6 +1117,7 @@ Fix a missing guide by adding the channel to `epg.ids` in `tools/bhoomtv/rules.j
 - Vidiyal TV
 - Vijay Takkar APAC
 - Village TV
+- Vinayaga TV
 - WE Baduga TV
 - WOW Kidz Tamil
 

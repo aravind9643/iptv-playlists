@@ -13,7 +13,9 @@ Every playlist starts with a `# Built <date> · N channels · N streams` line an
 
 - **Two TV guides** in `url-tvg` (iptv-epg.org + epgshare01) plus `tvg-id` tags, so TiviMate / Kodi show what's on now
 - **Channel logos**, best source first: [tv-logo/tv-logos](https://github.com/tv-logo/tv-logos) (transparent PNGs), the TV guides' own channel icons, [iptv-org](https://github.com/iptv-org/database); local channels none of those know get a square icon cut from the middle of the site's poster (stored in [`logos/bhoomtv/`](logos/bhoomtv/), needs `pip install pillow`). Force a logo with `logos.urls` in `rules.json`
-- **Each channel once** — of a channel's streams only the best one is kept: the fastest working one after a `--check` run
+- **Each channel once** — of a channel's streams only the best one is kept: HD (720p+) when it starts within 4 s, otherwise the fastest working one
+- **Fixed channel numbers** (`tvg-chno`): every channel keeps its number for good (Telugu 1001+, then 1000 per language), stored in `tools/bhoomtv/channel-numbers.json`
+- **`hide.txt`**: channels you never want to see — one name per line, removed from every playlist
 - **Channel numbers** (`tvg-chno`) in `my-favorites.m3u`, in the order of `favorites.txt`
 
 The playlists are **refreshed automatically every day** — and whenever a new raw download, `favorites.txt` or `rules.json` is pushed — by a GitHub Action (dead streams removed, stats updated);
@@ -37,8 +39,8 @@ put at the top of their language group.
 <!-- STATS:bhoomtv -->
 | Playlist | Channels | Streams | Groups | Built | Link for IPTV apps |
 |---|---:|---:|---:|---|---|
-| [`all-channels-by-language.m3u`](playlists/bhoomtv/all-channels-by-language.m3u) | 1558 | 1558 | 17 | 2026-12-09 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/all-channels-by-language.m3u` |
-| [`my-favorites.m3u`](playlists/bhoomtv/my-favorites.m3u) | 33 | 33 | 6 | 2026-12-09 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/my-favorites.m3u` |
+| [`all-channels-by-language.m3u`](playlists/bhoomtv/all-channels-by-language.m3u) | 1582 | 1582 | 17 | 2026-12-09 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/all-channels-by-language.m3u` |
+| [`my-favorites.m3u`](playlists/bhoomtv/my-favorites.m3u) | 31 | 31 | 6 | 2026-12-09 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/my-favorites.m3u` |
 <!-- /STATS:bhoomtv -->
 
 | Playlist | What's in it |
@@ -53,22 +55,22 @@ put at the top of their language group.
 <!-- LANGUAGES:bhoomtv -->
 | Language | Channels | Streams | Link for IPTV apps |
 |---|---:|---:|---|
-| Bengali | 38 | 38 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/languages/bengali.m3u` |
+| Bengali | 40 | 40 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/languages/bengali.m3u` |
 | Bhojpuri | 11 | 11 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/languages/bhojpuri.m3u` |
-| English | 204 | 204 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/languages/english.m3u` |
-| Gujarati | 25 | 25 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/languages/gujarati.m3u` |
-| Hindi | 373 | 373 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/languages/hindi.m3u` |
-| Kannada | 50 | 50 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/languages/kannada.m3u` |
-| Malayalam | 98 | 98 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/languages/malayalam.m3u` |
+| English | 198 | 198 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/languages/english.m3u` |
+| Gujarati | 24 | 24 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/languages/gujarati.m3u` |
+| Hindi | 379 | 379 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/languages/hindi.m3u` |
+| Kannada | 51 | 51 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/languages/kannada.m3u` |
+| Malayalam | 102 | 102 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/languages/malayalam.m3u` |
 | Marathi | 25 | 25 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/languages/marathi.m3u` |
-| Nepali | 23 | 23 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/languages/nepali.m3u` |
+| Nepali | 24 | 24 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/languages/nepali.m3u` |
 | Odia | 25 | 25 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/languages/odia.m3u` |
-| Punjabi | 79 | 79 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/languages/punjabi.m3u` |
+| Punjabi | 81 | 81 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/languages/punjabi.m3u` |
 | Sinhala | 10 | 10 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/languages/sinhala.m3u` |
-| Tamil | 202 | 202 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/languages/tamil.m3u` |
-| Telugu-Movies | 14 | 14 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/languages/telugu-movies.m3u` |
-| Telugu-News | 42 | 42 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/languages/telugu-news.m3u` |
-| Telugu | 142 | 142 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/languages/telugu.m3u` |
+| Tamil | 210 | 210 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/languages/tamil.m3u` |
+| Telugu-Movies | 13 | 13 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/languages/telugu-movies.m3u` |
+| Telugu-News | 44 | 44 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/languages/telugu-news.m3u` |
+| Telugu | 146 | 146 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/languages/telugu.m3u` |
 <!-- /LANGUAGES:bhoomtv -->
 
 **Reports** (updated by every rebuild, in [`reports/bhoomtv/`](reports/bhoomtv/))
@@ -77,6 +79,8 @@ put at the top of their language group.
 |---|---|
 | [`history.md`](reports/bhoomtv/history.md) | Channels, streams and dead streams removed per daily check — is the source getting worse? |
 | [`changes.md`](reports/bhoomtv/changes.md) | Channels added / removed by the last rebuild (also the text of each GitHub release) |
+| [`renamed-channels.md`](reports/bhoomtv/renamed-channels.md) | Channels whose stream looks like another channel (e.g. "Tollywood Plus" = Gemini TV) — add confirmed ones to `renames` in `rules.json` |
+| [`possible-duplicates.md`](reports/bhoomtv/possible-duplicates.md) | Channels that may be one channel under two names — merge with `renames` |
 | [`logo-check.md`](reports/bhoomtv/logo-check.md) | Logos found through a shortened name, with thumbnails — glance through for wrong ones |
 | [`epg-coverage.md`](reports/bhoomtv/epg-coverage.md) | Channels still missing a TV guide or logo — fix them in `rules.json` |
 | [`hidden-channels.txt`](reports/bhoomtv/hidden-channels.txt) | Channels hidden because no stream played in the last check (they return automatically) |

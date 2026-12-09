@@ -1,48 +1,50 @@
 #EXTM3U url-tvg="https://iptv-epg.org/files/epg-in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz"
-# Built 2026-12-09 · 23 channels · 23 streams · 1 groups · cut from all-channels-by-language.m3u
-#EXTINF:-1 tvg-name="Bagmati TV HD" tvg-logo="https://i.imgur.com/2K6qEvh.jpg" group-title="Nepali",Bagmati TV HD
+# Built 2026-12-09 · 24 channels · 24 streams · 1 groups · cut from all-channels-by-language.m3u
+#EXTINF:-1 tvg-chno="13001" tvg-name="Bagmati TV HD" tvg-logo="https://i.imgur.com/2K6qEvh.jpg" group-title="Nepali",Bagmati TV HD
 https://webott.viatv.com.np/v0t1/BagmatiTv.stream/playlist.m3u8
-#EXTINF:-1 tvg-name="Capital TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-arab-emirates/capital-tv-ae.png" group-title="Nepali",Capital TV
+#EXTINF:-1 tvg-chno="13002" tvg-name="Capital TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-arab-emirates/capital-tv-ae.png" group-title="Nepali",Capital TV
 https://webott.viatv.com.np/v0t1/CapitalTv.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="Global.India.in" tvg-name="Global TV HD" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/channel/52edc3d41022a89282c9a1a86ffcba2e.png" group-title="Nepali",Global TV HD
+#EXTINF:-1 tvg-id="Global.India.in" tvg-chno="13003" tvg-name="Global TV HD" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/channel/52edc3d41022a89282c9a1a86ffcba2e.png" group-title="Nepali",Global TV HD
 https://webott.viatv.com.np/v0t1/GlobalTv.stream/playlist.m3u8
-#EXTINF:-1 tvg-name="Himshikhar TV" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/himshikhar-tv-e1aa95d7.jpg" group-title="Nepali",Himshikhar TV
+#EXTINF:-1 tvg-chno="13004" tvg-name="Himshikhar TV" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/himshikhar-tv-e1aa95d7.jpg" group-title="Nepali",Himshikhar TV
 https://webott.viatv.com.np/v0t1/HimshikharTv.stream/playlist.m3u8
-#EXTINF:-1 tvg-name="Indigenous Television" tvg-logo="https://i.ibb.co/2MByL1X/indigenous-television.png" group-title="Nepali",Indigenous Television
+#EXTINF:-1 tvg-chno="13005" tvg-name="Indigenous Television" tvg-logo="https://i.ibb.co/2MByL1X/indigenous-television.png" group-title="Nepali",Indigenous Television
 https://np.truestreamz.com/broadcaster/INDIGENOUSmob.stream/playlist.m3u8
-#EXTINF:-1 tvg-name="Mithila Nepal TV" tvg-logo="https://i.ibb.co/CWn3fH9/1689333550464.jpg" group-title="Nepali",Mithila Nepal TV
+#EXTINF:-1 tvg-chno="13006" tvg-name="Kantipur TV" tvg-logo="https://i.imgur.com/HEVo2Gc.png" group-title="Nepali",Kantipur TV
+https://ktvhdsg.ekantipur.com:8443/high_quality_85840165/hd/playlist.m3u8
+#EXTINF:-1 tvg-chno="13007" tvg-name="Mithila Nepal TV" tvg-logo="https://i.ibb.co/CWn3fH9/1689333550464.jpg" group-title="Nepali",Mithila Nepal TV
 http://150.107.205.212:1935/live/mithila/playlist.m3u8?DVR=
-#EXTINF:-1 tvg-name="Mukundasen TV HD" tvg-logo="https://i.imgur.com/rgozXd6.jpeg" group-title="Nepali",Mukundasen TV HD
+#EXTINF:-1 tvg-chno="13008" tvg-name="Mukundasen TV HD" tvg-logo="https://i.imgur.com/rgozXd6.jpeg" group-title="Nepali",Mukundasen TV HD
 https://webott.viatv.com.np/v0t1/Mukundasen.stream/playlist.m3u8
-#EXTINF:-1 tvg-name="National Gold HD TV" tvg-logo="https://i.imgur.com/p0Wwf20.jpg" group-title="Nepali",National Gold HD TV
+#EXTINF:-1 tvg-chno="13009" tvg-name="National Gold HD TV" tvg-logo="https://i.imgur.com/p0Wwf20.jpg" group-title="Nepali",National Gold HD TV
 https://webott.viatv.com.np/v0t1/NationalGoldTv.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="Nepal1.in" tvg-name="Nepal 1" tvg-logo="https://iptv-epg.org/images/Rp72EWHC_0IIAownZwWOgY9zR7GQCz7QA4jy1v0b0QUZICjrcXxvyR4GJhq7w84nvNi4A9fxAkYBhiRT0gUj5WdRNFFGvx6o6dQeRN5v" group-title="Nepali",Nepal 1
+#EXTINF:-1 tvg-id="Nepal1.in" tvg-chno="13010" tvg-name="Nepal 1" tvg-logo="https://iptv-epg.org/images/Rp72EWHC_0IIAownZwWOgY9zR7GQCz7QA4jy1v0b0QUZICjrcXxvyR4GJhq7w84nvNi4A9fxAkYBhiRT0gUj5WdRNFFGvx6o6dQeRN5v" group-title="Nepali",Nepal 1
 https://cdn.pishow.tv/ott/live/1490/master.m3u8
-#EXTINF:-1 tvg-id="Nepal.one.in" tvg-name="Nepal One" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/channel/703135cacddcfdf92cffd3f6bf96d10a.png" group-title="Nepali",Nepal One
+#EXTINF:-1 tvg-id="Nepal.one.in" tvg-chno="13011" tvg-name="Nepal One" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/channel/703135cacddcfdf92cffd3f6bf96d10a.png" group-title="Nepali",Nepal One
 https://d1msejlow1t3l4.cloudfront.net/fta/nepal1/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
-#EXTINF:-1 tvg-name="Omkar TV" tvg-logo="https://i.imgur.com/bM8JWGu.jpg" group-title="Nepali",Omkar TV
+#EXTINF:-1 tvg-chno="13012" tvg-name="Omkar TV" tvg-logo="https://i.imgur.com/bM8JWGu.jpg" group-title="Nepali",Omkar TV
 https://webott.viatv.com.np/v0t1/OmkarTv.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="PublicTV.in" tvg-name="Public 4K TV HD" tvg-logo="https://iptv-epg.org/images/NGCpMOd7MrV5QSHZWgKP6CP9ip5L98wQjnRJnmE64Y-LqFMv4KE7VpazS6YdCK1ceUUfLug67KwN2qWak5YLjlECxS_1SM8IRwJrrsVVlY0" group-title="Nepali",Public 4K TV HD
+#EXTINF:-1 tvg-id="PublicTV.in" tvg-chno="13013" tvg-name="Public 4K TV HD" tvg-logo="https://iptv-epg.org/images/NGCpMOd7MrV5QSHZWgKP6CP9ip5L98wQjnRJnmE64Y-LqFMv4KE7VpazS6YdCK1ceUUfLug67KwN2qWak5YLjlECxS_1SM8IRwJrrsVVlY0" group-title="Nepali",Public 4K TV HD
 http://103.180.240.141:8080/hls/main1/playlist.m3u8
-#EXTINF:-1 tvg-name="Public TV Nepal" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/public-tv-nepal-e332e0d4.jpg" group-title="Nepali",Public TV Nepal
+#EXTINF:-1 tvg-chno="13014" tvg-name="Public TV Nepal" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/public-tv-nepal-e332e0d4.jpg" group-title="Nepali",Public TV Nepal
 https://webott.viatv.com.np/v0t1/PublicTV.stream/playlist.m3u8
-#EXTINF:-1 tvg-name="Ray TV HD" tvg-logo="https://i.ibb.co/HpXHd5bQ/Ray-TV-HD.png" group-title="Nepali",Ray TV HD
+#EXTINF:-1 tvg-chno="13015" tvg-name="Ray TV HD" tvg-logo="https://i.ibb.co/HpXHd5bQ/Ray-TV-HD.png" group-title="Nepali",Ray TV HD
 https://webott.viatv.com.np/v0t1/RayTv.stream/playlist.m3u8
-#EXTINF:-1 tvg-name="Sagarmatha TV" tvg-logo="https://i.imgur.com/obyyTtm.png" group-title="Nepali",Sagarmatha TV
+#EXTINF:-1 tvg-chno="13016" tvg-name="Sagarmatha TV" tvg-logo="https://i.imgur.com/obyyTtm.png" group-title="Nepali",Sagarmatha TV
 https://webott.viatv.com.np/v0t1/Sagarmatha.stream/playlist.m3u8
-#EXTINF:-1 tvg-name="Seven Star 4K TV" tvg-logo="https://i.imgur.com/JlCPjI7.jpeg" group-title="Nepali",Seven Star 4K TV
+#EXTINF:-1 tvg-chno="13017" tvg-name="Seven Star 4K TV" tvg-logo="https://i.imgur.com/JlCPjI7.jpeg" group-title="Nepali",Seven Star 4K TV
 https://webott.viatv.com.np/v0t1/7star.stream/playlist.m3u8
-#EXTINF:-1 tvg-name="Suryodaya TV HD" tvg-logo="https://i.imgur.com/KHAFXJv.png" group-title="Nepali",Suryodaya TV HD
+#EXTINF:-1 tvg-chno="13018" tvg-name="Suryodaya TV HD" tvg-logo="https://i.imgur.com/KHAFXJv.png" group-title="Nepali",Suryodaya TV HD
 https://webott.viatv.com.np/v0t1/SuryadayaTv.stream/playlist.m3u8
-#EXTINF:-1 tvg-name="TV Today HD" tvg-logo="https://i.imgur.com/CqO9Sn0.png" group-title="Nepali",TV Today HD
+#EXTINF:-1 tvg-chno="13019" tvg-name="TV Today HD" tvg-logo="https://i.imgur.com/CqO9Sn0.png" group-title="Nepali",TV Today HD
 https://webott.viatv.com.np/v0t1/Tvtoday.stream/playlist.m3u8
-#EXTINF:-1 tvg-name="TV Today Janakpur" tvg-logo="https://i.ibb.co/Gf9VH1VN/TV-Today-Janakpur.png" group-title="Nepali",TV Today Janakpur
+#EXTINF:-1 tvg-chno="13020" tvg-name="TV Today Janakpur" tvg-logo="https://i.ibb.co/Gf9VH1VN/TV-Today-Janakpur.png" group-title="Nepali",TV Today Janakpur
 https://tvtoday.rpmc.com.np/hls/bipashatech/1_2/index.m3u8
-#EXTINF:-1 tvg-name="Zee Nepal TV" tvg-logo="https://i.imgur.com/TKe35fJ.png" group-title="Nepali",Zee Nepal TV
+#EXTINF:-1 tvg-chno="13021" tvg-name="Zee Nepal TV" tvg-logo="https://i.imgur.com/TKe35fJ.png" group-title="Nepali",Zee Nepal TV
 https://webott.viatv.com.np/v0t1/ZeeNepalTv.stream/playlist.m3u8
-#EXTINF:-1 tvg-name="Kantipur Max" tvg-logo="https://i.imgur.com/EZUyzhG.jpg" group-title="Nepali",Kantipur Max [Geo]
+#EXTINF:-1 tvg-chno="13022" tvg-name="Kantipur Max" tvg-logo="https://i.imgur.com/EZUyzhG.jpg" group-title="Nepali",Kantipur Max [Geo]
 https://ktvhdsg.ekantipur.com:8443/ktvmax2025/match2/playlist.m3u8
-#EXTINF:-1 tvg-name="Angel TV Nepal" tvg-logo="https://i.imgur.com/qKLEGU7.png" group-title="Nepali",Angel TV Nepal
+#EXTINF:-1 tvg-chno="13023" tvg-name="Angel TV Nepal" tvg-logo="https://i.imgur.com/qKLEGU7.png" group-title="Nepali",Angel TV Nepal
 https://janya-digimix.akamaized.net/vglive-sk-109639/nepali/ngrp:angelnepali_all/playlist.m3u8
-#EXTINF:-1 tvg-name="Divya Darshan TV" tvg-logo="https://i.ibb.co/WWn5gFnp/Divya-Darshan-TV-HD.png" group-title="Nepali",Divya Darshan TV
-http://live.divyadarshantv.com/hls/stream.m3u8
+#EXTINF:-1 tvg-chno="13024" tvg-name="Divya Darshan TV" tvg-logo="https://i.ibb.co/WWn5gFnp/Divya-Darshan-TV-HD.png" group-title="Nepali",Divya Darshan TV
+https://live.divyadarshantv.com/hls/0/stream.m3u8

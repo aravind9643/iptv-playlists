@@ -20,6 +20,8 @@ import epg  # noqa: E402
 import logos  # noqa: E402
 import iptv_org  # noqa: E402
 import poster_logos  # noqa: E402
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import channel_audit  # noqa: E402
 
 RULES = json.load(open(os.path.join(HERE, "rules.json"), encoding="utf-8"))
 LANGS, GENRES = RULES["languages"], RULES["genres"]
@@ -201,6 +203,18 @@ def main(argv):
             for e, geo in streams:
                 title = name + (" [Geo]" if geo else "")
                 out.append(m3u.Entry(title, e.url, {"tvg-id": tvg_id or "", "tvg-name": name, "tvg-logo": logo, "group-title": group}))
+
+    audit_streams, audit_ids = [], []
+    for key in groups:
+        for name, streams in groups[key].items():
+            own_urls = [e.url for e, _ in streams if not e.attrs.get("x-source")]
+            if own_urls:
+                audit_streams.append((key, name, own_urls))
+    for e in out:
+        audit_ids.append((e.group, e.name, e.attrs.get("tvg-id", "")))
+    audit_ids = list(dict.fromkeys(audit_ids))
+    print(f"Audit: {channel_audit.renamed(audit_streams)} possibly renamed channels, "
+          f"{channel_audit.duplicates(audit_ids)} possible duplicates (reports/bhoomtv/)")
 
     if to_check:
         os.makedirs(os.path.join(ROOT, "reports", "bhoomtv"), exist_ok=True)

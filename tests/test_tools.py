@@ -165,5 +165,22 @@ class IptvOrgAndSpelling(unittest.TestCase):
         self.assertNotIn("news", epg._variants("Star News"))      # generic leftovers are never used
 
 
+class NumbersAndHide(unittest.TestCase):
+    def test_numbers_are_stable_and_per_language(self):
+        spec = importlib.util.spec_from_file_location("upd", os.path.join(ROOT, "tools", "bhoomtv", "update-playlists.py"))
+        upd = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(upd)
+        with tempfile.TemporaryDirectory() as d:
+            upd.NUMBERS = os.path.join(d, "n.json")
+            es = [m3u.Entry("A", "u1", {"tvg-name": "A", "group-title": "Telugu"}),
+                  m3u.Entry("B", "u2", {"tvg-name": "B", "group-title": "Tamil"})]
+            first = [e.attrs["tvg-chno"] for e in upd.number_channels(es)]
+            self.assertEqual(first[0], "1001")
+            es2 = [m3u.Entry("C", "u3", {"tvg-name": "C", "group-title": "Telugu"})] + es
+            again = {e.name: e.attrs["tvg-chno"] for e in upd.number_channels(es2)}
+            self.assertEqual((again["A"], again["B"]), tuple(first))
+            self.assertEqual(again["C"], "1002")
+
+
 if __name__ == "__main__":
     unittest.main()

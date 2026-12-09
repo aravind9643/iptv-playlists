@@ -1,86 +1,56 @@
 # Changes since the previous build
 
-1529 channels now · **32 added** · **54 removed**
+1554 channels now · **57 added** · **32 removed**
 
 ## Added
-- Anjali TV
-- Apna Punjab TV
-- BCN Channel
-- BHI Channel
-- Bhakti Dhara
-- CBC News
-- Cinemax
-- Cold Case Files
-- Divine TV
-- FilmRise True Crime
-- Gee TV
-- Horror by ALTER
-- Hyder TV
-- Jayam TV Namakkal
-- Laxmi TV Gujarati
-- Lokshahi News
-- Mango (India)
-- Movies Now HD
-- Mr. Beast
-- Namma Bengaluru
-- Nascar
-- OuterSphere by Lionsgate
-- Prime Asia HD
-- Rana Cable Movie
-- SS TV
-- SSLC Gold
-- Sankara TV
-- Sony Entertainment Television HD
-- TVi HD
-- The Jack Hanna Channel
-- VRM Media
-- Zodiak TV
-
-## Removed
+- 9 Plus News
 - A1TV Telugu
 - ATN TV
 - Aadvik TV
+- Asian News
 - Bangla Plus HD
+- Bhakthi Siri TV
 - Bhakti Play
+- Bhakti Sagar
 - Bollywood Movies
-- CTN
+- CVR English
 - Channel Win
 - Daily Post TV
 - Devi Cable Channel
 - Devi Kathalu
 - Devi TV
-- Drisya News Pala
+- ETV Andhra Pradesh
+- Eagle TV
 - Firstpost
 - Hosanna TV Hindi
 - IBC Bakthi
-- Ishwar Bhakti TV
+- K7 Keralam
 - KTV Folk
 - KTV Hollywood
 - Kantipur TV
 - Karnataka News Beat
 - LEGO Channel
 - Laughter Shots
-- Lionsgate Network
+- MTV Chennai
 - Madurai Arasi TV
 - Maniway TV
-- Moon TV HD
-- Mullai TV
 - Music Beats Kannada
 - NH Namo
 - News Hour
 - News Leader
+- Only Bharat
 - Pankh
 - Periyar Vision
 - Powervision TV
 - Powran TV
 - Prime TV
-- Raga TV
 - Roja Movies
 - Roja TV
 - SSS HD
-- Shreyas TV
+- Sadhna News Madhya Pradesh/Chhattisgarh
 - Suriya TV Tamil
 - TNP News
+- TS9 News Telugu
 - TV7 National
 - Travelxp HD
 - Trishul Broadcasting Network
@@ -89,6 +59,39 @@
 - Vedant Swar Shree
 - Vinayaga TV
 - Vinodam HD
-- Vistaar News
 - Zillar Barta News
+
+## Removed
+- Anand TV (India)
+- Apple TV Marthandam
+- Bharat AtoZ
+- CBC News
+- CVR News English
+- Cnews Bharat
+- Cold Case Files
+- Darshan 24
+- ETV AP
+- ETV Cinema
+- ETV Plus
+- FilmRise True Crime
+- Gopuram TV
+- Horror by ALTER
+- Hoysala TV Kannada
+- Hyder TV
+- KBP Times
+- Laxmi TV Gujarati
+- Mathan TV
+- Movies Now HD
+- Mr. Beast
+- Music EDM
+- Music Rising
+- Nascar
+- OuterSphere by Lionsgate
+- Raagam TV
+- SVBC
+- TVi HD
+- TamilVision-TV
+- The Jack Hanna Channel
+- Tirumala HD
+- Zee Cinema HD
 

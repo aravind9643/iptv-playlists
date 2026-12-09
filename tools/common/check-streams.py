@@ -59,12 +59,18 @@ def _first_uri(text, base):
     return None
 
 
-def _hls_plays(text, base, timeout):
+HEIGHT = {}       # stream url -> best picture height its HLS manifest offers (1080, 720...)
+
+
+def _hls_plays(text, base, timeout, base_url=None):
     """Follow an HLS manifest down to its first video segment: a manifest that answers but whose
     variant or segments are gone (very common) is reported as broken instead of ok."""
     for _ in range(3):                                   # master -> media playlist (-> nested master)
         if "#EXT-X-STREAM-INF" not in text:
             break
+        heights = [int(h) for h in re.findall(r"RESOLUTION=\d+x(\d+)", text)]
+        if heights:
+            HEIGHT[base_url[0]] = max(HEIGHT.get(base_url[0], 0), max(heights))
         uri = _first_uri(text, base)
         if not uri:
             return "no variant"
@@ -91,7 +97,7 @@ def probe(url, timeout, deep=True):
             return "unknown", "not a stream (" + (ctype or "unknown type") + ")"
         if is_hls and deep:
             try:
-                problem = _hls_plays(text, final, timeout)
+                problem = _hls_plays(text, final, timeout, [url])
             except urllib.error.HTTPError as e:
                 problem = f"segment HTTP {e.code}"
             except Exception as e:
@@ -169,7 +175,9 @@ def main():
     def best_first(e):
         status, why = results[e.url]
         ms = int(why[:-2]) if status == "ok" and why.endswith("ms") else 10**9
-        return (first_pos[(e.group, e.name)], {"ok": 0, "blocked": 1}.get(status, 2), ms)
+        # HD (720p+) first when it starts reasonably fast; otherwise the fastest stream
+        hd = HEIGHT.get(e.url, 0) >= 720 and ms <= 4000
+        return (first_pos[(e.group, e.name)], {"ok": 0, "blocked": 1}.get(status, 2), not hd, ms)
     keep.sort(key=best_first)
 
     tally = defaultdict(int)

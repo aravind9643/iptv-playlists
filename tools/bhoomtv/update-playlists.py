@@ -54,6 +54,46 @@ def favourites_first(entries):
     return [k[-1] for k in sorted(keyed, key=lambda k: k[:3])]
 
 
+NUMBERS = os.path.join(HERE, "channel-numbers.json")
+HIDE = os.path.join(ROOT, "hide.txt")
+
+
+def hide_unwanted(entries):
+    """Drop channels listed in hide.txt (one name per line, # comments)."""
+    if not os.path.exists(HIDE):
+        return entries
+    with open(HIDE, encoding="utf-8") as f:
+        names = {m3u.norm(l) for l in (x.strip() for x in f) if l and not l.startswith("#")}
+    kept = [e for e in entries if m3u.norm(e.name) not in names]
+    print(f"hide.txt: {len(entries) - len(kept)} channels hidden")
+    return kept
+
+
+def number_channels(entries):
+    """Give every channel a fixed number (tvg-chno), kept in channel-numbers.json so it never changes:
+    each language has its own block of 1000 (Telugu 1001+, then the others in rules.json order, Other last)."""
+    import json
+    rules = json.load(open(os.path.join(HERE, "rules.json"), encoding="utf-8"))
+    pref = rules.get("preferred_language")
+    langs = [pref] + [l for l in rules["languages"] if l != pref]
+    numbers = json.load(open(NUMBERS, encoding="utf-8")) if os.path.exists(NUMBERS) else {}
+    used = set(numbers.values())
+    for e in entries:
+        key = f"{e.group}|{e.name}"
+        if key not in numbers:
+            block = (langs.index(e.group) + 1 if e.group in langs else len(langs) + 1) * 1000
+            n = block + 1
+            while n in used:
+                n += 1
+            numbers[key] = n
+            used.add(n)
+        e.attrs["tvg-chno"] = str(numbers[key])
+    with open(NUMBERS, "w", encoding="utf-8", newline=chr(10)) as f:
+        json.dump(dict(sorted(numbers.items(), key=lambda kv: kv[1])), f, ensure_ascii=False, indent=0)
+        f.write(chr(10))
+    return entries
+
+
 def genre_playlists(header, entries):
     import json
     path = os.path.join(ROOT, "tools", ".cache", "bhoomtv-genres.json")
@@ -131,7 +171,7 @@ def main():
         m3u.write(ALL, entries, header, [m3u.stamp(entries, " · first stream per channel (not checked)")])
 
     header, entries = m3u.read(ALL)
-    entries = favourites_first(entries)
+    entries = number_channels(favourites_first(hide_unwanted(entries)))
     with open(ALL, encoding="utf-8") as f:
         comments = [l[2:].rstrip() for l in f if l.startswith("# ")]
     m3u.write(ALL, entries, header, comments)

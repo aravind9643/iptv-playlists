@@ -1,0 +1,5 @@
+# Channels you never want to see -> removed from every playlist (all, languages, favourites).
+#
+# One channel name per line, as it appears in the playlist (case and punctuation don't matter).
+# Lines starting with # are ignored. Example:
+# Shop CJ

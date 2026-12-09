@@ -1,52 +1,52 @@
 #EXTM3U url-tvg="https://iptv-epg.org/files/epg-in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz"
 # Built 2026-12-09 · 25 channels · 25 streams · 1 groups · cut from all-channels-by-language.m3u
-#EXTINF:-1 tvg-id="Argus.News.in" tvg-name="Argus News" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/channel/2a528eea94b04bd259d9b9ccc846e66f.png" group-title="Odia",Argus News
+#EXTINF:-1 tvg-id="Argus.News.in" tvg-chno="10001" tvg-name="Argus News" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/channel/2a528eea94b04bd259d9b9ccc846e66f.png" group-title="Odia",Argus News
 https://d1msejlow1t3l4.cloudfront.net/fta/argusnews/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
-#EXTINF:-1 tvg-id="KanakNews.in" tvg-name="Kanak News" tvg-logo="https://iptv-epg.org/images/i60P5dqMEjh3MtUlHVuwg8AX2qRYWm0D6UcEF_UfkfjAi9AfYXCMB2J4acYvy2CsFFgOEF-vVrg9vghLYA1vkqyQ5S6iyoDzRfEka19oikr0" group-title="Odia",Kanak News
+#EXTINF:-1 tvg-id="KanakNews.in" tvg-chno="10002" tvg-name="Kanak News" tvg-logo="https://iptv-epg.org/images/i60P5dqMEjh3MtUlHVuwg8AX2qRYWm0D6UcEF_UfkfjAi9AfYXCMB2J4acYvy2CsFFgOEF-vVrg9vghLYA1vkqyQ5S6iyoDzRfEka19oikr0" group-title="Odia",Kanak News
 https://d1msejlow1t3l4.cloudfront.net/fta/kanaknews/playlist.m3u8
-#EXTINF:-1 tvg-id="News.18.India.in" tvg-name="News18 Odia" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/channel/b0ec63c158e0eff10054a8209158e471.png" group-title="Odia",News18 Odia
+#EXTINF:-1 tvg-id="News.18.India.in" tvg-chno="10003" tvg-name="News18 Odia" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/channel/b0ec63c158e0eff10054a8209158e471.png" group-title="Odia",News18 Odia
 https://n18syndication.akamaized.net/bpk-tv/News18_Odia_NW18_MOB/output01/master.m3u8
-#EXTINF:-1 tvg-id="Prameya.News.7.in" tvg-name="Prameya News7" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/channel/d68049e76ce589e83d0414ae9b00b75a.png" group-title="Odia",Prameya News7
+#EXTINF:-1 tvg-id="Prameya.News.7.in" tvg-chno="10004" tvg-name="Prameya News7" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/channel/d68049e76ce589e83d0414ae9b00b75a.png" group-title="Odia",Prameya News7
 https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/7c8ab820-a4ad-4c48-b326-2d7bc6639cef/index.m3u8
-#EXTINF:-1 tvg-name="Alankar TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/alankar-tv-in.png" group-title="Odia",Alankar TV
+#EXTINF:-1 tvg-chno="10005" tvg-name="Alankar TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/alankar-tv-in.png" group-title="Odia",Alankar TV
 https://livetv.tarangplus.in/alankar-origin/live/playlist.m3u8
-#EXTINF:-1 tvg-name="Dainik Asha" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/dainik-asha-770815eb.jpg" group-title="Odia",Dainik Asha
+#EXTINF:-1 tvg-chno="10006" tvg-name="Dainik Asha" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/dainik-asha-770815eb.jpg" group-title="Odia",Dainik Asha
 https://live.ekamraott.com/da/da/video.m3u8
-#EXTINF:-1 tvg-id="DDOdia.in" tvg-name="DD Odia" tvg-logo="https://iptv-epg.org/images/0xnJPJIr-MvpqpFJX82xxYZxUn0trEiOZfY9g-pqa_mjBxb1jRsUFiamP2GRPQfoq_NwhV8k3fMW-2x6Iexft2zXfOH3kMUcLxdeCt8j" group-title="Odia",DD Odia
-https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/ef4ea632b77a480ebd77106968aa99a9/index.m3u8
-#EXTINF:-1 tvg-name="Ekamra Baiscope" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/ekamra-baiscope-ff0d9456.jpg" group-title="Odia",Ekamra Baiscope
+#EXTINF:-1 tvg-id="DDOdia.in" tvg-chno="10007" tvg-name="DD Odia" tvg-logo="https://iptv-epg.org/images/0xnJPJIr-MvpqpFJX82xxYZxUn0trEiOZfY9g-pqa_mjBxb1jRsUFiamP2GRPQfoq_NwhV8k3fMW-2x6Iexft2zXfOH3kMUcLxdeCt8j" group-title="Odia",DD Odia
+https://fta.ektv.in/live/384/master.m3u8
+#EXTINF:-1 tvg-chno="10008" tvg-name="Ekamra Baiscope" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/ekamra-baiscope-ff0d9456.jpg" group-title="Odia",Ekamra Baiscope
 https://live.ekamraott.com/baiscope/baiscope/index.m3u8
-#EXTINF:-1 tvg-name="Ekamra Bharat" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Ekamra_Bharat_Odia.png" group-title="Odia",Ekamra Bharat
+#EXTINF:-1 tvg-chno="10009" tvg-name="Ekamra Bharat" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Ekamra_Bharat_Odia.png" group-title="Odia",Ekamra Bharat
 https://live.ekamraott.com/bharat/bharat/index.m3u8
-#EXTINF:-1 tvg-name="Ekamra Jatra" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/ekamra-jatra-a054d7b3.jpg" group-title="Odia",Ekamra Jatra
+#EXTINF:-1 tvg-chno="10010" tvg-name="Ekamra Jatra" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/ekamra-jatra-a054d7b3.jpg" group-title="Odia",Ekamra Jatra
 https://live.ekamraott.com/jatra/jatra/index.m3u8
-#EXTINF:-1 tvg-id="Ekamra.Manoranjan.in" tvg-name="Ekamra Manoranjan" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Ekamra_Manoranjan.png" group-title="Odia",Ekamra Manoranjan
+#EXTINF:-1 tvg-id="Ekamra.Manoranjan.in" tvg-chno="10011" tvg-name="Ekamra Manoranjan" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Ekamra_Manoranjan.png" group-title="Odia",Ekamra Manoranjan
 https://live.ekamraott.com/manoranjan/manoranjan/index.m3u8
-#EXTINF:-1 tvg-id="Ekamra.Musiq.in" tvg-name="Ekamra Musiq" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Ekamra_Music.png" group-title="Odia",Ekamra Musiq
+#EXTINF:-1 tvg-id="Ekamra.Musiq.in" tvg-chno="10012" tvg-name="Ekamra Musiq" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Ekamra_Music.png" group-title="Odia",Ekamra Musiq
 https://live.ekamraott.com/musiq/musiq/index.m3u8
-#EXTINF:-1 tvg-id="Ekamra.Nilach.akra.in" tvg-name="Ekamra Nilachakra" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Ekamra_Nilach_akra.png" group-title="Odia",Ekamra Nilachakra
+#EXTINF:-1 tvg-id="Ekamra.Nilach.akra.in" tvg-chno="10013" tvg-name="Ekamra Nilachakra" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Ekamra_Nilach_akra.png" group-title="Odia",Ekamra Nilachakra
 https://live.ekamraott.com/nilachakra/nilachakra/index.m3u8
-#EXTINF:-1 tvg-name="Ekamra One Paschima" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/ekamra-one-paschima-0164638f.jpg" group-title="Odia",Ekamra One Paschima
+#EXTINF:-1 tvg-chno="10014" tvg-name="Ekamra One Paschima" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/ekamra-one-paschima-0164638f.jpg" group-title="Odia",Ekamra One Paschima
 https://live.ekamraott.com/onepaschima/onepaschima/index.m3u8
-#EXTINF:-1 tvg-name="Ekamra Paramatma" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/ekamra-paramatma-382085a9.jpg" group-title="Odia",Ekamra Paramatma
+#EXTINF:-1 tvg-chno="10015" tvg-name="Ekamra Paramatma" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/ekamra-paramatma-382085a9.jpg" group-title="Odia",Ekamra Paramatma
 https://live.ekamraott.com/paramatma/paramatma/index.m3u8
-#EXTINF:-1 tvg-id="KalingaTV.in" tvg-name="Kalinga TV" tvg-logo="https://iptv-epg.org/images/QVRJtCgUpdj5ts7zZUtFxxuS3rLqxoTANyD1WcpPeS7O0mKKj8Se2pxJFc3IqZn_cO9a5TTH6UCPs6kXmnxcfJJaVUGi83_xlqskur87Gvsv" group-title="Odia",Kalinga TV
-https://d1msejlow1t3l4.cloudfront.net/fta/kalingatv/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
-#EXTINF:-1 tvg-id="MBC.in" tvg-name="MBC TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-arab-emirates/mbc-usa-ae.png" group-title="Odia",MBC TV
+#EXTINF:-1 tvg-id="KalingaTV.in" tvg-chno="10016" tvg-name="Kalinga TV" tvg-logo="https://iptv-epg.org/images/QVRJtCgUpdj5ts7zZUtFxxuS3rLqxoTANyD1WcpPeS7O0mKKj8Se2pxJFc3IqZn_cO9a5TTH6UCPs6kXmnxcfJJaVUGi83_xlqskur87Gvsv" group-title="Odia",Kalinga TV
+https://server.thelegitpro.in/kalingatv/kalingatv/index.m3u8
+#EXTINF:-1 tvg-id="MBC.in" tvg-chno="10017" tvg-name="MBC TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-arab-emirates/mbc-usa-ae.png" group-title="Odia",MBC TV
 https://cdn.pishow.tv/ott/live/1017/master.m3u8
-#EXTINF:-1 tvg-id="NandighoshaTV.in" tvg-name="Nandighosha TV" tvg-logo="https://iptv-epg.org/images/HqA3juqIAZjGI7Wo5_-QVuHK5sFGet8021QJ9RmuU79fQivjSVNjy4LhDnORelJalpA0RkRedYJ-zUk4N0NApqMi0El2qf0E2CBWmMdCQbnOhfhf7Q" group-title="Odia",Nandighosha TV
+#EXTINF:-1 tvg-id="NandighoshaTV.in" tvg-chno="10018" tvg-name="Nandighosha TV" tvg-logo="https://iptv-epg.org/images/HqA3juqIAZjGI7Wo5_-QVuHK5sFGet8021QJ9RmuU79fQivjSVNjy4LhDnORelJalpA0RkRedYJ-zUk4N0NApqMi0El2qf0E2CBWmMdCQbnOhfhf7Q" group-title="Odia",Nandighosha TV
 https://d1msejlow1t3l4.cloudfront.net/fta/Nandighoshatv/playlist.m3u8
-#EXTINF:-1 tvg-name="Odisha TV" tvg-logo="https://dtil.tmsimg.com/assets/s143639_ld_h15_aa.png?lock=720x540" group-title="Odia",Odisha TV
+#EXTINF:-1 tvg-chno="10019" tvg-name="Odisha TV" tvg-logo="https://dtil.tmsimg.com/assets/s143639_ld_h15_aa.png?lock=720x540" group-title="Odia",Odisha TV
 https://livetv.tarangplus.in/otv-origin/live/playlist.m3u8
-#EXTINF:-1 tvg-name="Prarthana Life" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Prarthana_Life.png" group-title="Odia",Prarthana Life
+#EXTINF:-1 tvg-chno="10020" tvg-name="Prarthana Life" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Prarthana_Life.png" group-title="Odia",Prarthana Life
 https://livetv.tarangplus.in/prarthana-origin/live/playlist.m3u8
-#EXTINF:-1 tvg-name="Rang Rangoli TV" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/rang-rangoli-tv-a7efc44a.jpg" group-title="Odia",Rang Rangoli TV
+#EXTINF:-1 tvg-chno="10021" tvg-name="Rang Rangoli TV" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/rang-rangoli-tv-a7efc44a.jpg" group-title="Odia",Rang Rangoli TV
 https://live.ekamraott.com/rr/rr/video.m3u8
-#EXTINF:-1 tvg-name="RCN Odia" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/rcn-odia-55835ba0.jpg" group-title="Odia",RCN Odia
+#EXTINF:-1 tvg-chno="10022" tvg-name="RCN Odia" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/rcn-odia-55835ba0.jpg" group-title="Odia",RCN Odia
 https://proxy.b4uplay.com/http://ace.aplombtv.in:8080/hls/rcnudia/index.m3u8
-#EXTINF:-1 tvg-name="STV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/stv-uk.png" group-title="Odia",STV
+#EXTINF:-1 tvg-chno="10023" tvg-name="STV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/stv-uk.png" group-title="Odia",STV
 https://amigofx.com:1936/stv/stv/playlist.m3u8
-#EXTINF:-1 tvg-name="Tarang TV" tvg-logo="https://dtil.tmsimg.com/assets/s143927_ld_h15_aa.png?lock=720x540" group-title="Odia",Tarang TV
+#EXTINF:-1 tvg-chno="10024" tvg-name="Tarang TV" tvg-logo="https://dtil.tmsimg.com/assets/s143927_ld_h15_aa.png?lock=720x540" group-title="Odia",Tarang TV
 https://livetv.tarangplus.in/tarangtv-origin/live/playlist.m3u8
-#EXTINF:-1 tvg-name="Tarang Music" tvg-logo="https://dtil.tmsimg.com/assets/s143926_ld_h15_aa.png?lock=720x540" group-title="Odia",Tarang Music
+#EXTINF:-1 tvg-chno="10025" tvg-name="Tarang Music" tvg-logo="https://dtil.tmsimg.com/assets/s143926_ld_h15_aa.png?lock=720x540" group-title="Odia",Tarang Music
 https://livetv.tarangplus.in/tarangmusic-origin/live/playlist.m3u8
