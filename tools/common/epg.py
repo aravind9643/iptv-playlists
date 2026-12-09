@@ -86,3 +86,19 @@ def match(name, indexes, manual=None):
             if variant in index:
                 return index[variant]
     return None
+
+
+def guide_icons(urls):
+    """{epg_id: channel icon url} from the guides' <channel><icon src=...> (first guide wins)."""
+    icons = {}
+    for url in urls:
+        try:
+            raw = open(fetch(url), "rb").read()
+            text = (gzip.decompress(raw) if raw[:2] == b"\x1f\x8b" else raw).decode("utf-8", "replace")
+        except Exception:
+            continue
+        for cid, body in re.findall(r'<channel id="([^"]+)"[^>]*>(.*?)</channel>', text, re.S):
+            m = re.search(r'<icon src="([^"]+)"', body)
+            if m:
+                icons.setdefault(cid, m.group(1).replace("http://", "https://", 1))
+    return icons

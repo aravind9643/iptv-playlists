@@ -1,298 +1,288 @@
 #EXTM3U url-tvg="https://iptv-epg.org/files/epg-in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz"
-# Built 2026-12-09 · 173 channels · 173 streams · 1 groups · cut from all-channels-by-language.m3u
-#EXTINF:-1 tvg-name="A1 Media News" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/05/ChatGPT-Image-May-20-2026-10_22_34-AM-1-200x300.png" group-title="Tamil",A1 Media News
+# Built 2026-12-09 · 166 channels · 166 streams · 1 groups · cut from all-channels-by-language.m3u
+#EXTINF:-1 tvg-name="A1 Media News" group-title="Tamil",A1 Media News
 https://golden-tv.keralive.workers.dev/live2/a1medianews/index.m3u8
-#EXTINF:-1 tvg-id="Malai.Murasu.in" tvg-name="Malai Murasu" tvg-logo="https://dtil.tmsimg.com/assets/s143297_ld_h15_aa.png?lock=720x540" group-title="Tamil",Malai Murasu
+#EXTINF:-1 tvg-id="Malai.Murasu.in" tvg-name="Malai Murasu" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/channel/6d9f3d239379b1739abe025f5841b619.png" group-title="Tamil",Malai Murasu
 https://streams.tangotv.in/MALAIMURASUSEITHIGAL/ORIGIN/index.m3u8
-#EXTINF:-1 tvg-name="MNadu News" tvg-logo="https://bhoomtv.org/wp-content/uploads/2023/05/Glossy-Red-M-Nadu-Neon-Logo-1-200x300.png" group-title="Tamil",MNadu News
+#EXTINF:-1 tvg-name="MNadu News" group-title="Tamil",MNadu News
 https://cloudcdnplayer.mslivestream.net/mslivecdn/mnadu/chunks.m3u8
-#EXTINF:-1 tvg-id="News.18.Tamilnadu.in" tvg-name="News 18 Tamilnadu" tvg-logo="https://dtil.tmsimg.com/assets/s143619_ld_h15_aa.png?lock=720x540" group-title="Tamil",News 18 Tamilnadu
+#EXTINF:-1 tvg-id="News.18.Tamilnadu.in" tvg-name="News 18 Tamilnadu" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/channel/5865f2aac9007b6f8ecebb4c78b6ef9e.png" group-title="Tamil",News 18 Tamilnadu
 https://n18syndication.akamaized.net/bpk-tv/News18_Tamil_Nadu_NW18_MOB/output01/index.m3u8
-#EXTINF:-1 tvg-id="NewsJ.in" tvg-name="News J Tamil" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/News%20J.png" group-title="Tamil",News J Tamil
+#EXTINF:-1 tvg-id="NewsJ.in" tvg-name="News J Tamil" tvg-logo="https://iptv-epg.org/images/Wy0kl5C4VeAdiuxP9lvKAFFuF36rl_TVhOyBhLGRJdXrS7QhkUKQ1aOBcyMs9q065ow90fJEidF3Ced6pTwSNXbURl78j7C3IONI5Io" group-title="Tamil",News J Tamil
 https://cdn.pishow.tv/ott/live/1279/master.m3u8
-#EXTINF:-1 tvg-id="NewsTamil24x7.in" tvg-name="News Tamil 24x7" tvg-logo="https://dtil.tmsimg.com/assets/s143623_ld_h15_aa.png?lock=720x540" group-title="Tamil",News Tamil 24x7
+#EXTINF:-1 tvg-id="NewsTamil24x7.in" tvg-name="News Tamil 24x7" tvg-logo="https://iptv-epg.org/images/RAhZKq8sAaMxEo9Mx1KZFfyquP_mYN9damFbNQD7QIgtrHakjbX-jH6221p3YZA0JL2n56pqLuvBmlpi0itbj3noHH1gdQ0XSF4uRNZLxZp8RawoWA" group-title="Tamil",News Tamil 24x7
 https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/bc657abd-5bf5-4526-9038-d42bbb9ca249/index.m3u8
-#EXTINF:-1 tvg-id="News7.Tamil.in" tvg-name="News7 Tamil" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/News7_Tamil.png" group-title="Tamil",News7 Tamil
-https://segment.yuppcdn.net/240122/news7/playlist.m3u8
-#EXTINF:-1 tvg-name="NTV Nellai" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/03/ChatGPT-Image-Mar-2-2026-11_21_42-AM-1-200x300.png" group-title="Tamil",NTV Nellai
+#EXTINF:-1 tvg-id="News7.Tamil.in" tvg-name="News7 Tamil" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/channel/4023259eb582b24291303222222bb428.png" group-title="Tamil",News7 Tamil
+https://yuppmedtaorire.akamaized.net/v1/master/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/news7_nim_https/240122/news7/playlist.m3u8
+#EXTINF:-1 tvg-name="NTV Nellai" group-title="Tamil",NTV Nellai
 https://phoenixcreations.keralive.workers.dev/ntv/ntv/ntv/index.m3u8
-#EXTINF:-1 tvg-id="PolimerNews.in" tvg-name="Polimer News" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Polimer%20News.png" group-title="Tamil",Polimer News
-https://segment.yuppcdn.net/110322/polimernews/playlist.m3u8
-#EXTINF:-1 tvg-id="PuthiyaThalaimurai.in" tvg-name="Puthiya Thalaimurai" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yupptvnew/content/common/channel/logos/yattyv.png" group-title="Tamil",Puthiya Thalaimurai
-https://segment.yuppcdn.net/240122/puthiya/playlist.m3u8
-#EXTINF:-1 tvg-id="SeithigalTV.in" tvg-name="Seithigal TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2020/01/Tamil-News-Sunburst-Logo-1-200x300.png" group-title="Tamil",Seithigal TV
+#EXTINF:-1 tvg-id="PolimerNews.in" tvg-name="Polimer News" tvg-logo="https://iptv-epg.org/images/--xUupYZ7vKr3nBJx0VeJGezcgL86kihO5RUQOiAZAgclFFPjFQfkr_TP541vxq32yIc5mnURxlDjS9qW3hMbAU6tqApAgIdh7-IVpfjMicnIok" group-title="Tamil",Polimer News
+https://yuppmedtaorire.akamaized.net/v1/master/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/polimernews_nim_https/110322/polimernews/playlist.m3u8
+#EXTINF:-1 tvg-id="PuthiyaThalaimurai.in" tvg-name="Puthiya Thalaimurai" tvg-logo="https://iptv-epg.org/images/FLdzDrW7zphKXtKQUshaEAVt624KPwSpx_RIe25Bgxt7clT5n0-s-sRzryIciM6wIS87vB-IEYuwu81QLO3KEg1j2-cMwpX5NPoHegUZeyUQ5U2kA9VjmI0I" group-title="Tamil",Puthiya Thalaimurai
+https://yuppmedtaorire.akamaized.net/v1/master/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/puthiya_nim_https/240122/puthiya/playlist.m3u8
+#EXTINF:-1 tvg-id="SeithigalTV.in" tvg-name="Seithigal TV" tvg-logo="https://iptv-epg.org/images/1aPzPod_ftIhjjM1LYaXunm0P68Wx4pkyYbnp-HbJi8UsOFDxQ5sYqCvL0SXQBWZrWOohUTIFXF6PLjvW5hMDAaYRCtf_3Hu-pYm1P4rianfOME" group-title="Tamil",Seithigal TV
 https://yuppnimresmum.akamaized.net/120723/smil:seithagal.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
-#EXTINF:-1 tvg-id="AthavanTV.in" tvg-name="Athavan TV HD" tvg-logo="https://i.imgur.com/blplQuH.png" group-title="Tamil",Athavan TV HD
+#EXTINF:-1 tvg-id="AthavanTV.in" tvg-name="Athavan TV HD" tvg-logo="https://iptv-epg.org/images/QKIR7hRdLFzeQJpmdgsiMrGF31zkpJS5QHWksHnGhGpr4Dbs94LFS_0lqqGNzu3wDRYYtnWqRUGY-7Y54wkYbimWrniDsZs4gFBqxPc4Lp5i" group-title="Tamil",Athavan TV HD
 https://yuppmumfta1.vgcdn.net/211125/athvantv/manifest.mpd
-#EXTINF:-1 tvg-id="COLORSTAMIL.in" tvg-name="Colors Tamil HD" tvg-logo="https://dtil.tmsimg.com/assets/s157682_ld_h15_aa.png?lock=720x540" group-title="Tamil",Colors Tamil HD
+#EXTINF:-1 tvg-id="COLORSTAMIL.in" tvg-name="Colors Tamil HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/colors-hd-in.png" group-title="Tamil",Colors Tamil HD
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorstamilhd11.smil/chunklist.m3u8
-#EXTINF:-1 tvg-id="COLORSTAMIL.in" tvg-name="Colors Tamil HD USA" tvg-logo="https://dtil.tmsimg.com/assets/s157682_ld_h15_aa.png?lock=720x540" group-title="Tamil",Colors Tamil HD USA
+#EXTINF:-1 tvg-id="COLORSTAMIL.in" tvg-name="Colors Tamil HD USA" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/colors-hd-in.png" group-title="Tamil",Colors Tamil HD USA
 https://yupp-geo-us.keralive.workers.dev/020424/colorstamilus_1800/playlist.m3u8
-#EXTINF:-1 tvg-id="DDTamil.in" tvg-name="DD Tamil" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/PHOTO-_HD_2000_X_1125_Transpharent.png" group-title="Tamil",DD Tamil
-https://cdn.pishow.tv/ott/live/26/master.m3u8
+#EXTINF:-1 tvg-id="DDTamil.in" tvg-name="DD Tamil" tvg-logo="https://iptv-epg.org/images/uQC8mbcYD070o_WZ-Pky1XQPgkTlA5Zx3zjAjyPBdbmTuULCylZNPRkLROJJR87TXsC8P_ShWoa9jZ1pe5K-vobl1YgbQ0B4SSdJ9RyUvA" group-title="Tamil",DD Tamil
+https://d2lk5u59tns74c.cloudfront.net/out/v1/abf46b14847e45499f4a47f3a9afe93d/index.m3u8
 #EXTINF:-1 tvg-name="Dheeran TV" tvg-logo="https://i.imgur.com/jSedjXf.png" group-title="Tamil",Dheeran TV
 https://live.we2live.in/dheerantv/dheerantv/playlist.m3u8
-#EXTINF:-1 tvg-name="IBC Bakthi" tvg-logo="https://i.imgur.com/ZNEz5Wx.png" group-title="Tamil",IBC Bakthi
-https://webcast.emn.onl/IBC2/index.m3u8
-#EXTINF:-1 tvg-name="IBC Tamil" tvg-logo="https://i.imgur.com/uVt9vBa.png" group-title="Tamil",IBC Tamil
-https://webcast.emn.onl/IBC/index.m3u8
-#EXTINF:-1 tvg-id="KalaignarTV.in" tvg-name="Kalaignar TV" tvg-logo="https://dtil.tmsimg.com/assets/s143249_ld_h15_aa.png?lock=720x540" group-title="Tamil",Kalaignar TV
+#EXTINF:-1 tvg-id="KalaignarTV.in" tvg-name="Kalaignar TV" tvg-logo="https://iptv-epg.org/images/KHICkbUQmzxhoegUykH_Ljqc9Zw_7jJmsxz3OtqAkhraRc9KxitLiDgRZ_ikoJQYzU0-Ae0wozxxYD1L5No1V1otnRmo3OoEEpWFfLmKBlaGyk0" group-title="Tamil",Kalaignar TV
 https://segment.yuppcdn.net/240122/kalaignartv/playlist.m3u8
-#EXTINF:-1 tvg-id="Madhimugam.TV.in" tvg-name="Madhimugam" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Madhimugam_TV.png" group-title="Tamil",Madhimugam
+#EXTINF:-1 tvg-id="Madhimugam.TV.in" tvg-name="Madhimugam" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/channel/2ba9fac03ad789ed0eac205fad948d12.png" group-title="Tamil",Madhimugam
 https://cdn.pishow.tv/ott/live/1476/master.m3u8
-#EXTINF:-1 tvg-id="MakkalTV.in" tvg-name="Makkal TV" tvg-logo="https://dtil.tmsimg.com/assets/s143296_ld_h15_aa.png?lock=720x540" group-title="Tamil",Makkal TV
+#EXTINF:-1 tvg-id="MakkalTV.in" tvg-name="Makkal TV" tvg-logo="https://iptv-epg.org/images/sMayJvUOkogm9RKhm89CTACaNPPwWbFSpTqvC9TtgyAbS0nZW6_XBpatsr55XYwP3VeRH6TCdDGtSIGLI5CaDAehJLoa3kPD7MBAsmtMChQ" group-title="Tamil",Makkal TV
 https://5k8q87azdy4v-hls-live.wmncdn.net/MAKKAL/271ddf829afeece44d8732757fba1a66.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="MK.Six.in" tvg-name="MK Six" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/MK_Six.png" group-title="Tamil",MK Six
+#EXTINF:-1 tvg-id="MK.Six.in" tvg-name="MK Six" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/channel/155bad426a169fdc4ba921c24c2af420.png" group-title="Tamil",MK Six
 https://cdn.pishow.tv/ott/live/1253/master.m3u8
-#EXTINF:-1 tvg-id="Moon.TV.in" tvg-name="Moon TV" tvg-logo="https://i.imgur.com/3l25EZI.png" group-title="Tamil",Moon TV
+#EXTINF:-1 tvg-id="Moon.TV.in" tvg-name="Moon TV" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/channel/eb09feec8a4360e8f1161dd48cce43b2.png" group-title="Tamil",Moon TV
 https://d1msejlow1t3l4.cloudfront.net/fta/moontv/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
-#EXTINF:-1 tvg-id="MurasuTV.in" tvg-name="Murasu" tvg-logo="https://dtil.tmsimg.com/assets/s143561_ld_h15_aa.png?lock=720x540" group-title="Tamil",Murasu
+#EXTINF:-1 tvg-id="MurasuTV.in" tvg-name="Murasu" tvg-logo="https://iptv-epg.org/images/u6KlHBm6FFt9o0l75bEb5FzizbJReggHncHEXCJcajQenNOGQ2SC5CurmqyAeIowpoOFRo-SIE-aKfIYqXshqcSKhyCt69iXmitu7M7WYwc" group-title="Tamil",Murasu
 https://yuppmedtaorire.akamaized.net/v1/master/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/murasu_nim_https/050522/murasu/playlist.m3u8
-#EXTINF:-1 tvg-id="PolimerTV.in" tvg-name="Polimer TV" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Polimer%20TV.png" group-title="Tamil",Polimer TV
+#EXTINF:-1 tvg-id="PolimerTV.in" tvg-name="Polimer TV" tvg-logo="https://iptv-epg.org/images/XS9YpnGCKq23A_D_WciygdhdbdTJF6bC6DL4AVeJkS_8v0LJ_XLvC9c5ejZXCMcP9ZuZLccfMl5ATRJjI0M3KVgSmUAEWXmH-mgXGKnApCEi" group-title="Tamil",Polimer TV
 https://cdn.pishow.tv/ott/live/1241/master.m3u8
-#EXTINF:-1 tvg-id="Puthu.Yugam.in" tvg-name="Puthuyugam TV" tvg-logo="https://dtil.tmsimg.com/assets/s143693_ld_h15_aa.png?lock=720x540" group-title="Tamil",Puthuyugam TV
+#EXTINF:-1 tvg-id="Puthu.Yugam.in" tvg-name="Puthuyugam TV" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/channel/3c87d755f6f818a1a405f1fe34e48031.png" group-title="Tamil",Puthuyugam TV
 https://da86m1sqpm3o0.cloudfront.net/260723/smil:puthuyugam1.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="RajTV.in" tvg-name="Raj TV" tvg-logo="https://dtil.tmsimg.com/assets/s143715_ld_h15_aa.png?lock=720x540" group-title="Tamil",Raj TV
+#EXTINF:-1 tvg-id="RajTV.in" tvg-name="Raj TV" tvg-logo="https://iptv-epg.org/images/61EjaAstIHi0SaES08j4FzNlSrTWNs6eQfb7ITEFsLgMPM8urFGTWwD87YTQ8mjIu85K1_LooUzznb7ExBedGkIBXyumuqVYxmjDsaQ" group-title="Tamil",Raj TV
 https://proxy.b4uplay.com/http://livestream.rajtv.tv/hlslive/Admin/px08241087/live/RAJTV/master_1.m3u8
-#EXTINF:-1 tvg-id="Sirippoli.in" tvg-name="Sirippoli TV" tvg-logo="https://dvdh7g0f0hwck.cloudfront.net/assets/images/channel/Sirippoli_Transparent_5030045f-bd94-4795-a443-7c7184079219.png" group-title="Tamil",Sirippoli TV
-https://segment.yuppcdn.net/240122/siripoli/playlist.m3u8
-#EXTINF:-1 tvg-id="SriSankaraTV.in" tvg-name="Sri Sankara Tamil" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Sri_Sankara.png" group-title="Tamil",Sri Sankara Tamil
+#EXTINF:-1 tvg-id="Sirippoli.in" tvg-name="Sirippoli TV" tvg-logo="https://iptv-epg.org/images/iVtmgU3FqULC-aLFngg5Q8xQ_CNFiUnlWxgi-ZHmrLjrhUnEP2DA6bKJQdwhdgL4Nwv2y75MnPaCllpwtEkKhg3qjm7ztigWV6l7GjvINVQM" group-title="Tamil",Sirippoli TV
+https://yuppmedtaorire.akamaized.net/v1/master/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/siripoli_nim_https/240122/siripoli/playlist.m3u8
+#EXTINF:-1 tvg-id="SriSankaraTV.in" tvg-name="Sri Sankara Tamil" tvg-logo="https://iptv-epg.org/images/o-vCK_OT0E0_GHrXxc_atBR8_n1TYnfJYO9yuMozg17GhDDAHHNIOv9ey1ClwopgtFzLlSCpHh8Ex-f4xbTLndCJ_q-xJVL_-4Y5K3R_oIXoX41q" group-title="Tamil",Sri Sankara Tamil
 https://d2gvyg6lvauoko.cloudfront.net/230226/srisankaratamil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
-#EXTINF:-1 tvg-id="VIJAYTV.in" tvg-name="Star Vijay UK" tvg-logo="https://dtil.tmsimg.com/assets/s144079_ld_h15_aa.png?lock=720x540" group-title="Tamil",Star Vijay UK
+#EXTINF:-1 tvg-id="VIJAYTV.in" tvg-name="Star Vijay UK" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/vijay-tv-hd-in.png" group-title="Tamil",Star Vijay UK
 https://bhoomtv.keralive.workers.dev/v1/master/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/starvijay_live_https/index.m3u8
 #EXTINF:-1 tvg-name="Tamilan TV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Tamilan_Television.png" group-title="Tamil",Tamilan TV
 https://cdn.pishow.tv/ott/live/1259/master.m3u8
-#EXTINF:-1 tvg-id="VasanthTV.in" tvg-name="Vasanth TV" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Vasanth%20TV.png" group-title="Tamil",Vasanth TV
+#EXTINF:-1 tvg-name="TVi HD" tvg-logo="https://i.imgur.com/wJeELGj.png" group-title="Tamil",TVi HD
+https://live.cmr24.fm/TVI/HD/playlist.m3u8
+#EXTINF:-1 tvg-id="VasanthTV.in" tvg-name="Vasanth TV" tvg-logo="https://iptv-epg.org/images/UYPKNXKmEQf3UqsPJOcPX3IAGUL3n3_2TNXK9RinWfAox9BsU8RYtqlfodb9vEyqPAqrv2dw7mplPJrUm0MegLTMnUF1MfqCuK4ElyqYed4Z" group-title="Tamil",Vasanth TV
 https://vasanth.pc.cdn.bitgravity.com/vasanth/secure/live/feed01/playlist_b250.m3u8
-#EXTINF:-1 tvg-id="VendharTV.in" tvg-name="Vendhar TV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Vendhar_TV.png" group-title="Tamil",Vendhar TV
+#EXTINF:-1 tvg-id="VendharTV.in" tvg-name="Vendhar TV" tvg-logo="https://iptv-epg.org/images/NI193ae3akLQiM5OPkpvwuI_VaMp-SdUmH5KWJ0Q15zbnJ3jyQ1JOmiLQi9R_jQW6B4BJ9BfpBDqYhRkMn0Us55EQS6BFQSA-HZt0d2J2cPZ" group-title="Tamil",Vendhar TV
 https://cdn.pishow.tv/ott/live/1271/master.m3u8
-#EXTINF:-1 tvg-id="ZeeTamil.in" tvg-name="Zee Tamil HD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_TAMIZH/images/LOGO_HD/image.png" group-title="Tamil",Zee Tamil HD
+#EXTINF:-1 tvg-id="ZeeTamil.in" tvg-name="Zee Tamil HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/zee-tamil-hd-in.png" group-title="Tamil",Zee Tamil HD
 https://da86m1sqpm3o0.cloudfront.net/230822/zeetamil1.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="NH Tamil Gold" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN400061DB_20260623T015348SQUARE.png" group-title="Tamil",NH Tamil Gold
-https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/403570bf-026d-452e-8f0e-5998b2e91cb1/playlist.m3u8
-#EXTINF:-1 tvg-name="Superfine Films" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/03/ChatGPT-Image-Jul-27-2026-10_07_44-PM-1-200x300.png" group-title="Tamil",Superfine Films [Geo]
+https://nhstudio-samsung.vgcdn.net/v1/019d0b69195815fc60e9135a7f0877/019d0b69658d1ea540a8f3edbbbf0/tamilgold_2500k.m3u8
+#EXTINF:-1 tvg-name="Superfine Films" group-title="Tamil",Superfine Films [Geo]
 https://supflm-tamil.cdn.runn.tv/runntv/stream/suptam/playlist.m3u8
 #EXTINF:-1 tvg-name="WOW Kidz Tamil" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yupptvnew/content/common/channel/logos/mjvezt.png" group-title="Tamil",WOW Kidz Tamil
 https://yuppparoriglin.akamaized.net//181224//smil:wowkidztam.smil//playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
-#EXTINF:-1 tvg-id="Aastha.in" tvg-name="Aastha Tamil" tvg-logo="https://i.imgur.com/YQK9ewf.png" group-title="Tamil",Aastha Tamil
+#EXTINF:-1 tvg-id="Aastha.in" tvg-name="Aastha Tamil" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/aastha-in.png" group-title="Tamil",Aastha Tamil
 https://aasthaott.akamaized.net/110923/smil:aasthatamil.smil/playlist.m3u8
-#EXTINF:-1 tvg-name="Darshan TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/09/ChatGPT-Image-Sep-12-2025-08_23_58-PM-1-200x300.png" group-title="Tamil",Darshan TV
+#EXTINF:-1 tvg-name="Darshan TV" group-title="Tamil",Darshan TV
 https://galaxyott.live/hls/dharshantv.m3u8
-#EXTINF:-1 tvg-name="7 Green 4K" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/08/ChatGPT-Image-Aug-27-2025-10_22_25-PM-2-200x300.png" group-title="Tamil",7 Green 4K
+#EXTINF:-1 tvg-name="7 Green 4K" group-title="Tamil",7 Green 4K
 https://account33.livebox.co.in/7GREEN4Khls/live.m3u8
-#EXTINF:-1 tvg-name="7Star Television" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/01/ChatGPT-Image-Jan-25-2026-11_27_07-PM-1-200x300.png" group-title="Tamil",7Star Television
+#EXTINF:-1 tvg-name="7Star Television" group-title="Tamil",7Star Television
 https://annainew.livebox.co.in/7startvhls/livestream.m3u8
-#EXTINF:-1 tvg-name="Aadhavan Tamil TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/04/Aadavan-Tamil-channel-logo-design-1-200x300.png" group-title="Tamil",Aadhavan Tamil TV
+#EXTINF:-1 tvg-name="Aadhavan Tamil TV" group-title="Tamil",Aadhavan Tamil TV
 https://aadhavantamiltv-ashoka.tamilstream.in/aadhavantamiltv/aadhavantamiltv/playlist.m3u8
-#EXTINF:-1 tvg-name="Aadhavan TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/08/ChatGPT-Image-Aug-27-2025-10_28_06-PM-1-200x300.png" group-title="Tamil",Aadhavan TV
+#EXTINF:-1 tvg-name="Aadhavan TV" group-title="Tamil",Aadhavan TV
 https://ipcloud.live/aadhavantv/aadhavanhd/index.m3u8?token=aadhavantv
-#EXTINF:-1 tvg-name="Aadvik TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/08/ChatGPT-Image-May-11-2026-09_56_34-PM-1-200x300.png" group-title="Tamil",Aadvik TV
+#EXTINF:-1 tvg-name="Aadvik TV" group-title="Tamil",Aadvik TV
 https://ipcloud.live/sachintv/aadviktv/index.m3u8
-#EXTINF:-1 tvg-name="Aalayam TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/09/ChatGPT-Image-Sep-4-2026-11_11_41-PM-1.png" group-title="Tamil",Aalayam TV
+#EXTINF:-1 tvg-name="Aalayam TV" group-title="Tamil",Aalayam TV
 https://5dd3981940faa.streamlock.net/aalayamtv/aalayamtv/playlist.m3u8
-#EXTINF:-1 tvg-name="Aaron TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/05/ChatGPT-Image-May-11-2026-09_59_33-PM-1-200x300.png" group-title="Tamil",Aaron TV
+#EXTINF:-1 tvg-name="Aaron TV" group-title="Tamil",Aaron TV
 https://stream.onecloudlive.in/sachintv/aarontvhd/index.m3u8
 #EXTINF:-1 tvg-name="Aaryaa TV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/aryatvtamil.png" group-title="Tamil",Aaryaa TV
 https://stream.ottlive.co.in/aryatvtamil/index.m3u8
-#EXTINF:-1 tvg-name="Aathi TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/01/ChatGPT-Image-Jan-26-2026-01_18_27-PM-1-200x300.png" group-title="Tamil",Aathi TV
+#EXTINF:-1 tvg-name="Aathi TV" group-title="Tamil",Aathi TV
 https://5790d294af2dc.streamlock.net/aathitv/aathitv/playlist.m3u8
-#EXTINF:-1 tvg-name="Adhiyaman TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/05/ChatGPT-Image-May-5-2026-12_12_27-PM-1-200x300.png" group-title="Tamil",Adhiyaman TV
+#EXTINF:-1 tvg-name="Adhiyaman TV" group-title="Tamil",Adhiyaman TV
 https://hd.singamcloud.in/adhiyamamtv/adhiyamamtv/index.m3u8
 #EXTINF:-1 tvg-name="Alpha TV" tvg-logo="https://i.imgur.com/6twzd38.png" group-title="Tamil",Alpha TV
 https://bk7l2z5nlx53-hls-live.5centscdn.com/alpha/55f071ebe5152828fdcc330c765659ea.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="AMMA.TV.in" tvg-name="Amma Channel" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/10/Ammaada-HD-Tamil-Channel-Logo-1-200x300.png" group-title="Tamil",Amma Channel
+#EXTINF:-1 tvg-id="AMMA.TV.in" tvg-name="Amma Channel" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Amma.png" group-title="Tamil",Amma Channel
 https://app.ashokadigital.net/app/92954bf6/index.m3u8
-#EXTINF:-1 tvg-id="AMMA.TV.in" tvg-name="Amma TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/01/ChatGPT-Image-Jan-25-2026-11_28_28-PM-1-200x300.png" group-title="Tamil",Amma TV
+#EXTINF:-1 tvg-id="AMMA.TV.in" tvg-name="Amma TV" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Amma.png" group-title="Tamil",Amma TV
 https://annainew.livebox.co.in/ammatvhls/live.m3u8
-#EXTINF:-1 tvg-name="Amma Vision" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/11/ChatGPT-Image-Nov-10-2025-09_32_32-PM-1-200x300.png" group-title="Tamil",Amma Vision
+#EXTINF:-1 tvg-name="Amma Vision" group-title="Tamil",Amma Vision
 https://view.rcserver.in/tmp_hls19/ammavision/index.m3u8
-#EXTINF:-1 tvg-name="Anandam Abi TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/12/ChatGPT-Image-Dec-4-2025-03_26_41-PM-1-200x300.png" group-title="Tamil",Anandam Abi TV
+#EXTINF:-1 tvg-name="Anandam Abi TV" group-title="Tamil",Anandam Abi TV
 https://in-2.castr.io/live_40fb69e0107211f0adde2f394a2bbc0f/index.mpd
-#EXTINF:-1 tvg-name="Anandam UTV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/12/ChatGPT-Image-Dec-6-2025-08_54_34-AM-1-200x300.png" group-title="Tamil",Anandam UTV
+#EXTINF:-1 tvg-name="Anandam UTV" group-title="Tamil",Anandam UTV
 https://in-2.castr.io/live_b47b59f00ef311f0ad1ef1ea4c2387d9/index.mpd
-#EXTINF:-1 tvg-name="Annai TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/01/ChatGPT-Image-Mar-2-2026-11_28_14-AM-1-200x300.png" group-title="Tamil",Annai TV
+#EXTINF:-1 tvg-name="Annai TV" group-title="Tamil",Annai TV
 https://annainew.livebox.co.in/annailivehls/live.m3u8
-#EXTINF:-1 tvg-name="Annai TV Thoothukudi" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/03/ChatGPT-Image-Mar-2-2026-11_30_52-AM-1-200x300.png" group-title="Tamil",Annai TV Thoothukudi
+#EXTINF:-1 tvg-name="Annai TV Thoothukudi" group-title="Tamil",Annai TV Thoothukudi
 https://phoenixcreations.keralive.workers.dev/annaitv/annai/annaitv/index.m3u8
-#EXTINF:-1 tvg-name="Anu TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/05/ChatGPT-Image-May-4-2026-07_01_36-AM-1-200x300.png" group-title="Tamil",Anu TV
+#EXTINF:-1 tvg-name="Anu TV" group-title="Tamil",Anu TV
 https://phoenixcreations.keralive.workers.dev/anutv/anutv/anutv/index.m3u8
-#EXTINF:-1 tvg-name="Apple TV Marthandam" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/04/ChatGPT-Image-Apr-27-2026-09_35_47-AM-1-200x300.png" group-title="Tamil",Apple TV Marthandam
+#EXTINF:-1 tvg-name="Apple TV Marthandam" group-title="Tamil",Apple TV Marthandam
 https://web.applelive.in/stream/appletv/index.m3u8
-#EXTINF:-1 tvg-name="Archana TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/10/Archana-TV-Glossy-Broadcast-Poster-1-200x300.png" group-title="Tamil",Archana TV
+#EXTINF:-1 tvg-name="Archana TV" group-title="Tamil",Archana TV
 https://live-stream.in/archanatv/archanatv/index.m3u8
-#EXTINF:-1 tvg-name="Arighni TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/04/ChatGPT-Image-Apr-24-2026-09_35_26-PM-1-200x300.png" group-title="Tamil",Arighni TV
+#EXTINF:-1 tvg-name="Arighni TV" group-title="Tamil",Arighni TV
 https://dmtv.iptv.pics/live/dmtv/index.m3u8
-#EXTINF:-1 tvg-name="Arunan TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/10/Arunan-TV-Sunburst-Broadcast-Logo-1-200x300.png" group-title="Tamil",Arunan TV
+#EXTINF:-1 tvg-name="Arunan TV" group-title="Tamil",Arunan TV
 https://183.giatvcdn.com/ssh101/ssh101/arunantv/playlist.m3u8
-#EXTINF:-1 tvg-name="Asoka TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/09/ChatGPT-Image-Sep-24-2025-03_50_28-PM-1-200x300.png" group-title="Tamil",Asoka TV
+#EXTINF:-1 tvg-name="Asoka TV" group-title="Tamil",Asoka TV
 https://ipcloud.live/asokatv/asokahd/index.m3u8
 #EXTINF:-1 tvg-name="ATN TV" tvg-logo="https://i.ibb.co/9nHgK9t/logo-light.jpg" group-title="Tamil",ATN TV
 https://stream.rojatv.cloud/ATNHD/onecloud/index.m3u8
 #EXTINF:-1 tvg-name="Bhagyam TV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/aanadhamtvtamil.png" group-title="Tamil",Bhagyam TV
 https://ott.bhagyam.net/hls/bhagyamweb/index.m3u8
-#EXTINF:-1 tvg-name="Bigil TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/06/ChatGPT-Image-Jun-18-2026-11_45_09-AM-1-200x300.png" group-title="Tamil",Bigil TV
+#EXTINF:-1 tvg-name="Bigil TV" group-title="Tamil",Bigil TV
 https://phoenixcreations.keralive.workers.dev/bigiltv/bigiltv/bigiltv/index.m3u8
-#EXTINF:-1 tvg-name="BSC Old" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/11/ChatGPT-Image-Nov-10-2025-10_26_07-PM-1-200x300.png" group-title="Tamil",BSC Old
+#EXTINF:-1 tvg-name="Bright Simrose TV" group-title="Tamil",Bright Simrose TV
+https://notvstream.in/brightsimrosetv/brightsimrosetv/index.m3u8
+#EXTINF:-1 tvg-name="BSC Old" group-title="Tamil",BSC Old
 https://app.ashokadigital.net/app/dd82e91b/index.m3u8
 #EXTINF:-1 tvg-name="CTN" tvg-logo="https://i.imgur.com/42UdwD0.png" group-title="Tamil",CTN
 https://rtmp.bmlive.net/ctn/ctntn/stream.m3u8
-#EXTINF:-1 tvg-name="Devi TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/08/ChatGPT-Image-Aug-29-2026-11_17_35-PM-1.png" group-title="Tamil",Devi TV
+#EXTINF:-1 tvg-name="Devi TV" group-title="Tamil",Devi TV
 https://app.ashokadigital.net/app/7086d917/index.m3u8
-#EXTINF:-1 tvg-name="Dharani TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/04/ChatGPT-Image-Apr-28-2026-09_38_18-AM-1-200x300.png" group-title="Tamil",Dharani TV
+#EXTINF:-1 tvg-name="Dharani TV" group-title="Tamil",Dharani TV
 https://phoenixcreations.keralive.workers.dev/dharnitv/dharnitv/dharni/index.m3u8
-#EXTINF:-1 tvg-name="Duresh TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/11/DureshTV-Dynamic-Motion-Poster-1-200x300.png" group-title="Tamil",Duresh TV
+#EXTINF:-1 tvg-name="Duresh TV" group-title="Tamil",Duresh TV
 https://mproxy.keralive.workers.dev/http://srvvii.nellaiiptv.com:8033/app-restream/e434f1-dureshtv/index.m3u8
-#EXTINF:-1 tvg-name="Eagle TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/08/ChatGPT-Image-Aug-21-2025-09_27_59-AM-1-200x300.png" group-title="Tamil",Eagle TV
+#EXTINF:-1 tvg-name="Eagle TV" group-title="Tamil",Eagle TV
 https://rtmp.bmlive.net/bms/eagletv/stream.m3u8
 #EXTINF:-1 tvg-name="EET TV" tvg-logo="https://i.imgur.com/rMldFW8.png" group-title="Tamil",EET TV
 https://eu.streamjo.com/eetlive/eettv.m3u8
-#EXTINF:-1 tvg-name="Emperor TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/10/ChatGPT-Image-Oct-19-2025-04_32_25-PM-1-200x300.png" group-title="Tamil",Emperor TV
+#EXTINF:-1 tvg-name="Emperor TV" group-title="Tamil",Emperor TV
 https://rtmp.bmlive.net/bms/emperortv/stream.m3u8
 #EXTINF:-1 tvg-name="Eye Tamil" tvg-logo="https://i.imgur.com/IYBYB8D.png" group-title="Tamil",Eye Tamil
 https://recordings.eyetamil.tv/livetv/index.m3u8?token=eyetamil2024
 #EXTINF:-1 tvg-name="Eye TV HD" tvg-logo="https://i.imgur.com/IYBYB8D.png" group-title="Tamil",Eye TV HD
 https://mproxy.keralive.workers.dev/http://eyetv.live.mystreams.in/live/eyetv/index.m3u8
-#EXTINF:-1 tvg-name="Fort Channels" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/01/ChatGPT-Image-Jan-17-2026-02_02_42-PM-1-200x300.png" group-title="Tamil",Fort Channels
-https://stream.onecloudlive.in/forttv/fortchannel/index.m3u8
 #EXTINF:-1 tvg-name="Gem TV" tvg-logo="https://gemlive.tv/wp-content/uploads/2024/01/final-logo.png" group-title="Tamil",Gem TV
 https://gemtv.circle7stream.com/gem/fcce47a8559e30755582c396ce7fce9e.sdp/playlist.m3u8
-#EXTINF:-1 tvg-name="Gopuram TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/09/ChatGPT-Image-Sep-4-2026-11_20_49-PM-1.png" group-title="Tamil",Gopuram TV
+#EXTINF:-1 tvg-name="Gopuram TV" group-title="Tamil",Gopuram TV
 https://gopuram.stream.onecloudlive.in/gopuram/gopuramhd/index.m3u8
-#EXTINF:-1 tvg-name="Hansitha TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/09/ChatGPT-Image-Sep-28-2026-01_00_06-PM-1-200x300.png" group-title="Tamil",Hansitha TV
-https://air.rojatv.cloud/hanshitha/tv/index.m3u8
-#EXTINF:-1 tvg-name="Harin TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/09/ChatGPT-Image-Sep-24-2025-09_01_23-AM-1-200x300.png" group-title="Tamil",Harin TV
+#EXTINF:-1 tvg-name="Harin TV" group-title="Tamil",Harin TV
 https://ipcloud.live/harintv/harintvhd/index.m3u8
-#EXTINF:-1 tvg-name="Idhayam TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/05/ChatGPT-Image-May-20-2026-10_20_23-AM-1-200x300.png" group-title="Tamil",Idhayam TV
+#EXTINF:-1 tvg-name="Idhayam TV" group-title="Tamil",Idhayam TV
 https://sanplayout.xyz/live2/idhayamtv/index.m3u8
-#EXTINF:-1 tvg-name="Irattaipaathai TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/10/ChatGPT-Image-Oct-17-2025-06_56_29-AM-1-200x300.png" group-title="Tamil",Irattaipaathai TV
+#EXTINF:-1 tvg-name="Irattaipaathai TV" group-title="Tamil",Irattaipaathai TV
 https://account31.livebox.co.in/IRATTAIPAATHAITVhls/live.m3u8
-#EXTINF:-1 tvg-name="Jayam TV Namakkal" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/10/ChatGPT-Image-Oct-19-2025-04_55_57-PM-1-200x300.png" group-title="Tamil",Jayam TV Namakkal
-https://rtmp.bmlive.net/bms/jayamtv/stream.m3u8
-#EXTINF:-1 tvg-name="Jayam TV Sivakasi" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/05/ChatGPT-Image-May-4-2026-07_13_23-AM-1-200x300.png" group-title="Tamil",Jayam TV Sivakasi
+#EXTINF:-1 tvg-name="Jayam TV Sivakasi" group-title="Tamil",Jayam TV Sivakasi
 https://jayamtv-ott.tamilstream.in/jayamtv/sivakasi/playlist.m3u8
-#EXTINF:-1 tvg-name="Jayam TV Trichy" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/04/ChatGPT-Image-Apr-27-2026-09_19_07-AM-1-200x300.png" group-title="Tamil",Jayam TV Trichy
+#EXTINF:-1 tvg-name="Jayam TV Trichy" group-title="Tamil",Jayam TV Trichy
 https://live.onecloudlive.in/jmhd/jmtv/index.m3u8
-#EXTINF:-1 tvg-name="Jith TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/10/ChatGPT-Image-Oct-10-2025-07_52_39-AM-1-200x300.png" group-title="Tamil",Jith TV
-https://sscloud7.com/live/jithtv/index.m3u8
-#EXTINF:-1 tvg-name="Jos TV Tirunelveli" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/04/Dynamic-Jos-TV-logo-design-2-1-200x300.png" group-title="Tamil",Jos TV Tirunelveli
+#EXTINF:-1 tvg-name="Jos TV Tirunelveli" group-title="Tamil",Jos TV Tirunelveli
 https://phoenixcreations.keralive.workers.dev/jostv/jostv/jostv/index.m3u8
-#EXTINF:-1 tvg-name="Jose TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/09/ChatGPT-Image-Sep-13-2025-08_53_39-AM-1-200x300.png" group-title="Tamil",Jose TV
+#EXTINF:-1 tvg-name="Jose TV" group-title="Tamil",Jose TV
 https://phoenixcreations.keralive.workers.dev/josetv/josetv/josetv/index.m3u8
-#EXTINF:-1 tvg-name="JRP TV HD" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/10/ChatGPT-Image-Aug-29-2026-11_31_11-PM-1.png" group-title="Tamil",JRP TV HD
+#EXTINF:-1 tvg-name="JRP TV HD" group-title="Tamil",JRP TV HD
 https://ipcloud.live/jrptv/jrphd/index.m3u8
-#EXTINF:-1 tvg-name="KC TV Coimbatore" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/10/ChatGPT-Image-May-11-2026-09_41_42-PM-1-200x300.png" group-title="Tamil",KC TV Coimbatore
+#EXTINF:-1 tvg-name="KC TV Coimbatore" group-title="Tamil",KC TV Coimbatore
 https://rtmp.bmlive.net/bms/kctv/stream.m3u8?origin=github.com/amazeyourself
-#EXTINF:-1 tvg-name="Khila TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/08/ChatGPT-Image-Aug-24-2026-03_44_31-PM-1.png" group-title="Tamil",Khila TV
+#EXTINF:-1 tvg-name="Khila TV" group-title="Tamil",Khila TV
 https://phoenixcreations.keralive.workers.dev/gun/khilatv/khilatv/index.m3u8
 #EXTINF:-1 tvg-name="King TV" tvg-logo="https://i.imgur.com/dujrwRE.png" group-title="Tamil",King TV
 https://server.sscloud7.in/kingtv/kingtv/index.m3u8
 #EXTINF:-1 tvg-name="Kings TV" tvg-logo="https://i.imgur.com/uChaPXj.png" group-title="Tamil",Kings TV
 https://phoenixcreations.keralive.workers.dev/kingstv/kingstv/kings/index.m3u8
-#EXTINF:-1 tvg-name="Maa TV Tirunelveli" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/05/ChatGPT-Image-May-11-2026-10_18_03-PM-1-200x300.png" group-title="Tamil",Maa TV Tirunelveli
+#EXTINF:-1 tvg-name="KM Television" group-title="Tamil",KM Television
+https://stream.ashokadigital.net/KMTELEVISION/kmtelevision/index.m3u8
+#EXTINF:-1 tvg-name="Maa TV Tirunelveli" group-title="Tamil",Maa TV Tirunelveli
 https://phoenixcreations.keralive.workers.dev/maatv/maatv/maatv/index.m3u8
-#EXTINF:-1 tvg-name="Manasu TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/09/ChatGPT-Image-Sep-25-2025-05_26_22-PM-1-200x300.png" group-title="Tamil",Manasu TV
-https://stream6.livebox.co.in/manasutvhls/live.m3u8
-#EXTINF:-1 tvg-name="Mangalam TV Tirunelveli" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/03/Vibrant-Mangalam-HD-logo-design-1-200x300.png" group-title="Tamil",Mangalam TV Tirunelveli
+#EXTINF:-1 tvg-name="Madurai Arasi TV" group-title="Tamil",Madurai Arasi TV
+https://app.xstream.onecloudlive.in/maduraiarasi/livestream/index.m3u8
+#EXTINF:-1 tvg-name="Mangalam TV Tirunelveli" group-title="Tamil",Mangalam TV Tirunelveli
 https://phoenixcreations.keralive.workers.dev/mangalamtv/mangalamtv/mangalam/index.m3u8
-#EXTINF:-1 tvg-name="Maniway TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/10/ChatGPT-Image-Oct-22-2025-08_11_15-PM-1-200x300.png" group-title="Tamil",Maniway TV
+#EXTINF:-1 tvg-name="Maniway TV" group-title="Tamil",Maniway TV
 https://live.singamcloud.in/bsctv/bsctv/index.m3u8
-#EXTINF:-1 tvg-name="Mathan TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/03/ChatGPT-Image-Mar-30-2026-03_36_38-PM-1-200x300.png" group-title="Tamil",Mathan TV
+#EXTINF:-1 tvg-name="Mathan TV" group-title="Tamil",Mathan TV
 https://ipcloud.live/mathantv/mathantv/index.m3u8
-#EXTINF:-1 tvg-name="Mathi TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/08/ChatGPT-Image-Aug-2-2026-09_59_56-PM-1-200x300.png" group-title="Tamil",Mathi TV
+#EXTINF:-1 tvg-name="Mathi TV" group-title="Tamil",Mathi TV
 https://notvstream.in/mathitv/mathitv/index.m3u8
-#EXTINF:-1 tvg-name="Mei Alai TV" tvg-logo="https://www.meialai.com/assets/meialai-DBaBUZTH.png" group-title="Tamil",Mei Alai TV
-https://meialai.iptelevishion.com/meialai/2/index.m3u8
-#EXTINF:-1 tvg-name="MM TV Valliyur" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/04/Bold-MM-HD-TV-logo-design-1-200x300.png" group-title="Tamil",MM TV Valliyur
+#EXTINF:-1 tvg-name="MM TV Valliyur" group-title="Tamil",MM TV Valliyur
 https://phoenixcreations.keralive.workers.dev/mmtv/mmtv/mm/index.mpd
-#EXTINF:-1 tvg-id="Moon.TV.in" tvg-name="Moon TV HD" tvg-logo="https://i.imgur.com/3l25EZI.png" group-title="Tamil",Moon TV HD
+#EXTINF:-1 tvg-id="Moon.TV.in" tvg-name="Moon TV HD" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/channel/eb09feec8a4360e8f1161dd48cce43b2.png" group-title="Tamil",Moon TV HD
 https://live.sscloud7.in/live/moontv/index.m3u8
-#EXTINF:-1 tvg-name="MS Mathan TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/10/Vibrant-logo-with-traditional-elements-1-200x300.png" group-title="Tamil",MS Mathan TV
+#EXTINF:-1 tvg-name="MS Mathan TV" group-title="Tamil",MS Mathan TV
 https://phoenixcreations.keralive.workers.dev/madhantv/madhantv/madhantv/index.m3u8
-#EXTINF:-1 tvg-name="MTV Chennai" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/04/ChatGPT-Image-Apr-25-2026-05_51_29-PM-1-200x300.png" group-title="Tamil",MTV Chennai
+#EXTINF:-1 tvg-name="MTV Chennai" group-title="Tamil",MTV Chennai
 https://stream.ashokadigital.net/mtvlive/mtvlive/index.m3u8
-#EXTINF:-1 tvg-name="Naga TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/04/Naga-City-TV-logo-design-2-1-200x300.png" group-title="Tamil",Naga TV
+#EXTINF:-1 tvg-name="Naga TV" group-title="Tamil",Naga TV
 https://phoenixcreations.keralive.workers.dev/nagatv/nagatv/nagatv/index.m3u8
 #EXTINF:-1 tvg-name="Nijam TV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/nijamtv.png" group-title="Tamil",Nijam TV
 https://nijamtv.indiamatrix.in/nijamtv/nijamtv.m3u8
-#EXTINF:-1 tvg-name="Nila TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/10/NILA-TV-4K-Neon-Splash-Logo-1-200x300.png" group-title="Tamil",Nila TV
+#EXTINF:-1 tvg-name="Nila TV" group-title="Tamil",Nila TV
 https://live.olidigital.in/nilatv/nilatv/index.m3u8
 #EXTINF:-1 tvg-name="Oli TV HD" tvg-logo="https://i.ibb.co/XfvTQyJn/main-removebg-preview.png" group-title="Tamil",Oli TV HD
 https://live.olidigital.in/olitv/olitv/index.m3u8
-#EXTINF:-1 tvg-name="Oscar TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/12/ChatGPT-Image-Dec-10-2025-12_52_23-PM-1-200x300.png" group-title="Tamil",Oscar TV
+#EXTINF:-1 tvg-name="Oscar TV" group-title="Tamil",Oscar TV
 https://account21.livebox.co.in/oscartvhls/live.m3u8
 #EXTINF:-1 tvg-name="PCN Channel HD" tvg-logo="https://i.imgur.com/zlBrg0i.png" group-title="Tamil",PCN Channel HD
 https://pcntv.wmsdigital.in/hls/gtv/stream.m3u8
 #EXTINF:-1 tvg-name="Phoenix TV" tvg-logo="https://i.imgur.com/ulTCXfl.png" group-title="Tamil",Phoenix TV
 https://phoenixcreations.keralive.workers.dev/phoenix/phoenix/phoenix/index.mpd
-#EXTINF:-1 tvg-id="Prime.TV.in" tvg-name="Prime TV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Prime_TV.png" group-title="Tamil",Prime TV
+#EXTINF:-1 tvg-id="Prime.TV.in" tvg-name="Prime TV" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/channel/48e6576152b400bee316622a9b410996.png" group-title="Tamil",Prime TV
 https://live.applelive.in/primetv/primetv/index.m3u8
-#EXTINF:-1 tvg-name="Prince TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/06/ChatGPT-Image-Jun-18-2026-11_40_11-AM-1-200x300.png" group-title="Tamil",Prince TV
+#EXTINF:-1 tvg-name="Prince TV" group-title="Tamil",Prince TV
 https://phoenixcreations.keralive.workers.dev/princetv/princetv/prince/index.m3u8
-#EXTINF:-1 tvg-name="Pugal TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/07/ChatGPT-Image-Jul-15-2026-10_28_14-AM-1-200x300.png" group-title="Tamil",Pugal TV
+#EXTINF:-1 tvg-name="Pugal TV" group-title="Tamil",Pugal TV
 https://phoenixcreations.keralive.workers.dev/pugal/pugaltv/pugal/index.m3u8
-#EXTINF:-1 tvg-name="Punnagai Desam TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/01/ChatGPT-Image-Jan-25-2026-11_46_48-PM-1-200x300.png" group-title="Tamil",Punnagai Desam TV
+#EXTINF:-1 tvg-name="Punnagai Desam TV" group-title="Tamil",Punnagai Desam TV
 https://phoenixcreations.keralive.workers.dev/punnagaidesamtv/punnagaidesamtv/punnagaidesamtv/index.m3u8
-#EXTINF:-1 tvg-name="Raagam TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/01/ChatGPT-Image-Jan-18-2026-07_44_33-PM-1-200x300.png" group-title="Tamil",Raagam TV
+#EXTINF:-1 tvg-name="Raagam TV" group-title="Tamil",Raagam TV
 https://stream.onecloudlive.in/raagamtv/raagamtvhd/index.m3u8
-#EXTINF:-1 tvg-name="Raga TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/10/ChatGPT-Image-Oct-10-2025-07_42_23-AM-1-200x300.png" group-title="Tamil",Raga TV
+#EXTINF:-1 tvg-name="Raga TV" group-title="Tamil",Raga TV
 https://live.onecloudlive.in/ragatv/ragatvhd/index.m3u8
-#EXTINF:-1 tvg-name="Ragam TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/12/ChatGPT-Image-Dec-20-2025-10_38_39-AM-1-200x300.png" group-title="Tamil",Ragam TV
+#EXTINF:-1 tvg-name="Ragam TV" group-title="Tamil",Ragam TV
 https://account26.livebox.co.in/RAGAMMTPhls/live.m3u8
-#EXTINF:-1 tvg-name="Raja TV Valliyur" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/02/ChatGPT-Image-Feb-25-2026-08_24_18-PM-1-200x300.png" group-title="Tamil",Raja TV Valliyur
+#EXTINF:-1 tvg-name="Raja TV Valliyur" group-title="Tamil",Raja TV Valliyur
 https://phoenixcreations.keralive.workers.dev/rajatv/rajatv/raja/index.m3u8
-#EXTINF:-1 tvg-name="Retro TV" tvg-logo="https://i.imgur.com/ofairB5.png" group-title="Tamil",Retro TV
+#EXTINF:-1 tvg-name="Retro TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/retro-tv-us.png" group-title="Tamil",Retro TV
 https://sanplayout.xyz/live2/retromusichd/playlist.m3u8
-#EXTINF:-1 tvg-name="Right TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/08/ChatGPT-Image-Aug-18-2026-05_01_16-PM-1-200x300.png" group-title="Tamil",Right TV
+#EXTINF:-1 tvg-name="Right TV" group-title="Tamil",Right TV
 https://srv-i.maduraiiptv.in/live/righttv-sd/index.m3u8
-#EXTINF:-1 tvg-name="RK TV Tenkasi" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/09/Dynamic-RK-TV-logo-design-1-200x300.png" group-title="Tamil",RK TV Tenkasi
+#EXTINF:-1 tvg-name="RK TV Tenkasi" group-title="Tamil",RK TV Tenkasi
 https://phoenixcreations.keralive.workers.dev/rktv/rktv/rktv/index.m3u8
 #EXTINF:-1 tvg-name="Rock TV" tvg-logo="https://i.imgur.com/5XNahm3.png" group-title="Tamil",Rock TV
 https://stream.ottlive.co.in/suriyantvtamil/index.m3u8
 #EXTINF:-1 tvg-name="Roja TV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/rojatv.png" group-title="Tamil",Roja TV
 https://ssai.adstudio.runn.media/manifest/live/runntv/rojatv/runntv/master.m3u8?&w=1920&h=1080&cb=1796184996884_96750&ip=117.216.148.94&ua=Mozilla%252F5.0%2520(Windows%2520NT%252010.0%253B%2520Win64%253B%2520x64)%2520AppleWebKit%252F537.36%2520(KHTML%252C%2520like%2520Gecko)%2520Chrome%252F158.0.0.0%2520Safari%252F537.36&app_bundle=runn.tv&app_name=RunnTV&app_store_url=https://runn.tv&url=https://runn.tv&ifa_type=webid&ifa=web_1794155893333_0sxoxq5be&device_os=web&app_version=1.0.0&did=web_1794155893333_0sxoxq5be&device_type=web&device_make=Desktop&device_model=Desktop&brand_name=Desktop&yo.pp=86-53-C2-30-2E-40&carrier=&gender=&age_group=&user_interests=&on_wifi=0&ram_gb=&content_categories=Entertainment&channel_name=ROJA%2520TV&language=&content_title=&content_genre=Entertainment&rating=&content_id=&content_livestream=1&prodq=1&dur=&placement=1&ap=1&rt.uid=web_1794155893333_0sxoxq5be
-#EXTINF:-1 tvg-name="Roja TV Coimbatore" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/09/Rose-malai-logo-with-vibrant-roses-1-200x300.png" group-title="Tamil",Roja TV Coimbatore
+#EXTINF:-1 tvg-name="Roja TV Coimbatore" group-title="Tamil",Roja TV Coimbatore
 https://phoenixcreations.keralive.workers.dev/rojatv/rojatv/rojatv/index.m3u8
-#EXTINF:-1 tvg-name="Ruhasha TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/03/ChatGPT-Image-Mar-28-2026-10_47_53-PM-1-200x300.png" group-title="Tamil",Ruhasha TV
+#EXTINF:-1 tvg-name="Ruhasha TV" group-title="Tamil",Ruhasha TV
 https://live.applelive.in/ruhashatv/ruhashatv/index.m3u8
-#EXTINF:-1 tvg-name="S Media Puducherry" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/05/ChatGPT-Image-May-24-2026-10_43_10-AM-1-200x300.png" group-title="Tamil",S Media Puducherry
+#EXTINF:-1 tvg-name="S Media Puducherry" group-title="Tamil",S Media Puducherry
 https://smedia-tamil.keralive.workers.dev/riptv/live/S_MEDIA/index.m3u8
-#EXTINF:-1 tvg-name="Sailam TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/09/ChatGPT-Image-Sep-14-2025-06_16_10-PM-1-200x300.png" group-title="Tamil",Sailam TV
+#EXTINF:-1 tvg-name="Sailam TV" group-title="Tamil",Sailam TV
 https://stream.onecloudlive.in/sailamtv/sailamtv/index.m3u8
 #EXTINF:-1 tvg-name="Sana Plus HD" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/SANA-PLUS-LOGO_2000_X_1125_Transpharent.png" group-title="Tamil",Sana Plus HD
 https://mumbai-edge.smartplaytv.in/SanaPlusHD/index.m3u8
 #EXTINF:-1 tvg-name="Sana TV HD" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Sana-TV-Logo_2000_X_1125_Transpharent.png" group-title="Tamil",Sana TV HD
 https://stream.ottlive.co.in/sanatv/index.m3u8
-#EXTINF:-1 tvg-name="Santhiya TV Kumbakonam" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/05/ChatGPT-Image-May-11-2026-10_10_46-PM-1-200x300.png" group-title="Tamil",Santhiya TV Kumbakonam
+#EXTINF:-1 tvg-name="Santhiya TV Kumbakonam" group-title="Tamil",Santhiya TV Kumbakonam
 https://stream.onecloudlive.in/santhiyatv/santhiyatvhd/index.m3u8
-#EXTINF:-1 tvg-name="Sar TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/09/Bold-and-vibrant-SAR-TV-logo-1-200x300.png" group-title="Tamil",Sar TV
+#EXTINF:-1 tvg-name="Sar TV" group-title="Tamil",Sar TV
 https://phoenixcreations.keralive.workers.dev/sarplus/sarplus/sarplus/index.m3u8
-#EXTINF:-1 tvg-name="Sarvik TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/05/ChatGPT-Image-May-11-2026-10_02_57-PM-1-200x300.png" group-title="Tamil",Sarvik TV
+#EXTINF:-1 tvg-name="Sarvik TV" group-title="Tamil",Sarvik TV
 https://live3.onecloudlive.in/sachintv/sarvikhd/index.m3u8
-#EXTINF:-1 tvg-name="Sasi TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/09/ChatGPT-Image-Sep-13-2025-09_01_12-AM-1-200x300.png" group-title="Tamil",Sasi TV
+#EXTINF:-1 tvg-name="Sasi TV" group-title="Tamil",Sasi TV
 https://phoenixcreations.keralive.workers.dev/sasitv/sasitv/sasitv/index.m3u8
 #EXTINF:-1 tvg-name="Shakthi Channel" tvg-logo="https://i.imgur.com/RX6IwK8.png" group-title="Tamil",Shakthi Channel
 https://cloudstream4k.com/shakthihd/bsk/playlist.m3u8
 #EXTINF:-1 tvg-name="Shalini TV" tvg-logo="https://i.imgur.com/fDdG6Y2.png" group-title="Tamil",Shalini TV
 https://ipcloud.live/shalinitv/shalinitv/index.m3u8
-#EXTINF:-1 tvg-name="Shalwin TV HD" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/05/ChatGPT-Image-May-11-2026-09_26_19-PM-1-200x300.png" group-title="Tamil",Shalwin TV HD
+#EXTINF:-1 tvg-name="Shalwin TV HD" group-title="Tamil",Shalwin TV HD
 https://live3.onecloudlive.in/shalwintv/shalwintv/index.m3u8
-#EXTINF:-1 tvg-name="Silver Sat Media" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/08/ChatGPT-Image-Aug-30-2026-12_16_34-AM-1.png" group-title="Tamil",Silver Sat Media
+#EXTINF:-1 tvg-name="Silver Sat Media" group-title="Tamil",Silver Sat Media
 https://sanplayout.xyz/live2/silversatmedia/index.m3u8
-#EXTINF:-1 tvg-name="Sky Media Tenkasi" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/09/ChatGPT-Image-Sep-19-2026-09_16_49-AM-1-200x300.png" group-title="Tamil",Sky Media Tenkasi
+#EXTINF:-1 tvg-name="Sky Media Tenkasi" group-title="Tamil",Sky Media Tenkasi
 https://phoenixcreations.keralive.workers.dev/skymedia/skymedia/skymedia/index.mpd
-#EXTINF:-1 tvg-name="Sky Plus TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/09/ChatGPT-Image-Sep-18-2025-06_24_40-PM-1-200x300.png" group-title="Tamil",Sky Plus TV
+#EXTINF:-1 tvg-name="Sky Plus TV" group-title="Tamil",Sky Plus TV
 https://ipcloud.live/skytv/skytv/index.m3u8
-#EXTINF:-1 tvg-name="Smart Sri TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/03/ChatGPT-Image-Mar-25-2026-01_45_57-PM-1-200x300.png" group-title="Tamil",Smart Sri TV
+#EXTINF:-1 tvg-name="Smart Sri TV" group-title="Tamil",Smart Sri TV
 https://mumbai-edge.smartplaytv.in/smartsri/index.m3u8
 #EXTINF:-1 tvg-name="Spice TV" tvg-logo="https://i.imgur.com/3YW0cWr.png" group-title="Tamil",Spice TV
 https://stream.onecloudlive.in/spicetv/spicetv/index.m3u8
-#EXTINF:-1 tvg-name="Sri Sai TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/04/srisaitv-200x300.png" group-title="Tamil",Sri Sai TV
+#EXTINF:-1 tvg-name="Sri Sai TV" group-title="Tamil",Sri Sai TV
 https://annainew.livebox.co.in/srisaihls/live.m3u8
-#EXTINF:-1 tvg-name="Sri TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/06/ChatGPT-Image-Jun-18-2026-11_30_31-AM-1-200x300.png" group-title="Tamil",Sri TV
+#EXTINF:-1 tvg-name="Sri TV" group-title="Tamil",Sri TV
 https://phoenixcreations.keralive.workers.dev/sritv/sritv/sri/index.m3u8
-#EXTINF:-1 tvg-name="Star Media" tvg-logo="https://i.ibb.co/sH68dFn/300071550-488761809922583-110799127788713907-n.jpg" group-title="Tamil",Star Media
-https://rtmp.notvstream.in/starmedia/starmedia/index.m3u8
-#EXTINF:-1 tvg-name="Subash TV Tenkasi" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/04/Sun-TV-HD-logo-design-1-200x300.png" group-title="Tamil",Subash TV Tenkasi
+#EXTINF:-1 tvg-name="Subash TV Tenkasi" group-title="Tamil",Subash TV Tenkasi
 https://phoenixcreations.keralive.workers.dev/subash/subash/subash/index.m3u8
 #EXTINF:-1 tvg-name="Subin TV" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/SUBIN-logo_2000_X_1125_Transpharent.png" group-title="Tamil",Subin TV
 https://stream.ottlive.co.in/subintvtamil/index.m3u8
@@ -300,49 +290,45 @@ https://stream.ottlive.co.in/subintvtamil/index.m3u8
 https://stream.ottlive.co.in/suryatvtamil/index.m3u8
 #EXTINF:-1 tvg-name="Suriyan TV" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Suriyan-tv-logo_2000_X_1125_Transpharent.png" group-title="Tamil",Suriyan TV
 https://view.rcserver.in/tmp_hls9/suriyantv/index.m3u8
-#EXTINF:-1 tvg-name="Tamil Oli TV" tvg-logo="https://i.ibb.co/XfvTQyJn/main-removebg-preview.png" group-title="Tamil",Tamil Oli TV
-https://view.rcserver.in/tmp_hls7/tamilolitv/index.m3u8
-#EXTINF:-1 tvg-name="Tamil View TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/01/ChatGPT-Image-Jan-26-2026-01_19_56-PM-1-200x300.png" group-title="Tamil",Tamil View TV
+#EXTINF:-1 tvg-name="Tamil View TV" group-title="Tamil",Tamil View TV
 https://5790d294af2dc.streamlock.net/tvt/tvt/playlist.m3u8
-#EXTINF:-1 tvg-name="Thaai TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/09/ChatGPT-Image-Nov-8-2025-08_57_34-AM-1-200x300.png" group-title="Tamil",Thaai TV
+#EXTINF:-1 tvg-name="Thaai TV" group-title="Tamil",Thaai TV
 https://cd198.anystream.uk:9092/kaneen/thailive/playlist.m3u8
-#EXTINF:-1 tvg-name="Thendral TV Alangulam" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/01/ChatGPT-Image-Jan-25-2026-11_44_40-PM-1-200x300.png" group-title="Tamil",Thendral TV Alangulam
+#EXTINF:-1 tvg-name="Thendral TV Alangulam" group-title="Tamil",Thendral TV Alangulam
 https://phoenixcreations.keralive.workers.dev/almthendraltv/almthendraltv/almthendraltv/index.m3u8
 #EXTINF:-1 tvg-name="Time TV" tvg-logo="https://i.imgur.com/yxpeWnY.png" group-title="Tamil",Time TV
 https://live.olidigital.in/timetv/timetv/index.m3u8
-#EXTINF:-1 tvg-name="TNSE Tamil" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/01/ChatGPT-Image-Jan-26-2026-01_21_41-PM-1-200x300.png" group-title="Tamil",TNSE Tamil
+#EXTINF:-1 tvg-name="TNSE Tamil" group-title="Tamil",TNSE Tamil
 https://5790d294af2dc.streamlock.net/mchanneltv24/mchanneltv24/playlist.m3u8
 #EXTINF:-1 tvg-name="TOP TV" tvg-logo="https://i.imgur.com/vb4UE7u.png" group-title="Tamil",TOP TV
 https://phoenixcreations.keralive.workers.dev/toptv/toptv/toptv/index.m3u8
 #EXTINF:-1 tvg-name="TTN TV" tvg-logo="https://i.imgur.com/53xjDES.jpg" group-title="Tamil",TTN TV
 https://web.applelive.in/stream/ttntv/index.m3u8
-#EXTINF:-1 tvg-id="UTV.in" tvg-name="UTV HD" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/U-Tv-logo_2000_X_1125_Transpharent.png" group-title="Tamil",UTV HD
+#EXTINF:-1 tvg-id="UTV.in" tvg-name="UTV HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/u-tv-uk.png" group-title="Tamil",UTV HD
 https://mumbai-edge.smartplaytv.in/utv/index.m3u8
 #EXTINF:-1 tvg-name="V Tamil" tvg-logo="https://tvguide.myjcom.jp/monomedia/ch_logo/jcom/logo-65406-195-400x400.png" group-title="Tamil",V Tamil
 https://hlsstream.olidigital.in/vtv/vtv/index.m3u8
-#EXTINF:-1 tvg-name="V Tamil HD" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/01/ChatGPT-Image-Jan-27-2026-10_56_23-PM-1-200x300.png" group-title="Tamil",V Tamil HD
+#EXTINF:-1 tvg-name="V Tamil HD" group-title="Tamil",V Tamil HD
 https://app.ashokadigital.net/app/89c09acf/index.m3u8
-#EXTINF:-1 tvg-name="Vaagai TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/08/ChatGPT-Image-Aug-29-2026-11_54_50-PM-1.png" group-title="Tamil",Vaagai TV
+#EXTINF:-1 tvg-name="Vaagai TV" group-title="Tamil",Vaagai TV
 https://live-stream.in/vaagaitv/vaagaitv/index.m3u8
-#EXTINF:-1 tvg-name="Vaanam TV HD" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/08/ChatGPT-Image-Aug-7-2026-07_59_58-AM-1-200x300.png" group-title="Tamil",Vaanam TV HD
-https://lanka.vaanam24.com:3712/hybrid/play.m3u8
-#EXTINF:-1 tvg-id="Vaanavil.TV.in" tvg-name="Vaanavil TV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Vaanavil_TV.png" group-title="Tamil",Vaanavil TV
+#EXTINF:-1 tvg-id="Vaanavil.TV.in" tvg-name="Vaanavil TV" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/channel/1b9e425af2f6a04da031c75db5f82ca1.png" group-title="Tamil",Vaanavil TV
 https://6n3yope4d9ok-hls-live.5centscdn.com/vaanavil/TV.stream/playlist.m3u8
-#EXTINF:-1 tvg-name="Vajra TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/12/ChatGPT-Image-Dec-10-2025-04_41_06-PM-1-200x300.png" group-title="Tamil",Vajra TV
+#EXTINF:-1 tvg-name="Vajra TV" group-title="Tamil",Vajra TV
 https://mmtv.stream.onecloudlive.in/mmtv/vajratvtac/index.m3u8
-#EXTINF:-1 tvg-name="Vajram TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/12/ChatGPT-Image-Dec-10-2025-04_38_33-PM-1-200x300.png" group-title="Tamil",Vajram TV
+#EXTINF:-1 tvg-name="Vajram TV" group-title="Tamil",Vajram TV
 https://app.ashokadigital.net/app/68b001a0/index.m3u8
-#EXTINF:-1 tvg-name="Veerali TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/08/ChatGPT-Image-Aug-27-2025-06_45_44-PM-1-200x300.png" group-title="Tamil",Veerali TV
+#EXTINF:-1 tvg-name="Veerali TV" group-title="Tamil",Veerali TV
 https://ipcloud.live/veerali/veeralitv/index.m3u8
-#EXTINF:-1 tvg-name="Vel TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/06/ChatGPT-Image-Jun-18-2026-11_33_40-AM-1-200x300.png" group-title="Tamil",Vel TV
+#EXTINF:-1 tvg-name="Vel TV" group-title="Tamil",Vel TV
 https://phoenixcreations.keralive.workers.dev/saran/veltv/vel/index.m3u8
-#EXTINF:-1 tvg-id="Velicham.Tv.in" tvg-name="Velicham TV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Velicham_Tv.png" group-title="Tamil",Velicham TV
+#EXTINF:-1 tvg-id="Velicham.Tv.in" tvg-name="Velicham TV" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/channel/c295490da76811ad5821413905c47f71.png" group-title="Tamil",Velicham TV
 https://cdn.smartstream.video/smartstream-us/velichamtv/velichamtv/playlist.m3u8
-#EXTINF:-1 tvg-name="Vetri TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/06/ChatGPT-Image-Jun-18-2026-11_42_40-AM-1-200x300.png" group-title="Tamil",Vetri TV
+#EXTINF:-1 tvg-name="Vetri TV" group-title="Tamil",Vetri TV
 https://phoenixcreations.keralive.workers.dev/vetritv/vetritv/vetritv/index.m3u8
-#EXTINF:-1 tvg-name="Vidiyal TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/02/ChatGPT-Image-Feb-12-2026-11_50_35-AM-1-200x300.png" group-title="Tamil",Vidiyal TV
+#EXTINF:-1 tvg-name="Vidiyal TV" group-title="Tamil",Vidiyal TV
 https://account11.livebox.co.in/vidyaltvhls/live.m3u8
-#EXTINF:-1 tvg-name="Vinayaga TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/08/ChatGPT-Image-Aug-29-2026-11_28_39-PM-1.png" group-title="Tamil",Vinayaga TV
+#EXTINF:-1 tvg-name="Vinayaga TV" group-title="Tamil",Vinayaga TV
 https://app.ashokadigital.net/app/9d60f10e/index.m3u8
-#EXTINF:-1 tvg-name="WE Baduga TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/10/ChatGPT-Image-Oct-8-2025-08_57_40-AM-1-200x300.png" group-title="Tamil",WE Baduga TV
+#EXTINF:-1 tvg-name="WE Baduga TV" group-title="Tamil",WE Baduga TV
 https://rtmp.bmlive.net/webaduga/webaduga/stream.m3u8

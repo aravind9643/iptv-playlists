@@ -2,11 +2,11 @@
 # Built 2026-12-09 · 17 channels · 17 streams · 1 groups · cut from all-channels-by-language.m3u
 #EXTINF:-1 tvg-name="Bagmati TV HD" tvg-logo="https://i.imgur.com/2K6qEvh.jpg" group-title="Nepali",Bagmati TV HD
 https://webott.viatv.com.np/v0t1/BagmatiTv.stream/playlist.m3u8
-#EXTINF:-1 tvg-name="Capital TV" tvg-logo="https://i.imgur.com/ep3hQYM.png" group-title="Nepali",Capital TV
+#EXTINF:-1 tvg-name="Capital TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-arab-emirates/capital-tv-ae.png" group-title="Nepali",Capital TV
 https://webott.viatv.com.np/v0t1/CapitalTv.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="Global.India.in" tvg-name="Global TV HD" tvg-logo="https://i.imgur.com/TXBeHYi.png" group-title="Nepali",Global TV HD
+#EXTINF:-1 tvg-id="Global.India.in" tvg-name="Global TV HD" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/channel/52edc3d41022a89282c9a1a86ffcba2e.png" group-title="Nepali",Global TV HD
 https://webott.viatv.com.np/v0t1/GlobalTv.stream/playlist.m3u8
-#EXTINF:-1 tvg-name="Himshikhar TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/04/Himshikhar-logo-with-snowy-peaks-1-200x300.png" group-title="Nepali",Himshikhar TV
+#EXTINF:-1 tvg-name="Himshikhar TV" group-title="Nepali",Himshikhar TV
 https://webott.viatv.com.np/v0t1/HimshikharTv.stream/playlist.m3u8
 #EXTINF:-1 tvg-name="Kantipur TV" tvg-logo="https://i.imgur.com/HEVo2Gc.png" group-title="Nepali",Kantipur TV
 https://ktvhdsg.ekantipur.com:8443/high_quality_85840165/hd/playlist.m3u8
@@ -14,11 +14,11 @@ https://ktvhdsg.ekantipur.com:8443/high_quality_85840165/hd/playlist.m3u8
 https://webott.viatv.com.np/v0t1/Mukundasen.stream/playlist.m3u8
 #EXTINF:-1 tvg-name="National Gold HD TV" tvg-logo="https://i.imgur.com/p0Wwf20.jpg" group-title="Nepali",National Gold HD TV
 https://webott.viatv.com.np/v0t1/NationalGoldTv.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="Nepal.one.in" tvg-name="Nepal One" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/02/ChatGPT-Image-Feb-5-2026-09_17_52-AM-1-200x300.png" group-title="Nepali",Nepal One
+#EXTINF:-1 tvg-id="Nepal.one.in" tvg-name="Nepal One" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/channel/703135cacddcfdf92cffd3f6bf96d10a.png" group-title="Nepali",Nepal One
 https://d1msejlow1t3l4.cloudfront.net/fta/nepal1/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 #EXTINF:-1 tvg-name="Omkar TV" tvg-logo="https://i.imgur.com/bM8JWGu.jpg" group-title="Nepali",Omkar TV
 https://webott.viatv.com.np/v0t1/OmkarTv.stream/playlist.m3u8
-#EXTINF:-1 tvg-name="Public TV Nepal" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/03/ChatGPT-Image-Mar-3-2026-01_13_29-PM-1-200x300.png" group-title="Nepali",Public TV Nepal
+#EXTINF:-1 tvg-name="Public TV Nepal" group-title="Nepali",Public TV Nepal
 https://webott.viatv.com.np/v0t1/PublicTV.stream/playlist.m3u8
 #EXTINF:-1 tvg-name="Ray TV HD" tvg-logo="https://i.ibb.co/HpXHd5bQ/Ray-TV-HD.png" group-title="Nepali",Ray TV HD
 https://webott.viatv.com.np/v0t1/RayTv.stream/playlist.m3u8

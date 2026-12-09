@@ -1,59 +1,258 @@
 {
   "_comment": "Single source of truth for grouping. Used by organize-playlist.py and (via sync-builder-rules.py) by playlist-builder.user.js. Regexes are case-insensitive and must work in both Python and JavaScript.",
-
-  "languages": ["Telugu", "Tamil", "Hindi", "Kannada", "Malayalam", "Bengali", "Marathi", "Gujarati", "Punjabi",
-                "Odia", "Bhojpuri", "Rajasthani", "Nepali", "Sinhala", "Urdu", "English"],
+  "languages": [
+    "Telugu",
+    "Tamil",
+    "Hindi",
+    "Kannada",
+    "Malayalam",
+    "Bengali",
+    "Marathi",
+    "Gujarati",
+    "Punjabi",
+    "Odia",
+    "Bhojpuri",
+    "Rajasthani",
+    "Nepali",
+    "Sinhala",
+    "Urdu",
+    "English"
+  ],
   "preferred_language": "Telugu",
-  "genres": ["News", "Entertainment", "Movies", "Music", "Kids", "Devotional", "Infotainment", "Sports", "Regional"],
+  "genres": [
+    "News",
+    "Entertainment",
+    "Movies",
+    "Music",
+    "Kids",
+    "Devotional",
+    "Infotainment",
+    "Sports",
+    "Regional"
+  ],
   "min_group_size": 3,
-
   "site_categories": {
-    "Telugu TV": ["Telugu", null], "Telugu News": ["Telugu", "News"],
-    "Tamil TV": ["Tamil", null], "Tamil News": ["Tamil", "News"], "Tamil Local TV": ["Tamil", "Regional"],
-    "Hindi TV": ["Hindi", null], "Hindi News": ["Hindi", "News"], "National News": ["Hindi", "News"],
-    "Malayalam TV": ["Malayalam", null], "Malayalam News": ["Malayalam", "News"],
-    "Kannada TV": ["Kannada", null], "Bengali TV": ["Bengali", null], "Marathi TV": ["Marathi", null],
-    "Gujarati TV": ["Gujarati", null], "Punjabi TV": ["Punjabi", null], "Oriya TV": ["Odia", null],
-    "Bhojpuri TV": ["Bhojpuri", null], "Rajasthan TV": ["Rajasthani", null], "Nepali TV": ["Nepali", null],
-    "Sri Lankan TV": ["Sinhala", null], "English TV": ["English", null], "World News": ["English", "News"],
-    "Doordarshan TV": [null, null],
-    "Kids": [null, "Kids"], "Movies": [null, "Movies"], "Music": [null, "Music"], "Sports": [null, "Sports"],
-    "Devotional TV": [null, "Devotional"], "Infotainment": [null, "Infotainment"], "Entertainment": [null, "Entertainment"]
+    "Telugu TV": [
+      "Telugu",
+      null
+    ],
+    "Telugu News": [
+      "Telugu",
+      "News"
+    ],
+    "Tamil TV": [
+      "Tamil",
+      null
+    ],
+    "Tamil News": [
+      "Tamil",
+      "News"
+    ],
+    "Tamil Local TV": [
+      "Tamil",
+      "Regional"
+    ],
+    "Hindi TV": [
+      "Hindi",
+      null
+    ],
+    "Hindi News": [
+      "Hindi",
+      "News"
+    ],
+    "National News": [
+      "Hindi",
+      "News"
+    ],
+    "Malayalam TV": [
+      "Malayalam",
+      null
+    ],
+    "Malayalam News": [
+      "Malayalam",
+      "News"
+    ],
+    "Kannada TV": [
+      "Kannada",
+      null
+    ],
+    "Bengali TV": [
+      "Bengali",
+      null
+    ],
+    "Marathi TV": [
+      "Marathi",
+      null
+    ],
+    "Gujarati TV": [
+      "Gujarati",
+      null
+    ],
+    "Punjabi TV": [
+      "Punjabi",
+      null
+    ],
+    "Oriya TV": [
+      "Odia",
+      null
+    ],
+    "Bhojpuri TV": [
+      "Bhojpuri",
+      null
+    ],
+    "Rajasthan TV": [
+      "Rajasthani",
+      null
+    ],
+    "Nepali TV": [
+      "Nepali",
+      null
+    ],
+    "Sri Lankan TV": [
+      "Sinhala",
+      null
+    ],
+    "English TV": [
+      "English",
+      null
+    ],
+    "World News": [
+      "English",
+      "News"
+    ],
+    "Doordarshan TV": [
+      null,
+      null
+    ],
+    "Kids": [
+      null,
+      "Kids"
+    ],
+    "Movies": [
+      null,
+      "Movies"
+    ],
+    "Music": [
+      null,
+      "Music"
+    ],
+    "Sports": [
+      null,
+      "Sports"
+    ],
+    "Devotional TV": [
+      null,
+      "Devotional"
+    ],
+    "Infotainment": [
+      null,
+      "Infotainment"
+    ],
+    "Entertainment": [
+      null,
+      "Entertainment"
+    ]
   },
   "doordarshan_default_language": "Hindi",
-
   "language_keywords": [
-    ["Telugu", "telugu|gemini|\\bmaa\\b|star ?maa|\\betv\\b|tollywood|cinemalu|svbc|janapadalu|saptagiri|yadagiri"],
-    ["Tamil", "tamil|\\bsun (tv|music|news|life)|kollywood|vijay|polimer|kalaignar|thanthi|podhigai"],
-    ["Malayalam", "malayalam|asianet|mazhavil|surya|\\bkerala|manorama|mathrubhumi"],
-    ["Kannada", "kannada|udaya|suvarna|sandalwood|chandana"],
-    ["Bengali", "bangla|bengali|kolkata"],
-    ["Marathi", "marathi|maharashtra|sahyadri"],
-    ["Gujarati", "gujarat|girnar"],
-    ["Punjabi", "punjab|\\bptc\\b"],
-    ["Odia", "odia|oriya|odisha"],
-    ["Bhojpuri", "bhojpuri"],
-    ["Nepali", "nepal"],
-    ["Sinhala", "sinhala|sri lanka|sirasa|hiru|derana"],
-    ["Urdu", "urdu"],
-    ["Hindi", "hindi|\\bdd (national|news)|bollywood|aaj tak|\\bzee (tv|cinema|anmol)|sony (sab|max)|\\bb4u"],
-    ["English", "english|\\bbbc|\\bcnn|bloomberg|al jazeera|\\bnhk|france 24|\\bdw\\b|euronews|sky news|\\bcbc"]
+    [
+      "Telugu",
+      "telugu|gemini|\\bmaa\\b|star ?maa|\\betv\\b|tollywood|cinemalu|svbc|janapadalu|saptagiri|yadagiri"
+    ],
+    [
+      "Tamil",
+      "tamil|\\bsun (tv|music|news|life)|kollywood|vijay|polimer|kalaignar|thanthi|podhigai"
+    ],
+    [
+      "Malayalam",
+      "malayalam|asianet|mazhavil|surya|\\bkerala|manorama|mathrubhumi"
+    ],
+    [
+      "Kannada",
+      "kannada|udaya|suvarna|sandalwood|chandana"
+    ],
+    [
+      "Bengali",
+      "bangla|bengali|kolkata"
+    ],
+    [
+      "Marathi",
+      "marathi|maharashtra|sahyadri"
+    ],
+    [
+      "Gujarati",
+      "gujarat|girnar"
+    ],
+    [
+      "Punjabi",
+      "punjab|\\bptc\\b"
+    ],
+    [
+      "Odia",
+      "odia|oriya|odisha"
+    ],
+    [
+      "Bhojpuri",
+      "bhojpuri"
+    ],
+    [
+      "Nepali",
+      "nepal"
+    ],
+    [
+      "Sinhala",
+      "sinhala|sri lanka|sirasa|hiru|derana"
+    ],
+    [
+      "Urdu",
+      "urdu"
+    ],
+    [
+      "Hindi",
+      "hindi|\\bdd (national|news)|bollywood|aaj tak|\\bzee (tv|cinema|anmol)|sony (sab|max)|\\bb4u"
+    ],
+    [
+      "English",
+      "english|\\bbbc|\\bcnn|bloomberg|al jazeera|\\bnhk|france 24|\\bdw\\b|euronews|sky news|\\bcbc"
+    ]
   ],
   "genre_keywords": [
-    ["News", "news|samachar|\\btv9\\b|\\bntv\\b|\\bv6\\b|sakshi|\\babn\\b|\\bhmtv|\\btv5\\b|10 ?tv|aaj tak"],
-    ["Kids", "kids|cartoon|pogo|\\bnick|disney|chintu|chutti|kochu|hungama|sonic|\\bcn\\b"],
-    ["Devotional", "bhakt|bhakti|devotion|aastha|sanskar|\\bsvbc|\\bgod\\b|darshan|keerthana|tirumala|shubh"],
-    ["Movies", "movie|cinema|cinemalu|\\bfilms?\\b|multiplex|talkies"],
-    ["Music", "music|musix|\\bbeats|songs|\\bhits\\b|\\b9xm|janapadalu|folk"],
-    ["Sports", "sport|cricket|football|wwe"],
-    ["Infotainment", "discovery|animal planet|nat ?geo|history|\\bfood|health|travel|docu"]
+    [
+      "News",
+      "news|samachar|\\btv9\\b|\\bntv\\b|\\bv6\\b|sakshi|\\babn\\b|\\bhmtv|\\btv5\\b|10 ?tv|aaj tak"
+    ],
+    [
+      "Kids",
+      "kids|cartoon|pogo|\\bnick|disney|chintu|chutti|kochu|hungama|sonic|\\bcn\\b"
+    ],
+    [
+      "Devotional",
+      "bhakt|bhakti|devotion|aastha|sanskar|\\bsvbc|\\bgod\\b|darshan|keerthana|tirumala|shubh"
+    ],
+    [
+      "Movies",
+      "movie|cinema|cinemalu|\\bfilms?\\b|multiplex|talkies"
+    ],
+    [
+      "Music",
+      "music|musix|\\bbeats|songs|\\bhits\\b|\\b9xm|janapadalu|folk"
+    ],
+    [
+      "Sports",
+      "sport|cricket|football|wwe"
+    ],
+    [
+      "Infotainment",
+      "discovery|animal planet|nat ?geo|history|\\bfood|health|travel|docu"
+    ]
   ],
-
   "_overrides_help": "Manual fixes, applied last. Key = channel name exactly as it appears in the playlist; value = language and/or genre.",
   "overrides": {
-    "Example Channel Name": {"language": "Telugu", "genre": "Music"}
+    "Example Channel Name": {
+      "language": "Telugu",
+      "genre": "Music"
+    }
   },
-
   "epg": {
     "_urls_help": "TV guides, best first. All are written into the playlist's url-tvg (comma separated).",
     "urls": [
@@ -68,5 +267,10 @@
       "ETV Music US": "ETVAbhiruchi.in",
       "ETV AP": "ETVAndhraPradesh.in"
     }
+  },
+  "logos": {
+    "_help": "use_site_posters: fall back to the site's portrait posters (gradient backgrounds) when no clean logo is found; urls: channel name -> logo url to force one",
+    "use_site_posters": false,
+    "urls": {}
   }
 }

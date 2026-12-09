@@ -103,12 +103,22 @@ def main(argv):
     if use_epg:                              # guides are optional; a failed download never blocks a rebuild
         indexes, guides = epg.build_indexes(RULES["epg"]["urls"])
         use_epg = bool(guides)
-    logo_index, better_logos = {}, 0
+    # Logos, best first: tv-logo/tv-logos (transparent PNGs) -> the TV guide's own channel icon -> iptv-org.
+    # The site's posters (portrait cards with gradient backgrounds) are only used if rules.json allows it.
+    tv_logos, guide_icon, logo_index, better_logos = {}, {}, {}, 0
     if "--no-logos" not in argv:
-        try:
-            logo_index = logos.build_index()
-        except Exception as ex:
-            print("Logo database skipped:", ex)
+        for label, load in (("tv-logos", logos.build_tv_logos_index), ("iptv-org", logos.build_index)):
+            try:
+                if label == "tv-logos":
+                    tv_logos = load()
+                else:
+                    logo_index = load()
+            except Exception as ex:
+                print(f"Logo source {label} skipped:", ex)
+        if use_epg:
+            guide_icon = epg.guide_icons(guides)
+    use_posters = RULES.get("logos", {}).get("use_site_posters", False)
+    logo_from = defaultdict(int)
 
     out = []
     for key in sorted(groups, key=order):
@@ -119,11 +129,17 @@ def main(argv):
             # try "NTV Telugu" before "NTV", and "ETV HD" (language word removed) after "ETV Telugu HD"
             lang = key if key != OTHER else ""
             names = [f"{name} {lang}", name, re.sub(r"\s*\b" + re.escape(lang) + r"\b", "", name).strip()] if lang else [name]
-            logo = next((u for n in names if (u := logos.match(n, logo_index))), None) if logo_index else None
-            better_logos += bool(logo)
-            logo = logo or site_logo             # square logo when known, else the site's poster
             tvg_id = (manual_ids.get(name) or next((i for n in names if (i := epg.match(n, indexes))), "")) if use_epg else ""
             matched += bool(tvg_id)
+            manual_logo = RULES.get("logos", {}).get("urls", {}).get(name)
+            candidates = [("manual", manual_logo),
+                          ("tv-logos", next((u for n in names if (u := logos.match(n, tv_logos))), None)),
+                          ("guide", guide_icon.get(tvg_id)),
+                          ("iptv-org", next((u for n in names if (u := logos.match(n, logo_index))), None)),
+                          ("site poster", site_logo if use_posters else None)]
+            src, logo = next(((k, u) for k, u in candidates if u), ("none", ""))
+            logo_from[src] += 1
+            better_logos += src not in ("site poster", "none")
             # every stream is written under the plain channel name; check-streams.py --best-only (or
             # update-playlists.py) then keeps just the best one, so players show each channel once
             for e, geo in streams:
@@ -134,7 +150,8 @@ def main(argv):
     channels = sum(len(v) for v in groups.values())
     m3u.write(dst, out, header, [m3u.stamp(out, f" · TV guide for {matched}/{channels} channels" if use_epg else "")])
     print(m3u.stamp(out), f"· {dupes} duplicate URLs removed", f"· EPG matched {matched}/{channels}" if use_epg else "",
-          f"· square logos {better_logos}/{channels}", "->", dst)
+          f"· clean logos {better_logos}/{channels}", "->", dst)
+    print("Logos from:", ", ".join(f"{k} {v}" for k, v in sorted(logo_from.items(), key=lambda kv: -kv[1])))
 
 
 if __name__ == "__main__":

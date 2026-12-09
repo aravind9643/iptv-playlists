@@ -3,6 +3,7 @@
 Data: https://iptv-org.github.io/api/channels.json and logos.json (cached for a day in tools/.cache).
 """
 import json
+import re
 
 from epg import _variants, fetch
 
@@ -41,3 +42,30 @@ def match(name, index):
         if v in index:
             return index[v]
     return None
+
+
+# ---- tv-logo/tv-logos: curated transparent PNGs, one folder per country --------------------------------------
+TV_LOGOS_TREE = "https://api.github.com/repos/tv-logo/tv-logos/git/trees/main?recursive=1"
+TV_LOGOS_RAW = "https://raw.githubusercontent.com/tv-logo/tv-logos/main/"
+TV_LOGOS_FOLDERS = ["countries/india/", "countries/sri-lanka/", "countries/nepal/", "countries/bangladesh/",
+                    "countries/pakistan/", "countries/united-arab-emirates/", "countries/united-kingdom/",
+                    "countries/united-states/", "countries/international/", "countries/world-asia/"]
+_SUFFIX = re.compile(r"-(in|lk|np|bd|pk|ae|uk|us|int|asia)$")
+
+
+def build_tv_logos_index():
+    """{name variant: raw png url}; folders earlier in TV_LOGOS_FOLDERS win."""
+    tree = json.load(open(fetch(TV_LOGOS_TREE), encoding="utf-8"))["tree"]
+    rank = {f: i for i, f in enumerate(TV_LOGOS_FOLDERS)}
+    files = []
+    for t in tree:
+        path = t["path"]
+        folder = path.rsplit("/", 1)[0] + "/"
+        if folder in rank and path.endswith(".png"):
+            files.append((rank[folder], path))
+    index = {}
+    for _, path in sorted(files):
+        name = _SUFFIX.sub("", path.rsplit("/", 1)[1][:-4]).replace("-", " ")
+        for v in _variants(name):
+            index.setdefault(v, TV_LOGOS_RAW + path)
+    return index
