@@ -1,45 +1,262 @@
 # Changes since the previous build
 
-1233 channels now · **24 added** · **13 removed**
-
-## Added
-- 24 Hours TV
-- A1TV Telugu
-- Bathukamma TV
-- Bhakthi Siri TV
-- Bhakti Sagor
-- CTN
-- City Vision Kannur
-- Divine TV
-- ENT Channel
-- Ekamra Baiscope
-- Ishwar TV
-- KTV Folk
-- King TV
-- MH One
-- Namma Bengaluru
-- Nattuvartha TV
-- PTC Punjabi Canada
-- Periyar Vision
-- Powran TV
-- R Plus Gold
-- Sai Leela TV
-- TVi HD
-- V Tamil
-- Whiplash
+1230 channels now · **0 added** · **256 removed**
 
 ## Removed
-- Amma Channel
-- B Prime Bangla
+- 19TV News Telugu
+- 3RS Cartoon Movies
+- A Sports HD
+- A-Z B-Flix
+- A1 TV Ariyalur
+- ACN Cinema HD
+- APS Gold TV
+- APS TV
+- ATN Media
+- AVS TV
+- Aadhavan Colours
+- Aalo TV Bangla
+- Aathvik TV
+- Action Movies
+- Ada Derana 24
+- Adhir Alai TV
+- Agam TV
+- Agaram TV
+- Agasham TV
+- Akilam TV
+- Amar Ujala TV
+- Amma Vision
+- Amman TV
+- Anandam TV Madurai
+- Annai Tamil
+- Arunan TV
+- Ashoka TV
+- Asia TV
+- Atmadarshan TV
+- B4U Bhojpuri Plus
+- BCT Keerthana
+- BCT Movies
+- BSC Old
+- BTV HD
+- Bada Khabar
 - Bangla Plus HD
-- Cinemax
-- City News Telugu
-- Hansitha TV
+- Bhakthi Siri TV
+- Bless TV
+- Bloodline Detectives
+- Blue Moon TV
+- Bob the Builder
+- CBC News
+- CCNET Cherupuzha
+- CGTN Documentary
+- CITI Channel
+- Channel Eye
+- Charana TV
+- Chola TV
+- Cold Case Files
+- Combat War Channel
+- Comedy Movies
+- Cook & Bake
+- Cranganore TV
+- DCN 24
+- DD Yadagiri
+- DTV Kannada
+- Dark TV
+- Darshanam Bakthi
+- Desh Punjab TV
+- Desi Junction Indy TV
+- Desi Tashan
+- Devathai TV
+- Dharma Sandesh
+- Diamond Music
+- Diamond TV
+- Diamond Talkies HD
+- Dinos 24/7
+- Drama Movies
+- Durai Melodies
+- ENT Channel
+- Ebony TV by Lionsgate
+- Enthiran TV
+- Event TV
+- Evidence of Evil
+- Family TV
+- FilmRise True Crime
+- Filmrise Free Movies
+- G Max TV
+- Garudan TV
+- Gee TV
+- Global TV
+- GlobeON TV
+- HBO
+- HGTV
+- Hai TV
 - Harin TV
-- Raatdin Bangla
-- S9 News Guntur
+- Harvest USA
+- Haryana Beats
+- Haryana Buzz
+- Heart Land TV
+- History Hunters
+- Hitech TV
+- Hollywood Desi
+- Horror by ALTER
+- Imai TV
+- Imayam
+- India News
+- Inwild HD
+- Isai Saral
+- Ishwar Vani TV
+- J News Telugu
+- JC TV
+- JCV
+- JCV Musix
+- Janata TV HD
+- Jayam TV Karur
+- Jyotish Duniya
+- KCN Kasaragod
+- KM Music
+- KNR Channel
+- KTV Bollywood
+- KTV Comedy
+- KTV Old Movies
+- Kalyan TV
+- Kanna TV
+- Kartavya TV
+- Kerala Vision
+- Kido Matix
+- King TV
+- Kings Of Comedy
+- Kumari Kathir TV
+- Kumari TV
+- Lime TV Tenkasi
+- Lion TV
+- Live Punjabi TV
+- Live Times
+- Living India News
+- MCN HD
+- MDN TV
+- MN Music
+- MN TV
+- Maiboli
+- Malar TV
+- Mana Pithapuram
+- Manasu TV
+- Me 24 Tamil
+- Media Today Telugu
+- Mediacorp Entertainment – Tamil
+- Metro Live
+- Mix Hollywood
+- Modern Innovations by History
+- Movie Box
+- Mr. Beast
+- Mullai TV
+- N Vision
+- NKTV Kannada
+- NTN TV
+- Nachiyaa TV
+- Nagara TV
+- Nascar
+- Nature Moments
+- Nethra TV
+- Newflix
+- News 24
+- News Time Bangla
+- News X
+- Newstar
+- OuterSphere by Lionsgate
+- P18 News
+- PR TV
+- Pasamalar TV
+- Penguin TV
+- Periyar Vision
+- Pokhara Television
+- Powran TV
+- Prameya News7
+- RCN Channel
+- RCN Music
+- RJ Tamil TV
+- Rakuten TV Romance
+- Rakuten TV Thrillers
+- Real Crime
+- Red Bull TV
+- Right TV
+- Riya TV
+- Ruby Digital TV
+- Rupavahini TV
+- S Max Tamil
+- SGB TV
+- SJ Surya TV
+- SR Musix HD
+- SSLC Banjara Dolu
+- SSLC Cinemalu
+- SSLC Kathalu
+- SSLC Multiplex
+- SSLC Music
+- STN TV
+- SV Channel
+- Sachin TV Music
+- Sajha TV HD
+- Sakthi TV HD
+- Sandesh News
+- Sanmarg TV
+- Sanskar Digital
+- Sathiyam TV
+- Satsang Digital
+- Satya Infocus
+- Sci-Fi – Rakuten TV
+- Sha TV
+- Shark Zone
+- Shekinah TV
+- Shraddha TV
+- Siddhar Isai
+- Silver Sat Media
+- Sindhura Music
+- Sirasa TV
+- Siri Kannada
+- Siti 24×7 News
+- Sobawa TV
+- Sooriyan TV
+- Sooriyan TV Cinema
+- Succes TV Tamil
+- Suriyan TV
+- Swarnawahini
 - TCN Trikaripur
-- TNSE Tamil
-- VCN HD
-- Vajram TV
+- TNL
+- TTN 24
+- TV Derana
+- TV One
+- TV23 Kannada
+- TVi HD
+- Tak 360
+- Tamil Oli TV
+- Terra Mater Wild TV
+- Thalapathy TV
+- Thanima TV
+- Tharun Movies HD
+- The Buddhist
+- The Jack Hanna Channel
+- Thendral TV Madurai
+- Thirai Isai
+- Thirai TV
+- Three Vision
+- Top Movies UK
+- TravelXP 4K HDR
+- True Crime UK
+- UCN TV
+- Upohar Bangla
+- Urchagam TV
+- V Tamil HD
+- V9 News Vadakkencherry
+- VTV Entertainment
+- Vaanam TV HD
+- Vedha Sri
+- Verbum TV
+- Videsa DP Grade 6-8
+- Videsa DP Grade 9-OL
+- Vidhata Darshan TV
+- Vistaar News
+- WB TV Deadliest Catch
+- WB TV Paranormal
+- WB TV True Crime
+- World’s Wildest Police Videos
+- Yoho Television HD
+- Z Malayalam News
+- cliQ India
 

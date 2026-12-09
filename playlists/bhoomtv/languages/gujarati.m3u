@@ -1,23 +1,25 @@
 #EXTM3U url-tvg="https://iptv-epg.org/files/epg-in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz"
-# Built 2026-12-09 · 12 channels · 12 streams · 1 groups · cut from all-channels-by-language.m3u
+# Built 2026-12-09 · 13 channels · 13 streams · 1 groups · cut from all-channels-by-language.m3u
+#EXTINF:-1 tvg-name="Gujarat First News" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/gujarat-first-news-ab9e4588.jpg" group-title="Gujarati",Gujarat First News
+https://vglivessai.akamaized.net/ptnr-lg/title-Gujarat_First_News/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/bdacf79b-158c-4ddf-ac17-6fabbb9249ae/index.m3u8
 #EXTINF:-1 tvg-id="Mantavya.News.in" tvg-name="Mantavya News" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/channel/de65e0bda791ea3f5ae26e2151c37c54.png" group-title="Gujarati",Mantavya News
 https://d1msejlow1t3l4.cloudfront.net/fta/mantavya/chunks.m3u8
 #EXTINF:-1 tvg-id="News18.Gujarati.in" tvg-name="News 18 Gujarati" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/channel/2a461361f4f6b0b2235a6a1805b23ad6.png" group-title="Gujarati",News 18 Gujarati
-https://n18syndication.akamaized.net/bpk-tv/News18_Gujarati_NW18_MOB/output01/index.m3u8
+https://nw18live.cdn.jio.com/bpk-tv/News18_Gujarati_NW18_MOB/output01/index.m3u8
 #EXTINF:-1 tvg-id="TV9Gujarati.in" tvg-name="TV9 Gujarati" tvg-logo="https://iptv-epg.org/images/Q91MRYsFPJ1NOpT0hl_r-YhTQl_bPutpwJSMcsFJeqJrZI4lnMFf_4myyJ_wDE7CsdELIMXNUhqHmK6pdcUctd9SNcp2K2T-vQcR89w4ZgeBBH8" group-title="Gujarati",TV9 Gujarati
 https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9guj3ki8lu/liveabr/playlist.m3u8
 #EXTINF:-1 tvg-id="VTV.Gujarati.in" tvg-name="VTV Gujarati" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/channel/b37b8de57b8e39e32d08c206e5d23013.png" group-title="Gujarati",VTV Gujarati
-https://d1msejlow1t3l4.cloudfront.net/fta/vtvgujarati/playlist.m3u8
+https://live1.ottlive.co.in/vtvgujarati/vtvgujarati/index.m3u8
 #EXTINF:-1 tvg-id="ABPAsmita.in" tvg-name="ABP Asmita" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/abp-asmita-in.png" group-title="Gujarati",ABP Asmita
 https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/asmita-livetv/master.m3u8
 #EXTINF:-1 tvg-name="CNBC Bajar" tvg-logo="https://www.cnbctv18.com/static/images/cnbc-new-logo/cnbc-gujrati-livetv.svg" group-title="Gujarati",CNBC Bajar
-https://n18syndication.akamaized.net/bpk-tv/CNBC_Bazaar_NW18_MOB/output01/index.m3u8
+https://nw18live.cdn.jio.com/bpk-tv/CNBC_Bazaar_NW18_MOB/output01/index.m3u8
 #EXTINF:-1 tvg-id="Colors.in" tvg-name="Colors Gujarati" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/colors-gujarati-uk.png" group-title="Gujarati",Colors Gujarati
 https://colors.keralive.workers.dev/260723/smil:etvguj1.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="DDGirnar.in" tvg-name="DD Girnar" tvg-logo="https://iptv-epg.org/images/WbU6ZL5msyS-szGOj9vLWumHpt7lEoxSz1cEIty67gzncpECh4D9OZn6M3cnJ231TuBqmCb6_nHOikms5BvN4ptW24_Lmp0joXc2iATgiPg" group-title="Gujarati",DD Girnar
 https://d2lk5u59tns74c.cloudfront.net/out/v1/558fdb9aebb54bb5bbbf0ced03686148/index.m3u8
 #EXTINF:-1 tvg-name="JOJO TV" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/jojo-tv-0a3ae9ef.jpg" group-title="Gujarati",JOJO TV
-https://vglivessai.akamaized.net/ptnr-lg/title-Jojotv_LG/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/b35c1c55-2bd7-46d1-8fe2-f4494b03cc2c/playlist.m3u8
+https://cc-27od2tbta68mt.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-27od2tbta68mt/v1/019ce63d71151567ee931c8a1a14b2/019ce63de1bb15fc600b1e950b61f1/playlist.m3u8?ads.device_did=PSID&ads.device_dnt=TARGETOPT&ads.app_domain=APP_DOMAIN&ads.app_name=APP_NAME&ads.ssai_vendor=SSSLIVE&ads.afsdk_params=AFSDK_VALUE&ads.service_id=IN800016BA
 #EXTINF:-1 tvg-id="Lakshya.TV.in" tvg-name="Lakshya TV" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/channel/629d8335f8bb5a357514c40c13ae3836.png" group-title="Gujarati",Lakshya TV
 https://yuppnimrestreammum.akamaized.net/181224/smil:lakshyatv.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 #EXTINF:-1 tvg-name="TV13 Gujarati" tvg-logo="https://www.tv13gujarati.com/assets/front/img/footer-logo.jpg" group-title="Gujarati",TV13 Gujarati

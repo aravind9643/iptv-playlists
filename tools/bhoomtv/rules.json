@@ -271,6 +271,9 @@
   "logos": {
     "_help": "use_site_posters: fall back to the site's portrait posters (gradient backgrounds) when no clean logo is found; urls: channel name -> logo url to force one",
     "use_site_posters": false,
-    "urls": {}
+    "urls": {
+      "ETV Music": "https://jiotvimages.cdn.jio.com/dare_images/images/ETVMusic12.png",
+      "ETV Music US": "https://jiotvimages.cdn.jio.com/dare_images/images/ETVMusic12.png"
+    }
   }
 }
