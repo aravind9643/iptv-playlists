@@ -1,21 +1,19 @@
 #EXTM3U url-tvg="https://iptv-epg.org/files/epg-in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz"
-# Built 2026-12-09 · 204 channels · 204 streams · 1 groups · cut from all-channels-by-language.m3u
+# Built 2026-12-09 · 200 channels · 200 streams · 1 groups · cut from all-channels-by-language.m3u
 #EXTINF:-1 tvg-chno="16001" tvg-name="Africa News English" tvg-logo="https://a.jsrdn.com/hls/22886/africanews/extras/1080_logo.png" group-title="English",Africa News English
 https://edge13.vedge.infomaniak.com/livecast/ik:africa24/manifest.m3u8
 #EXTINF:-1 tvg-id="AlJazeera.in" tvg-chno="16002" tvg-name="Al Jazeera" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/aljazeera-uk.png" group-title="English",Al Jazeera
 https://live-hls-web-aje-gcp.thehlive.com/AJE/index.m3u8
 #EXTINF:-1 tvg-chno="16003" tvg-name="BBC World News" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/bbc-world-news-uk.png" group-title="English",BBC World News
-https://4fb3f38a.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEdfQkJDTmV3cy0xX0hMUw/playlist.m3u8
+https://d3pxo1qcgzxtxs.cloudfront.net/10005/99951298/hls/playlist.m3u8?ads.xumo_channelId=99951298
 #EXTINF:-1 tvg-chno="16004" tvg-name="Bloomberg Originals" tvg-logo="https://provider-static.plex.tv/epg/cms/production/a69341a2-fce3-4a05-af2e-469540b25d73/BBOriginals_2023_Plex_Stacked_WHTrdx.png" group-title="English",Bloomberg Originals
 https://f56779ab.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1pbl9CbG9vbWJlcmdPcmlnaW5hbHNfSExT/playlist.m3u8
 #EXTINF:-1 tvg-chno="16005" tvg-name="Bloomberg TV" tvg-logo="https://i.imgur.com/R7FCaB5.png" group-title="English",Bloomberg TV
 https://dcfcae89.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1pbl9CbG9vbWJlcmdUVl9ITFM/playlist.m3u8
-#EXTINF:-1 tvg-chno="16199" tvg-name="CBC News" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/cbc-news-4f30d529.jpg" group-title="English",CBC News
-https://dbrb49pjoymg4.cloudfront.net/10001/99991276/hls/master.m3u8?ads.xumo_channelId=99991276
 #EXTINF:-1 tvg-chno="16006" tvg-name="CBSN" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/cbsn-03cca045.jpg" group-title="English",CBSN
 https://cbsn-us.cbsnstream.cbsnews.com/out/v1/55a8648e8f134e82a470f83d562deeca/master.m3u8
 #EXTINF:-1 tvg-id="ChannelNewsAsia.in" tvg-chno="16007" tvg-name="Channel News Asia" tvg-logo="https://iptv-epg.org/images/7PzfHiixS4q8CnMXLniJvQ6u6LuSVvGsi1W60l8mmd9DUgggXnHNrzLLC0U9Z6bRaTex4CI8ZHL6ihf02Py6oH79GQGFpprfTI8urnIR9gw_nmzxfqej" group-title="English",Channel News Asia
-https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index.m3u8
+https://dai4s4shjeg0o.cloudfront.net/HTMediaLabsInd760b6cd7/5b3b64baca764020a525dd7ce42e27e6/master.m3u8
 #EXTINF:-1 tvg-id="CNNInternational.in" tvg-chno="16008" tvg-name="CNN" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/cnn-us.png" group-title="English",CNN
 https://d3508xo7u38fy2.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-j79jq28qz6knd/index.m3u8
 #EXTINF:-1 tvg-chno="16009" tvg-name="CNN Headlines" tvg-logo="https://provider-static.plex.tv/epg/cms/production/de3851fb-9598-4d13-8e03-f421418c9b5b/CNN_Headlines_ChannelLogo_Dark_1500x1000_2025_-_Grace_Hartwig.png" group-title="English",CNN Headlines
@@ -27,7 +25,7 @@ https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8
 #EXTINF:-1 tvg-id="Euro.News.in" tvg-chno="16012" tvg-name="Euro News" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/euro-news-int.png" group-title="English",Euro News
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=10945
 #EXTINF:-1 tvg-id="France24.in" tvg-chno="16013" tvg-name="France 24 English" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/france-24-english-int.png" group-title="English",France 24 English
-https://dash3.antik.sk/live/test_france24_eng/playlist.m3u8
+https://live.france24.com/hls/live/2037218/F24_EN_HI_HLS/index.m3u8
 #EXTINF:-1 tvg-chno="16014" tvg-name="France 24 French" group-title="English",France 24 French
 https://dash2.antik.sk/live/test_france24_france/playlist.m3u8
 #EXTINF:-1 tvg-chno="16015" tvg-name="Global News Canada" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/global-news-canada-3d9a8fb4.jpg" group-title="English",Global News Canada
@@ -67,7 +65,7 @@ https://familyhls.avatv.live/hls/stream.m3u8
 #EXTINF:-1 tvg-chno="16032" tvg-name="AVA Series" tvg-logo="https://i.imgur.com/8AfAfZE.png" group-title="English",AVA Series
 https://avaserieshls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-chno="16033" tvg-name="Best Action" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/best-action-2546911a.jpg" group-title="English",Best Action
-https://streams2.sofast.tv/ptnr-lg/title-BEST_ACTION_LG/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e95e2eab-0390-4ec1-9c90-92cc21fee6a9/manifest.m3u8
+https://streams2.sofast.tv/ptnr-yupptv/title-BEST_ACTION_YUPPTV/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/9a4a5412-ca99-48d3-9013-d1811b95b9d2/manifest.m3u8
 #EXTINF:-1 tvg-chno="16034" tvg-name="Best Thriller" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/best-thriller-8062a717.jpg" group-title="English",Best Thriller
 https://streams2.sofast.tv/ptnr-yupptv/title-BEST_THRILLER_YUPPTV/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/ce168a85-c8d4-41d6-a597-cc8fd7baddd9/manifest.m3u8
 #EXTINF:-1 tvg-chno="16035" tvg-name="Charge TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/charge-us.png" group-title="English",Charge TV
@@ -87,17 +85,17 @@ https://dgx2snzx175pa.cloudfront.net/scheduler/scheduleMaster/391.m3u8
 #EXTINF:-1 tvg-chno="16042" tvg-name="Crime ThrillHer" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/crime-thrillher-4750665f.jpg" group-title="English",Crime ThrillHer
 https://aenetworks.global.transmit.live/hls/68b77f472119c010f116648d/v1/aenetworks_thrillher_1/lg_us/latest/main/hls/playlist.m3u8?wurl_channel=1056&wurl_name=CrimeThrillHer&coppa=0&uid=%5BDEVICE_ID%5D&rdid=%5BIFA%5D&ifatype=%5BIFA_TYPE%5D&dnt=%5BLMT%5D&donotsell=%5BDNS%5D&isgdpr=%5BGDPR%5D&gdpr=%5BGDPR_CONSENT%5D&country=%5BCOUNTRY%5D&pr=%5BUS_PRIVACY%5D&appstoreurl=%5BAPP_STOREURL%5D&bundleid=%5BAPP_BUNDLE%5D&appname=%5BAPP_NAME%5D&appversion=%5BAPP_VERSION%5D&dt=%5BDEVICE_TYPE%5D&make=%5BDEVICE_MAKE%5D&model=%5BDEVICE_MODEL%5D&targetad=%5BTARGETAD_ALLOWED%5D&fck=%5BFCK%5D&viewsize=%5BVIEWSIZE%5D&nonce=%5BNONCE%5D
 #EXTINF:-1 tvg-chno="16043" tvg-name="CW Forever" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/cw-forever-0ef34a78.jpg" group-title="English",CW Forever
-https://d1sknsnbkyvie.cloudfront.net/playlist.m3u8
+https://d1sknsnbkyvie.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-sbcl5hxexbihh/playlist.m3u8
 #EXTINF:-1 tvg-chno="16044" tvg-name="CW Gold" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/cw-gold-07d83a3b.jpg" group-title="English",CW Gold
 https://d1d726ny1vain2.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-chno="16045" tvg-name="Dark Matter TV" tvg-logo="https://i.imgur.com/9K8T3ND.png" group-title="English",Dark Matter TV
-https://tricoast-tv-dark-matter-01-us.ono.wurl.tv/playlist.m3u8
+https://wurltricoast.global.transmit.live/hls/67f032bce3ed1615e41629bf/playlist.m3u8?wurl_channel=1570&wurl_name=DarkMatterTV&coppa=0&rdid=%7bADID%7d&dnt=%7bTARGETOPT%7d&pr=%7bUSPRIVACY%7d&ifatype=%7bIFATYPE%7d&lmt=%7bLMT%7d&bundleid=%7bAPP_BUNDLE%7d&appname=%7bAPP_NAME%7d&appstoreurl=%7bAPP_STORE_URL%7d&domain=%7bDOMAIN%7d&w=%7bWIDTH%7d&h=%7bHEIGHT%7d&make=%7bDEVICE_MAKE%7d&ads.vizdartoken=eyJhdWQiOiI5OCIsIndmcGNpZCI6NDExNjk1MDk2OH0
 #EXTINF:-1 tvg-chno="16046" tvg-name="Dread TV" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/dread-tv-41ad3227.jpg" group-title="English",Dread TV
 https://epicpictures-dreadtv-1-us.ono.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-chno="16047" tvg-name="El Rey Rebel" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/el-rey-rebel-8f58f223.jpg" group-title="English",El Rey Rebel
 https://aka-live1050.delivery.roku.com/bcd8c150-477b-4ce8-a028-3181c424a9bc/t2-origin/out/v1/live.m3u8
 #EXTINF:-1 tvg-chno="16048" tvg-name="Electric NOW" tvg-logo="https://provider-static.plex.tv/epg/cms/production/7685b801-1ef6-4098-947a-4ccada912e33/Electric_Now_Logo_For_Dark_Background_EN.png" group-title="English",Electric NOW
-https://aka-live1050.delivery.roku.com/6c9268f6-d17b-49c8-bafb-23b74ae6aa45/t2-origin/out/v1/live.m3u8
+https://s4host1.localnow.api.cms.amdvids.com/v1/master/c189661feba961c19bc5fb60b57879ee9b84548a/config4/playlist.m3u8?ads.cdnhost=s4host1.localnow.api.cms.amdvids.com&ads.playbackid=9EF0203B-766B-4822-8A34-D0C5C41E0E36&ads.n1=rule_id&ads.v1=E7BB7BA1-D932-4E65-BD9F-93731E6E87C5-1744054592&ads.n3=qp_content_id&ads.v3=9EF0203B-766B-4822-8A34-D0C5C41E0E36
 #EXTINF:-1 tvg-chno="16049" tvg-name="Emotional" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/emotional-9459f511.jpg" group-title="English",Emotional
 https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01412-xiaomiasia-emotional-xiaomi/playlist.m3u8
 #EXTINF:-1 tvg-chno="16050" tvg-name="English Club TV" tvg-logo="https://i.imgur.com/gst7wW7.png" group-title="English",English Club TV
@@ -117,11 +115,11 @@ https://webtvstream.bhtelecom.ba/filmbox_extra.m3u8
 #EXTINF:-1 tvg-chno="16057" tvg-name="Filmbox+ Love & Crime" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Blove-and-crime.png" group-title="English",Filmbox+ Love & Crime
 https://webtvstream.bhtelecom.ba/filmbox_stars.m3u8
 #EXTINF:-1 tvg-chno="16058" tvg-name="FilmRise Horror" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/filmrise-horror-c906894a.jpg" group-title="English",FilmRise Horror
-https://live-manifest.production-public.tubi.io/live/4c82889c-7b9c-4f06-bc61-8f18fd23a49a/playlist.m3u8
+https://dt6ao5cnwirba.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-kjxzgu04fx3nm/master.m3u8
 #EXTINF:-1 tvg-chno="16059" tvg-name="Flick Stream" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/flick-stream-27f76013.jpg" group-title="English",Flick Stream
 https://streams2.sofast.tv/ptnr-dingo/title-FLICK-STREAM-TV/sofastplayout/20cda2f3-7b1f-7655-c6b6-f58e9c7195a4_0_HLS/master.m3u8
 #EXTINF:-1 tvg-chno="16060" tvg-name="GAGS" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/gags-47913b43.jpg" group-title="English",GAGS
-https://sofast-lg.vgcdn.net/sofastplayout/4c727f82-d2ec-4a07-870c-49a6f22ee6f9_0_HLS/manifest.m3u8
+https://vglivessai.akamaized.net/ptnr-lg/title-JUSTFORLAUGH-LGIndia/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/5d890b77-4d1c-4600-80e1-593d31b935db/manifest.m3u8
 #EXTINF:-1 tvg-chno="16061" tvg-name="Grit" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/grit-us.png" group-title="English",Grit
 https://frndly.keralive.workers.dev/v1/master/840a24ccd7c75076211d060179b3ad0c64fdc6ca/gettv_nr_live/01aaf803cf6e4e42a5da2abeff388976/index.m3u8?type=gen2
 #EXTINF:-1 tvg-chno="16062" tvg-name="Grit Xtra" tvg-logo="https://provider-static.plex.tv/epg/cms/production/dbbb9bca-0b08-43b5-a0e7-715df9a6dbfd/_ChannelLogo_1500x1000.png" group-title="English",Grit Xtra
@@ -148,8 +146,6 @@ https://8a4805800dac428ebbf1d3cde0cdcf87.mediatailor.us-west-2.amazonaws.com/v1/
 https://52aad07d9d4f4d479d9b27e08ddf9e8b.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-808-UK-SONYONETHRILLERTV-LG_UK/playlist.m3u8
 #EXTINF:-1 tvg-chno="16073" tvg-name="Hong Kong Fight Club" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/hong-kong-fight-club-e1fec73e.jpg" group-title="English",Hong Kong Fight Club
 https://linear-1119.frequency.stream/dist/vesper/1119/hls/master/playlist.m3u8?
-#EXTINF:-1 tvg-chno="16200" tvg-name="Horror by ALTER" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/horror-by-alter-e4f21c39.jpg" group-title="English",Horror by ALTER
-https://live-manifest.production-public.tubi.io/live/c12f35bf-6465-4e44-b5f7-04ec645689c7/playlist.m3u8
 #EXTINF:-1 tvg-chno="16074" tvg-name="Horror Machine" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/horror-machine-ebe5f224.jpg" group-title="English",Horror Machine
 https://s4host4.localnow.api.cms.amdvids.com/v1/master/c189661feba961c19bc5fb60b57879ee9b84548a/config5/dist/localnow/82/hls/master/playlist.m3u8?ads.cdnhost=s4host4.localnow.api.cms.amdvids.com&ads.playbackid=79549FA0-4EBE-48C3-957F-037BA02E827F&ads.n1=rule_id&ads.v1=E7BB7BA1-D932-4E65-BD9F-93731E6E87C5-1744054592&ads.n3=qp_content_id&ads.v3=79549FA0-4EBE-48C3-957F-037BA02E827F
 #EXTINF:-1 tvg-chno="16075" tvg-name="Horror TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/horror-channel-uk.png" group-title="English",Horror TV
@@ -157,11 +153,11 @@ https://sofast-lg.vgcdn.net/sofastplayout/ccccf7f5-d10c-46b1-bd10-fdd3a184a958_1
 #EXTINF:-1 tvg-chno="16076" tvg-name="INSP" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/insp-us.png" group-title="English",INSP
 https://frndly.keralive.workers.dev/v1/master/840a24ccd7c75076211d060179b3ad0c64fdc6ca/live_insp_nonroku/87a4fb97c56e42dea73c8b688d8122bf/index.m3u8?type=insp2
 #EXTINF:-1 tvg-chno="16077" tvg-name="ION" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/ION_Television_2016.svg/960px-ION_Television_2016.svg.png" group-title="English",ION
-https://dbrb49pjoymg4.cloudfront.net/10001/99951158/hls/playlist.m3u8?ads.xumo_channelId=99951158
+https://wurlewscripps.global.transmit.live/hls/68962b3c9b574d4b1045a55a/v1/scripps_ion_1/lg_us/latest/main/hls/playlist.m3u8?wurl_channel=1116&wurl_name=ION&coppa=0&uid=%5BDEVICE_ID%5D&rdid=%5BIFA%5D&ifatype=%5BIFA_TYPE%5D&dnt=%5BLMT%5D&donotsell=%5BDNS%5D&isgdpr=%5BGDPR%5D&gdpr=%5BGDPR_CONSENT%5D&country=%5BCOUNTRY%5D&pr=%5BUS_PRIVACY%5D&appstoreurl=%5BAPP_STOREURL%5D&bundleid=%5BAPP_BUNDLE%5D&appname=%5BAPP_NAME%5D&appversion=%5BAPP_VERSION%5D&dt=%5BDEVICE_TYPE%5D&make=%5BDEVICE_MAKE%5D&model=%5BDEVICE_MODEL%5D&targetad=%5BTARGETAD_ALLOWED%5D&fck=%5BFCK%5D&viewsize=%5BVIEWSIZE%5D&nonce=%5BNONCE%5D
 #EXTINF:-1 tvg-chno="16078" tvg-name="ION Mystery" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/ion-mystery-us.png" group-title="English",ION Mystery
-https://e6a37b24.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/VENMVFZQbHVzX0lPTk15c3RlcnlfSExT/playlist.m3u8?ads.wurl_channel=1207
+https://wurlewscripps.global.transmit.live/hls/68f94986a2037bf6aaa6d716/v1/scripps_ionmystery_1/lg_us/latest/main/hls/playlist.m3u8?wurl_channel=1206&wurl_name=IONMystery&coppa=0&uid=%5BDEVICE_ID%5D&rdid=%5BIFA%5D&ifatype=%5BIFA_TYPE%5D&dnt=%5BLMT%5D&donotsell=%5BDNS%5D&isgdpr=%5BGDPR%5D&gdpr=%5BGDPR_CONSENT%5D&country=%5BCOUNTRY%5D&pr=%5BUS_PRIVACY%5D&appstoreurl=%5BAPP_STOREURL%5D&bundleid=%5BAPP_BUNDLE%5D&appname=%5BAPP_NAME%5D&appversion=%5BAPP_VERSION%5D&dt=%5BDEVICE_TYPE%5D&make=%5BDEVICE_MAKE%5D&model=%5BDEVICE_MODEL%5D&targetad=%5BTARGETAD_ALLOWED%5D&fck=%5BFCK%5D&viewsize=%5BVIEWSIZE%5D&nonce=%5BNONCE%5D
 #EXTINF:-1 tvg-chno="16079" tvg-name="ION Plus" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/ion-plus-us.png" group-title="English",ION Plus
-https://9c428b4b.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/VENMVFZQbHVzX0lvblBsdXNfSExT/playlist.m3u8?ads.wurl_channel=1037
+https://wurlewscripps.global.transmit.live/hls/6994c4740198ca4590f9e0c0/v1/ion_ion_plus_1/lg_us/latest/main/hls/playlist.m3u8?wurl_channel=378&wurl_name=IonPlus&coppa=0&uid=%5BDEVICE_ID%5D&rdid=%5BIFA%5D&ifatype=%5BIFA_TYPE%5D&dnt=%5BLMT%5D&donotsell=%5BDNS%5D&isgdpr=%5BGDPR%5D&gdpr=%5BGDPR_CONSENT%5D&country=%5BCOUNTRY%5D&pr=%5BUS_PRIVACY%5D&appstoreurl=%5BAPP_STOREURL%5D&bundleid=%5BAPP_BUNDLE%5D&appname=%5BAPP_NAME%5D&appversion=%5BAPP_VERSION%5D&dt=%5BDEVICE_TYPE%5D&make=%5BDEVICE_MAKE%5D&model=%5BDEVICE_MODEL%5D&targetad=%5BTARGETAD_ALLOWED%5D&fck=%5BFCK%5D&viewsize=%5BVIEWSIZE%5D&nonce=%5BNONCE%5D
 #EXTINF:-1 tvg-chno="16080" tvg-name="K Drama Plus" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/k-drama-plus-47102887.jpg" group-title="English",K Drama Plus
 https://d3mlyypr4o0lnu.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ed5jofslru32o/live/newid_271_5a422a88/samsung_tvplus/index.m3u8?apikey=b97c7a7d0c82424bb607e141ef215779&auth=5b83b877-978e6ce2-e97c8072-9c47db3d&ads.ssai_vendor=SSSLIVE&ads.service_id=GBBD4100011RE
 #EXTINF:-1 tvg-chno="16081" tvg-name="K-Content by CJ ENM" tvg-logo="https://i.imgur.com/lRy231d.png" group-title="English",K-Content by CJ ENM
@@ -169,17 +165,19 @@ https://cc-o7iz6ey4x2e4g.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da6
 #EXTINF:-1 tvg-chno="16082" tvg-name="K-POP by CJ ENM" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/k-pop-by-cj-enm-98b0faa6.jpg" group-title="English",K-POP by CJ ENM
 https://cc-s23bl4el34qh7.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-s23bl4el34qh7/f4acc9ba_daae_4ed0_b836_32126cead919/hls/playlist.m3u8
 #EXTINF:-1 tvg-chno="16083" tvg-name="Kung Fu Plus" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/kung-fu-plus-b9564e47.jpg" group-title="English",Kung Fu Plus
-https://vglivessai.akamaized.net/ptnr-lg/title-Kung_Action-LGIndia/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/d4897f48-decd-4f91-b38e-583606027b55/manifest.m3u8
+https://sofast-lg.vgcdn.net/sofastplayout/9e927eb7-5729-4176-ac4c-a3f8ad762435_0_HLS/manifest.m3u8
 #EXTINF:-1 tvg-chno="16084" tvg-name="LG 1" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/lg-1-0b37f85b.jpg" group-title="English",LG 1
-https://stream.ads.ottera.tv/playlist.m3u8?network_id=11874
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=10957
 #EXTINF:-1 tvg-chno="16085" tvg-name="LG 1: Action" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/lg-1-action-6662dd27.jpg" group-title="English",LG 1: Action
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=16714&avod=1&coppa=0&td=6&is_lat=[LMT]&dnt=[DNS]&us_privacy=[US_PRIVACY]&did=[DEVICE_ID]&ip=[IP]&ua=[UA]&ifa_type=[IFA_TYPE]&app_bundle=[APP_BUNDLE]&app_store_url=[APP_STOREURL]&app_name=[APP_NAME]&custom_targeting=html5&custom_4=lg_channels_uk&player_height=720&player_width=1280&content_channel=lg_channels&content_dist_name=lg_channels&device_make=[DEVICE_MAKE]&device_model=[DEVICE_MODEL]&device_os=html5&consent=[GDPR_CONSENT]&gdpr=[GDPR]&gender=not_specified&yob=0&livestream=1&custom_param_0=[DEVICE_MODEL]&custom_param_1=tv&custom_param_2=[DEVICE_MAKE]&custom_param_3=[DEVICE_ID]&custom_param_4=lg_channels&custom_param_5=html5&fck=[FCK]&viewsize=[VIEWSIZE]&nonce=[NONCE]
 #EXTINF:-1 tvg-chno="16086" tvg-name="LG 1: Classic" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/lg-1-classic-6a51da36.jpg" group-title="English",LG 1: Classic
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=17199
 #EXTINF:-1 tvg-chno="16087" tvg-name="LG 1: Spotlight" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/lg-1-spotlight-a2ba4e13.jpg" group-title="English",LG 1: Spotlight
-https://stream.ads.ottera.tv/playlist.m3u8?network_id=13960
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=13959
 #EXTINF:-1 tvg-chno="16088" tvg-name="Lifetime" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/lifetime-uk.png" group-title="English",Lifetime
 https://frndly.keralive.workers.dev/v1/master/840a24ccd7c75076211d060179b3ad0c64fdc6ca/lifetime_live_nr/601a8fea27fa4ec092699e1b3eb2f672/index.m3u8?type=ae2
+#EXTINF:-1 tvg-chno="16205" tvg-name="Lionsgate Network" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/lionsgate-network-86c8c40a.jpg" group-title="English",Lionsgate Network
+https://aka-live1050.delivery.roku.com/356588e6-ed76-4c21-9d31-d37a12ca86ed/t2-origin/out/v1/live.m3u8
 #EXTINF:-1 tvg-chno="16089" tvg-name="Love 2 Hate TV" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/love-2-hate-tv-2a981215.jpg" group-title="English",Love 2 Hate TV
 https://streams2.sofast.tv/ptnr-yupptv/title-LOVE-2-HATE-TV-ENG_yupptv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/4f3f3fb6-cec9-4a29-bc6c-90685947766e/manifest.m3u8
 #EXTINF:-1 tvg-chno="16090" tvg-name="MeTV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/me-tv-us.png" group-title="English",MeTV
@@ -197,17 +195,13 @@ https://linear-1148.frequency.stream/dist/tcltv/1148/hls/master/playlist.m3u8?TC
 #EXTINF:-1 tvg-chno="16096" tvg-name="MHz Mysteries" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/mhz-mysteries-56bc7176.jpg" group-title="English",MHz Mysteries
 https://f8f59665a66d47ab9f9e8c2b7e6881e1.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Samsung_MHz/playlist.m3u8?ads.wurl_channel=278
 #EXTINF:-1 tvg-chno="16097" tvg-name="Midnight Pulp" tvg-logo="https://provider-static.plex.tv/a/epg/channels/logos/gracenote/a1a2cdc3d6f0714c586e9959732580c7.png" group-title="English",Midnight Pulp
-https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=13023
+https://cineverse.g-mana.live/media/579fa853-ff49-426e-bc2d-d16ce9b1bdf6/profile/sub-0/profileManifest.m3u8
 #EXTINF:-1 tvg-chno="16098" tvg-name="Midsomer Murders" tvg-logo="https://i.imgur.com/VFqfyfY.png" group-title="English",Midsomer Murders
-https://aka-live1050.delivery.roku.com/be377657-22fe-4a3b-987d-9f7997baf4ea/t2-origin/out/v1/live.m3u8
+https://2deeb9bc.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1pbl9NaWRzb21lck11cmRlcnNfSExT/playlist.m3u8
 #EXTINF:-1 tvg-chno="16099" tvg-name="Mission Impossible" tvg-logo="https://images.pluto.tv/channels/62ea43aa0c43540007f2db96/colorLogoPNG.png" group-title="English",Mission Impossible
 https://plutotv.keralive.workers.dev/plu-5f77977bd924d80007eee60c.m3u8
-#EXTINF:-1 tvg-chno="16201" tvg-name="Mr. Beast" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/mr-beast-dd683a34.jpg" group-title="English",Mr. Beast
-https://live-manifest.production-public.tubi.io/live/e8f55e68-0e26-44f2-afac-c132218b4ce9/playlist.m3u8
 #EXTINF:-1 tvg-chno="16100" tvg-name="Mysterious Worlds" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/mysterious-worlds-cd1e7826.jpg" group-title="English",Mysterious Worlds
 https://dbrb49pjoymg4.cloudfront.net/10001/99951398/hls/playlist.m3u8?ads.xumo_channelId=99951398
-#EXTINF:-1 tvg-chno="16202" tvg-name="OuterSphere by Lionsgate" tvg-logo="https://provider-static.plex.tv/epg/cms/production/f162df8b-6532-43fe-9202-83a658090651/OuterSphere_1500x1000_Logo_Dark_-_Chris_Connors__1_.png" group-title="English",OuterSphere by Lionsgate
-https://dbrb49pjoymg4.cloudfront.net/10001/99951250/hls/playlist.m3u8?ads.xumo_channelId=99951250
 #EXTINF:-1 tvg-chno="16101" tvg-name="Persiana Series" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/persiana-series-6a23dc16.jpg" group-title="English",Persiana Series
 https://onehls.persiana.live/hls/stream.m3u8
 #EXTINF:-1 tvg-chno="16102" tvg-name="PixL TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/pixl-us.png" group-title="English",PixL TV
@@ -247,7 +241,7 @@ https://plutotv.keralive.workers.dev/plu-5b4e69e08291147bd04a9fd7.m3u8
 #EXTINF:-1 tvg-chno="16119" tvg-name="Pluto TV Trending Now" tvg-logo="https://images.pluto.tv/channels/673247127d5da5000817b4d6/colorLogoPNG_1732662634386.png" group-title="English",Pluto TV Trending Now
 https://plutotv.keralive.workers.dev/plu-673247127d5da5000817b4d6.m3u8
 #EXTINF:-1 tvg-chno="16120" tvg-name="Pop Flix" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/pop-flix-7e49754d.jpg" group-title="English",Pop Flix
-https://2e90a1efd576492a8eaf4364feedf8d5.mediatailor.us-east-1.amazonaws.com/v1/master/04fd913bb278d8775298c26fdca9d9841f37601f/LG-gb_Popflix/playlist.m3u8
+https://af4689b464b143c89c08aab63ce4718d.mediatailor.us-east-1.amazonaws.com/v1/master/04fd913bb278d8775298c26fdca9d9841f37601f/Samsung-gb_Popflix/playlist.m3u8
 #EXTINF:-1 tvg-chno="16121" tvg-name="Popcorn Flix" tvg-logo="https://i.imgur.com/TT9HEfB.png" group-title="English",Popcorn Flix
 https://d1j2u714xk898n.cloudfront.net/scheduler/scheduleMaster/145.m3u8
 #EXTINF:-1 tvg-chno="16122" tvg-name="Reelz" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/reelz-us.png" group-title="English",Reelz
@@ -255,7 +249,7 @@ https://frndly.keralive.workers.dev/v1/master/840a24ccd7c75076211d060179b3ad0c64
 #EXTINF:-1 tvg-chno="16123" tvg-name="Romance 365" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/romance-365-b3dcbe51.jpg" group-title="English",Romance 365
 https://plutotv.keralive.workers.dev/plu-62fb6cd97b90e60007bc318a.m3u8
 #EXTINF:-1 tvg-chno="16124" tvg-name="Scares by Shudder" tvg-logo="https://www.bgr.com/bgr/entertainment/freevee-added-5-spooky-new-live-channels-just-in-time-for-halloween/Scares-by-Shudder.jpg" group-title="English",Scares by Shudder
-https://wurlrainbowmedia.global.transmit.live/hls/68c49e4709574e8405506cb3/v1/amc_scaresbyshudder_1/lg_us/latest/main/hls/playlist.m3u8?wurl_channel=1566&wurl_name=ScaresbyShudder&coppa=0&uid=%5BDEVICE_ID%5D&rdid=%5BIFA%5D&ifatype=%5BIFA_TYPE%5D&dnt=%5BLMT%5D&donotsell=%5BDNS%5D&isgdpr=%5BGDPR%5D&gdpr=%5BGDPR_CONSENT%5D&country=%5BCOUNTRY%5D&pr=%5BUS_PRIVACY%5D&appstoreurl=%5BAPP_STOREURL%5D&bundleid=%5BAPP_BUNDLE%5D&appname=%5BAPP_NAME%5D&appversion=%5BAPP_VERSION%5D&dt=%5BDEVICE_TYPE%5D&make=%5BDEVICE_MAKE%5D&model=%5BDEVICE_MODEL%5D&targetad=%5BTARGETAD_ALLOWED%5D&fck=%5BFCK%5D&viewsize=%5BVIEWSIZE%5D&nonce=%5BNONCE%5D
+https://d3pxo1qcgzxtxs.cloudfront.net/10005/99951349/hls/playlist.m3u8?ads.xumo_channelId=99951349&ads.channelId=99951349
 #EXTINF:-1 tvg-chno="16125" tvg-name="Scream Factory TV" tvg-logo="https://i.imgur.com/9IsBu9m.png" group-title="English",Scream Factory TV
 https://55b89f87bb994f438ef728f8e0acd66e.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-730-SCREAM-FACTORY-TV-DICE/mt/dice/730/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-chno="16126" tvg-name="Scream IN" tvg-logo="https://i.imgur.com/tGmKbil.png" group-title="English",Scream IN
@@ -267,7 +261,7 @@ https://streams2.sofast.tv/r/ptnr-swifttv/title-SCREAMS_TV_unblock/vglive-sk-517
 #EXTINF:-1 tvg-chno="16129" tvg-name="Series K BY MBC" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/series-k-by-mbc-b97cbe97.jpg" group-title="English",Series K BY MBC
 https://dxsqzqm5bzymd.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-y4hwyihvksxae/playlist.m3u8?ads.ads_cdn=cf&ads.afsdk_params=AFSDK_VALUE&ads.app_domain=APP_DOMAIN&ads.app_name=APP_NAME&ads.cdn=cf&ads.device_did=PSID&ads.device_dnt=TARGETOPT&ads.service_id=IN4600019L1&ads.ssai_vendor=SSSLIVE&pb_type=pb-y4hwyihvksxae_cloudfront
 #EXTINF:-1 tvg-chno="16130" tvg-name="Stories by AMC" tvg-logo="https://i.imgur.com/QJtwJoS.png" group-title="English",Stories by AMC
-https://d3pxo1qcgzxtxs.cloudfront.net/10005/99991622/hls/playlist.m3u8?ads.xumo_channelId=99991622
+https://wurlrainbowmedia.global.transmit.live/hls/697d23c286bd10f25052dc06/playlist.m3u8?wurl_channel=474&wurl_name=StoriesByAMC&coppa=0&uid=%5BDEVICE_ID%5D&rdid=%5BIFA%5D&ifatype=%5BIFA_TYPE%5D&dnt=%5BLMT%5D&donotsell=%5BDNS%5D&isgdpr=%5BGDPR%5D&gdpr=%5BGDPR_CONSENT%5D&country=%5BCOUNTRY%5D&pr=%5BUS_PRIVACY%5D&appstoreurl=%5BAPP_STOREURL%5D&bundleid=%5BAPP_BUNDLE%5D&appname=%5BAPP_NAME%5D&appversion=%5BAPP_VERSION%5D&dt=%5BDEVICE_TYPE%5D&make=%5BDEVICE_MAKE%5D&model=%5BDEVICE_MODEL%5D&targetad=%5BTARGETAD_ALLOWED%5D&fck=%5BFCK%5D&viewsize=%5BVIEWSIZE%5D&nonce=%5BNONCE%5D
 #EXTINF:-1 tvg-chno="16131" tvg-name="Studio Genie K Drama" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/studio-genie-k-drama-9544d383.jpg" group-title="English",Studio Genie K Drama
 https://ads.its-newid.net/api/manifest.m3u8?tp=samsung_tvplus&channel_name=geniek-drama&channel_id=newid_351&apikey=b97c7a7d0c82424bb607e141ef215779&auth=b4c04261-6048346a-3e54f396-6b8183b5&ads.ssai_vendor=SSSLIVE&ads.service_id=GB2100002R7
 #EXTINF:-1 tvg-chno="16132" tvg-name="TCL Horror" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/tcl-horror-5d1ab69d.jpg" group-title="English",TCL Horror
@@ -283,13 +277,13 @@ https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=9998401
 #EXTINF:-1 tvg-chno="16137" tvg-name="The Outer Limits by MGM" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/the-outer-limits-by-mgm-253b4354.jpg" group-title="English",The Outer Limits by MGM
 https://linear-1145.frequency.stream/dist/tcltv/1145/hls/master/playlist.m3u8?TCL
 #EXTINF:-1 tvg-chno="16138" tvg-name="The Walking Dead Universe" tvg-logo="https://i.imgur.com/IwJ5Pnc.png" group-title="English",The Walking Dead Universe
-https://d3pxo1qcgzxtxs.cloudfront.net/10005/99991623/hls/playlist.m3u8?ads.xumo_channelId=99991623
+https://wurlrainbowmedia.global.transmit.live/hls/68c87d756560734a5fdb7e8a/playlist.m3u8?wurl_channel=565&wurl_name=TheWalkingDeadUniverse&coppa=0&uid=%5BDEVICE_ID%5D&rdid=%5BIFA%5D&ifatype=%5BIFA_TYPE%5D&dnt=%5BLMT%5D&donotsell=%5BDNS%5D&isgdpr=%5BGDPR%5D&gdpr=%5BGDPR_CONSENT%5D&country=%5BCOUNTRY%5D&pr=%5BUS_PRIVACY%5D&appstoreurl=%5BAPP_STOREURL%5D&bundleid=%5BAPP_BUNDLE%5D&appname=%5BAPP_NAME%5D&appversion=%5BAPP_VERSION%5D&dt=%5BDEVICE_TYPE%5D&make=%5BDEVICE_MAKE%5D&model=%5BDEVICE_MODEL%5D&targetad=%5BTARGETAD_ALLOWED%5D&fck=%5BFCK%5D&viewsize=%5BVIEWSIZE%5D&nonce=%5BNONCE%5D
 #EXTINF:-1 tvg-chno="16139" tvg-name="Thrillers 365" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/thrillers-365-02a404f7.jpg" group-title="English",Thrillers 365
 https://plutotv.keralive.workers.dev/plu-62fb6da41afad500077e9178.m3u8
 #EXTINF:-1 tvg-chno="16140" tvg-name="Trace Urban" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/trace-urban-uk.png" group-title="English",Trace Urban
 https://amg01131-tracetv-traceurban-glewed-g705j.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-chno="16141" tvg-name="Universal Action" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/universal-action-2e077175.jpg" group-title="English",Universal Action
-https://d4whmvwm0rdvi.cloudfront.net/10007/99951254/hls/master.m3u8?ads.xumo_channelId=99951254
+https://xumo-xumoent-ch828-w6val.fast.nbcuni.com/live/master.m3u8
 #EXTINF:-1 tvg-chno="16142" tvg-name="Universal Crime" tvg-logo="https://i.imgur.com/OwSlGMu.png" group-title="English",Universal Crime
 https://d3f4oii5n0oeqi.cloudfront.net/11701/88814613/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=88814613&ads.xumo_streamId=88814613
 #EXTINF:-1 tvg-chno="16143" tvg-name="Universal Monsters" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/universal-monsters-26c4ee2b.jpg" group-title="English",Universal Monsters
@@ -322,8 +316,6 @@ https://streaming.onnethn.com/CINEMAX/playlist.m3u8
 https://vglivessai.akamaized.net/ptnr-lg/title-COWBOYMOVIE-LGIndia/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/73fd4016-c14e-4692-a85a-a26fbd4c22fd/manifest.m3u8
 #EXTINF:-1 tvg-chno="16157" tvg-name="CTV Movies" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/ctv-movies-86a9e3c6.jpg" group-title="English",CTV Movies [Geo]
 https://amg00089-bellmedia-amg00089c17-lg-ca-9431.playouts.now.amagi.tv/playlist/amg00089-bellmediafast-ctvmovies-lgca/playlist.m3u8
-#EXTINF:-1 tvg-chno="16158" tvg-name="Free Movies Plus" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/free-movies-plus-fd1d625a.jpg" group-title="English",Free Movies Plus
-https://free-movies-plus-uk.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-ottstudio-1-restreaming/bitok/eyJzdGlkIjoiZTlkYTc2ZWMtYjM3NC00MmM1LWFiZDYtZWQ5ZTNkZmM5M2FmIiwibWt0IjoidWsiLCJjaCI6IjEiLCJwdGYiOjV9/live/28/master.m3u8?ads.amznbrmid=&ads.amznregion=&ads.amznslots=&ads.app_bundle=&ads.app_name=RakutenTV&ads.app_store_url=rakuten.tv&ads.app_version=&ads.brand_name=&ads.content_livestream=0&ads.content_url=rakuten.tv&ads.device_lmt=1&ads.device_make=&ads.device_model=&ads.device_year=&ads.did=&ads.env=prod&ads.extra_eids=&ads.gam_correlator=&ads.gdpr_consent=&ads.google_ad_manager_nonce=&ads.ifa_type=&ads.inv_partner_domain=rakuten.tv&ads.ip=162.158.33.250&ads.market=uk&ads.network_name=RakutenTV&ads.os_language=&ads.ottstudio_channel_id=1&ads.placement=1&ads.platform=web&ads.player_height=&ads.player_width=&ads.pod_type=playerpage_midroll&ads.ppid=&ads.prodq=1&ads.rating=18&ads.rtv_channel_name=free-movies-plus_uk&ads.rtv_content_id=1&ads.rtv_content_language=en&ads.rtv_language=en&ads.rtvid=271858&ads.streaming_id=e9da76ec-b374-42c5-abd6-ed9e3dfc93af&ads.tivo_devcountry=&ads.tivo_devmakedate=&ads.tivo_mvpd=&ads.tivo_platform=&ads.tivo_usid=&ads.tivo_uxloc=&ads.user_type=visitor&channel_id=1&publishing_platform_id=5&tenant_identifier=ottstudio
 #EXTINF:-1 tvg-chno="16159" tvg-name="Grand Cinema" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/grand-cinema-70d852e9.jpg" group-title="English",Grand Cinema
 https://gcinemahls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-chno="16160" tvg-name="Grjngo - Western Movies" tvg-logo="https://i.imgur.com/wFqhK3p.png" group-title="English",Grjngo - Western Movies
@@ -365,7 +357,7 @@ https://frndly.keralive.workers.dev/v1/master/840a24ccd7c75076211d060179b3ad0c64
 #EXTINF:-1 tvg-chno="16178" tvg-name="New K Movies" tvg-logo="https://i.imgur.com/wCgirjc.png" group-title="English",New K Movies
 https://ads.its-newid.net/api/manifest.m3u8?tp=samsung_tvplus&channel_name=newkmovies&channel_id=newid_343&apikey=b97c7a7d0c82424bb607e141ef215779&auth=222a7e22-c447e1fe-1bf5f977-cf8e5621&ads.ssai_vendor=SSSLIVE&ads.service_id=GB1700007PK
 #EXTINF:-1 tvg-chno="16179" tvg-name="Out Flix Movies" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/out-flix-movies-2b92ace3.jpg" group-title="English",Out Flix Movies
-https://d3a6p9masi26ag.cloudfront.net/10001/99951288/hls/playlist.m3u8?ads.xumo_channelId=99951288
+https://dplsy81obpo46.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-66x5q4k9ervn1/OutTV_US.m3u8
 #EXTINF:-1 tvg-chno="16180" tvg-name="Paramount Movie Channel" tvg-logo="https://i.imgur.com/sj5h9bl.png" group-title="English",Paramount Movie Channel
 https://plutotv.keralive.workers.dev/plu-5cb0cae7a461406ffe3f5213.m3u8
 #EXTINF:-1 tvg-chno="16181" tvg-name="Pluto TV Comedy Movies" tvg-logo="https://images.pluto.tv/channels/62ea3d24b8e02600071fa296/colorLogoPNG.png" group-title="English",Pluto TV Comedy Movies
@@ -385,13 +377,13 @@ https://plutotv.keralive.workers.dev/plu-67f4ff72dea1c5e0d5c205fe.m3u8
 #EXTINF:-1 tvg-chno="16188" tvg-name="Shout! Movies" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/shout-movies-cbdd770f.jpg" group-title="English",Shout! Movies
 https://dtqutq7lmcchv.cloudfront.net/10001/99951411/hls/playlist.m3u8?ads.xumo_channelId=99951411
 #EXTINF:-1 tvg-chno="16189" tvg-name="Sparkle Movies" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/sparkle-movies-21929382.jpg" group-title="English",Sparkle Movies
-https://61fc4f1a40a342daa23f92141853b7b4.mediatailor.us-east-1.amazonaws.com/v1/master/04fd913bb278d8775298c26fdca9d9841f37601f/Samsung-gb_SparkleMovies/playlist.m3u8?ads.wurl_channel=1019&ads.wurl_name=SparkleMovies
+https://dbrb49pjoymg4.cloudfront.net/10001/99951528/hls/playlist.m3u8?ads.xumo_channelId=99951528
 #EXTINF:-1 tvg-chno="16190" tvg-name="Studio Genie K Movie" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/studio-genie-k-movie-c2d28c85.jpg" group-title="English",Studio Genie K Movie
 https://ads.its-newid.net/api/manifest.m3u8?tp=samsung_tvplus&channel_name=geniek-movie&channel_id=newid_350&apikey=b97c7a7d0c82424bb607e141ef215779&auth=cb09d9f2-275bc291-0cf2a07c-2c92754e&ads.live=%5BCONTENT_LIVE%5D&ads.device_did=%7BPSID%7D&ads.ifa=%5BIFA%5D&ads.ifatype=%5BIFA_TYPE%5D&ads.lat=%5BLMT%5D&ads.donotsell=%5BDNS%5D&ads.ip=%5BIP%5D&ads.gdpr=%5BGDPR%5D&ads.gdprconsent=%5BGDPR_CONSENT%5D&ads.country=%5BCOUNTRY%5D&ads.us_privacy=%7BUS_PRIVACY%7D&ads.appstoreurl=%5BAPP_STOREURL%5D&ads.bundleid=%5BAPP_BUNDLE%5D&ads.app.name=%7BAPP_NAME%7D&ads.appversion=%5BAPP_VERSION%5D&ads.devicetype=%5BDEVICE_TYPE%5D&ads.devicemake=%5BDEVICE_MAKE%5D&ads.devicemodel=%5BDEVICE_MODEL%5D&ads.targetad=%5BTARGETAD_ALLOWED%5D&ads.content_title=%5BPROGRAM_TITLE%5D&ads.content_series=%5BSERIES_TITLE%5D&ads.content_season=%5BSEASON_TITLE%5D&ads.content_episode=%5BEPISODE_NO%5D&ads.content_length=%5BCONTENT_LENGTH%5D&ads.device.dnt=%7BTARGETOPT%7D&ads.app_domain=%7BAPP_DOMAIN%7D&nh=true&ads.device_dnt=%7BTARGETOPT%7D&ads.app_name=%7BAPP_NAME%7D&ads.consent=%7BTC_STRING%7D&ads.ssai_vendor=SSSLIVE&ads.service_id=GB21000038X
 #EXTINF:-1 tvg-chno="16191" tvg-name="Superfine Films English" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/superfine-films-english-71a41c42.jpg" group-title="English",Superfine Films English
 https://runn-tv.keralive.workers.dev/runntv/stream/p_supflm/playlist.m3u8
 #EXTINF:-1 tvg-chno="16192" tvg-name="Wedo Movies" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/wedo-movies-ac308560.jpg" group-title="English",Wedo Movies
-https://amg00735-amg00735c24-rlaxx-us-4370.playouts.now.amagi.tv/playlist/amg00735-videosolutionsagfast-wedomoviesbeneluxnl-rlaxxus/playlist.m3u8?tag_id=106406&app_name=Whale+TV%2B&app_store=Browser&ic=IAB1&url=&wtv_channel_id=0236&content_producer_name=Amagi_VideoSolutions_wedotvMoviesBENELUX&content_categories=IAB1-5%2CIAB1%2CIAB1-7&content_custom_1_param=Amagi&content_custom_2_param=F%2CM&content_custom_3_param=18-20%2C21-24%2C25-29%2C30-34%2C35-39%2C40-44%2C45-49&tv_language=&device_make=&tv_vendor=&brand_name=&device_model=&tv_model=&gdpr=1&gdpr_consent=&did=&ua=&ip=&dnt=&lmt=&coppa=0&us_privacy=1YNN&min_dur=5&max_dur=30&cb=&sid=&h=&w=&content_livestream=1&placement=1&ap=1&mute=0&skip=0&ads.gdpr=0
+https://amg00735-amg00735c46-astrosooka-singapore-7044.playouts.now.amagi.tv/playlist/amg00735-videosolutionsagfast-wedomoviesasia-astrosookasingapore/playlist.m3u8
 #EXTINF:-1 tvg-chno="16193" tvg-name="Whiplash Cinema" tvg-logo="https://whiplash.cc/assets/img/channels/whiplashcinema.png" group-title="English",Whiplash Cinema
 https://cdn.whiplash.cc/whiplash-cinema/index.m3u8
 #EXTINF:-1 tvg-chno="16194" tvg-name="Filmbox+ Hits" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bhits.png" group-title="English",Filmbox+ Hits

@@ -22,11 +22,9 @@ These logos were found through a shortened name (HD, TV, USA removed), so they a
 | Tamil | Sha TV | iptv-org | <img src="https://i.imgur.com/tL9kxxB.png" height="40"> |
 | Tamil | Shakthi Channel | iptv-org | <img src="https://i.imgur.com/RX6IwK8.png" height="40"> |
 | Tamil | Subin TV | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/shubh-tv-in.png" height="40"> |
-| Tamil | UTV HD | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/u-tv-uk.png" height="40"> |
 | Hindi | Aaj Tak SD | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/aaj-tak-hd-in.png" height="40"> |
 | Hindi | ABC News (India) | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/abc-news-live-us.png" height="40"> |
 | Hindi | Amar Ujala TV | iptv-org | <img src="https://i.imgur.com/ndQ8LZp.png" height="40"> |
-| Hindi | Times Now Navbharat HD | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/times-now-navbharat-in.png" height="40"> |
 | Hindi | And TV HD USA | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/and-tv-hd-in.png" height="40"> |
 | Hindi | And TV SD | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/and-tv-hd-in.png" height="40"> |
 | Hindi | Colors Cineplex UK | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/colors-cineplex-hd-in.png" height="40"> |

@@ -1,68 +1,41 @@
 # Changes since the previous build
 
-1532 channels now · **32 added** · **54 removed**
+1557 channels now · **64 added** · **39 removed**
 
 ## Added
-- Apple TV Marthandam
-- Bharat AtoZ
-- CBC News
-- Cnews Bharat
-- Cold Case Files
-- Darshan 24
-- Drisya News Pala
-- FilmRise True Crime
-- Gopuram TV
-- Gujarat First News
-- Horror by ALTER
-- Hoysala TV Kannada
-- Hyder TV
-- KBP Times
-- Laxmi TV Gujarati
-- Moon TV HD
-- Movies Now HD
-- Mr. Beast
-- Mullai TV
-- Music EDM
-- Music Rising
-- Nascar
-- OuterSphere by Lionsgate
-- Padharo SA
-- Raagam TV
-- Saang
-- Shreyas TV
-- TVi HD
-- TamilVision-TV
-- The Jack Hanna Channel
-- Tirumala HD
-- Zee Cinema HD
-
-## Removed
 - Aalo TV Bangla
 - Adhyatm TV
+- Anand TV (India)
 - BVG
 - Bhakthi Siri TV
 - Bhakti Dhara
 - Bhakti Play
 - Bhakti Sagar
+- Boogle Bollywood
+- CTN
 - Channel Win
 - Dainik Asha
 - Ekamra Bharat
 - Ekamra Jatra
 - Firstpost
 - Fort Channels
+- Good News Today
 - Happy Kids TV
 - Harin TV
 - Hosanna TV Hindi
+- Ishwar Bhakti TV
 - Jansetu News
 - K Music Telugu
 - KBC News
-- KC Music
 - KC TV Coimbatore
 - KTV Comedy
 - KTV News
-- King TV
+- Kalaignar Murasu
+- Kite Victers
 - Laughter Shots
+- Lionsgate Network
 - MTV Chennai
+- Mathan TV
 - Mathi TV
 - N Vision
 - NH Namo
@@ -70,25 +43,69 @@
 - National Geographic
 - News 24
 - News Hour
+- News Malayalam 24x7
 - Nila TV
 - Only Bharat
 - Powran TV
 - Prajavani TV
+- Raj Musix Malayalam
 - Roja Movies
 - Roja TV
 - SSLC Gold
 - Sach Bedhadak
-- Sankara TV
+- Silver Sat Media
 - Sky Plus TV
-- TG5 News Telugu
 - TV7 Bharat
 - Tara TV
+- Times Now Navbharat
 - Travelxp HD
-- Tunes 6
+- Ultimate TV
 - VCN HD
 - Vajram TV
 - Vee9 News Telugu
 - Vinodam HD
+- Vistaar News
 - Zingabad
 - Zodiak TV
+
+## Removed
+- Abnaz TV
+- Apna Punjab TV
+- Big TV 24x7
+- Boogle Bolly
+- CBC News
+- Cold Case Files
+- Drisya TV
+- FilmRise True Crime
+- Free Movies Plus
+- GNT
+- Horror by ALTER
+- Hyder TV
+- Jayam TV Namakkal
+- Laxmi TV Gujarati
+- Mazhavil SD
+- Movies Now HD
+- Mr. Beast
+- Mullai TV
+- Murasu
+- Nagara TV
+- Nascar
+- Navbharat
+- News Malayalam
+- OuterSphere by Lionsgate
+- Padharo SA
+- Raagam TV
+- Raj Music Malayalam
+- Rana Cable TV
+- Saang
+- Sindhura Music
+- TNP News
+- TV7 National
+- TamilVision-TV
+- The Jack Hanna Channel
+- Times Now Navbharat HD
+- UTV HD
+- Veduka HD Channel
+- Victers Channel
+- Zee Cinema HD
 

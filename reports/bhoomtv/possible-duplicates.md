@@ -37,7 +37,6 @@ Channels that may be the same channel under two names. Feeds for other countries
 | Malayalam | Asianet HD · Asianet HD USA | same TV guide (ASIANET.in) |
 | Malayalam | Asianet Plus · Asianet Plus UK · Asianet Plus USA | same TV guide (AsianetPlus.in) |
 | Malayalam | Drishya TV · Drisya TV | similar names |
-| Malayalam | Mazhavil HD · Mazhavil SD | similar names |
 | Malayalam | Asianet Movies HD · Asianet Movies SD | similar names |
 | Bengali | Star Jalsha HD · Star Jalsha HD UK | same TV guide (STARJALSHA.in) |
 | Other | Aastha TV · Aastha UK · Aastha USA | same TV guide (Aastha.in) |

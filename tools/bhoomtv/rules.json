@@ -292,11 +292,11 @@
       "Sarv Dharm Sangam": "Sarv.Dharam.Sangam.in",
       "Maha Movie": "Maha.Movies.in",
       "Shemaroo Filmi Gaane": "Shemaroo.Filmy.Gaane.in",
-      "Boogle Bolly": "Boogle.Bollywood.in",
       "Dharm Sandesh": "DharmaSandesh.in",
       "Gyandarshan": "DDGyanDarshan.in",
       "Zee Cine Classic": "ZeeClassic.in",
-      "News18 Punjab/Haryana/Himachal": "News18.Punjab.Haryana.in"
+      "News18 Punjab/Haryana/Himachal": "News18.Punjab.Haryana.in",
+      "Boogle Bollywood": "Boogle.Bollywood.in"
     }
   },
   "logos": {
@@ -336,6 +336,16 @@
     "ETV Plus": "ETV Plus HD",
     "ETV Cinema": "ETV Cinema HD",
     "ETV AP": "ETV Andhra Pradesh",
-    "CVR News English": "CVR English"
+    "CVR News English": "CVR English",
+    "Murasu": "Kalaignar Murasu",
+    "MN TV": "Marutam TV",
+    "UTV HD": "Ultimate TV",
+    "Victers Channel": "Kite Victers",
+    "Navbharat": "Times Now Navbharat",
+    "GNT": "Good News Today",
+    "Boogle Bolly": "Boogle Bollywood",
+    "Raj Music Malayalam": "Raj Musix Malayalam",
+    "News Malayalam": "News Malayalam 24x7",
+    "Mazhavil SD": "Mazhavil Manorama"
   }
 }
