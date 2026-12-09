@@ -1,170 +1,94 @@
 # Changes since the previous build
 
-1553 channels now · **54 added** · **108 removed**
+1533 channels now · **33 added** · **53 removed**
 
 ## Added
-- 9 Plus News
-- ATN TV
-- Aadhavan TV
-- Amma Channel
-- Amogha TV
-- Anand TV (United Kingdom)
-- Bangla Plus HD
-- Bhakti Play
-- CTV (India)
-- Channel Win
-- Cnews Bharat
-- Devi TV
-- Durai Melodies
-- Eagle TV
-- Ekamra Nilachakra
-- Firstpost
-- Fort Channels
-- Gujarat First
-- Jayam TV Trichy
-- Jogulamba TV
-- K Music Telugu
-- KC Music
-- KTV Bhakthi
-- KTV News
-- Kadamba TV
-- Kalki Channel
-- Kantipur TV
-- Laughter Shots
-- Live Times
-- Maniway TV
-- Metro TV Telugu
-- N Media Channel
-- N Vision
-- NH Namo
-- NSC9 News
-- NSR News
-- Nation News
-- News 21
-- News Hour
-- Only Bharat
-- Powran TV
-- Prime Asia HD
-- Raatdin Bangla
-- Roja Movies
-- Roja TV
-- Shalwin TV HD
-- Shreyas TV
-- Smart Sri TV
-- TV27 News
-- Travelxp HD
-- Tunes 6
-- Vaagai TV
-- Vinodam HD
-- Zingabad
-
-## Removed
-- 24 News HD
-- 365 News
-- 4TV News
-- ABN Urdu
-- AKD Calcutta News
-- ARY Musik
-- ARY News
-- ATN Bangla
-- Aakaash Aath
-- Aik News SD
-- Akhon Kolkata
-- Ananda Barta
-- Ananda TV
-- Azan TV
-- BVG
-- Boishakhi TV
-- Bol Entertainment HD
+- Amrit Gurbani
 - Bright Simrose TV
 - CBC News
-- Cartoon Network (Pakistan)
-- Channel S (United Kingdom)
-- Cine Jomjomat
 - Cold Case Files
-- Deen TV
-- DesheBideshe TV
-- Deshi TV
-- Discover Pakistan
 - Divine TV
-- Doyel TV
-- Dunya News
-- Eawaz TV
 - Ekamra Paramatma
-- Ekushey TV
 - FilmRise True Crime
-- Filmax
-- Friends TV
-- Globe TV
-- GlobeON TV
-- Grace Network
-- Headlines Tripura
-- High News
 - Horror by ALTER
-- Hum TV
 - Hyder TV
-- Imam Hussein TV 4
-- JTBS Classic
-- Jalsha Movies
 - Jayam TV Namakkal
-- Jeremiah TV
-- JonmoBhumi TV
 - KTV Bollywood
-- Kabaddi 24x7
 - Kasaragod Vision
-- Lahore News
+- King TV
 - Laxmi TV Gujarati
-- Lokshahi News
-- M News
-- M Sports
-- M3U World 4K
-- MTA4 Africa
-- MTA5 Africa
-- MTV Chennai
-- Madani Channel Bangla
-- Madani Channel Urdu
-- Matribhumi TV
 - Moon TV HD
-- Movie Bangla
 - Mr. Beast
-- Munsif TV
 - Music Beats Kannada
-- My TV (Bangladesh)
-- NAN TV
+- Nachiyaa TV
 - Nagara TV
 - Nascar
-- News Live Bangla
 - News Marathi 24x7
-- News One
-- News18 Urdu
-- Noor TV (United Kingdom)
-- Onkar News
 - OuterSphere by Lionsgate
-- PTV Home
-- Paigham Television
-- Peace TV Bangla
-- Peace TV Urdu
 - Prameya News7
-- Probashi TV News
 - RK Bhakthi TV
-- Rajdhani TV
+- SSS HD
 - Saang
-- Sailam TV
-- Salaam TV
 - Sankara TV
 - Sky Plus TV
-- Sonar Bangla
-- Sony Aath
-- Such TV
 - TVi HD
 - TamilVision-TV
 - The Jack Hanna Channel
 - Veerali TV
-- Vokta TV
 - WE Baduga TV
-- ZB Bhakti
-- ZB Cinema
-- Zainabia Channel
-- Zee 24 Ghanta
-- Zindagi TV
+
+## Removed
+- 9 Plus News
+- Aadvik TV
+- Amma Channel
+- Amogha TV
+- BCN Channel
+- CTN
+- CTV (India)
+- Dainik Asha
+- Devi TV
+- Ekamra Cinema
+- Ekamra Musiq
+- Firstpost
+- Gujarat First News
+- Happy Kids TV
+- Hosanna TV Hindi
+- IN 24 News
+- J News Telugu
+- JRP TV HD
+- Jayam TV Trichy
+- K Music Telugu
+- KC Music
+- KM Television
+- Laughter Shots
+- Mahotsav TV
+- N Media Channel
+- NE Bharat24
+- NH Namo
+- NSR News
+- News 24
+- News Hour
+- Nila TV
+- Northeast Live
+- Only Bharat
+- PCN HD
+- Prime Asia HD
+- Punjabi Shorts
+- Rang Rangoli TV
+- Roja Movies
+- Roja TV
+- SNE Music Beats
+- SS TV
+- Sudarshan News
+- Suriya TV Tamil
+- Swastik TV
+- TV45
+- TV7 National
+- Tara TV
+- The Bonus
+- Travelxp HD
+- Tunes 6
+- Upohar Bangla
+- VRM Media
+- Veduka HD Channel
 
