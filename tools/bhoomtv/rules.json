@@ -324,6 +324,11 @@
         "nep": "Nepali",
         "sin": "Sinhala"
       }
+    },
+    "free-tv": {
+      "groups": [
+        "India"
+      ]
     }
   },
   "renames": {

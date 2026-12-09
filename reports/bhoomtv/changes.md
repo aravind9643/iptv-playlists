@@ -1,44 +1,19 @@
 # Changes since the previous build
 
-1529 channels now · **26 added** · **54 removed**
+1552 channels now · **56 added** · **33 removed**
 
 ## Added
-- Abnaz TV
-- Apna Punjab TV
-- Big TV 24x7
-- CBC News
-- Cold Case Files
-- Drisya TV
-- FilmRise True Crime
-- Horror by ALTER
-- Hyder TV
-- King TV
-- Laxmi TV Gujarati
-- Movies Now HD
-- Mr. Beast
-- Nagara TV
-- Nascar
-- OuterSphere by Lionsgate
-- Raagam TV
-- Sankara TV
-- Sindhura Music
-- TG5 News Telugu
-- TNP News
-- TV7 National
-- TamilVision-TV
-- The Jack Hanna Channel
-- Tunes 6
-- Zee Cinema HD
-
-## Removed
+- ACN Cinema HD
 - Aalo TV Bangla
 - Archana TV
 - Arighni TV
 - Asoka TV
+- BSC Old
 - Bathukamma TV
 - Bhakti Play
 - Bhakti Sagar
 - Bollywood Movies
+- CNN-News18
 - City News Telugu
 - Daily Post TV
 - Dainik Asha
@@ -47,11 +22,11 @@
 - Ekamra Musiq
 - Ekamra Paramatma
 - Firstpost
+- Free Movies Plus
 - Gujarat First News
-- Hosanna TV Hindi
 - IN 24 News
 - J News Telugu
-- Jayam TV Sivakasi
+- Jayam TV Namakkal
 - Jayam TV Trichy
 - KC TV Coimbatore
 - KTV Folk
@@ -62,27 +37,61 @@
 - MTV Chennai
 - Mathan TV
 - Mei Alai TV
-- Metro TV Telugu
 - Music Beats Kannada
-- N Vision
 - NH Namo
 - Nation News
-- News 21
 - Nila TV
 - PCN HD
-- Powran TV
+- Padharo SA
 - Pulse 24
+- Rana Cable TV
 - Rock TV
 - Roja Movies
 - Roja TV
 - SS TV
+- Saang
 - Sailam TV
 - Suriya TV Tamil
 - TTN TV
-- TV7 Bharat
 - The Bonus
 - Travelxp HD
 - Upohar Bangla
+- Veduka HD Channel
 - Vinayaga TV
 - Zillar Barta News
+
+## Removed
+- Adhyatm TV
+- Asian News
+- BCN Channel
+- Bhakthi Siri TV
+- Bharat AtoZ
+- CBC News
+- City Channel Kasargod
+- Cold Case Files
+- ENT Family
+- FilmRise True Crime
+- Horror by ALTER
+- Hyder TV
+- JRP TV HD
+- KTV Hollywood
+- Kasaragod Vision
+- Laxmi TV Gujarati
+- Movies Now HD
+- Mr. Beast
+- Nascar
+- News 24
+- OuterSphere by Lionsgate
+- Periyar Vision
+- Prajavani TV
+- Prime TV
+- Sadvidya TV
+- TS9 News Telugu
+- TV45
+- TVi HD
+- TamilVision-TV
+- The Jack Hanna Channel
+- Thendral TV
+- Tunes 6
+- Veerali TV
 

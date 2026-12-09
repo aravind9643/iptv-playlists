@@ -137,6 +137,8 @@ def main():
     ap.add_argument("playlist")
     ap.add_argument("--fix", action="store_true", help="remove dead streams and put each channel's fastest working stream first")
     ap.add_argument("--out", help="write the cleaned playlist here instead of overwriting")
+    ap.add_argument("--prefer", help="JSON {\"group|name\": url} of yesterday's picks: kept while they still play "
+                                     "and aren't much slower, so channels don't flip between streams")
     ap.add_argument("--best-only", action="store_true", help="with --fix: keep only each channel's best stream (fastest working)")
     ap.add_argument("--strict", action="store_true", help="also remove 'blocked' (403) streams - only streams this script could play are kept")
     ap.add_argument("--hidden-report", help="with --fix: write the names of channels that lost every stream here")
@@ -172,9 +174,24 @@ def main():
     first_pos = {}
     for i, e in enumerate(entries):
         first_pos.setdefault((e.group, e.name), i)
+    def ms_of(e):
+        status, why = results[e.url]
+        return int(why[:-2]) if status == "ok" and why.endswith("ms") else 10**9
+
+    prefer = {}
+    if a.prefer and os.path.exists(a.prefer):
+        import json
+        prefer = json.load(open(a.prefer, encoding="utf-8"))
+    fastest = defaultdict(lambda: 10**9)
+    for e in keep:
+        fastest[(e.group, e.name)] = min(fastest[(e.group, e.name)], ms_of(e))
+
     def best_first(e):
         status, why = results[e.url]
-        ms = int(why[:-2]) if status == "ok" and why.endswith("ms") else 10**9
+        ms = ms_of(e)
+        k = (e.group, e.name)
+        if prefer.get(f"{e.group}|{e.name}") == e.url and status == "ok" and ms <= fastest[k] * 1.5 + 500:
+            return (first_pos[k], -1, False, 0)          # yesterday's stream still plays fine: keep it
         # HD (720p+) first when it starts reasonably fast; otherwise the fastest stream
         hd = HEIGHT.get(e.url, 0) >= 720 and ms <= 4000
         return (first_pos[(e.group, e.name)], {"ok": 0, "blocked": 1}.get(status, 2), not hd, ms)

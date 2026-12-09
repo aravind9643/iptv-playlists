@@ -370,6 +370,8 @@
 "Tamil|Mathan TV": 2221,
 "Tamil|Silver Sat Media": 2222,
 "Tamil|Ultimate TV": 2223,
+"Tamil|ACN Cinema HD": 2224,
+"Tamil|BSC Old": 2225,
 "Hindi|Sun Neo HD": 3001,
 "Hindi|Superfine Films": 3002,
 "Hindi|Aaj Ki khabar": 3003,
@@ -1371,6 +1373,7 @@
 "English|Music EDM": 16203,
 "English|Music Rising": 16204,
 "English|Lionsgate Network": 16205,
+"English|CNN-News18": 16206,
 "Other|Ekamra Cinema": 17001,
 "Other|ME TV HD": 17002,
 "Other|MH One Movies": 17003,
@@ -1628,5 +1631,7 @@
 "Other|Cold Case Files": 17255,
 "Other|FilmRise True Crime": 17256,
 "Other|The Jack Hanna Channel": 17257,
-"Other|Nascar": 17258
+"Other|Nascar": 17258,
+"Other|NDTV India": 17259,
+"Other|NDTV Profit": 17260
 }

@@ -18,6 +18,7 @@ BASE = "https://aravind9643.github.io/iptv-playlists/"
 SHORT = {
     "all-channels-by-language.m3u": "all.m3u",
     "my-favorites.m3u": "favorites.m3u",
+    "new-channels.m3u": "new.m3u",
 }
 
 
@@ -25,6 +26,8 @@ def collect():
     """[(short name, source path)], bhoomtv first; a later source's names get a '<source>-' prefix on clashes."""
     out, used = [], set()
     pl = os.path.join(ROOT, "playlists")
+    if not os.path.isdir(pl):                    # playlists are built, never committed
+        return out
     for source in sorted(os.listdir(pl), key=lambda s: s != "bhoomtv"):
         for dirpath, _, files in sorted(os.walk(os.path.join(pl, source))):
             for f in sorted(files):

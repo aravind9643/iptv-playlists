@@ -40,3 +40,26 @@ def load(languages):
                                             "x-source": "iptv-org"})
             out.append((lang, genre, name, geo, entry))
     return out
+
+
+# ---- Free-TV/IPTV (https://github.com/Free-TV/IPTV): free-to-air channels, one group per country -----------------
+FREE_TV_URL = "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8"
+
+
+def load_free_tv(groups=("India",)):
+    """Direct streams of the given country groups as [(None, None, name, geo, Entry)]: language is decided by the
+    caller. Entries marked Ⓨ (YouTube pages) or Ⓖ (geo-blocked) are handled: Ⓨ skipped, Ⓖ flagged."""
+    try:
+        _, entries = m3u.read(fetch(FREE_TV_URL))
+    except Exception as ex:
+        print(f"Free-TV skipped: {ex}")
+        return []
+    out = []
+    for e in entries:
+        if e.attrs.get("group-title") not in groups or "Ⓨ" in e.title or "youtube" in e.url:
+            continue
+        geo = "Ⓖ" in e.title
+        name = re.sub(r"\s*[ⓎⒼⓈ]", "", e.title).strip()
+        out.append((None, None, name, geo, m3u.Entry(name, e.url, {"tvg-name": name, "tvg-logo": e.attrs.get("tvg-logo", ""),
+                                                                    "x-source": "free-tv"})))
+    return out

@@ -28,7 +28,7 @@ PL = os.path.join(ROOT, "playlists", "bhoomtv")
 ALL = os.path.join(PL, "all-channels-by-language.m3u")
 LANG_DIR = os.path.join(PL, "languages")
 MIN_LANGUAGE_CHANNELS = 10
-RAW = "https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/"
+PAGES = "https://aravind9643.github.io/iptv-playlists/"   # playlists are published here (not committed)
 
 
 def run(*args):
@@ -55,6 +55,8 @@ def favourites_first(entries):
 
 
 NUMBERS = os.path.join(HERE, "channel-numbers.json")
+PICKS = os.path.join(HERE, "stream-picks.json")           # each channel's chosen stream, kept while it works
+FIRST_SEEN = os.path.join(HERE, "first-seen.json")        # date each channel first appeared -> new-channels.m3u
 HIDE = os.path.join(ROOT, "hide.txt")
 
 
@@ -92,6 +94,35 @@ def number_channels(entries):
         json.dump(dict(sorted(numbers.items(), key=lambda kv: kv[1])), f, ensure_ascii=False, indent=0)
         f.write(chr(10))
     return entries
+
+
+def save_state(entries):
+    """stream-picks.json (today's stream per channel) and first-seen.json (when each channel appeared)."""
+    import json
+    from datetime import date
+    if "--check" in sys.argv:                           # only checked picks are worth keeping
+        with open(PICKS, "w", encoding="utf-8", newline=chr(10)) as f:
+            json.dump({f"{e.group}|{e.name}": e.url for e in entries}, f, ensure_ascii=False, indent=0, sort_keys=True)
+    seen = json.load(open(FIRST_SEEN, encoding="utf-8")) if os.path.exists(FIRST_SEEN) else {}
+    first_run = not seen
+    today = date.today().isoformat()
+    for e in entries:
+        seen.setdefault(f"{e.group}|{e.name}", "2000-01-01" if first_run else today)   # first run: nothing is "new"
+    with open(FIRST_SEEN, "w", encoding="utf-8", newline=chr(10)) as f:
+        json.dump(seen, f, ensure_ascii=False, indent=0, sort_keys=True)
+    return seen
+
+
+def new_channels_playlist(header, entries, seen, days=7):
+    """new-channels.m3u: channels that first appeared in the last `days` days, newest first."""
+    from datetime import date, timedelta
+    since = (date.today() - timedelta(days=days)).isoformat()
+    new = [e for e in entries if seen.get(f"{e.group}|{e.name}", "") >= since]
+    new.sort(key=lambda e: seen[f"{e.group}|{e.name}"], reverse=True)
+    out = [m3u.Entry(e.title, e.url, {**e.attrs, "group-title": f"New · {e.group}"}) for e in new]
+    m3u.write(os.path.join(PL, "new-channels.m3u"), out, header,
+              [m3u.stamp(out, f" · channels added in the last {days} days")])
+    print(f"new-channels.m3u: {len(out)} channels")
 
 
 def genre_playlists(header, entries):
@@ -136,18 +167,22 @@ def _replace_block(text, key, rows):
 
 
 def readme_stats():
-    raw = RAW + "playlists/bhoomtv/"
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("build_site", os.path.join(ROOT, "tools", "build-site.py"))
+    site = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(site)
+    link = lambda f: PAGES + site.SHORT.get(f, f)
     rows = ["| Playlist | Channels | Streams | Groups | Built | Link for IPTV apps |", "|---|---:|---:|---:|---|---|"]
     for f in sorted(os.listdir(PL)):
         if f.endswith(".m3u"):
             path = os.path.join(PL, f)
             s = m3u.stats(m3u.read(path)[1])
             built = next((l.split("Built ", 1)[1].split(" ")[0] for l in open(path, encoding="utf-8") if l.startswith("# Built")), "-")
-            rows.append(f"| [`{f}`](playlists/bhoomtv/{f}) | {s['channels']} | {s['streams']} | {s['groups']} | {built} | `{raw}{f}` |")
+            rows.append(f"| [`{f}`]({link(f)}) | {s['channels']} | {s['streams']} | {s['groups']} | {built} | `{link(f)}` |")
     langs = ["| Language | Channels | Streams | Link for IPTV apps |", "|---|---:|---:|---|"]
     for f in sorted(os.listdir(LANG_DIR)):
         s = m3u.stats(m3u.read(os.path.join(LANG_DIR, f))[1])
-        langs.append(f"| {f[:-4].title()} | {s['channels']} | {s['streams']} | `{raw}languages/{f}` |")
+        langs.append(f"| {f[:-4].title()} | {s['channels']} | {s['streams']} | `{link(f)}` |")
     readme = os.path.join(ROOT, "README.md")
     text = open(readme, encoding="utf-8").read()
     text = _replace_block(text, "STATS:bhoomtv", rows)
@@ -157,13 +192,15 @@ def readme_stats():
 
 
 def main():
-    before = reports.channel_names(m3u.read(ALL)[1]) if os.path.exists(ALL) else set()
+    import json
+    # yesterday's channel list: from the committed stream picks (the playlists themselves aren't committed)
+    before = {k.split("|", 1)[1] for k in json.load(open(PICKS, encoding="utf-8"))} if os.path.exists(PICKS) else set()
     run(os.path.join(HERE, "organize-playlist.py"))
     if "--check" in sys.argv:
         organized = len(m3u.read(ALL)[1])
         os.makedirs(reports.OUT, exist_ok=True)
         run(os.path.join(ROOT, "tools", "common", "check-streams.py"), ALL, "--fix", "--best-only",
-            "--hidden-report", os.path.join(reports.OUT, "hidden-channels.txt"))
+            "--hidden-report", os.path.join(reports.OUT, "hidden-channels.txt"), "--prefer", PICKS)
     else:                                    # no check: keep each channel's first stream
         header, entries = m3u.read(ALL)
         seen = set()
@@ -177,6 +214,7 @@ def main():
     m3u.write(ALL, entries, header, comments)
     language_playlists(header, entries)
     genre_playlists(header, entries)
+    new_channels_playlist(header, entries, save_state(entries))
 
     run(os.path.join(ROOT, "tools", "common", "make-favorites.py"),
         "--missing-report", os.path.join(reports.OUT, "missing-favorites.txt"))

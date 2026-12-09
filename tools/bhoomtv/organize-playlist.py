@@ -100,7 +100,10 @@ def main(argv):
                 for n in ([name, f"{name} {lang}"] if lang else [name]):
                     for v in epg._variants(n):
                         known.setdefault((lang, v), (lang, genre, name))
-        for lang, genre, name, geo, e in iptv_org.load(extra["languages"]):
+        more = iptv_org.load_free_tv(RULES["extra_sources"]["free-tv"]["groups"]) if "free-tv" in RULES.get("extra_sources", {}) else []
+        for lang, genre, name, geo, e in iptv_org.load(extra["languages"]) + more:
+            if lang is None:                          # Free-TV: language from the name, like site channels
+                lang, genre = classify(name, m3u.Entry(name, e.url, {"group-title": ""}))
             if name in RENAMES:
                 name = RENAMES[name]
                 e.attrs["tvg-name"] = name
@@ -119,7 +122,7 @@ def main(argv):
                 for v in epg._variants(name):
                     known.setdefault((lang, v), (lang, genre, name))
                 added_from_iptv_org += 1
-        print(f"iptv-org: {extra_streams} extra streams for existing channels, {added_from_iptv_org} new streams")
+        print(f"iptv-org + Free-TV: {extra_streams} extra streams for existing channels, {added_from_iptv_org} new streams")
 
     # One group per language: genre only decides the order inside it (news, entertainment, movies...).
     by_lang = defaultdict(lambda: defaultdict(list))

@@ -2,7 +2,9 @@ name: Daily playlist update
 
 # Every day: rebuild the playlists from the last raw download, refresh TV-guide ids and logos,
 # drop dead streams (404 / server gone), put the fastest working backup first, update README stats
-# and commit if anything changed. Also runs when a new raw download, favorites.txt or rules.json is
+# and publish the playlists to GitHub Pages (https://aravind9643.github.io/iptv-playlists/). The playlists
+# themselves are not committed (keeps the repo small); only reports, logos and the small state files are.
+# Commits if anything changed. Also runs when a new raw download, favorites.txt or rules.json is
 # pushed, and can be started by hand from the Actions tab.
 #
 # Note: GitHub's servers are in the US. Many Indian streams refuse them (403 / timeout) - those are
@@ -18,10 +20,13 @@ on:
       - favorites.txt
       - hide.txt
       - tools/*/rules.json
+      - tools/**/*.py
 
 permissions:
-  contents: write   # commit the rebuilt playlists, create releases
+  contents: write   # commit reports / state files, create releases
   issues: write     # open / close the "favourites with no stream" issue
+  pages: write      # publish the playlists
+  id-token: write
 
 concurrency:
   group: update-playlists
@@ -48,10 +53,17 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
         run: python tools/bhoomtv/update-playlists.py --check
 
+      - name: Build the Pages site
+        run: python tools/build-site.py
+
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+
       - name: Commit changes
         id: commit
         run: |
-          git add -A playlists reports logos README.md tools/bhoomtv/channel-numbers.json
+          git add -A reports logos README.md tools/bhoomtv/channel-numbers.json tools/bhoomtv/stream-picks.json tools/bhoomtv/first-seen.json
           if git diff --cached --quiet; then
             echo "No changes."
             exit 0
@@ -92,3 +104,13 @@ jobs:
           elif [ -n "$open" ]; then
             gh issue close "$open" --comment "All favourites have streams again."
           fi
+
+  publish:
+    needs: update
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v4
