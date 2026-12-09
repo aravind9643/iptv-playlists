@@ -13,7 +13,7 @@ https://livetv.tarangplus.in/alankar-origin/live/playlist.m3u8
 #EXTINF:-1 tvg-name="Dainik Asha" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/dainik-asha-770815eb.jpg" group-title="Odia",Dainik Asha
 https://live.ekamraott.com/da/da/video.m3u8
 #EXTINF:-1 tvg-id="DDOdia.in" tvg-name="DD Odia" tvg-logo="https://iptv-epg.org/images/0xnJPJIr-MvpqpFJX82xxYZxUn0trEiOZfY9g-pqa_mjBxb1jRsUFiamP2GRPQfoq_NwhV8k3fMW-2x6Iexft2zXfOH3kMUcLxdeCt8j" group-title="Odia",DD Odia
-https://fta.ektv.in/live/384/master.m3u8
+https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/ef4ea632b77a480ebd77106968aa99a9/index.m3u8
 #EXTINF:-1 tvg-name="Ekamra Baiscope" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/ekamra-baiscope-ff0d9456.jpg" group-title="Odia",Ekamra Baiscope
 https://live.ekamraott.com/baiscope/baiscope/index.m3u8
 #EXTINF:-1 tvg-name="Ekamra Bharat" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Ekamra_Bharat_Odia.png" group-title="Odia",Ekamra Bharat
@@ -35,7 +35,7 @@ https://d1msejlow1t3l4.cloudfront.net/fta/kalingatv/playlist.m3u8?hdnts=st=17358
 #EXTINF:-1 tvg-id="MBC.in" tvg-name="MBC TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-arab-emirates/mbc-usa-ae.png" group-title="Odia",MBC TV
 https://cdn.pishow.tv/ott/live/1017/master.m3u8
 #EXTINF:-1 tvg-id="NandighoshaTV.in" tvg-name="Nandighosha TV" tvg-logo="https://iptv-epg.org/images/HqA3juqIAZjGI7Wo5_-QVuHK5sFGet8021QJ9RmuU79fQivjSVNjy4LhDnORelJalpA0RkRedYJ-zUk4N0NApqMi0El2qf0E2CBWmMdCQbnOhfhf7Q" group-title="Odia",Nandighosha TV
-https://d1msejlow1t3l4.cloudfront.net/fta/Nandighoshatv/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
+https://d1msejlow1t3l4.cloudfront.net/fta/Nandighoshatv/playlist.m3u8
 #EXTINF:-1 tvg-name="Odisha TV" tvg-logo="https://dtil.tmsimg.com/assets/s143639_ld_h15_aa.png?lock=720x540" group-title="Odia",Odisha TV
 https://livetv.tarangplus.in/otv-origin/live/playlist.m3u8
 #EXTINF:-1 tvg-name="Prarthana Life" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Prarthana_Life.png" group-title="Odia",Prarthana Life

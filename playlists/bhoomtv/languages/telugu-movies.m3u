@@ -1,17 +1,17 @@
 #EXTM3U url-tvg="https://iptv-epg.org/files/epg-in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz"
 # Built 2026-12-09 · 14 channels · 14 streams · 1 groups · Telugu Movies from all-channels-by-language.m3u
 #EXTINF:-1 tvg-id="STARMAA.in" tvg-name="Maa TV HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/star-maa-hd-in.png" group-title="Telugu",Maa TV HD
-https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starmaa1.smil/playlist.m3u8
+https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starmaa1.smil/chunklist_b2628000.m3u8
 #EXTINF:-1 tvg-name="Maa Movies HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/star-maa-movies-hd-in.png" group-title="Telugu",Maa Movies HD
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:maamovies.smil/chunklist_b2628000.m3u8
 #EXTINF:-1 tvg-name="Maa Gold USA" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/star-maa-gold-in.png" group-title="Telugu",Maa Gold USA
 https://bhoomtv.keralive.workers.dev/v1/master/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/starmaagoldus_delay_https/index.m3u8
 #EXTINF:-1 tvg-id="ETVCinema.in" tvg-name="ETV Cinema HD" tvg-logo="https://iptv-epg.org/images/HCFKLBC6zV-z3R21MsLrbMN8zWbKjvFzUy8CabnjZjfl8d9j91L9Zr9TzqVAnklPOAHv5anXVLHNIVzxtVMVEMkhulzO39CbMUMTUiKGjPIq" group-title="Telugu",ETV Cinema HD
-https://d19no2mbkwydgn.cloudfront.net/v1/9f4a4268999d4404bcc570f313620c28/airtAOW5A.m3u8
+https://yupplivegcpusa.yuppcdn.net/100823/smil:etvcinema.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 #EXTINF:-1 tvg-name="KTV New Movies" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/ktv-new-movies-24bb5664.jpg" group-title="Telugu",KTV New Movies
 https://mumbai-edge.smartplaytv.in/KTVNEWMOVIES/index.m3u8
-#EXTINF:-1 tvg-name="Superfine Films" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/superfine-films-49ee9f38.jpg" group-title="Telugu",Superfine Films [Geo]
-https://supflm-telugu.cdn.runn.tv/runntv/stream/suptel/playlist.m3u8
+#EXTINF:-1 tvg-name="Superfine Films" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/superfine-films-49ee9f38.jpg" group-title="Telugu",Superfine Films
+https://runn-tv.keralive.workers.dev/runntv/stream/suptel/playlist.m3u8
 #EXTINF:-1 tvg-name="Maa Music USA" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/star-maa-music-in.png" group-title="Telugu",Maa Music USA
 https://yupp-music.keralive.workers.dev/v1/master/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/starmaamusic_us_https/index.m3u8
 #EXTINF:-1 tvg-id="ETVCinema.in" tvg-name="ETV Cinema" tvg-logo="https://iptv-epg.org/images/HCFKLBC6zV-z3R21MsLrbMN8zWbKjvFzUy8CabnjZjfl8d9j91L9Zr9TzqVAnklPOAHv5anXVLHNIVzxtVMVEMkhulzO39CbMUMTUiKGjPIq" group-title="Telugu",ETV Cinema

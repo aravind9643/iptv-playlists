@@ -1,104 +1,94 @@
 # Changes since the previous build
 
-1551 channels now · **57 added** · **39 removed**
+1529 channels now · **32 added** · **54 removed**
 
 ## Added
-- Aadvik TV
-- Amma Channel
-- Amogha TV
-- BVG
-- CTN
-- CTV (India)
-- Dainik Asha
-- Devi TV
-- Ekamra Cinema
-- Ekamra Musiq
-- Firstpost
-- Gemini TV
-- Happy Kids TV
-- Hosanna TV Hindi
-- IN 24 News
-- Ishwar Bhakti TV
-- J News Telugu
-- JRP TV HD
-- Jayam TV Trichy
-- K Music Telugu
-- KC Music
-- KM Television
-- Laughter Shots
-- Lionsgate Network
-- Mahotsav TV
-- Mullai TV
-- N Media Channel
-- NE Bharat24
-- NH Namo
-- NSR News
-- News 24
-- News Hour
-- Nila TV
-- Northeast Live
-- PCN HD
-- Periyar Vision
-- Punjabi Shorts
-- Rang Rangoli TV
-- Roja Movies
-- Roja TV
-- SNE Music Beats
-- STV
-- Sailam TV
-- Sudarshan News
-- Suriya TV Tamil
-- Surya TV
-- Swastik TV
-- TCN Trikaripur
-- TV45
-- TV7 Bharat
-- TV7 National
-- Tara TV
-- The Bonus
-- Travelxp HD
-- Tunes 6
-- Upohar Bangla
-- Veduka HD Channel
-
-## Removed
 - Anjali TV
 - Apna Punjab TV
-- Asian News
+- BCN Channel
 - BHI Channel
 - Bhakti Dhara
 - CBC News
 - Cinemax
 - Cold Case Files
 - Divine TV
-- Durai Melodies
-- Eagle TV
 - FilmRise True Crime
 - Gee TV
 - Horror by ALTER
 - Hyder TV
 - Jayam TV Namakkal
-- K7 Keralam
 - Laxmi TV Gujarati
+- Lokshahi News
 - Mango (India)
-- Mollywood Plus
+- Movies Now HD
 - Mr. Beast
-- Nachiyaa TV
 - Namma Bengaluru
 - Nascar
 - OuterSphere by Lionsgate
-- Padharo SA
-- Ragni
+- Prime Asia HD
 - Rana Cable Movie
+- SS TV
 - SSLC Gold
-- Saang
-- Sadhna News Madhya Pradesh/Chhattisgarh
 - Sankara TV
 - Sony Entertainment Television HD
-- Sun Gemini
-- TS9 News Telugu
 - TVi HD
 - The Jack Hanna Channel
-- Tollywood Plus
+- VRM Media
 - Zodiak TV
+
+## Removed
+- A1TV Telugu
+- ATN TV
+- Aadvik TV
+- Bangla Plus HD
+- Bhakti Play
+- Bollywood Movies
+- CTN
+- Channel Win
+- Daily Post TV
+- Devi Cable Channel
+- Devi Kathalu
+- Devi TV
+- Drisya News Pala
+- Firstpost
+- Hosanna TV Hindi
+- IBC Bakthi
+- Ishwar Bhakti TV
+- KTV Folk
+- KTV Hollywood
+- Kantipur TV
+- Karnataka News Beat
+- LEGO Channel
+- Laughter Shots
+- Lionsgate Network
+- Madurai Arasi TV
+- Maniway TV
+- Moon TV HD
+- Mullai TV
+- Music Beats Kannada
+- NH Namo
+- News Hour
+- News Leader
+- Pankh
+- Periyar Vision
+- Powervision TV
+- Powran TV
+- Prime TV
+- Raga TV
+- Roja Movies
+- Roja TV
+- SSS HD
+- Shreyas TV
+- Suriya TV Tamil
+- TNP News
+- TV7 National
+- Travelxp HD
+- Trishul Broadcasting Network
+- Tunes 6
+- VCN HD
+- Vedant Swar Shree
+- Vinayaga TV
+- Vinodam HD
+- Vistaar News
+- Zillar Barta News
 
