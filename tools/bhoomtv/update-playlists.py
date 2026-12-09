@@ -89,7 +89,9 @@ def main():
     run(os.path.join(HERE, "organize-playlist.py"))
     if "--check" in sys.argv:
         organized = len(m3u.read(ALL)[1])
-        run(os.path.join(ROOT, "tools", "common", "check-streams.py"), ALL, "--fix", "--best-only")
+        os.makedirs(reports.OUT, exist_ok=True)
+        run(os.path.join(ROOT, "tools", "common", "check-streams.py"), ALL, "--fix", "--best-only",
+            "--hidden-report", os.path.join(reports.OUT, "hidden-channels.txt"))
     else:                                    # no check: keep each channel's first stream
         header, entries = m3u.read(ALL)
         seen = set()

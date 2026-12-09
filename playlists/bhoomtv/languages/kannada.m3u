@@ -1,5 +1,5 @@
 #EXTM3U url-tvg="https://iptv-epg.org/files/epg-in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz"
-# Built 2026-12-09 · 48 channels · 48 streams · 1 groups · cut from all-channels-by-language.m3u
+# Built 2026-12-09 · 40 channels · 40 streams · 1 groups · cut from all-channels-by-language.m3u
 #EXTINF:-1 tvg-name="C TV News" tvg-logo="https://i.imgur.com/pRscvrp.png" group-title="Kannada",C TV News
 https://vvsolutions.in/ctvnews/ctvnews.m3u8
 #EXTINF:-1 tvg-name="E News TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/11/ChatGPT-Image-Nov-6-2025-01_57_29-PM-1-200x300.png" group-title="Kannada",E News TV
@@ -9,7 +9,7 @@ https://guaranteenews.in:8443/live/gnews/index.m3u8
 #EXTINF:-1 tvg-name="Karnataka News Beat" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/newsbeatkarnataka.png" group-title="Kannada",Karnataka News Beat
 https://ssai.aniview.com/api/v1/hls/stream.m3u8?&AVS_SSAIID=6a74b8ff472661fdda0ed756
 #EXTINF:-1 tvg-id="News.18.India.in" tvg-name="News 18 Kannada" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/News18%20Kannada.png" group-title="Kannada",News 18 Kannada
-https://n18syndication.akamaized.net/bpk-tv/News18_Kannada_NW18_MOB/output01/index.m3u8
+https://nw18live.cdn.jio.com/bpk-tv/News18_Kannada_NW18_MOB/output01/index.m3u8
 #EXTINF:-1 tvg-id="News.First.in" tvg-name="News First Kannada" tvg-logo="https://pbs.twimg.com/profile_images/964063076181004288/hRiQeROD_400x400.jpg" group-title="Kannada",News First Kannada
 https://d1msejlow1t3l4.cloudfront.net/fta/News1st/playlist.m3u8
 #EXTINF:-1 tvg-name="Sindhura News" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/11/ChatGPT-Image-Nov-6-2025-02_12_24-PM-1-200x300.png" group-title="Kannada",Sindhura News
@@ -19,7 +19,7 @@ https://janya-asianet.vgcdn.net/ptnr-monitoring/title-Suvarnanews_POC/vglive-sk-
 #EXTINF:-1 tvg-id="TV5Kannada.in" tvg-name="TV5 Kannada" tvg-logo="https://dtil.tmsimg.com/assets/s144024_ld_h15_aa.png?lock=720x540" group-title="Kannada",TV5 Kannada
 https://segment.yuppcdn.net/050522/tv5kannada/playlist.m3u8
 #EXTINF:-1 tvg-name="TV9 Kannada" tvg-logo="https://dtil.tmsimg.com/assets/s144029_ld_h15_aa.png?lock=720x540" group-title="Kannada",TV9 Kannada
-https://segment.yuppcdn.net/140622/tv9kannada/playlist.m3u8
+https://d23iqqcgt0ptnh.cloudfront.net/v1/master/071c0467fcd02420cdf0d8a1ca3524b96c27a151/tv9_kannada/amg01106c5/hls.m3u8
 #EXTINF:-1 tvg-name="Amogha TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/08/ChatGPT-Image-Aug-27-2025-09_55_41-PM-1-200x300.png" group-title="Kannada",Amogha TV
 https://mumbai-edge.smartplaytv.in/amogha/index.m3u8
 #EXTINF:-1 tvg-id="COLORSKANNADA.in" tvg-name="Colors Kannada HD" tvg-logo="https://dvdh7g0f0hwck.cloudfront.net/assets/images/channel/ColorsKannada_Transparent_655cb171-7d90-4c7e-9615-bc0f418fb465.png" group-title="Kannada",Colors Kannada HD
@@ -30,8 +30,6 @@ https://yupp-geo-us.keralive.workers.dev/020424/colorskannadaus_1800/chunklist.m
 https://da86m1sqpm3o0.cloudfront.net/260723/smil:colorssuper1.smil/master.m3u8
 #EXTINF:-1 tvg-id="DDChandana.in" tvg-name="DD Chandana" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/DD%20Chandana.png" group-title="Kannada",DD Chandana
 https://d2lk5u59tns74c.cloudfront.net/out/v1/0c980455d2fb4b69bcc6235745ee6039/index.m3u8
-#EXTINF:-1 tvg-name="DTV Kannada" tvg-logo="https://i.imgur.com/RYfUDfL.png" group-title="Kannada",DTV Kannada
-https://vvsolution.in/hls/dtvkannada_627.m3u8
 #EXTINF:-1 tvg-name="Freedom TV Kannada" tvg-logo="https://i.imgur.com/hvkx4iO.png" group-title="Kannada",Freedom TV Kannada
 https://freedomtv.in/live/freedomtv/index.m3u8
 #EXTINF:-1 tvg-name="Hoysala TV Kannada" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/10/Glossy-Hoysala-Kannada-Logo-Poster-1-200x300.png" group-title="Kannada",Hoysala TV Kannada
@@ -54,14 +52,8 @@ https://mumbai-edge.smartplaytv.in/namcity1/index.m3u8
 https://stream.ottlive.co.in/nammatv/index.m3u8
 #EXTINF:-1 tvg-name="Nandi TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/11/ChatGPT-Image-Nov-6-2025-01_57_18-PM-1-200x300.png" group-title="Kannada",Nandi TV
 https://vvsolutions-server11.in/nanditv_10/video.m3u8
-#EXTINF:-1 tvg-name="NKR TV Kannada" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/NKRTV.png" group-title="Kannada",NKR TV Kannada
-https://vglivessai.akamaized.net/ptnr-lg/title-NKR_TV/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/3e4833d1-e98f-4fc4-8868-6d31dc2ea843/index.m3u8
-#EXTINF:-1 tvg-id="NKTV.Live.in" tvg-name="NKTV Kannada" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/10/ChatGPT-Image-Oct-24-2025-03_24_53-PM-1-200x300.png" group-title="Kannada",NKTV Kannada
-https://mumbai-edge.smartplaytv.in/nktvkannada/index.m3u8
 #EXTINF:-1 tvg-id="PowerTV.in" tvg-name="Power TV" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/POWER_LOGO-ENGLISH-PNG-transparent.png" group-title="Kannada",Power TV
 https://powertvkannada.com/hls/stream.m3u8
-#EXTINF:-1 tvg-name="RCN Channel" tvg-logo="https://i.imgur.com/ZtucHGB.png" group-title="Kannada",RCN Channel
-https://rcntvlive.com/Rcnchannelhls/live.m3u8
 #EXTINF:-1 tvg-id="REPUBLICTV.in" tvg-name="Republic Kannada" tvg-logo="https://dtil.tmsimg.com/assets/s142883_ld_h15_aa.png?lock=720x540" group-title="Kannada",Republic Kannada
 https://amg01218-amg01218c4-amgplt0915.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg01218-amg01218c4-amgplt0915/playlist.m3u8?app_bundle=REPLACE_ME&app_name=REPLACE_ME&app_store_url=REPLACE_ME&channel_name=&content_livestream=REPLACE_ME&coppa=0&did=REPLACE_ME&dnt=REPLACE_ME&gdpr=REPLACE_ME&gdpr_consent=REPLACE_ME&ifa_type=REPLACE_ME&us_privacy=REPLACE_ME
 #EXTINF:-1 tvg-name="Sambrama TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/12/ChatGPT-Image-Dec-20-2025-11_11_58-AM-1-200x300.png" group-title="Kannada",Sambrama TV
@@ -72,22 +64,14 @@ https://shashwatha.com/hls/samrudhi/live.m3u8
 https://shashwatha.com/hls/shashwatha/1streport.m3u8
 #EXTINF:-1 tvg-name="Shine Kannada TV" tvg-logo="https://i.imgur.com/dzoMaJf.png" group-title="Kannada",Shine Kannada TV
 https://cloud.dndcommunication.in/shinekannada/shinekannada/playlist.m3u8
-#EXTINF:-1 tvg-id="Siri.Kannada.in" tvg-name="Siri Kannada" tvg-logo="https://dtil.tmsimg.com/assets/s143790_ld_h9_aa.png?lock=720x540" group-title="Kannada",Siri Kannada
-https://mumbai-edge.smartplaytv.in/sirikannada/index.m3u8
 #EXTINF:-1 tvg-name="Suvarna TV HD" tvg-logo="https://dtil.tmsimg.com/assets/s143852_ld_h15_aa.png?lock=720x540" group-title="Kannada",Suvarna TV HD
 https://bhoomtv.keralive.workers.dev/v1/master/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/suvarnatv_live_https/index.m3u8
 #EXTINF:-1 tvg-name="Swastik TV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/swastiktv.png" group-title="Kannada",Swastik TV
 https://mumbai-edge.smartplaytv.in/swastik/index.m3u8
-#EXTINF:-1 tvg-name="TV23 Kannada" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/11/ChatGPT-Image-Nov-4-2025-02_09_18-PM-1.png" group-title="Kannada",TV23 Kannada
-https://anywhere.pwisetthon.com/http://106.51.187.52:1935/TV23/stream/playlist.m3u8
 #EXTINF:-1 tvg-id="ZeeKannada.in" tvg-name="Zee Kannada HD" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG0022RK8E.png?lock=720x540" group-title="Kannada",Zee Kannada HD
-https://yuppnimresmum.akamaized.net/28072023/smil:zeekannadahd.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
-#EXTINF:-1 tvg-name="Music Beats Kannada" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/03/ChatGPT-Image-Mar-24-2026-05_16_21-PM-1-200x300.png" group-title="Kannada",Music Beats Kannada
-https://mumbai-edge.smartplaytv.in/musicbeats/index.m3u8
+https://da86m1sqpm3o0.cloudfront.net/28072023/zeekannadahd_2500/chunklist.m3u8
 #EXTINF:-1 tvg-id="PublicMusic.in" tvg-name="Public Music" tvg-logo="https://dtil.tmsimg.com/assets/s143687_ld_h15_aa.png?lock=720x540" group-title="Kannada",Public Music
 https://cdn.pishow.tv/ott/live/441/master.m3u8
-#EXTINF:-1 tvg-name="RCN Music" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/03/ChatGPT-Image-Mar-27-2026-10_22_51-PM-1-200x300.png" group-title="Kannada",RCN Music
-https://rcntvlive.com/Rcnmusichls/live.m3u8
 #EXTINF:-1 tvg-name="Sindhura Music" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/11/ChatGPT-Image-Nov-6-2025-02_16_53-PM-1-200x300.png" group-title="Kannada",Sindhura Music
 https://mumbai-edge.smartplaytv.in/SindhuraTV/index.m3u8
 #EXTINF:-1 tvg-name="SNE Music Beats" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/10/SNE-Music-Beats-Neon-3D-Logo-200x300.png" group-title="Kannada",SNE Music Beats

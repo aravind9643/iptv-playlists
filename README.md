@@ -32,7 +32,7 @@ every push is checked by CI (unit tests + playlist validation).
 <!-- STATS:bhoomtv -->
 | Playlist | Channels | Streams | Groups | Built | Link for IPTV apps |
 |---|---:|---:|---:|---|---|
-| [`all-channels-by-language.m3u`](playlists/bhoomtv/all-channels-by-language.m3u) | 1390 | 1390 | 17 | 2026-12-09 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/all-channels-by-language.m3u` |
+| [`all-channels-by-language.m3u`](playlists/bhoomtv/all-channels-by-language.m3u) | 1237 | 1237 | 17 | 2026-12-09 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/all-channels-by-language.m3u` |
 | [`my-favorites.m3u`](playlists/bhoomtv/my-favorites.m3u) | 30 | 30 | 5 | 2026-12-09 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/my-favorites.m3u` |
 <!-- /STATS:bhoomtv -->
 
@@ -47,20 +47,18 @@ every push is checked by CI (unit tests + playlist validation).
 <!-- LANGUAGES:bhoomtv -->
 | Language | Channels | Streams | Link for IPTV apps |
 |---|---:|---:|---|
-| Bengali | 41 | 41 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/languages/bengali.m3u` |
-| Bhojpuri | 10 | 10 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/languages/bhojpuri.m3u` |
-| English | 210 | 210 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/languages/english.m3u` |
-| Gujarati | 14 | 14 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/languages/gujarati.m3u` |
-| Hindi | 205 | 205 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/languages/hindi.m3u` |
-| Kannada | 48 | 48 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/languages/kannada.m3u` |
-| Malayalam | 91 | 91 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/languages/malayalam.m3u` |
+| Bengali | 40 | 40 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/languages/bengali.m3u` |
+| English | 201 | 201 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/languages/english.m3u` |
+| Gujarati | 12 | 12 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/languages/gujarati.m3u` |
+| Hindi | 192 | 192 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/languages/hindi.m3u` |
+| Kannada | 40 | 40 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/languages/kannada.m3u` |
+| Malayalam | 80 | 80 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/languages/malayalam.m3u` |
 | Marathi | 17 | 17 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/languages/marathi.m3u` |
 | Nepali | 17 | 17 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/languages/nepali.m3u` |
-| Odia | 20 | 20 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/languages/odia.m3u` |
-| Punjabi | 57 | 57 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/languages/punjabi.m3u` |
-| Sinhala | 22 | 22 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/languages/sinhala.m3u` |
-| Tamil | 225 | 225 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/languages/tamil.m3u` |
-| Telugu | 136 | 136 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/languages/telugu.m3u` |
+| Odia | 19 | 19 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/languages/odia.m3u` |
+| Punjabi | 55 | 55 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/languages/punjabi.m3u` |
+| Tamil | 173 | 173 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/languages/tamil.m3u` |
+| Telugu | 122 | 122 | `https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/playlists/bhoomtv/languages/telugu.m3u` |
 <!-- /LANGUAGES:bhoomtv -->
 
 **Reports** (updated by every rebuild, in [`reports/bhoomtv/`](reports/bhoomtv/))
@@ -70,6 +68,7 @@ every push is checked by CI (unit tests + playlist validation).
 | [`history.md`](reports/bhoomtv/history.md) | Channels, streams and dead streams removed per weekly check — is the source getting worse? |
 | [`changes.md`](reports/bhoomtv/changes.md) | Channels added / removed by the last rebuild (also the text of each GitHub release) |
 | [`epg-coverage.md`](reports/bhoomtv/epg-coverage.md) | Channels still missing a TV guide or logo — fix them in `rules.json` |
+| [`hidden-channels.txt`](reports/bhoomtv/hidden-channels.txt) | Channels hidden because no stream played in the last check (they return automatically) |
 | `missing-favorites.txt` | Favourites with no stream left; the weekly Action opens a GitHub issue for them |
 
 **Refreshing the playlists**
@@ -116,8 +115,12 @@ python tools/common/check-streams.py playlists/bhoomtv/all-channels-by-language.
 python tools/common/check-streams.py playlists/bhoomtv/all-channels-by-language.m3u --fix    # remove dead streams
 ```
 
-Each stream is **ok**, **dead** (404 / server gone — removed by `--fix`) or **unknown** (403, timeout — kept, because
-many servers simply refuse scripts; add `--strict` to remove these too). A full per-stream report goes to `tools/.cache/`.
+Each stream is followed down to its first video segment and reported as **ok**, **dead** (404 / server gone),
+**broken** (the playlist answers but its video is gone), **unknown** (timeout, TLS error, 5xx) or **blocked** (403 —
+the server refuses scripts, but players usually still play it). `--fix` removes dead, broken and unknown streams and
+keeps blocked ones (`--strict` removes those too). A channel with no playable stream left is **hidden**: it's listed in
+[`reports/bhoomtv/hidden-channels.txt`](reports/bhoomtv/hidden-channels.txt) and comes back by itself as soon as a later
+check finds it working again (every rebuild starts from the full raw download). A full per-stream report goes to `tools/.cache/`.
 
 **Favourites** — edit `favorites.txt` (one channel per line, `## Section` for groups), then:
 

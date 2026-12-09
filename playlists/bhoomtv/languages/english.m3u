@@ -1,31 +1,29 @@
 #EXTM3U url-tvg="https://iptv-epg.org/files/epg-in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz"
-# Built 2026-12-09 · 210 channels · 210 streams · 1 groups · cut from all-channels-by-language.m3u
+# Built 2026-12-09 · 201 channels · 201 streams · 1 groups · cut from all-channels-by-language.m3u
 #EXTINF:-1 tvg-name="Africa News English" tvg-logo="https://a.jsrdn.com/hls/22886/africanews/extras/1080_logo.png" group-title="English",Africa News English
 https://edge13.vedge.infomaniak.com/livecast/ik:africa24/manifest.m3u8
 #EXTINF:-1 tvg-id="AlJazeera.in" tvg-name="Al Jazeera" tvg-logo="https://dtil.tmsimg.com/assets/s159135_ld_h15_aa.png?lock=720x540" group-title="English",Al Jazeera
-https://live-hls-web-aje-gcp.thehlive.com/AJE/index.m3u8
+https://dash3.antik.sk/live/test_aljazeera_eng/playlist.m3u8
 #EXTINF:-1 tvg-name="BBC World News" tvg-logo="https://bhoomtv.org/wp-content/uploads/2020/11/bbc-200x300.webp" group-title="English",BBC World News
 https://d3pxo1qcgzxtxs.cloudfront.net/10005/99951298/hls/playlist.m3u8?ads.xumo_channelId=99951298
 #EXTINF:-1 tvg-name="Bloomberg Originals" tvg-logo="https://provider-static.plex.tv/epg/cms/production/a69341a2-fce3-4a05-af2e-469540b25d73/BBOriginals_2023_Plex_Stacked_WHTrdx.png" group-title="English",Bloomberg Originals
 https://f56779ab.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1pbl9CbG9vbWJlcmdPcmlnaW5hbHNfSExT/playlist.m3u8
 #EXTINF:-1 tvg-name="Bloomberg TV" tvg-logo="https://i.imgur.com/R7FCaB5.png" group-title="English",Bloomberg TV
 https://dcfcae89.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1pbl9CbG9vbWJlcmdUVl9ITFM/playlist.m3u8
-#EXTINF:-1 tvg-name="CBC News" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/02/Neon-CBC-News-Logo-Poster-1-200x300.png" group-title="English",CBC News
-https://dbrb49pjoymg4.cloudfront.net/10001/99991276/hls/master.m3u8?ads.xumo_channelId=99991276
 #EXTINF:-1 tvg-name="CBSN" tvg-logo="https://i.imgur.com/Hv47KzX.png" group-title="English",CBSN
 https://cbsn-us.cbsnstream.cbsnews.com/out/v1/55a8648e8f134e82a470f83d562deeca/master.m3u8
 #EXTINF:-1 tvg-id="ChannelNewsAsia.in" tvg-name="Channel News Asia" tvg-logo="https://i.imgur.com/awIDugE.png" group-title="English",Channel News Asia
-https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index.m3u8
+https://i.mjh.nz/.r/channel-news-asia.m3u8
 #EXTINF:-1 tvg-id="CNNInternational.in" tvg-name="CNN" tvg-logo="https://cnnbusinessarabic.com/theme_cnnba/images/logo.svg" group-title="English",CNN
-https://turnerlive.warnermediacdn.com/hls/live/586495/cnngo/cnn_slate/VIDEO_0_3564000.m3u8
+https://d3508xo7u38fy2.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-j79jq28qz6knd/index.m3u8
 #EXTINF:-1 tvg-name="CNN Headlines" tvg-logo="https://provider-static.plex.tv/epg/cms/production/de3851fb-9598-4d13-8e03-f421418c9b5b/CNN_Headlines_ChannelLogo_Dark_1500x1000_2025_-_Grace_Hartwig.png" group-title="English",CNN Headlines
 https://mediapackage-ptcn-source.fullscreen.nz/index.m3u8
 #EXTINF:-1 tvg-name="CNN Originals" tvg-logo="https://provider-static.plex.tv/epg/cms/production/f351d697-1e1f-4e7d-86c7-5995698e593f/CNN_Originals_ChannelLogo_Dark_1500x1000_2025_-_Grace_Hartwig.png" group-title="English",CNN Originals
 https://dbrb49pjoymg4.cloudfront.net/10001/99951387/hls/playlist.m3u8?ads.xumo_channelId=99951387
 #EXTINF:-1 tvg-id="dw.in" tvg-name="DW English" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Deutsche_Welle_symbol_2012.svg/960px-Deutsche_Welle_symbol_2012.svg.png" group-title="English",DW English
-https://stream.ads.ottera.tv/playlist.m3u8?network_id=16832
+https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8
 #EXTINF:-1 tvg-id="Euro.News.in" tvg-name="Euro News" tvg-logo="https://provider-static.plex.tv/epg/cms/production/f0a48729-6f08-43e4-9cc4-44ba472281de/Marc_Faron_-_Wurl_Plex_assets_Channel-logo-white3x2_ENrdx.png" group-title="English",Euro News
-https://stream.ads.ottera.tv/playlist.m3u8?network_id=10945
+https://dash3.antik.sk/live/test_euronews/playlist.m3u8
 #EXTINF:-1 tvg-id="France24.in" tvg-name="France 24 English" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/France%2024.png" group-title="English",France 24 English
 https://dash3.antik.sk/live/test_france24_eng/playlist.m3u8
 #EXTINF:-1 tvg-name="France 24 French" tvg-logo="https://bhoomtv.org/wp-content/uploads/2024/03/France-24-Neon-Motion-Logo-1-200x300.png" group-title="English",France 24 French
@@ -35,7 +33,7 @@ https://live.corusdigitaldev.com/groupd/live/49a91e7f-1023-430f-8d66-561055f3d0f
 #EXTINF:-1 tvg-name="NBC News Now" tvg-logo="https://i.imgur.com/lw2THVt.png" group-title="English",NBC News Now
 https://d4whmvwm0rdvi.cloudfront.net/10007/99991247/hls/master.m3u8?ads.xumo_channelId=99991247
 #EXTINF:-1 tvg-name="Newsmax 2" tvg-logo="https://provider-static.plex.tv/epg/cms/production/f3f74374-7cf6-4fdc-8056-7ef9e8eb989b/N2_logo_color.png" group-title="English",Newsmax 2
-https://dbrb49pjoymg4.cloudfront.net/10001/99991194/hls/index.m3u8?ads.xumo_channelId=99991194
+https://nmxlive.akamaized.net/hls/live/529965/Live_1/index.m3u8
 #EXTINF:-1 tvg-name="NHK World" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/NHK_World_Transparent.png" group-title="English",NHK World
 https://dash3.antik.sk/live/test_nhk/playlist.m3u8
 #EXTINF:-1 tvg-name="Press TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Press_TV_logo.svg/960px-Press_TV_logo.svg.png" group-title="English",Press TV
@@ -45,7 +43,7 @@ https://dbrb49pjoymg4.cloudfront.net/10001/99951197/hls/playlist.m3u8?ads.xumo_c
 #EXTINF:-1 tvg-id="RussiaToday.in" tvg-name="Russia Today" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Russia-today-logo.svg/960px-Russia-today-logo.svg.png" group-title="English",Russia Today
 https://wisewatchoott.wiseplayout.com/RT/master.m3u8
 #EXTINF:-1 tvg-name="Sky News UK" tvg-logo="https://i.imgur.com/SvjU4h6.png" group-title="English",Sky News UK
-https://dbrb49pjoymg4.cloudfront.net/10001/99951223/hls/master.m3u8?ads.xumo_channelId=99951223
+https://dash2.antik.sk/live/test_skynews/playlist.m3u8
 #EXTINF:-1 tvg-name="TRT World" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/TRT_World.svg/960px-TRT_World.svg.png" group-title="English",TRT World
 https://dash3.antik.sk/live/test_trt_world_atktv/playlist.m3u8
 #EXTINF:-1 tvg-name="USA Today" tvg-logo="https://i.imgur.com/37K0AZX.png" group-title="English",USA Today
@@ -56,8 +54,6 @@ https://plutotv.keralive.workers.dev/plu-62ba60f059624e000781c436.m3u8
 https://di4chcy8fb6ab.cloudfront.net/11002/88817993/hls/playlist.m3u8?ads.xumo_channelId=88817993
 #EXTINF:-1 tvg-name="90s Throwback" tvg-logo="https://i.imgur.com/KoGko6M.png" group-title="English",90s Throwback
 https://plutotv.keralive.workers.dev/plu-5f4d86f519358a00072b978e.m3u8
-#EXTINF:-1 tvg-name="A-Z B-Flix" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/04/ChatGPT-Image-Apr-24-2026-11_00_12-AM-1-200x300.png" group-title="English",A-Z B-Flix
-https://f570dedd03914e34a94fa4d318deddb5.mediatailor.us-west-2.amazonaws.com/v1/master/2d2d0d97b0e548f025b2598a69b55bf30337aa0e/npp_796/S2FBK99ZV0HAMKBKC7XL/hls3/now,-1m/m.m3u8?ads.channel_name=a-z+B-Flix&ads.content_cat=IAB1-5&ads.content_genre=Entertainment%2CMovies&ads.content_id=SEC103&ads.content_language=en&ads.content_title=Line+Walker&ads.ic=IAB1-7&ads.provider=Echelon&ads.rating=TV14&ads.app_name=Whale+TV%2B&ads.device_make=&ads.device_model=&ads.did=91d5b9ef-8869-491c-a3d3-c1c6c68ba399&ads.gdpr=0&ads.gdpr_consent=&ads.h=&ads.w=&ads.url=whaletvplus.com&ads.us_privacy=1YNN&ads.lmt=&ads.livestream=1&ads.coppa=0
 #EXTINF:-1 tvg-name="A-Z Classic Flix" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/04/ChatGPT-Image-Apr-24-2026-10_56_19-AM-1-200x300.png" group-title="English",A-Z Classic Flix
 https://f570dedd03914e34a94fa4d318deddb5.mediatailor.us-west-2.amazonaws.com/v1/master/2d2d0d97b0e548f025b2598a69b55bf30337aa0e/npp_796/7I5T3RBJ6UYJ13J0D1DW/hls3/now,-1m/m.m3u8?ads.channel_name=a-z+Classic+Flix&ads.content_cat=IAB1-5&ads.content_genre=Classic%2CMovies&ads.content_id=SEC106&ads.content_language=en&ads.content_title=A+Christmas+Carol+%281984%29&ads.ic=IAB1-7&ads.provider=Echelon&ads.rating=TV14&ads.app_name=Whale+TV%2B&ads.device_make=&ads.device_model=&ads.did=f7a92e51-17fa-489f-88cd-37f75a64e9fc&ads.gdpr=0&ads.gdpr_consent=&ads.h=&ads.w=&ads.url=whaletvplus.com&ads.us_privacy=1YNN&ads.lmt=&ads.livestream=1&ads.coppa=0
 #EXTINF:-1 tvg-name="Action Plus" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/02/ChatGPT-Image-Apr-22-2026-09_11_02-AM-1-200x300.png" group-title="English",Action Plus
@@ -93,13 +89,13 @@ https://d1sknsnbkyvie.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-name="CW Gold" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/10/ChatGPT-Image-Jan-6-2026-08_14_58-AM-1-200x300.png" group-title="English",CW Gold
 https://d1d726ny1vain2.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-name="Dark Matter TV" tvg-logo="https://i.imgur.com/9K8T3ND.png" group-title="English",Dark Matter TV
-https://dbrb49pjoymg4.cloudfront.net/10001/9999615/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=9999615
+https://wurltricoast.global.transmit.live/hls/67f032bce3ed1615e41629bf/playlist.m3u8?wurl_channel=1570&wurl_name=DarkMatterTV&coppa=0&rdid=%7bADID%7d&dnt=%7bTARGETOPT%7d&pr=%7bUSPRIVACY%7d&ifatype=%7bIFATYPE%7d&lmt=%7bLMT%7d&bundleid=%7bAPP_BUNDLE%7d&appname=%7bAPP_NAME%7d&appstoreurl=%7bAPP_STORE_URL%7d&domain=%7bDOMAIN%7d&w=%7bWIDTH%7d&h=%7bHEIGHT%7d&make=%7bDEVICE_MAKE%7d&ads.vizdartoken=eyJhdWQiOiI5OCIsIndmcGNpZCI6NDExNjk1MDk2OH0
 #EXTINF:-1 tvg-name="Dread TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/01/ChatGPT-Image-Jan-8-2026-03_32_29-PM-1-200x300.png" group-title="English",Dread TV
-https://144e50b7e9394d05a44271af655445f9.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/TCLTVPlus_DreadTV/playlist.m3u8?ads.wurl_channel=1522
+https://epicpictures-dreadtv-1-us.ono.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-name="El Rey Rebel" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/01/ChatGPT-Image-Jan-24-2026-04_18_31-PM-1-200x300.png" group-title="English",El Rey Rebel
 https://aka-live1050.delivery.roku.com/bcd8c150-477b-4ce8-a028-3181c424a9bc/t2-origin/out/v1/live.m3u8
 #EXTINF:-1 tvg-name="Electric NOW" tvg-logo="https://provider-static.plex.tv/epg/cms/production/7685b801-1ef6-4098-947a-4ccada912e33/Electric_Now_Logo_For_Dark_Background_EN.png" group-title="English",Electric NOW
-https://s4host1.localnow.api.cms.amdvids.com/v1/master/c189661feba961c19bc5fb60b57879ee9b84548a/config4/playlist.m3u8?ads.cdnhost=s4host1.localnow.api.cms.amdvids.com&ads.playbackid=9EF0203B-766B-4822-8A34-D0C5C41E0E36&ads.n1=rule_id&ads.v1=E7BB7BA1-D932-4E65-BD9F-93731E6E87C5-1744054592&ads.n3=qp_content_id&ads.v3=9EF0203B-766B-4822-8A34-D0C5C41E0E36
+https://aka-live1050.delivery.roku.com/6c9268f6-d17b-49c8-bafb-23b74ae6aa45/t2-origin/out/v1/live.m3u8
 #EXTINF:-1 tvg-name="Emotional" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/10/Emotion-L-Teal-Orange-Grunge-Poster-1-200x300.png" group-title="English",Emotional
 https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01412-xiaomiasia-emotional-xiaomi/playlist.m3u8
 #EXTINF:-1 tvg-name="English Club TV" tvg-logo="https://i.imgur.com/gst7wW7.png" group-title="English",English Club TV
@@ -123,7 +119,7 @@ https://dt6ao5cnwirba.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a
 #EXTINF:-1 tvg-name="Flick Stream" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/04/ChatGPT-Image-Apr-24-2026-11_23_53-AM-1-200x300.png" group-title="English",Flick Stream
 https://streams2.sofast.tv/ptnr-dingo/title-FLICK-STREAM-TV/sofastplayout/20cda2f3-7b1f-7655-c6b6-f58e9c7195a4_0_HLS/master.m3u8
 #EXTINF:-1 tvg-name="GAGS" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/03/ChatGPT-Image-Mar-4-2026-10_33_36-AM-1-200x300.png" group-title="English",GAGS
-https://vglivessai.akamaized.net/ptnr-lg/title-JUSTFORLAUGH-LGIndia/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/5d890b77-4d1c-4600-80e1-593d31b935db/manifest.m3u8
+https://sofast-lg.vgcdn.net/sofastplayout/4c727f82-d2ec-4a07-870c-49a6f22ee6f9_0_HLS/manifest.m3u8
 #EXTINF:-1 tvg-name="Grit" tvg-logo="https://www.grittv.com/assets/grit-logo-DmpiMvdA.png" group-title="English",Grit
 https://frndly.keralive.workers.dev/v1/master/840a24ccd7c75076211d060179b3ad0c64fdc6ca/gettv_nr_live/01aaf803cf6e4e42a5da2abeff388976/index.m3u8?type=gen2
 #EXTINF:-1 tvg-name="Grit Xtra" tvg-logo="https://provider-static.plex.tv/epg/cms/production/dbbb9bca-0b08-43b5-a0e7-715df9a6dbfd/_ChannelLogo_1500x1000.png" group-title="English",Grit Xtra
@@ -138,8 +134,6 @@ https://frndly.keralive.workers.dev/v1/master/840a24ccd7c75076211d060179b3ad0c64
 https://frndly.keralive.workers.dev/v1/master/840a24ccd7c75076211d060179b3ad0c64fdc6ca/hallmark_mystery_live_nr_without_aud/index.m3u8?type=hallmark1
 #EXTINF:-1 tvg-name="HBO" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png" group-title="English",HBO
 https://streaming.onnethn.com/HBO/playlist.m3u8
-#EXTINF:-1 tvg-name="Heart Land TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/b/ba/Heartland_TV_logo.png" group-title="English",Heart Land TV
-https://sr-live4-frndly.akamaized.net/out/v1/01af02e4a23e4e30af639feb328b1a66/index.m3u8?hdnts=st=1606053234~exp=3216054041~acl=*~hmac=208d261d9f98d76a5ac30aa2ce51751f88ee50cfc24812b7cbea8b0397489a07
 #EXTINF:-1 tvg-id="Hi.Dost!.in" tvg-name="Hi Dost!" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Hi_Dost.png" group-title="English",Hi Dost!
 https://cdn.pishow.tv/ott/live/224/master.m3u8
 #EXTINF:-1 tvg-name="Hi-Yah!" tvg-logo="https://i.imgur.com/sOYAnTB.png" group-title="English",Hi-Yah!
@@ -151,13 +145,11 @@ https://8a4805800dac428ebbf1d3cde0cdcf87.mediatailor.us-west-2.amazonaws.com/v1/
 #EXTINF:-1 tvg-name="Hollywood Thriller TV" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/09/ChatGPT-Image-Sep-27-2026-10_31_00-PM-1-200x300.png" group-title="English",Hollywood Thriller TV
 https://52aad07d9d4f4d479d9b27e08ddf9e8b.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-808-UK-SONYONETHRILLERTV-LG_UK/playlist.m3u8
 #EXTINF:-1 tvg-name="Hong Kong Fight Club" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/10/ChatGPT-Image-Jan-24-2026-04_24_59-PM-1-200x300.png" group-title="English",Hong Kong Fight Club
-https://aka-live1050.delivery.roku.com/088a0e0f-7aa5-415d-b5c1-9f89a0899b0d/t2-origin/out/v1/live.m3u8
-#EXTINF:-1 tvg-name="Horror by ALTER" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/10/ChatGPT-Image-Oct-31-2025-12_05_23-PM-1-200x300.png" group-title="English",Horror by ALTER
-https://live-manifest.production-public.tubi.io/live/c12f35bf-6465-4e44-b5f7-04ec645689c7/playlist.m3u8
+https://linear-1119.frequency.stream/dist/vesper/1119/hls/master/playlist.m3u8?
 #EXTINF:-1 tvg-name="Horror Machine" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/04/ChatGPT-Image-Apr-27-2026-12_07_05-PM-1-200x300.png" group-title="English",Horror Machine
 https://s4host4.localnow.api.cms.amdvids.com/v1/master/c189661feba961c19bc5fb60b57879ee9b84548a/config5/dist/localnow/82/hls/master/playlist.m3u8?ads.cdnhost=s4host4.localnow.api.cms.amdvids.com&ads.playbackid=79549FA0-4EBE-48C3-957F-037BA02E827F&ads.n1=rule_id&ads.v1=E7BB7BA1-D932-4E65-BD9F-93731E6E87C5-1744054592&ads.n3=qp_content_id&ads.v3=79549FA0-4EBE-48C3-957F-037BA02E827F
 #EXTINF:-1 tvg-name="Horror TV" tvg-logo="https://i.imgur.com/dN2OsIT.png" group-title="English",Horror TV
-https://vglivessai.akamaized.net/ptnr-lg/title-HORROR-LGIndia/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/2fa1e206-2bdc-47cd-8ae9-77f5b042d80b/master.m3u8
+https://sofast-lg.vgcdn.net/sofastplayout/ccccf7f5-d10c-46b1-bd10-fdd3a184a958_1000014577_HLS/master.m3u8
 #EXTINF:-1 tvg-name="INSP" tvg-logo="https://i.imgur.com/YgOC51j.png" group-title="English",INSP
 https://frndly.keralive.workers.dev/v1/master/840a24ccd7c75076211d060179b3ad0c64fdc6ca/live_insp_nonroku/87a4fb97c56e42dea73c8b688d8122bf/index.m3u8?type=insp2
 #EXTINF:-1 tvg-name="ION" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/ION_Television_2016.svg/960px-ION_Television_2016.svg.png" group-title="English",ION
@@ -165,7 +157,7 @@ https://dbrb49pjoymg4.cloudfront.net/10001/99951158/hls/playlist.m3u8?ads.xumo_c
 #EXTINF:-1 tvg-name="ION Mystery" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/ION_Mystery_logo.svg/960px-ION_Mystery_logo.svg.png" group-title="English",ION Mystery
 https://e6a37b24.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/VENMVFZQbHVzX0lPTk15c3RlcnlfSExT/playlist.m3u8?ads.wurl_channel=1207
 #EXTINF:-1 tvg-name="ION Plus" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/ION_Plus_logo.svg/960px-ION_Plus_logo.svg.png" group-title="English",ION Plus
-https://wurlewscripps.global.transmit.live/hls/6994c4740198ca4590f9e0c0/v1/ion_ion_plus_1/lg_us/latest/main/hls/playlist.m3u8?wurl_channel=378&wurl_name=IonPlus&coppa=0&uid=%5BDEVICE_ID%5D&rdid=%5BIFA%5D&ifatype=%5BIFA_TYPE%5D&dnt=%5BLMT%5D&donotsell=%5BDNS%5D&isgdpr=%5BGDPR%5D&gdpr=%5BGDPR_CONSENT%5D&country=%5BCOUNTRY%5D&pr=%5BUS_PRIVACY%5D&appstoreurl=%5BAPP_STOREURL%5D&bundleid=%5BAPP_BUNDLE%5D&appname=%5BAPP_NAME%5D&appversion=%5BAPP_VERSION%5D&dt=%5BDEVICE_TYPE%5D&make=%5BDEVICE_MAKE%5D&model=%5BDEVICE_MODEL%5D&targetad=%5BTARGETAD_ALLOWED%5D&fck=%5BFCK%5D&viewsize=%5BVIEWSIZE%5D&nonce=%5BNONCE%5D
+https://9c428b4b.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/VENMVFZQbHVzX0lvblBsdXNfSExT/playlist.m3u8?ads.wurl_channel=1037
 #EXTINF:-1 tvg-name="K Drama Plus" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/04/ChatGPT-Image-Apr-1-2026-12_49_54-PM-1-200x300.png" group-title="English",K Drama Plus
 https://d3mlyypr4o0lnu.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ed5jofslru32o/live/newid_271_5a422a88/samsung_tvplus/index.m3u8?apikey=b97c7a7d0c82424bb607e141ef215779&auth=5b83b877-978e6ce2-e97c8072-9c47db3d&ads.ssai_vendor=SSSLIVE&ads.service_id=GBBD4100011RE
 #EXTINF:-1 tvg-name="K-Content by CJ ENM" tvg-logo="https://i.imgur.com/lRy231d.png" group-title="English",K-Content by CJ ENM
@@ -181,7 +173,7 @@ https://stream.ads.ottera.tv/playlist.m3u8?network_id=16714&avod=1&coppa=0&td=6&
 #EXTINF:-1 tvg-name="LG 1: Classic" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/08/ChatGPT-Image-Aug-30-2026-05_10_48-PM-1.png" group-title="English",LG 1: Classic
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=17199
 #EXTINF:-1 tvg-name="LG 1: Spotlight" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/11/ChatGPT-Image-Nov-28-2025-08_04_42-AM-1-200x300.png" group-title="English",LG 1: Spotlight
-https://stream.ads.ottera.tv/playlist.m3u8?network_id=13959
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=13960
 #EXTINF:-1 tvg-name="Lifetime" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Logo_Lifetime_2020.svg/960px-Logo_Lifetime_2020.svg.png" group-title="English",Lifetime
 https://frndly.keralive.workers.dev/v1/master/840a24ccd7c75076211d060179b3ad0c64fdc6ca/lifetime_live_nr/601a8fea27fa4ec092699e1b3eb2f672/index.m3u8?type=ae2
 #EXTINF:-1 tvg-name="Lionsgate Network" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/09/ChatGPT-Image-Sep-30-2026-03_22_20-PM-1-200x300.png" group-title="English",Lionsgate Network
@@ -205,17 +197,11 @@ https://f8f59665a66d47ab9f9e8c2b7e6881e1.mediatailor.us-east-1.amazonaws.com/v1/
 #EXTINF:-1 tvg-name="Midnight Pulp" tvg-logo="https://provider-static.plex.tv/a/epg/channels/logos/gracenote/a1a2cdc3d6f0714c586e9959732580c7.png" group-title="English",Midnight Pulp
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=13023
 #EXTINF:-1 tvg-name="Midsomer Murders" tvg-logo="https://i.imgur.com/VFqfyfY.png" group-title="English",Midsomer Murders
-https://dtqutq7lmcchv.cloudfront.net/10001/99991698/hls/playlist.m3u8?ads.xumo_channelId=99991698
+https://2deeb9bc.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1pbl9NaWRzb21lck11cmRlcnNfSExT/playlist.m3u8
 #EXTINF:-1 tvg-name="Mission Impossible" tvg-logo="https://images.pluto.tv/channels/62ea43aa0c43540007f2db96/colorLogoPNG.png" group-title="English",Mission Impossible
 https://plutotv.keralive.workers.dev/plu-5f77977bd924d80007eee60c.m3u8
-#EXTINF:-1 tvg-name="Mr. Beast" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/02/ChatGPT-Image-Feb-2-2026-10_15_56-PM-1-200x300.png" group-title="English",Mr. Beast
-https://live-manifest.production-public.tubi.io/live/e8f55e68-0e26-44f2-afac-c132218b4ce9/playlist.m3u8
 #EXTINF:-1 tvg-name="Mysterious Worlds" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/08/ChatGPT-Image-Oct-28-2025-09_31_11-AM-1-200x300.png" group-title="English",Mysterious Worlds
 https://dbrb49pjoymg4.cloudfront.net/10001/99951398/hls/playlist.m3u8?ads.xumo_channelId=99951398
-#EXTINF:-1 tvg-name="Newflix" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/10/ChatGPT-Image-Oct-17-2025-04_48_50-PM-1-200x300.png" group-title="English",Newflix
-https://newfhls.wns.live/hls/stream.m3u8
-#EXTINF:-1 tvg-name="OuterSphere by Lionsgate" tvg-logo="https://provider-static.plex.tv/epg/cms/production/f162df8b-6532-43fe-9202-83a658090651/OuterSphere_1500x1000_Logo_Dark_-_Chris_Connors__1_.png" group-title="English",OuterSphere by Lionsgate
-https://dbrb49pjoymg4.cloudfront.net/10001/99951250/hls/playlist.m3u8?ads.xumo_channelId=99951250
 #EXTINF:-1 tvg-name="Persiana Series" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/10/ChatGPT-Image-Oct-22-2025-04_44_03-PM-1-200x300.png" group-title="English",Persiana Series
 https://onehls.persiana.live/hls/stream.m3u8
 #EXTINF:-1 tvg-name="PixL TV" tvg-logo="https://i.imgur.com/ysRh3Nl.png" group-title="English",PixL TV
@@ -255,7 +241,7 @@ https://plutotv.keralive.workers.dev/plu-5b4e69e08291147bd04a9fd7.m3u8
 #EXTINF:-1 tvg-name="Pluto TV Trending Now" tvg-logo="https://images.pluto.tv/channels/673247127d5da5000817b4d6/colorLogoPNG_1732662634386.png" group-title="English",Pluto TV Trending Now
 https://plutotv.keralive.workers.dev/plu-673247127d5da5000817b4d6.m3u8
 #EXTINF:-1 tvg-name="Pop Flix" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/08/ChatGPT-Image-Oct-15-2025-12_23_22-PM-1-200x300.png" group-title="English",Pop Flix
-https://2e90a1efd576492a8eaf4364feedf8d5.mediatailor.us-east-1.amazonaws.com/v1/master/04fd913bb278d8775298c26fdca9d9841f37601f/LG-gb_Popflix/playlist.m3u8
+https://af4689b464b143c89c08aab63ce4718d.mediatailor.us-east-1.amazonaws.com/v1/master/04fd913bb278d8775298c26fdca9d9841f37601f/Samsung-gb_Popflix/playlist.m3u8
 #EXTINF:-1 tvg-name="Popcorn Flix" tvg-logo="https://i.imgur.com/TT9HEfB.png" group-title="English",Popcorn Flix
 https://d1j2u714xk898n.cloudfront.net/scheduler/scheduleMaster/145.m3u8
 #EXTINF:-1 tvg-name="Reelz" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Reelz.svg/960px-Reelz.svg.png" group-title="English",Reelz
@@ -263,7 +249,7 @@ https://frndly.keralive.workers.dev/v1/master/840a24ccd7c75076211d060179b3ad0c64
 #EXTINF:-1 tvg-name="Romance 365" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/09/ChatGPT-Image-Sep-3-2026-08_33_57-AM-1.png" group-title="English",Romance 365
 https://plutotv.keralive.workers.dev/plu-62fb6cd97b90e60007bc318a.m3u8
 #EXTINF:-1 tvg-name="Scares by Shudder" tvg-logo="https://www.bgr.com/bgr/entertainment/freevee-added-5-spooky-new-live-channels-just-in-time-for-halloween/Scares-by-Shudder.jpg" group-title="English",Scares by Shudder
-https://d3pxo1qcgzxtxs.cloudfront.net/10005/99951349/hls/playlist.m3u8?ads.xumo_channelId=99951349&ads.channelId=99951349
+https://wurlrainbowmedia.global.transmit.live/hls/68c49e4709574e8405506cb3/v1/amc_scaresbyshudder_1/lg_us/latest/main/hls/playlist.m3u8?wurl_channel=1566&wurl_name=ScaresbyShudder&coppa=0&uid=%5BDEVICE_ID%5D&rdid=%5BIFA%5D&ifatype=%5BIFA_TYPE%5D&dnt=%5BLMT%5D&donotsell=%5BDNS%5D&isgdpr=%5BGDPR%5D&gdpr=%5BGDPR_CONSENT%5D&country=%5BCOUNTRY%5D&pr=%5BUS_PRIVACY%5D&appstoreurl=%5BAPP_STOREURL%5D&bundleid=%5BAPP_BUNDLE%5D&appname=%5BAPP_NAME%5D&appversion=%5BAPP_VERSION%5D&dt=%5BDEVICE_TYPE%5D&make=%5BDEVICE_MAKE%5D&model=%5BDEVICE_MODEL%5D&targetad=%5BTARGETAD_ALLOWED%5D&fck=%5BFCK%5D&viewsize=%5BVIEWSIZE%5D&nonce=%5BNONCE%5D
 #EXTINF:-1 tvg-name="Scream Factory TV" tvg-logo="https://i.imgur.com/9IsBu9m.png" group-title="English",Scream Factory TV
 https://55b89f87bb994f438ef728f8e0acd66e.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-730-SCREAM-FACTORY-TV-DICE/mt/dice/730/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-name="Scream IN" tvg-logo="https://i.imgur.com/tGmKbil.png" group-title="English",Scream IN
@@ -275,7 +261,7 @@ https://streams2.sofast.tv/r/ptnr-swifttv/title-SCREAMS_TV_unblock/vglive-sk-517
 #EXTINF:-1 tvg-name="Series K BY MBC" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/04/Dynamic-_K_-logo-with-motion-lines-1-200x300.png" group-title="English",Series K BY MBC
 https://dxsqzqm5bzymd.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-y4hwyihvksxae/playlist.m3u8?ads.ads_cdn=cf&ads.afsdk_params=AFSDK_VALUE&ads.app_domain=APP_DOMAIN&ads.app_name=APP_NAME&ads.cdn=cf&ads.device_did=PSID&ads.device_dnt=TARGETOPT&ads.service_id=IN4600019L1&ads.ssai_vendor=SSSLIVE&pb_type=pb-y4hwyihvksxae_cloudfront
 #EXTINF:-1 tvg-name="Stories by AMC" tvg-logo="https://i.imgur.com/QJtwJoS.png" group-title="English",Stories by AMC
-https://wurlrainbowmedia.global.transmit.live/hls/697d23c286bd10f25052dc06/playlist.m3u8?wurl_channel=474&wurl_name=StoriesByAMC&coppa=0&uid=%5BDEVICE_ID%5D&rdid=%5BIFA%5D&ifatype=%5BIFA_TYPE%5D&dnt=%5BLMT%5D&donotsell=%5BDNS%5D&isgdpr=%5BGDPR%5D&gdpr=%5BGDPR_CONSENT%5D&country=%5BCOUNTRY%5D&pr=%5BUS_PRIVACY%5D&appstoreurl=%5BAPP_STOREURL%5D&bundleid=%5BAPP_BUNDLE%5D&appname=%5BAPP_NAME%5D&appversion=%5BAPP_VERSION%5D&dt=%5BDEVICE_TYPE%5D&make=%5BDEVICE_MAKE%5D&model=%5BDEVICE_MODEL%5D&targetad=%5BTARGETAD_ALLOWED%5D&fck=%5BFCK%5D&viewsize=%5BVIEWSIZE%5D&nonce=%5BNONCE%5D
+https://amc-amcpresents-1-us.xumo.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-name="Studio Genie K Drama" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/04/ChatGPT-Image-Apr-1-2026-12_03_08-PM-1-200x300.png" group-title="English",Studio Genie K Drama
 https://ads.its-newid.net/api/manifest.m3u8?tp=samsung_tvplus&channel_name=geniek-drama&channel_id=newid_351&apikey=b97c7a7d0c82424bb607e141ef215779&auth=b4c04261-6048346a-3e54f396-6b8183b5&ads.ssai_vendor=SSSLIVE&ads.service_id=GB2100002R7
 #EXTINF:-1 tvg-name="TCL Horror" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/01/ChatGPT-Image-Jan-6-2026-08_32_09-AM-1-200x300.png" group-title="English",TCL Horror
@@ -299,7 +285,7 @@ https://amg01131-tracetv-traceurban-glewed-g705j.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-name="Universal Action" tvg-logo="https://bhoomtv.org/wp-content/uploads/2024/11/ChatGPT-Image-Apr-21-2025-07_22_06-AM-200x300.png" group-title="English",Universal Action
 https://d4whmvwm0rdvi.cloudfront.net/10007/99951254/hls/master.m3u8?ads.xumo_channelId=99951254
 #EXTINF:-1 tvg-name="Universal Crime" tvg-logo="https://i.imgur.com/OwSlGMu.png" group-title="English",Universal Crime
-https://xumo-xumoent-vc-107-xmuvk.fast.nbcuni.com/live/master.m3u8
+https://d3f4oii5n0oeqi.cloudfront.net/11701/88814613/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=88814613&ads.xumo_streamId=88814613
 #EXTINF:-1 tvg-name="Universal Monsters" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/03/ChatGPT-Image-Mar-10-2026-06_00_21-PM-1-200x300.png" group-title="English",Universal Monsters
 https://xumo-xumoent-ch824-d4q5c.fast.nbcuni.com/live/master.m3u8
 #EXTINF:-1 tvg-name="Universal Westerns" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/01/ChatGPT-Image-Jan-24-2026-04_15_17-PM-1-200x300.png" group-title="English",Universal Westerns
@@ -319,7 +305,7 @@ https://plutotv.keralive.workers.dev/plu-5f4d878d3d19b30007d2e782.m3u8
 #EXTINF:-1 tvg-name="Action Hollywood Movies" tvg-logo="https://papaji.freetvindia.com/media/action_hollywood_movie.png" group-title="English",Action Hollywood Movies
 https://epg-ipv4.provider.plex.tv/library/parts/5e20b730f2f8d5003d739db7-66be944f8711311880995280.m3u8?X-Plex-Token=spHdyygwVJdPczfYEssb&redirectedFromV6=1
 #EXTINF:-1 tvg-name="Artflix - Movie Classics" tvg-logo="https://i.imgur.com/5pOZQB4.png" group-title="English",Artflix - Movie Classics
-https://amogonetworx-artflix-1-se.samsung.wurl.tv/playlist.m3u8
+https://amogonetworx-artflix-1-nl.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-name="At The Movies" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/08/ChatGPT-Image-Apr-27-2026-11_29_23-AM-1-200x300.png" group-title="English",At The Movies
 https://amg00136-wbd-amg00136c3-tablo-us-7099.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-name="BET Cinema" tvg-logo="https://images.pluto.tv/channels/58af4c093a41ca9d4ecabe96/colorLogoPNG_1759338280891.png" group-title="English",BET Cinema
@@ -327,19 +313,17 @@ https://plutotv.keralive.workers.dev/plu-58af4c093a41ca9d4ecabe96.m3u8
 #EXTINF:-1 tvg-name="Cinemax" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Cinemax_2016.svg/960px-Cinemax_2016.svg.png" group-title="English",Cinemax
 https://streaming.onnethn.com/CINEMAX/playlist.m3u8
 #EXTINF:-1 tvg-name="Cowboy Movie Channel" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/09/ChatGPT-Image-Dec-17-2025-09_32_17-PM-1-200x300.png" group-title="English",Cowboy Movie Channel
-https://streams2.sofast.tv/ptnr-lg/title-COWBOY-MOVIE-CHANNEL-ENG_LG/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/0e5469ba-5d52-4430-bde3-aa183e7c793a/manifest.m3u8
-#EXTINF:-1 tvg-name="CTV Movies" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/01/CTV-Movie-Channel-Poster-1-200x300.png" group-title="English",CTV Movies [Geo]
-https://amg00089-bellmedia-amg00089c17-lg-ca-9431.playouts.now.amagi.tv/playlist/amg00089-bellmediafast-ctvmovies-lgca/playlist.m3u8
-#EXTINF:-1 tvg-name="Filmrise Free Movies" tvg-logo="https://provider-static.plex.tv/epg/cms/production/cde90a84-972c-49ea-baf2-941a657dbeea/FilmRise_FreeMovies_1500x1000_logo_light.png" group-title="English",Filmrise Free Movies
-https://aka-live1050.delivery.roku.com/1c6ad6fa-bf05-4887-9469-74eb48c81627/t2-origin/out/v1/live.m3u8
+https://vglivessai.akamaized.net/ptnr-lg/title-COWBOYMOVIE-LGIndia/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/73fd4016-c14e-4692-a85a-a26fbd4c22fd/manifest.m3u8
+#EXTINF:-1 tvg-name="CTV Movies" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/01/CTV-Movie-Channel-Poster-1-200x300.png" group-title="English",CTV Movies
+https://amg00089-amg00089c17-firetv-us-11328.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-name="Free Movies Plus" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/08/ChatGPT-Image-Apr-22-2026-09_07_49-AM-1-200x300.png" group-title="English",Free Movies Plus
 https://free-movies-plus-uk.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-ottstudio-1-restreaming/bitok/eyJzdGlkIjoiZTlkYTc2ZWMtYjM3NC00MmM1LWFiZDYtZWQ5ZTNkZmM5M2FmIiwibWt0IjoidWsiLCJjaCI6IjEiLCJwdGYiOjV9/live/28/master.m3u8?ads.amznbrmid=&ads.amznregion=&ads.amznslots=&ads.app_bundle=&ads.app_name=RakutenTV&ads.app_store_url=rakuten.tv&ads.app_version=&ads.brand_name=&ads.content_livestream=0&ads.content_url=rakuten.tv&ads.device_lmt=1&ads.device_make=&ads.device_model=&ads.device_year=&ads.did=&ads.env=prod&ads.extra_eids=&ads.gam_correlator=&ads.gdpr_consent=&ads.google_ad_manager_nonce=&ads.ifa_type=&ads.inv_partner_domain=rakuten.tv&ads.ip=162.158.33.250&ads.market=uk&ads.network_name=RakutenTV&ads.os_language=&ads.ottstudio_channel_id=1&ads.placement=1&ads.platform=web&ads.player_height=&ads.player_width=&ads.pod_type=playerpage_midroll&ads.ppid=&ads.prodq=1&ads.rating=18&ads.rtv_channel_name=free-movies-plus_uk&ads.rtv_content_id=1&ads.rtv_content_language=en&ads.rtv_language=en&ads.rtvid=271858&ads.streaming_id=e9da76ec-b374-42c5-abd6-ed9e3dfc93af&ads.tivo_devcountry=&ads.tivo_devmakedate=&ads.tivo_mvpd=&ads.tivo_platform=&ads.tivo_usid=&ads.tivo_uxloc=&ads.user_type=visitor&channel_id=1&publishing_platform_id=5&tenant_identifier=ottstudio
 #EXTINF:-1 tvg-name="Grand Cinema" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/09/ChatGPT-Image-Dec-17-2025-10_21_45-PM-1-200x300.png" group-title="English",Grand Cinema
 https://gcinemahls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-name="Grjngo - Western Movies" tvg-logo="https://i.imgur.com/wFqhK3p.png" group-title="English",Grjngo - Western Movies
-https://ba88b7b66ccf41538723ca539b35c4ce.mediatailor.us-east-1.amazonaws.com/v1/master/f4e8c53a8367a5b58e20ce054ea3ce25a3e904d3/LG-gb_GrjngoWesternMovies/playlist.m3u8
+https://66f81a14eebd497482b26d30b7a5fe07.mediatailor.us-east-1.amazonaws.com/v1/master/0fb304b2320b25f067414d481a779b77db81760d/RakutenTV-gb_GrjngoWesternMovies/playlist.m3u8?ads.amznbrmid=&ads.amznregion=&ads.amznslots=&ads.app_bundle=com.rakutentv.web&ads.app_store_url=rakuten.tv&ads.app_version=&ads.brand_name=&ads.content_categories=IAB1&ads.content_genre=western&ads.content_livestream=0&ads.device_lmt=0&ads.device_make=chrome&ads.device_model=GENERIC&ads.device_type=web&ads.device_year=1970&ads.env=prod&ads.extra_eids=&ads.gam_correlator=283910008697892&ads.gdpr_consent=&ads.ifa_type=ppid&ads.inv_partner_domain=rakuten.tv&ads.ip=185.164.139.44&ads.market=uk&ads.network_name=RakutenTV&ads.nonce=&ads.os_language=&ads.placement=1&ads.player_height=1080&ads.player_width=1920&ads.pod_type=playerpage_midroll&ads.ppid=e3dd2658-e93a-4cee-9d4b-27200826a904&ads.prodq=1&ads.rating=15&ads.rtv_content_id=4496&ads.rtv_content_language=en&ads.rtvid=271858&ads.streaming_id=44f9fe1e-9ea7-4da7-acb1-45ea59cfb915&ads.tivo_devcountry=&ads.tivo_devmakedate=&ads.tivo_mvpd=&ads.tivo_platform=&ads.tivo_usid=&ads.tivo_uxloc=&ads.user_type=visitor&ads.wurl_channel_id=1240
 #EXTINF:-1 tvg-name="Hallmark Movies & More" tvg-logo="https://provider-static.plex.tv/epg/cms/production/29af70d1-d3ba-4a16-bc4d-bd99e7e7def4/hallmark-movies-and-more_color.png" group-title="English",Hallmark Movies & More
-https://dbrb49pjoymg4.cloudfront.net/10001/99991709/hls/master.m3u8?ads.xumo_channelId=99991709
+https://d3is52sgpnlx4c.cloudfront.net/10901/88885520/hls/master.m3u8?ads.xumo_channelId=88885520
 #EXTINF:-1 tvg-name="Hollywood Movies" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/09/ChatGPT-Image-Sep-27-2026-10_41_17-PM-1-200x300.png" group-title="English",Hollywood Movies
 https://a-cdn.klowdtv.com/live1/smc_720p/playlist.m3u8
 #EXTINF:-1 tvg-name="Icon Film Channel Classics" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/09/ChatGPT-Image-Sep-12-2026-09_05_47-AM-1.png" group-title="English",Icon Film Channel Classics
@@ -352,8 +336,6 @@ https://aenetworks.global.transmit.live/hls/68b7788c2bcf083f5d656232/v1/aenetwor
 https://fast-channels-prod.akamaized.net/out/v1/c4f1b78a1ff04dd4a54e5616ed44c93b/live.m3u8
 #EXTINF:-1 tvg-name="Miramax" tvg-logo="https://i.imgur.com/BgkTn2B.jpg" group-title="English",Miramax
 https://linear-798.frequency.stream/mt/plex/798/hls/master/playlist.m3u8
-#EXTINF:-1 tvg-name="Movie Box" tvg-logo="https://www.mongolsat.mn/assets/img/channel/909.png" group-title="English",Movie Box
-https://live20.bozztv.com/giatvplayout7/giatv-210731/playlist.m3u8
 #EXTINF:-1 tvg-name="Movie Dome" tvg-logo="https://i.imgur.com/8c54ycg.png" group-title="English",Movie Dome
 https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00771-kochfilmsgerman-moviedome-xiaomi/playlist.m3u8
 #EXTINF:-1 tvg-name="Movie Dome Family" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/10/Cinematic-Movie-Dome-Family-Poster-1-200x300.png" group-title="English",Movie Dome Family
@@ -403,7 +385,7 @@ https://ads.its-newid.net/api/manifest.m3u8?tp=samsung_tvplus&channel_name=genie
 #EXTINF:-1 tvg-name="Superfine Films English" tvg-logo="https://bhoomtv.org/wp-content/uploads/2026/07/Superfine-Films-English-Poster-1-200x300.png" group-title="English",Superfine Films English
 https://runn-tv.keralive.workers.dev/runntv/stream/p_supflm/playlist.m3u8
 #EXTINF:-1 tvg-name="Wedo Movies" tvg-logo="https://bhoomtv.org/wp-content/uploads/2025/10/We-Do-TV-Movies-Poster-1-200x300.png" group-title="English",Wedo Movies
-https://amg00735-amg00735c24-rlaxx-us-4370.playouts.now.amagi.tv/playlist/amg00735-videosolutionsagfast-wedomoviesbeneluxnl-rlaxxus/playlist.m3u8?tag_id=106406&app_name=Whale+TV%2B&app_store=Browser&ic=IAB1&url=&wtv_channel_id=0236&content_producer_name=Amagi_VideoSolutions_wedotvMoviesBENELUX&content_categories=IAB1-5%2CIAB1%2CIAB1-7&content_custom_1_param=Amagi&content_custom_2_param=F%2CM&content_custom_3_param=18-20%2C21-24%2C25-29%2C30-34%2C35-39%2C40-44%2C45-49&tv_language=&device_make=&tv_vendor=&brand_name=&device_model=&tv_model=&gdpr=1&gdpr_consent=&did=&ua=&ip=&dnt=&lmt=&coppa=0&us_privacy=1YNN&min_dur=5&max_dur=30&cb=&sid=&h=&w=&content_livestream=1&placement=1&ap=1&mute=0&skip=0&ads.gdpr=0
+https://amg00735-amg00735c46-astrosooka-singapore-7044.playouts.now.amagi.tv/playlist/amg00735-videosolutionsagfast-wedomoviesasia-astrosookasingapore/playlist.m3u8
 #EXTINF:-1 tvg-name="Whiplash Cinema" tvg-logo="https://whiplash.cc/assets/img/channels/whiplashcinema.png" group-title="English",Whiplash Cinema
 https://cdn.whiplash.cc/whiplash-cinema/index.m3u8
 #EXTINF:-1 tvg-name="Filmbox+ Hits" tvg-logo="https://spiintl.com/data/files/kcfinderUploadDir/images/filmboxplus/filmbox%2Bhits.png" group-title="English",Filmbox+ Hits
