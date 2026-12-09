@@ -1,4 +1,7 @@
+Bengali / 24 Hours TV
+Bengali / Bhakti Sagor
 Bengali / News Time Bangla
+Bengali / R Plus Gold
 Bhojpuri / B4U Bhojpuri Plus
 English / 3RS Cartoon Movies
 English / A-Z B-Flix
@@ -6,6 +9,7 @@ English / Action Movies
 English / CBC News
 English / Comedy Movies
 English / Drama Movies
+English / ENT Channel
 English / Ebony TV by Lionsgate
 English / Family TV
 English / Filmrise Free Movies
@@ -25,14 +29,14 @@ English / Top Movies UK
 English / WB TV Deadliest Catch
 English / WB TV Paranormal
 English / WB TV True Crime
-English / Whiplash 2
+English / Whiplash
 Gujarati / Gujarat First News
 Gujarati / Sandesh News
 Hindi / Amar Ujala TV
+Hindi / Bollywood Movies
 Hindi / Cook & Bake
-Hindi / Hindi Hits HD
-Hindi / Hitz Entertainment
 Hindi / Hollywood Desi
+Hindi / India Daily 24×7
 Hindi / India News
 Hindi / Kido Matix
 Hindi / Kings Of Comedy
@@ -47,55 +51,59 @@ Hindi / cliQ India
 Kannada / DCN 24
 Kannada / DTV Kannada
 Kannada / NKTV Kannada
+Kannada / Namma Bengaluru
 Kannada / RCN Channel
 Kannada / RCN Music
 Kannada / Siri Kannada
 Kannada / TV23 Kannada
 Malayalam / CCNET Cherupuzha
-Malayalam / Drisya News Pala
-Malayalam / Drisya TV
+Malayalam / City Vision Kannur
 Malayalam / GlobeON TV
 Malayalam / KCL Kozhikode
-Malayalam / KCN Kasaragod
 Malayalam / Kerala Today
 Malayalam / Kerala Vision
-Malayalam / Media Today
 Malayalam / Metro Live
-Malayalam / N Vision
+Malayalam / Nattuvartha TV
 Malayalam / Newstar
+Malayalam / Periyar Vision
 Malayalam / Powran TV
 Malayalam / Shekinah TV
-Malayalam / TCN Trikaripur
 Malayalam / Thanima TV
 Malayalam / V9 News Vadakkencherry
 Malayalam / Z Malayalam News
 Marathi / Maiboli
+Nepali / Capital TV
 Nepali / Janata TV HD
 Nepali / Pokhara Television
 Nepali / Sajha TV HD
+Nepali / Seven Star 4K TV
 Nepali / Yoho Television HD
 Odia / Bada Khabar
+Odia / Ekamra Baiscope
+Odia / Prameya News7
 Odia / Sooriyan TV Cinema
 Other / A Sports HD
 Other / APS Gold TV
 Other / Atmadarshan TV
 Other / BCT Movies
+Other / Bhakthi Siri TV
 Other / Bless TV
 Other / Bloodline Detectives
 Other / Bob the Builder
 Other / CGTN Documentary
-Other / Channel Win
 Other / Cold Case Files
 Other / Combat War Channel
 Other / Darshanam Bakthi
 Other / Dharma Sandesh
 Other / Dinos 24/7
+Other / Divine TV
 Other / Evidence of Evil
 Other / FilmRise True Crime
 Other / Harvest USA
 Other / Haryana Beats
 Other / History Hunters
 Other / Inwild HD
+Other / Ishwar TV
 Other / Ishwar Vani TV
 Other / Jyotish Duniya
 Other / Kalyan TV
@@ -108,6 +116,7 @@ Other / Real Crime
 Other / Red Bull TV
 Other / SSLC Multiplex
 Other / SSLC Music
+Other / Sai Leela TV
 Other / Sanmarg TV
 Other / Sanskar Digital
 Other / Satsang Digital
@@ -116,11 +125,15 @@ Other / The Jack Hanna Channel
 Other / True Crime UK
 Other / Vidhata Darshan TV
 Other / World’s Wildest Police Videos
+Punjabi / Apna Punjab TV
 Punjabi / Desh Punjab TV
 Punjabi / Desi Junction Indy TV
 Punjabi / Desi Tashan
 Punjabi / Haryana Buzz
 Punjabi / Live Punjabi TV
+Punjabi / MH One
+Punjabi / Nagara TV
+Punjabi / PTC Punjabi Canada
 Sinhala / Ada Derana 24
 Sinhala / Asia TV
 Sinhala / Channel Eye
@@ -157,20 +170,20 @@ Tamil / Amma Vision
 Tamil / Amman TV
 Tamil / Anandam TV Madurai
 Tamil / Annai Tamil
-Tamil / Apple TV Marthandam
 Tamil / Arunan TV
 Tamil / Ashoka TV
+Tamil / BSC Old
 Tamil / BTV HD
 Tamil / Blue Moon TV
 Tamil / CITI Channel
-Tamil / Chithiram TV
+Tamil / CTN
 Tamil / Chola TV
 Tamil / Dark TV
 Tamil / Devathai TV
+Tamil / Devi TV
 Tamil / Diamond Music
 Tamil / Diamond TV
 Tamil / Diamond Talkies HD
-Tamil / Eagle TV
 Tamil / Enthiran TV
 Tamil / G Max TV
 Tamil / Garudan TV
@@ -199,13 +212,14 @@ Tamil / Me 24 Tamil
 Tamil / Mediacorp Entertainment – Tamil
 Tamil / Mullai TV
 Tamil / NTN TV
+Tamil / Nachiyaa TV
 Tamil / PR TV
 Tamil / Pasamalar TV
 Tamil / Penguin TV
 Tamil / RJ Tamil TV
+Tamil / Raagam TV
 Tamil / Riya TV
 Tamil / Ruby Digital TV
-Tamil / Ruhasha TV
 Tamil / S Max Tamil
 Tamil / SGB TV
 Tamil / SJ Surya TV
@@ -231,13 +245,16 @@ Tamil / Thirai Isai
 Tamil / Thirai TV
 Tamil / UCN TV
 Tamil / Urchagam TV
+Tamil / V Tamil
 Tamil / Vaanam TV HD
+Tamil / Vinayaga TV
 Telugu / 19TV News Telugu
+Telugu / A1TV Telugu
 Telugu / BCT Keerthana
 Telugu / Bathukamma TV
 Telugu / DD Yadagiri
-Telugu / Devi Kathalu
 Telugu / KNR Channel
+Telugu / KTV Folk
 Telugu / KTV Old Movies
 Telugu / Media Today Telugu
 Telugu / SSLC Banjara Dolu

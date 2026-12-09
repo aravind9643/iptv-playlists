@@ -13,6 +13,11 @@ from m3u import norm
 CACHE_DIR = os.path.join(os.path.dirname(__file__), "..", ".cache")
 SUFFIXES = ["hd", "sd", "4k", "us", "usa", "uk", "in", "india", "international", "intl", "tv", "channel", "live"]
 PREFIXES = ["star", "sun"]          # "STAR MAA" ~ "Maa", "Sun Gemini" ~ "Gemini"
+# A shortened name that ends up as one of these words says nothing about the channel ("Star Movies" -> "movies",
+# "Telugu One" -> "one"): such variants are never used for matching. Only the full name may be generic.
+GENERIC = {"news", "movies", "movie", "music", "world", "one", "cinema", "sports", "sport", "kids", "history",
+           "plus", "gold", "live", "channel", "tv", "films", "comedy", "shorts", "classic", "hits", "local", "city",
+           "bhakti", "bhakthi", "devotional", "action", "drama", "life", "max", "prime", "gem", "first", "maa"}
 
 
 def fetch(url, max_age_hours=24):
@@ -56,7 +61,7 @@ def _variants(name):
         for p in PREFIXES:
             if v.startswith(p) and len(v) > len(p) + 2:
                 out.append(v[len(p):])
-    return out
+    return [out[0]] + [v for v in dict.fromkeys(out[1:]) if v not in GENERIC and len(v) >= 3]
 
 
 def build_index(guide):

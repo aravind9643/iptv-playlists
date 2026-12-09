@@ -33,14 +33,22 @@ def build_index():
             continue
         for n in [c["name"], *c.get("alt_names", [])]:
             for v in _variants(n):
-                index.setdefault(v, logo["url"])
+                index.setdefault(v, (logo["url"], c.get("country")))
     return index
 
 
-def match(name, index):
+def match(name, index, countries=None):
+    """Logo url for name. countries: only accept entries from these countries (iptv-org index only)."""
     for v in _variants(name):
-        if v in index:
-            return index[v]
+        hit = index.get(v)
+        if hit is None:
+            continue
+        if isinstance(hit, tuple):
+            url, country = hit
+            if countries and country not in countries:
+                continue
+            return url
+        return hit
     return None
 
 

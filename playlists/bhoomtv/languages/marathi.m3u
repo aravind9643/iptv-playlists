@@ -9,9 +9,9 @@ https://live1.ottlive.co.in/topnewsmarathi/topnewsmarathi/index.m3u8
 #EXTINF:-1 tvg-id="TV9Marathi.in" tvg-name="TV9 Marathi" tvg-logo="https://iptv-epg.org/images/4yr8j2mKv1NbJSfBMTvlbMvGVaFSUrBZdSgDAGgeP3ZpmJ0ZxZ4q3KtA2OUzid5o4aVk26G5Ptr2bJxPUSeH-kK9gMiuOo2sYiSGrgPDhXcVFQ" group-title="Marathi",TV9 Marathi
 https://tv9live.yuppcdn.net/vglive-sk-115561/v1/019e01a3ce881ea540a871e333265/019e01a42abd15fc600b774ea53d5/main.m3u8
 #EXTINF:-1 tvg-id="9x.Jhakaas.in" tvg-name="9X Jhakaas" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/9x-jhakaas-in.png" group-title="Marathi",9X Jhakaas
-https://da86m1sqpm3o0.cloudfront.net/28072023/smil:9xjhakaas.smil/index.m3u8
+https://wiselp.wiseplayout.com/9X_Jhakaas/master.m3u8
 #EXTINF:-1 tvg-id="ABP.Majha.in" tvg-name="ABP Majha" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/abp-majha-in.png" group-title="Marathi",ABP Majha
-https://janya-abplive.vgcdn.net/vglive-sk-488392/majha/master.m3u8
+https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/majha-livetv/master.m3u8
 #EXTINF:-1 tvg-id="COLORSMARATHI.in" tvg-name="Colors Marathi HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/colors-marathi-hd-in.png" group-title="Marathi",Colors Marathi HD
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorsmarathihd.smil/chunklist.m3u8
 #EXTINF:-1 tvg-id="DDSahyadri.in" tvg-name="DD Sahyadri" tvg-logo="https://iptv-epg.org/images/M0BrdoFg_tlO7-X9FBjZrF8FBHm5mTbq7oBIG6xgcpwA0ZaLRMcnQChslhxBYRmV3EECmcLVZ1GqQgFRX4QN5x-v4iut4RTtlvIo_0xry-AZog" group-title="Marathi",DD Sahyadri
@@ -22,7 +22,7 @@ https://cdn.pishow.tv/ott/live/10002/master.m3u8
 https://d1msejlow1t3l4.cloudfront.net/fta/jaimaharashtra/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 #EXTINF:-1 tvg-name="Jallosh" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/jallosh-b3cceb1b.jpg" group-title="Marathi",Jallosh
 https://amg30584-amg30584c1-amgplt0173.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg30584-amg30584c1-amgplt0173/playlist.m3u8
-#EXTINF:-1 tvg-id="NDTVMARATHI.in" tvg-name="NDTV Marathi" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/ndtv-india-in.png" group-title="Marathi",NDTV Marathi
+#EXTINF:-1 tvg-id="NDTVMARATHI.in" tvg-name="NDTV Marathi" tvg-logo="https://iptv-epg.org/images/blJI1V98dU-klylDa7_S9oKsBCNC0v40q-sJCQrUAACyaNsaC-e25z5_4T-OZyhZbLSd-jZq7-hKzafUYsDrIciDGhhf8j42R_vHyzJmuB59e10" group-title="Marathi",NDTV Marathi
 https://web-ndtv-marathi.akamaized.net//hls//live//2110470//ndtvmarathi//master_1.m3u8
 #EXTINF:-1 tvg-id="SangeetMarathi.in" tvg-name="Sangeet Marathi" tvg-logo="https://iptv-epg.org/images/WIYU_Lqgy8Sw7qNnjOfVaZxRTFBYJ-Yc641abh8oiodUGxREInqMdpAAPOhNUR5_GK8x_HYLz5ypLOcqrNkJaZPa1HlOcsob4unwfZpKxExk70rZvbg" group-title="Marathi",Sangeet Marathi
 https://cdn.pishow.tv/ott/live/1229/master.m3u8

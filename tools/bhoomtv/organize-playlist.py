@@ -22,6 +22,7 @@ import poster_logos  # noqa: E402
 
 RULES = json.load(open(os.path.join(HERE, "rules.json"), encoding="utf-8"))
 LANGS, GENRES = RULES["languages"], RULES["genres"]
+SUBCONTINENT = {"IN", "LK", "NP", "BD", "PK", "AE"}   # where Indian-language channels may take iptv-org logos from
 OTHER = "Other"                              # group for channels whose language is unknown (Kids, Sports...)
 CATS = RULES["site_categories"]
 LANG_RX = [(l, re.compile(rx, re.I)) for l, rx in RULES["language_keywords"]]
@@ -133,10 +134,14 @@ def main(argv):
             tvg_id = (manual_ids.get(name) or next((i for n in names if (i := epg.match(n, indexes))), "")) if use_epg else ""
             matched += bool(tvg_id)
             manual_logo = RULES.get("logos", {}).get("urls", {}).get(name)
+            # logos: never the name with its language word removed ("World Punjabi TV" -> "World" = Star World);
+            # Indian-language channels only take iptv-org logos registered in the subcontinent ("PCN" = a US channel)
+            logo_names = names[:2]
+            countries = SUBCONTINENT if lang not in ("", "English") else None
             candidates = [("manual", manual_logo),
-                          ("tv-logos", next((u for n in names if (u := logos.match(n, tv_logos))), None)),
+                          ("tv-logos", next((u for n in logo_names if (u := logos.match(n, tv_logos))), None)),
                           ("guide", guide_icon.get(tvg_id)),
-                          ("iptv-org", next((u for n in names if (u := logos.match(n, logo_index))), None)),
+                          ("iptv-org", next((u for n in logo_names if (u := logos.match(n, logo_index, countries))), None)),
                           ("site poster", site_logo if use_posters else None)]
             src, logo = next(((k, u) for k, u in candidates[:-1] if u), (None, None))
             if not src and "--no-logos" not in argv:      # local channel: square icon cut from the site's poster

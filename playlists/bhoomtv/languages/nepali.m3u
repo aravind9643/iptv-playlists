@@ -1,9 +1,7 @@
 #EXTM3U url-tvg="https://iptv-epg.org/files/epg-in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz"
-# Built 2026-12-09 · 17 channels · 17 streams · 1 groups · cut from all-channels-by-language.m3u
+# Built 2026-12-09 · 15 channels · 15 streams · 1 groups · cut from all-channels-by-language.m3u
 #EXTINF:-1 tvg-name="Bagmati TV HD" tvg-logo="https://i.imgur.com/2K6qEvh.jpg" group-title="Nepali",Bagmati TV HD
 https://webott.viatv.com.np/v0t1/BagmatiTv.stream/playlist.m3u8
-#EXTINF:-1 tvg-name="Capital TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-arab-emirates/capital-tv-ae.png" group-title="Nepali",Capital TV
-https://webott.viatv.com.np/v0t1/CapitalTv.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="Global.India.in" tvg-name="Global TV HD" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/channel/52edc3d41022a89282c9a1a86ffcba2e.png" group-title="Nepali",Global TV HD
 https://webott.viatv.com.np/v0t1/GlobalTv.stream/playlist.m3u8
 #EXTINF:-1 tvg-name="Himshikhar TV" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/himshikhar-tv-e1aa95d7.jpg" group-title="Nepali",Himshikhar TV
@@ -24,8 +22,6 @@ https://webott.viatv.com.np/v0t1/PublicTV.stream/playlist.m3u8
 https://webott.viatv.com.np/v0t1/RayTv.stream/playlist.m3u8
 #EXTINF:-1 tvg-name="Sagarmatha TV" tvg-logo="https://i.imgur.com/obyyTtm.png" group-title="Nepali",Sagarmatha TV
 https://webott.viatv.com.np/v0t1/Sagarmatha.stream/playlist.m3u8
-#EXTINF:-1 tvg-name="Seven Star 4K TV" tvg-logo="https://i.imgur.com/JlCPjI7.jpeg" group-title="Nepali",Seven Star 4K TV
-https://webott.viatv.com.np/v0t1/7star.stream/playlist.m3u8
 #EXTINF:-1 tvg-name="Suryodaya TV HD" tvg-logo="https://i.imgur.com/KHAFXJv.png" group-title="Nepali",Suryodaya TV HD
 https://webott.viatv.com.np/v0t1/SuryadayaTv.stream/playlist.m3u8
 #EXTINF:-1 tvg-name="TV Today HD" tvg-logo="https://i.imgur.com/CqO9Sn0.png" group-title="Nepali",TV Today HD

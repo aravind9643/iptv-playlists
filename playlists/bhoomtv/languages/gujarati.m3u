@@ -2,7 +2,7 @@
 # Built 2026-12-09 · 12 channels · 12 streams · 1 groups · cut from all-channels-by-language.m3u
 #EXTINF:-1 tvg-id="Mantavya.News.in" tvg-name="Mantavya News" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/channel/de65e0bda791ea3f5ae26e2151c37c54.png" group-title="Gujarati",Mantavya News
 https://d1msejlow1t3l4.cloudfront.net/fta/mantavya/chunks.m3u8
-#EXTINF:-1 tvg-id="News18.Gujarati.in" tvg-name="News 18 Gujarati" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/news-18-india-in.png" group-title="Gujarati",News 18 Gujarati
+#EXTINF:-1 tvg-id="News18.Gujarati.in" tvg-name="News 18 Gujarati" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/channel/2a461361f4f6b0b2235a6a1805b23ad6.png" group-title="Gujarati",News 18 Gujarati
 https://n18syndication.akamaized.net/bpk-tv/News18_Gujarati_NW18_MOB/output01/index.m3u8
 #EXTINF:-1 tvg-id="TV9Gujarati.in" tvg-name="TV9 Gujarati" tvg-logo="https://iptv-epg.org/images/Q91MRYsFPJ1NOpT0hl_r-YhTQl_bPutpwJSMcsFJeqJrZI4lnMFf_4myyJ_wDE7CsdELIMXNUhqHmK6pdcUctd9SNcp2K2T-vQcR89w4ZgeBBH8" group-title="Gujarati",TV9 Gujarati
 https://vg-tv9yupp.vgcdn.net/vglive-sk-351920/v1/019e018231cd15fc600b774ea53cd/019e0182b06415fc600b774ea53d0/main.m3u8
@@ -11,7 +11,7 @@ https://d1msejlow1t3l4.cloudfront.net/fta/vtvgujarati/playlist.m3u8
 #EXTINF:-1 tvg-id="ABPAsmita.in" tvg-name="ABP Asmita" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/abp-asmita-in.png" group-title="Gujarati",ABP Asmita
 https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/asmita-livetv/master.m3u8
 #EXTINF:-1 tvg-name="CNBC Bajar" tvg-logo="https://www.cnbctv18.com/static/images/cnbc-new-logo/cnbc-gujrati-livetv.svg" group-title="Gujarati",CNBC Bajar
-https://n18syndication.akamaized.net/bpk-tv/CNBC_Bazaar_NW18_MOB/output01/index.m3u8
+https://nw18live.cdn.jio.com/bpk-tv/CNBC_Bazaar_NW18_MOB/output01/index.m3u8
 #EXTINF:-1 tvg-id="Colors.in" tvg-name="Colors Gujarati" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/colors-gujarati-uk.png" group-title="Gujarati",Colors Gujarati
 https://colors.keralive.workers.dev/260723/smil:etvguj1.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="DDGirnar.in" tvg-name="DD Girnar" tvg-logo="https://iptv-epg.org/images/WbU6ZL5msyS-szGOj9vLWumHpt7lEoxSz1cEIty67gzncpECh4D9OZn6M3cnJ231TuBqmCb6_nHOikms5BvN4ptW24_Lmp0joXc2iATgiPg" group-title="Gujarati",DD Girnar
@@ -22,5 +22,5 @@ https://vglivessai.akamaized.net/ptnr-lg/title-Jojotv_LG/sg/v1/master/611d79b11b
 https://yuppnimrestreammum.akamaized.net/181224/smil:lakshyatv.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 #EXTINF:-1 tvg-name="TV13 Gujarati" tvg-logo="https://www.tv13gujarati.com/assets/front/img/footer-logo.jpg" group-title="Gujarati",TV13 Gujarati
 https://live.wrencdn.in/wrencdn/hls/tv13_web/index.m3u8
-#EXTINF:-1 tvg-id="Aastha.Gujarati.in" tvg-name="Aastha Gujarati HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/aastha-in.png" group-title="Gujarati",Aastha Gujarati HD
+#EXTINF:-1 tvg-id="Aastha.Gujarati.in" tvg-name="Aastha Gujarati HD" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/channel/47ecce533db8a70cc5228135c3597011.png" group-title="Gujarati",Aastha Gujarati HD
 https://aasthaott.akamaized.net/110923/smil:aasthagujrati.smil/playlist.m3u8

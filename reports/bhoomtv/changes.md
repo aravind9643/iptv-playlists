@@ -1,90 +1,55 @@
 # Changes since the previous build
 
-1239 channels now · **59 added** · **23 removed**
+1222 channels now · **15 added** · **32 removed**
 
 ## Added
-- Aaj Ki khabar
-- Abnaz TV
-- Adhyatm TV
-- Amogha TV
-- B Prime Bangla
-- Bangla Plus HD
-- Bhakthi Siri TV
-- Bhakti Sagor
-- CNBC Awaaz
-- City News Telugu
-- DD Bharati
-- Daily Post TV
-- Dainik Asha
-- Devi Cable Channel
-- Devi TV
-- Drishya TV
-- Durai Melodies
-- Ekamra Jatra
-- Ekamra Manoranjan
-- Emperor TV
-- Firstpost
-- Gopuram TV
-- Hansitha TV
-- JRP TV HD
-- Jayam TV Sivakasi
-- KC Music
-- KTV Hollywood
-- Kantipur TV
-- Laughter Shots
-- Lionsgate Network
-- Matha TV
-- Metro TV Telugu
-- Moon TV HD
-- NH Namo
-- NKR TV Kannada
-- Nachiyaa TV
-- Nattuvartha TV
-- Periyar Vision
-- Prime TV
-- Punjabi Shorts
-- RK Gold
-- Rang Rangoli TV
-- Rock TV
-- Roja Movies
-- Roja TV
-- S9 News Guntur
-- STV
-- SV News Telugu
-- Sailam TV
-- Santhiya TV Kumbakonam
-- Shakthi Channel
-- Shalwin TV HD
-- Shreyas TV
-- Suriya TV Tamil
-- TS9 News Telugu
-- Upohar Bangla
-- VTV Entertainment
-- Vajram TV
-- Vinodam HD
-
-## Removed
-- Amma Vision
 - Apple TV Marthandam
-- Arunan TV
-- Bathukamma TV
-- CBC News
-- Cold Case Files
+- Channel Win
+- Chithiram TV
 - Devi Kathalu
 - Drisya News Pala
 - Drisya TV
 - Eagle TV
-- FilmRise True Crime
-- Horror by ALTER
-- Kerala Today
-- King TV
+- Hindi Hits HD
+- Hitz Entertainment
+- KCN Kasaragod
 - Media Today
-- Mr. Beast
-- Nascar
-- OuterSphere by Lionsgate
-- Red Bull TV
-- Suriyan TV
-- TVi HD
-- The Jack Hanna Channel
+- N Vision
+- Ruhasha TV
+- TCN Trikaripur
 - Whiplash 2
+
+## Removed
+- 24 Hours TV
+- A1TV Telugu
+- Apna Punjab TV
+- BSC Old
+- Bhakthi Siri TV
+- Bhakti Sagor
+- Bollywood Movies
+- CTN
+- Capital TV
+- City Vision Kannur
+- Devi TV
+- Divine TV
+- ENT Channel
+- Ekamra Baiscope
+- India Daily 24×7
+- Ishwar TV
+- KTV Folk
+- MH One
+- Nachiyaa TV
+- Nagara TV
+- Namma Bengaluru
+- Nattuvartha TV
+- PTC Punjabi Canada
+- Periyar Vision
+- Prameya News7
+- R Plus Gold
+- Raagam TV
+- Sai Leela TV
+- Seven Star 4K TV
+- V Tamil
+- Vinayaga TV
+- Whiplash
 
