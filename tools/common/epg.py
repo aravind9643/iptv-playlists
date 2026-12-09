@@ -17,7 +17,7 @@ PREFIXES = ["star", "sun"]          # "STAR MAA" ~ "Maa", "Sun Gemini" ~ "Gemini
 # "Telugu One" -> "one"): such variants are never used for matching. Only the full name may be generic.
 GENERIC = {"news", "movies", "movie", "music", "world", "one", "cinema", "sports", "sport", "kids", "history",
            "plus", "gold", "live", "channel", "tv", "films", "comedy", "shorts", "classic", "hits", "local", "city",
-           "bhakti", "bhakthi", "devotional", "action", "drama", "life", "max", "prime", "gem", "first", "maa"}
+           "bhakti", "bhakthi", "devotional", "action", "drama", "life", "max", "prime", "gem", "first"}
 
 
 def fetch(url, max_age_hours=24):

@@ -127,7 +127,10 @@ def main(argv):
         group = key
         for name in sorted(groups[key], key=lambda n: channel_order(key, n)):
             streams = groups[key][name]
-            site_logo = next((e.attrs.get("tvg-logo") for e, _ in streams if e.attrs.get("tvg-logo")), "")
+            # A site post can carry other channels' streams ("Tollywood TV (Maa TV HD)"): its poster only
+            # belongs to the channel the post is about, never to the channels it borrows streams from.
+            own = lambda e: m3u.norm(name) in m3u.norm(e.attrs.get("tvg-name") or e.name)
+            site_logo = next((e.attrs.get("tvg-logo") for e, _ in streams if own(e) and e.attrs.get("tvg-logo")), "")
             # try "NTV Telugu" before "NTV", and "ETV HD" (language word removed) after "ETV Telugu HD"
             lang = key if key != OTHER else ""
             names = [f"{name} {lang}", name, re.sub(r"\s*\b" + re.escape(lang) + r"\b", "", name).strip()] if lang else [name]

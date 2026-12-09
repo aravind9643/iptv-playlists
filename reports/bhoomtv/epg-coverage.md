@@ -1,23 +1,24 @@
 # TV guide & logo coverage
 
-- TV guide: **342 / 1222** channels (27%)
-- Logo: **1222 / 1222** channels
+- TV guide: **346 / 1233** channels (28%)
+- Logo: **1197 / 1233** channels
 
 Fix a missing guide by adding the channel to `epg.ids` in `tools/bhoomtv/rules.json` (look up the id in the guide files listed in `epg.urls`).
 
 ## Channels without a TV guide, by group
 
-<details><summary>Telugu (88)</summary>
+<details><summary>Telugu (86)</summary>
 
 - 2 Telugu
 - 4Sides TV
+- A1TV Telugu
 - AVN TV Telugu
 - Anjali TV
 - BCN Channel
 - BCT Music
+- Bathukamma TV
 - Bathukamma TV Janapadalu
 - CVR News English
-- City News Telugu
 - Devi Cable Channel
 - Devi Kathalu
 - ETV Beats
@@ -43,6 +44,7 @@ Fix a missing guide by adding the channel to `epg.ids` in `tools/bhoomtv/rules.j
 - KTV Bhakthi
 - KTV Bollywood
 - KTV Comedy
+- KTV Folk
 - KTV Hollywood
 - KTV Music
 - KTV New Movies
@@ -51,8 +53,6 @@ Fix a missing guide by adding the channel to `epg.ids` in `tools/bhoomtv/rules.j
 - Maa Movies HD
 - Maa Movies HD USA
 - Maa Music USA
-- Maa TV HD
-- Maa TV HD USA
 - Mana Pithapuram
 - Mana TV
 - Mana TV International
@@ -71,7 +71,6 @@ Fix a missing guide by adding the channel to `epg.ids` in `tools/bhoomtv/rules.j
 - RK Gold
 - RK TV
 - RV Digital TV
-- S9 News Guntur
 - SS TV HD
 - SSLC Gold
 - SSLC Janapadalu
@@ -89,7 +88,6 @@ Fix a missing guide by adding the channel to `epg.ids` in `tools/bhoomtv/rules.j
 - Telugu One
 - Tirumala HD
 - Tollywood Plus
-- VCN HD
 - VRM Media
 - VV Movies
 - Vedha Sri
@@ -102,16 +100,16 @@ Fix a missing guide by adding the channel to `epg.ids` in `tools/bhoomtv/rules.j
 
 <details><summary>Bengali (17)</summary>
 
+- 24 Hours TV
 - Aalo TV Bangla
-- B Prime Bangla
-- Bangla Plus HD
+- Bhakti Sagor
 - D24 Entertainment
 - Dhoom Music
 - NE Bharat24
 - News 18 Bangla
 - Orange Bangla
+- R Plus Gold
 - R Plus News
-- Raatdin Bangla
 - Rana Cable Movie
 - Rana Cable Music
 - Rana Cable TV
@@ -128,7 +126,7 @@ Fix a missing guide by adding the channel to `epg.ids` in `tools/bhoomtv/rules.j
 
 </details>
 
-<details><summary>English (191)</summary>
+<details><summary>English (192)</summary>
 
 - 00s Replay
 - 50 Cent Action
@@ -157,7 +155,6 @@ Fix a missing guide by adding the channel to `epg.ids` in `tools/bhoomtv/rules.j
 - CW Forever
 - CW Gold
 - Charge TV
-- Cinemax
 - Cinevault
 - Cinevault Classics
 - Cinevault Westerns
@@ -169,6 +166,7 @@ Fix a missing guide by adding the channel to `epg.ids` in `tools/bhoomtv/rules.j
 - Dark Matter TV
 - DocuBay
 - Dread TV
+- ENT Channel
 - ENT Family
 - El Rey Rebel
 - Electric NOW
@@ -318,6 +316,7 @@ Fix a missing guide by adding the channel to `epg.ids` in `tools/bhoomtv/rules.j
 - Warner TV
 - Watch it Scream
 - Wedo Movies
+- Whiplash
 - Whiplash 2
 - Whiplash Cinema
 - Z One
@@ -443,7 +442,7 @@ Fix a missing guide by adding the channel to `epg.ids` in `tools/bhoomtv/rules.j
 
 </details>
 
-<details><summary>Kannada (28)</summary>
+<details><summary>Kannada (29)</summary>
 
 - Amogha TV
 - C TV News
@@ -462,6 +461,7 @@ Fix a missing guide by adding the channel to `epg.ids` in `tools/bhoomtv/rules.j
 - Music Beats Kannada
 - NKR TV Kannada
 - Nam City TV
+- Namma Bengaluru
 - Nandi TV
 - SNE Music Beats
 - Sambrama TV
@@ -476,7 +476,7 @@ Fix a missing guide by adding the channel to `epg.ids` in `tools/bhoomtv/rules.j
 
 </details>
 
-<details><summary>Malayalam (55)</summary>
+<details><summary>Malayalam (58)</summary>
 
 - 24 News
 - Asianet Movies HD
@@ -487,6 +487,7 @@ Fix a missing guide by adding the channel to `epg.ids` in `tools/bhoomtv/rules.j
 - CCTV Kunnamkulam
 - Cinema
 - City Channel Kasargod
+- City Vision Kannur
 - Cranganore TV
 - Darshana TV
 - Drishya TV
@@ -516,14 +517,16 @@ Fix a missing guide by adding the channel to `epg.ids` in `tools/bhoomtv/rules.j
 - N Media Channel
 - N Vision
 - NTV UAE HD
+- Nattuvartha TV
 - Network Payyanur
 - New Vision Mundakayam
 - News 18 Keralam
+- Periyar Vision
+- Powran TV
 - Pravasi Channel HD
 - Pulari TV
 - South Vision
 - Swantham Channel
-- TCN Trikaripur
 - UTV Palakkad
 - UTV Utsav
 - VBC News Thodupuzha
@@ -563,10 +566,11 @@ Fix a missing guide by adding the channel to `epg.ids` in `tools/bhoomtv/rules.j
 
 </details>
 
-<details><summary>Odia (10)</summary>
+<details><summary>Odia (11)</summary>
 
 - Alankar TV
 - Dainik Asha
+- Ekamra Baiscope
 - Ekamra Bharat
 - Ekamra Jatra
 - Ekamra One Paschima
@@ -578,7 +582,7 @@ Fix a missing guide by adding the channel to `epg.ids` in `tools/bhoomtv/rules.j
 
 </details>
 
-<details><summary>Other (198)</summary>
+<details><summary>Other (199)</summary>
 
 - 4K Travel TV
 - 7S Music
@@ -620,6 +624,7 @@ Fix a missing guide by adding the channel to `epg.ids` in `tools/bhoomtv/rules.j
 - Dharm Sandesh
 - Dharma Live
 - Discovering China
+- Divine TV
 - Divya Bhajan
 - DocuBox HD
 - Documentary +
@@ -781,7 +786,7 @@ Fix a missing guide by adding the channel to `epg.ids` in `tools/bhoomtv/rules.j
 
 </details>
 
-<details><summary>Punjabi (31)</summary>
+<details><summary>Punjabi (33)</summary>
 
 - 7x Punjabi TV
 - Baaz TV
@@ -797,7 +802,9 @@ Fix a missing guide by adding the channel to `epg.ids` in `tools/bhoomtv/rules.j
 - Knock Bhakti Punjabi
 - Knock News Punjabi
 - Knock TV Punjabi
+- MH One
 - Movie Punjab
+- PTC Punjabi Canada
 - Panjab TV
 - Parvasi TV HD
 - Pitaara Comedy
@@ -860,6 +867,7 @@ Fix a missing guide by adding the channel to `epg.ids` in `tools/bhoomtv/rules.j
 - Bhagyam TV
 - Bigil TV
 - Bright Simrose TV
+- CTN
 - Chithiram TV
 - Darshan TV
 - Dharani TV
@@ -874,8 +882,6 @@ Fix a missing guide by adding the channel to `epg.ids` in `tools/bhoomtv/rules.j
 - Fort Channels
 - Gem TV
 - Gopuram TV
-- Hansitha TV
-- Harin TV
 - IBC Bakthi
 - Idhayam TV
 - Irattaipaathai TV
@@ -889,6 +895,7 @@ Fix a missing guide by adding the channel to `epg.ids` in `tools/bhoomtv/rules.j
 - KC TV Coimbatore
 - KM Television
 - Khila TV
+- King TV
 - Kings TV
 - MM TV Valliyur
 - MNadu News
@@ -946,18 +953,18 @@ Fix a missing guide by adding the channel to `epg.ids` in `tools/bhoomtv/rules.j
 - Subash TV Tenkasi
 - Subin TV
 - Suriya TV Tamil
-- TNSE Tamil
 - TOP TV
 - TTN TV
+- TVi HD
 - Tamil View TV
 - Tamilan TV
 - Thaai TV
 - Thendral TV Alangulam
 - Time TV
+- V Tamil
 - V Tamil HD
 - Vaagai TV
 - Vajra TV
-- Vajram TV
 - Veerali TV
 - Vel TV
 - Vetri TV

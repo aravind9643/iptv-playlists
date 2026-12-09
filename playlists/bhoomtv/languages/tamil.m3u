@@ -1,5 +1,5 @@
 #EXTM3U url-tvg="https://iptv-epg.org/files/epg-in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz"
-# Built 2026-12-09 · 166 channels · 166 streams · 1 groups · cut from all-channels-by-language.m3u
+# Built 2026-12-09 · 165 channels · 165 streams · 1 groups · cut from all-channels-by-language.m3u
 #EXTINF:-1 tvg-name="A1 Media News" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/a1-media-news-179ea11b.jpg" group-title="Tamil",A1 Media News
 https://golden-tv.keralive.workers.dev/live2/a1medianews/index.m3u8
 #EXTINF:-1 tvg-id="Malai.Murasu.in" tvg-name="Malai Murasu" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/channel/6d9f3d239379b1739abe025f5841b619.png" group-title="Tamil",Malai Murasu
@@ -7,17 +7,17 @@ https://streams.tangotv.in/MALAIMURASUSEITHIGAL/ORIGIN/index.m3u8
 #EXTINF:-1 tvg-name="MNadu News" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/mnadu-news-574f3794.jpg" group-title="Tamil",MNadu News
 https://cloudcdnplayer.mslivestream.net/mslivecdn/mnadu/chunks.m3u8
 #EXTINF:-1 tvg-id="News.18.Tamilnadu.in" tvg-name="News 18 Tamilnadu" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/channel/5865f2aac9007b6f8ecebb4c78b6ef9e.png" group-title="Tamil",News 18 Tamilnadu
-https://nw18live.cdn.jio.com/bpk-tv/News18_Tamil_Nadu_NW18_MOB/output01/index.m3u8
+https://n18syndication.akamaized.net/bpk-tv/News18_Tamil_Nadu_NW18_MOB/output01/index.m3u8
 #EXTINF:-1 tvg-id="NewsJ.in" tvg-name="News J Tamil" tvg-logo="https://iptv-epg.org/images/Wy0kl5C4VeAdiuxP9lvKAFFuF36rl_TVhOyBhLGRJdXrS7QhkUKQ1aOBcyMs9q065ow90fJEidF3Ced6pTwSNXbURl78j7C3IONI5Io" group-title="Tamil",News J Tamil
 https://cdn.pishow.tv/ott/live/1279/master.m3u8
 #EXTINF:-1 tvg-id="NewsTamil24x7.in" tvg-name="News Tamil 24x7" tvg-logo="https://iptv-epg.org/images/RAhZKq8sAaMxEo9Mx1KZFfyquP_mYN9damFbNQD7QIgtrHakjbX-jH6221p3YZA0JL2n56pqLuvBmlpi0itbj3noHH1gdQ0XSF4uRNZLxZp8RawoWA" group-title="Tamil",News Tamil 24x7
 https://vglivessai.akamaized.net/ptnr-lg/title-NewsTamil_LGIndia/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/6b4230cd-0a95-4f83-bf79-4dd2eb13bd41/index.m3u8
 #EXTINF:-1 tvg-id="News7.Tamil.in" tvg-name="News7 Tamil" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/channel/4023259eb582b24291303222222bb428.png" group-title="Tamil",News7 Tamil
-https://segment.yuppcdn.net/240122/news7/playlist.m3u8
+https://yuppmedtaorire.akamaized.net/v1/master/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/news7_nim_https/240122/news7/playlist.m3u8
 #EXTINF:-1 tvg-name="NTV Nellai" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/ntv-nellai-a4afa99e.jpg" group-title="Tamil",NTV Nellai
 https://phoenixcreations.keralive.workers.dev/ntv/ntv/ntv/index.m3u8
 #EXTINF:-1 tvg-id="PolimerNews.in" tvg-name="Polimer News" tvg-logo="https://iptv-epg.org/images/--xUupYZ7vKr3nBJx0VeJGezcgL86kihO5RUQOiAZAgclFFPjFQfkr_TP541vxq32yIc5mnURxlDjS9qW3hMbAU6tqApAgIdh7-IVpfjMicnIok" group-title="Tamil",Polimer News
-https://yuppmedtaorire.akamaized.net/v1/master/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/polimernews_nim_https/110322/polimernews/playlist.m3u8
+https://segment.yuppcdn.net/110322/polimernews/playlist.m3u8
 #EXTINF:-1 tvg-id="PuthiyaThalaimurai.in" tvg-name="Puthiya Thalaimurai" tvg-logo="https://iptv-epg.org/images/FLdzDrW7zphKXtKQUshaEAVt624KPwSpx_RIe25Bgxt7clT5n0-s-sRzryIciM6wIS87vB-IEYuwu81QLO3KEg1j2-cMwpX5NPoHegUZeyUQ5U2kA9VjmI0I" group-title="Tamil",Puthiya Thalaimurai
 https://segment.yuppcdn.net/240122/puthiya/playlist.m3u8
 #EXTINF:-1 tvg-id="SeithigalTV.in" tvg-name="Seithigal TV" tvg-logo="https://iptv-epg.org/images/1aPzPod_ftIhjjM1LYaXunm0P68Wx4pkyYbnp-HbJi8UsOFDxQ5sYqCvL0SXQBWZrWOohUTIFXF6PLjvW5hMDAaYRCtf_3Hu-pYm1P4rianfOME" group-title="Tamil",Seithigal TV
@@ -31,15 +31,15 @@ https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorstamilhd11.smil/chunklis
 #EXTINF:-1 tvg-id="COLORSTAMIL.in" tvg-name="Colors Tamil HD USA" tvg-logo="https://iptv-epg.org/images/JOHOmfCud62eiYOlLMzRcSsJ7iof_owslLXI8wI8YIqbhXvqAgYhtZeDa9KvFIyWQsvwsYX-vGBJmITXbY2eQhpuBRmoWJt0OGM_e-A7A5QgUKY" group-title="Tamil",Colors Tamil HD USA
 https://yupp-geo-us.keralive.workers.dev/020424/colorstamilus_1800/playlist.m3u8
 #EXTINF:-1 tvg-id="DDTamil.in" tvg-name="DD Tamil" tvg-logo="https://iptv-epg.org/images/uQC8mbcYD070o_WZ-Pky1XQPgkTlA5Zx3zjAjyPBdbmTuULCylZNPRkLROJJR87TXsC8P_ShWoa9jZ1pe5K-vobl1YgbQ0B4SSdJ9RyUvA" group-title="Tamil",DD Tamil
-https://cdn.pishow.tv/ott/live/26/master.m3u8
+https://d2lk5u59tns74c.cloudfront.net/out/v1/abf46b14847e45499f4a47f3a9afe93d/index.m3u8
 #EXTINF:-1 tvg-name="Dheeran TV" tvg-logo="https://i.imgur.com/jSedjXf.png" group-title="Tamil",Dheeran TV
 https://live.we2live.in/dheerantv/dheerantv/playlist.m3u8
 #EXTINF:-1 tvg-name="IBC Bakthi" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/ibc-bakthi-ade68bdf.jpg" group-title="Tamil",IBC Bakthi
 https://webcast.emn.onl/IBC2/index.m3u8
 #EXTINF:-1 tvg-id="KalaignarTV.in" tvg-name="Kalaignar TV" tvg-logo="https://iptv-epg.org/images/KHICkbUQmzxhoegUykH_Ljqc9Zw_7jJmsxz3OtqAkhraRc9KxitLiDgRZ_ikoJQYzU0-Ae0wozxxYD1L5No1V1otnRmo3OoEEpWFfLmKBlaGyk0" group-title="Tamil",Kalaignar TV
-https://yuppmedtaorire.akamaized.net/v1/master/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/kalaignar_nim_https/240122/kalaignartv/playlist.m3u8
+https://segment.yuppcdn.net/240122/kalaignartv/playlist.m3u8
 #EXTINF:-1 tvg-id="Madhimugam.TV.in" tvg-name="Madhimugam" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/channel/2ba9fac03ad789ed0eac205fad948d12.png" group-title="Tamil",Madhimugam
-https://cdn.pishow.tv/ott/live/1476/master.m3u8
+https://yuppparoriglin.akamaized.net/181224/smil:mathimugam.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 #EXTINF:-1 tvg-id="MakkalTV.in" tvg-name="Makkal TV" tvg-logo="https://iptv-epg.org/images/sMayJvUOkogm9RKhm89CTACaNPPwWbFSpTqvC9TtgyAbS0nZW6_XBpatsr55XYwP3VeRH6TCdDGtSIGLI5CaDAehJLoa3kPD7MBAsmtMChQ" group-title="Tamil",Makkal TV
 https://5k8q87azdy4v-hls-live.wmncdn.net/MAKKAL/271ddf829afeece44d8732757fba1a66.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="MK.Six.in" tvg-name="MK Six" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/channel/155bad426a169fdc4ba921c24c2af420.png" group-title="Tamil",MK Six
@@ -62,8 +62,10 @@ https://d2gvyg6lvauoko.cloudfront.net/230226/srisankaratamil/playlist.m3u8?hdnts
 https://bhoomtv.keralive.workers.dev/v1/master/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/starvijay_live_https/index.m3u8
 #EXTINF:-1 tvg-name="Tamilan TV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Tamilan_Television.png" group-title="Tamil",Tamilan TV
 https://cdn.pishow.tv/ott/live/1259/master.m3u8
+#EXTINF:-1 tvg-name="TVi HD" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/tvi-hd-49f32869.jpg" group-title="Tamil",TVi HD
+https://live.cmr24.fm/TVI/HD/playlist.m3u8
 #EXTINF:-1 tvg-id="VasanthTV.in" tvg-name="Vasanth TV" tvg-logo="https://iptv-epg.org/images/UYPKNXKmEQf3UqsPJOcPX3IAGUL3n3_2TNXK9RinWfAox9BsU8RYtqlfodb9vEyqPAqrv2dw7mplPJrUm0MegLTMnUF1MfqCuK4ElyqYed4Z" group-title="Tamil",Vasanth TV
-https://vasanth.pc.cdn.bitgravity.com/vasanth/secure/live/feed01/playlist.m3u8?e=0&h=e5e39ce2cacb245b7b89648e3227ce12
+https://vasanth.pc.cdn.bitgravity.com/vasanth/secure/live/feed01/playlist_b250.m3u8
 #EXTINF:-1 tvg-id="VendharTV.in" tvg-name="Vendhar TV" tvg-logo="https://iptv-epg.org/images/NI193ae3akLQiM5OPkpvwuI_VaMp-SdUmH5KWJ0Q15zbnJ3jyQ1JOmiLQi9R_jQW6B4BJ9BfpBDqYhRkMn0Us55EQS6BFQSA-HZt0d2J2cPZ" group-title="Tamil",Vendhar TV
 https://cdn.pishow.tv/ott/live/1271/master.m3u8
 #EXTINF:-1 tvg-id="ZeeTamil.in" tvg-name="Zee Tamil HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/zee-tamil-hd-in.png" group-title="Tamil",Zee Tamil HD
@@ -102,8 +104,6 @@ https://live.toponlinetv.com/abnaztv/index.m3u8
 https://hd.singamcloud.in/adhiyamamtv/adhiyamamtv/index.m3u8
 #EXTINF:-1 tvg-name="Alpha TV" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/alpha-tv-1d2b342e.jpg" group-title="Tamil",Alpha TV
 https://bk7l2z5nlx53-hls-live.5centscdn.com/alpha/55f071ebe5152828fdcc330c765659ea.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="AMMA.TV.in" tvg-name="Amma Channel" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Amma.png" group-title="Tamil",Amma Channel
-https://app.ashokadigital.net/app/92954bf6/index.m3u8
 #EXTINF:-1 tvg-id="AMMA.TV.in" tvg-name="Amma TV" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Amma.png" group-title="Tamil",Amma TV
 https://annainew.livebox.co.in/ammatvhls/live.m3u8
 #EXTINF:-1 tvg-name="Anandam Abi TV" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/anandam-abi-tv-509c11e9.jpg" group-title="Tamil",Anandam Abi TV
@@ -132,6 +132,8 @@ https://ott.bhagyam.net/hls/bhagyamweb/index.m3u8
 https://phoenixcreations.keralive.workers.dev/bigiltv/bigiltv/bigiltv/index.m3u8
 #EXTINF:-1 tvg-name="Bright Simrose TV" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/bright-simrose-tv-2beb56ac.jpg" group-title="Tamil",Bright Simrose TV
 https://notvstream.in/brightsimrosetv/brightsimrosetv/index.m3u8
+#EXTINF:-1 tvg-name="CTN" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/ctn-e777c75b.jpg" group-title="Tamil",CTN
+https://rtmp.bmlive.net/ctn/ctntn/stream.m3u8
 #EXTINF:-1 tvg-name="Dharani TV" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/dharani-tv-c9f06b71.jpg" group-title="Tamil",Dharani TV
 https://phoenixcreations.keralive.workers.dev/dharnitv/dharnitv/dharni/index.m3u8
 #EXTINF:-1 tvg-name="Durai Melodies" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/durai-melodies-373706c4.jpg" group-title="Tamil",Durai Melodies
@@ -154,10 +156,6 @@ https://stream.onecloudlive.in/forttv/fortchannel/index.m3u8
 https://gemtv.circle7stream.com/gem/fcce47a8559e30755582c396ce7fce9e.sdp/playlist.m3u8
 #EXTINF:-1 tvg-name="Gopuram TV" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/gopuram-tv-848cce62.jpg" group-title="Tamil",Gopuram TV
 https://gopuram.stream.onecloudlive.in/gopuram/gopuramhd/index.m3u8
-#EXTINF:-1 tvg-name="Hansitha TV" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/hansitha-tv-33707110.jpg" group-title="Tamil",Hansitha TV
-https://air.rojatv.cloud/hanshitha/tv/index.m3u8
-#EXTINF:-1 tvg-name="Harin TV" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/harin-tv-3bd6e672.jpg" group-title="Tamil",Harin TV
-https://ipcloud.live/harintv/harintvhd/index.m3u8
 #EXTINF:-1 tvg-name="Idhayam TV" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/idhayam-tv-b2ace471.jpg" group-title="Tamil",Idhayam TV
 https://sanplayout.xyz/live2/idhayamtv/index.m3u8
 #EXTINF:-1 tvg-name="Irattaipaathai TV" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/irattaipaathai-tv-c98263bc.jpg" group-title="Tamil",Irattaipaathai TV
@@ -180,6 +178,8 @@ https://ipcloud.live/jrptv/jrphd/index.m3u8
 https://rtmp.bmlive.net/bms/kctv/stream.m3u8?origin=github.com/amazeyourself
 #EXTINF:-1 tvg-name="Khila TV" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/khila-tv-3d795e98.jpg" group-title="Tamil",Khila TV
 https://phoenixcreations.keralive.workers.dev/gun/khilatv/khilatv/index.m3u8
+#EXTINF:-1 tvg-name="King TV" tvg-logo="https://i.imgur.com/dujrwRE.png" group-title="Tamil",King TV
+https://server.sscloud7.in/kingtv/kingtv/index.m3u8
 #EXTINF:-1 tvg-name="Kings TV" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/kings-tv-12ef27b7.jpg" group-title="Tamil",Kings TV
 https://phoenixcreations.keralive.workers.dev/kingstv/kingstv/kings/index.m3u8
 #EXTINF:-1 tvg-name="KM Television" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/km-television-bb4c5693.jpg" group-title="Tamil",KM Television
@@ -257,7 +257,7 @@ https://stream.onecloudlive.in/sailamtv/sailamtv/index.m3u8
 #EXTINF:-1 tvg-name="Sana Plus HD" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/SANA-PLUS-LOGO_2000_X_1125_Transpharent.png" group-title="Tamil",Sana Plus HD
 https://mumbai-edge.smartplaytv.in/SanaPlusHD/index.m3u8
 #EXTINF:-1 tvg-name="Sana TV HD" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Sana-TV-Logo_2000_X_1125_Transpharent.png" group-title="Tamil",Sana TV HD
-https://vglivessai.akamaized.net/us/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/b6d9e864-ec16-410a-804d-ccf8f720bfaa/index.m3u8
+https://stream.ottlive.co.in/sanatv/index.m3u8
 #EXTINF:-1 tvg-name="Santhiya TV Kumbakonam" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/santhiya-tv-kumbakonam-682ea564.jpg" group-title="Tamil",Santhiya TV Kumbakonam
 https://stream.onecloudlive.in/santhiyatv/santhiyatvhd/index.m3u8
 #EXTINF:-1 tvg-name="Sar TV" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/sar-tv-dea9f4d9.jpg" group-title="Tamil",Sar TV
@@ -269,7 +269,7 @@ https://phoenixcreations.keralive.workers.dev/sasitv/sasitv/sasitv/index.m3u8
 #EXTINF:-1 tvg-name="Shakthi Channel" tvg-logo="https://i.imgur.com/RX6IwK8.png" group-title="Tamil",Shakthi Channel
 https://cloudstream4k.com/shakthihd/bsk/playlist.m3u8
 #EXTINF:-1 tvg-name="Shalini TV" tvg-logo="https://i.imgur.com/fDdG6Y2.png" group-title="Tamil",Shalini TV
-https://app.ashokadigital.net/app/55c65ef4/index.m3u8
+https://ipcloud.live/shalinitv/shalinitv/index.m3u8
 #EXTINF:-1 tvg-name="Shalwin TV HD" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/shalwin-tv-hd-3becd86f.jpg" group-title="Tamil",Shalwin TV HD
 https://live3.onecloudlive.in/shalwintv/shalwintv/index.m3u8
 #EXTINF:-1 tvg-name="Silver Sat Media" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/silver-sat-media-dd5f13b1.jpg" group-title="Tamil",Silver Sat Media
@@ -302,14 +302,14 @@ https://cd198.anystream.uk:9092/kaneen/thailive/playlist.m3u8
 https://phoenixcreations.keralive.workers.dev/almthendraltv/almthendraltv/almthendraltv/index.m3u8
 #EXTINF:-1 tvg-name="Time TV" tvg-logo="https://i.imgur.com/yxpeWnY.png" group-title="Tamil",Time TV
 https://live.olidigital.in/timetv/timetv/index.m3u8
-#EXTINF:-1 tvg-name="TNSE Tamil" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/tnse-tamil-c9668621.jpg" group-title="Tamil",TNSE Tamil
-https://5790d294af2dc.streamlock.net/mchanneltv24/mchanneltv24/playlist.m3u8
 #EXTINF:-1 tvg-name="TOP TV" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/top-tv-d285e7bd.jpg" group-title="Tamil",TOP TV
 https://phoenixcreations.keralive.workers.dev/toptv/toptv/toptv/index.m3u8
 #EXTINF:-1 tvg-name="TTN TV" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/ttn-tv-3b2caf9c.jpg" group-title="Tamil",TTN TV
 https://web.applelive.in/stream/ttntv/index.m3u8
 #EXTINF:-1 tvg-id="UTV.in" tvg-name="UTV HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/u-tv-uk.png" group-title="Tamil",UTV HD
 https://mumbai-edge.smartplaytv.in/utv/index.m3u8
+#EXTINF:-1 tvg-name="V Tamil" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/v-tamil-0784c537.jpg" group-title="Tamil",V Tamil
+https://hlsstream.olidigital.in/vtv/vtv/index.m3u8
 #EXTINF:-1 tvg-name="V Tamil HD" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/v-tamil-hd-8467c7bf.jpg" group-title="Tamil",V Tamil HD
 https://app.ashokadigital.net/app/89c09acf/index.m3u8
 #EXTINF:-1 tvg-name="Vaagai TV" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/vaagai-tv-21418aa2.jpg" group-title="Tamil",Vaagai TV
@@ -318,8 +318,6 @@ https://live-stream.in/vaagaitv/vaagaitv/index.m3u8
 https://6n3yope4d9ok-hls-live.5centscdn.com/vaanavil/TV.stream/playlist.m3u8
 #EXTINF:-1 tvg-name="Vajra TV" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/vajra-tv-36aa82e8.jpg" group-title="Tamil",Vajra TV
 https://mmtv.stream.onecloudlive.in/mmtv/vajratvtac/index.m3u8
-#EXTINF:-1 tvg-name="Vajram TV" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/vajram-tv-2def35cb.jpg" group-title="Tamil",Vajram TV
-https://app.ashokadigital.net/app/68b001a0/index.m3u8
 #EXTINF:-1 tvg-name="Veerali TV" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/veerali-tv-bf41ff70.jpg" group-title="Tamil",Veerali TV
 https://ipcloud.live/veerali/veeralitv/index.m3u8
 #EXTINF:-1 tvg-name="Vel TV" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/vel-tv-8639fcf3.jpg" group-title="Tamil",Vel TV

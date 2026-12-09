@@ -1,15 +1,15 @@
-Bengali / 24 Hours TV
-Bengali / Bhakti Sagor
+Bengali / B Prime Bangla
+Bengali / Bangla Plus HD
 Bengali / News Time Bangla
-Bengali / R Plus Gold
+Bengali / Raatdin Bangla
 Bhojpuri / B4U Bhojpuri Plus
 English / 3RS Cartoon Movies
 English / A-Z B-Flix
 English / Action Movies
 English / CBC News
+English / Cinemax
 English / Comedy Movies
 English / Drama Movies
-English / ENT Channel
 English / Ebony TV by Lionsgate
 English / Family TV
 English / Filmrise Free Movies
@@ -29,7 +29,6 @@ English / Top Movies UK
 English / WB TV Deadliest Catch
 English / WB TV Paranormal
 English / WB TV True Crime
-English / Whiplash
 Gujarati / Gujarat First News
 Gujarati / Sandesh News
 Hindi / Amar Ujala TV
@@ -51,23 +50,19 @@ Hindi / cliQ India
 Kannada / DCN 24
 Kannada / DTV Kannada
 Kannada / NKTV Kannada
-Kannada / Namma Bengaluru
 Kannada / RCN Channel
 Kannada / RCN Music
 Kannada / Siri Kannada
 Kannada / TV23 Kannada
 Malayalam / CCNET Cherupuzha
-Malayalam / City Vision Kannur
 Malayalam / GlobeON TV
 Malayalam / KCL Kozhikode
 Malayalam / Kerala Today
 Malayalam / Kerala Vision
 Malayalam / Metro Live
-Malayalam / Nattuvartha TV
 Malayalam / Newstar
-Malayalam / Periyar Vision
-Malayalam / Powran TV
 Malayalam / Shekinah TV
+Malayalam / TCN Trikaripur
 Malayalam / Thanima TV
 Malayalam / V9 News Vadakkencherry
 Malayalam / Z Malayalam News
@@ -79,14 +74,12 @@ Nepali / Sajha TV HD
 Nepali / Seven Star 4K TV
 Nepali / Yoho Television HD
 Odia / Bada Khabar
-Odia / Ekamra Baiscope
 Odia / Prameya News7
 Odia / Sooriyan TV Cinema
 Other / A Sports HD
 Other / APS Gold TV
 Other / Atmadarshan TV
 Other / BCT Movies
-Other / Bhakthi Siri TV
 Other / Bless TV
 Other / Bloodline Detectives
 Other / Bob the Builder
@@ -96,14 +89,12 @@ Other / Combat War Channel
 Other / Darshanam Bakthi
 Other / Dharma Sandesh
 Other / Dinos 24/7
-Other / Divine TV
 Other / Evidence of Evil
 Other / FilmRise True Crime
 Other / Harvest USA
 Other / Haryana Beats
 Other / History Hunters
 Other / Inwild HD
-Other / Ishwar TV
 Other / Ishwar Vani TV
 Other / Jyotish Duniya
 Other / Kalyan TV
@@ -116,7 +107,6 @@ Other / Real Crime
 Other / Red Bull TV
 Other / SSLC Multiplex
 Other / SSLC Music
-Other / Sai Leela TV
 Other / Sanmarg TV
 Other / Sanskar Digital
 Other / Satsang Digital
@@ -131,9 +121,7 @@ Punjabi / Desi Junction Indy TV
 Punjabi / Desi Tashan
 Punjabi / Haryana Buzz
 Punjabi / Live Punjabi TV
-Punjabi / MH One
 Punjabi / Nagara TV
-Punjabi / PTC Punjabi Canada
 Sinhala / Ada Derana 24
 Sinhala / Asia TV
 Sinhala / Channel Eye
@@ -166,6 +154,7 @@ Tamil / Agam TV
 Tamil / Agaram TV
 Tamil / Agasham TV
 Tamil / Akilam TV
+Tamil / Amma Channel
 Tamil / Amma Vision
 Tamil / Amman TV
 Tamil / Anandam TV Madurai
@@ -176,7 +165,6 @@ Tamil / BSC Old
 Tamil / BTV HD
 Tamil / Blue Moon TV
 Tamil / CITI Channel
-Tamil / CTN
 Tamil / Chola TV
 Tamil / Dark TV
 Tamil / Devathai TV
@@ -189,6 +177,8 @@ Tamil / G Max TV
 Tamil / Garudan TV
 Tamil / Global TV
 Tamil / Hai TV
+Tamil / Hansitha TV
+Tamil / Harin TV
 Tamil / Hitech TV
 Tamil / IBC Tamil
 Tamil / Imayam
@@ -199,7 +189,6 @@ Tamil / JCV Musix
 Tamil / Jayam TV Karur
 Tamil / KM Music
 Tamil / Kanna TV
-Tamil / King TV
 Tamil / Kumari Kathir TV
 Tamil / Kumari TV
 Tamil / Lime TV Tenkasi
@@ -236,7 +225,7 @@ Tamil / Siddhar Isai
 Tamil / Sooriyan TV
 Tamil / Succes TV Tamil
 Tamil / Suriyan TV
-Tamil / TVi HD
+Tamil / TNSE Tamil
 Tamil / Tamil Oli TV
 Tamil / Thalapathy TV
 Tamil / Tharun Movies HD
@@ -245,20 +234,20 @@ Tamil / Thirai Isai
 Tamil / Thirai TV
 Tamil / UCN TV
 Tamil / Urchagam TV
-Tamil / V Tamil
 Tamil / Vaanam TV HD
+Tamil / Vajram TV
 Tamil / Vinayaga TV
 Telugu / 19TV News Telugu
-Telugu / A1TV Telugu
 Telugu / BCT Keerthana
-Telugu / Bathukamma TV
+Telugu / City News Telugu
 Telugu / DD Yadagiri
 Telugu / KNR Channel
-Telugu / KTV Folk
 Telugu / KTV Old Movies
 Telugu / Media Today Telugu
+Telugu / S9 News Guntur
 Telugu / SSLC Banjara Dolu
 Telugu / SSLC Cinemalu
 Telugu / SSLC Kathalu
 Telugu / Satya Infocus
 Telugu / Siti 24×7 News
+Telugu / VCN HD
