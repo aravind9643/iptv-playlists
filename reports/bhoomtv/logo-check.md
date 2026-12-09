@@ -67,7 +67,6 @@ These logos were found through a shortened name (HD, TV, USA removed), so they a
 | Malayalam | Asianet Movies HD | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/asianet-movies-in.png" height="40"> |
 | Malayalam | Asianet Movies HD USA | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/asianet-movies-in.png" height="40"> |
 | Malayalam | Asianet Movies SD | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/asianet-movies-in.png" height="40"> |
-| Bengali | Aakaash Aath | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/aakash-aath-in.png" height="40"> |
 | Bengali | Star Jalsha HD UK | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/star-jalsha-hd-in.png" height="40"> |
 | Punjabi | Parvasi TV HD | iptv-org | <img src="https://d229kpbsb5jevy.cloudfront.net/yupptvnew/content/common/channel/logos/ajzsbi.png" height="40"> |
 | Odia | MBC TV | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-arab-emirates/mbc-usa-ae.png" height="40"> |
@@ -81,9 +80,6 @@ These logos were found through a shortened name (HD, TV, USA removed), so they a
 | Nepali | TV Today HD | iptv-org | <img src="https://i.imgur.com/CqO9Sn0.png" height="40"> |
 | Nepali | Zee Nepal TV | iptv-org | <img src="https://i.imgur.com/TKe35fJ.png" height="40"> |
 | Sinhala | Rupavahini TV | iptv-org | <img src="https://i.imgur.com/vgHTfR0.png" height="40"> |
-| Urdu | 92 News HD | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/92-news-uk-uk.png" height="40"> |
-| Urdu | Aik News SD | iptv-org | <img src="https://i.imgur.com/svPXoAP.png" height="40"> |
-| Urdu | Bol Entertainment HD | iptv-org | <img src="https://i.imgur.com/eajSRFo.png" height="40"> |
 | English | Sky News UK | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-news-uk.png" height="40"> |
 | English | Charge TV | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/charge-us.png" height="40"> |
 | English | Heart Land TV | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/heartland-us.png" height="40"> |

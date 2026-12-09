@@ -1,49 +1,8 @@
 # Changes since the previous build
 
-1607 channels now · **39 added** · **50 removed**
+1553 channels now · **54 added** · **108 removed**
 
 ## Added
-- A1TV Telugu
-- Aalo TV Bangla
-- Ananda TV
-- Apple TV Marthandam
-- Asoka TV
-- BVG
-- Boishakhi TV
-- C-10
-- CNBC Awaaz
-- Channel S (United Kingdom)
-- City Vision Kannur
-- Daily Post TV
-- ENT Family
-- Ekamra Manoranjan
-- Free Movies Plus
-- Hosanna TV Hindi
-- Hyder TV
-- India Daily 24×7
-- Jayam TV Namakkal
-- Laxmi TV Gujarati
-- Lokshahi News
-- M Sports
-- Nagara TV
-- National Geographic
-- Prajavani TV
-- RK Gold
-- Raga TV
-- Rock TV
-- Ruhasha TV
-- Sadhna News Madhya Pradesh/Chhattisgarh
-- Sai Sayantika TV
-- Sony Aath
-- Sony Entertainment Television HD
-- Star Media
-- TVi HD
-- TamilVision-TV
-- Vajram TV
-- Whiplash
-- Zodiak TV
-
-## Removed
 - 9 Plus News
 - ATN TV
 - Aadhavan TV
@@ -51,47 +10,161 @@
 - Amogha TV
 - Anand TV (United Kingdom)
 - Bangla Plus HD
+- Bhakti Play
 - CTV (India)
-- Channel S (Bangladesh)
-- Chintpurni Live
+- Channel Win
 - Cnews Bharat
 - Devi TV
+- Durai Melodies
 - Eagle TV
 - Ekamra Nilachakra
 - Firstpost
+- Fort Channels
 - Gujarat First
-- Iqra Bangla
 - Jayam TV Trichy
 - Jogulamba TV
 - K Music Telugu
-- KTV Bangla
+- KC Music
 - KTV Bhakthi
 - KTV News
 - Kadamba TV
+- Kalki Channel
 - Kantipur TV
-- King TV
+- Laughter Shots
 - Live Times
 - Maniway TV
 - Metro TV Telugu
 - N Media Channel
 - N Vision
+- NH Namo
+- NSC9 News
 - NSR News
 - Nation News
 - News 21
 - News Hour
-- Periyar Vision
+- Only Bharat
+- Powran TV
 - Prime Asia HD
 - Raatdin Bangla
+- Roja Movies
 - Roja TV
-- SSS HD
+- Shalwin TV HD
 - Shreyas TV
 - Smart Sri TV
-- Sristi TV
 - TV27 News
-- TV7 Bharat
 - Travelxp HD
+- Tunes 6
 - Vaagai TV
 - Vinodam HD
-- ZB Music
 - Zingabad
+
+## Removed
+- 24 News HD
+- 365 News
+- 4TV News
+- ABN Urdu
+- AKD Calcutta News
+- ARY Musik
+- ARY News
+- ATN Bangla
+- Aakaash Aath
+- Aik News SD
+- Akhon Kolkata
+- Ananda Barta
+- Ananda TV
+- Azan TV
+- BVG
+- Boishakhi TV
+- Bol Entertainment HD
+- Bright Simrose TV
+- CBC News
+- Cartoon Network (Pakistan)
+- Channel S (United Kingdom)
+- Cine Jomjomat
+- Cold Case Files
+- Deen TV
+- DesheBideshe TV
+- Deshi TV
+- Discover Pakistan
+- Divine TV
+- Doyel TV
+- Dunya News
+- Eawaz TV
+- Ekamra Paramatma
+- Ekushey TV
+- FilmRise True Crime
+- Filmax
+- Friends TV
+- Globe TV
+- GlobeON TV
+- Grace Network
+- Headlines Tripura
+- High News
+- Horror by ALTER
+- Hum TV
+- Hyder TV
+- Imam Hussein TV 4
+- JTBS Classic
+- Jalsha Movies
+- Jayam TV Namakkal
+- Jeremiah TV
+- JonmoBhumi TV
+- KTV Bollywood
+- Kabaddi 24x7
+- Kasaragod Vision
+- Lahore News
+- Laxmi TV Gujarati
+- Lokshahi News
+- M News
+- M Sports
+- M3U World 4K
+- MTA4 Africa
+- MTA5 Africa
+- MTV Chennai
+- Madani Channel Bangla
+- Madani Channel Urdu
+- Matribhumi TV
+- Moon TV HD
+- Movie Bangla
+- Mr. Beast
+- Munsif TV
+- Music Beats Kannada
+- My TV (Bangladesh)
+- NAN TV
+- Nagara TV
+- Nascar
+- News Live Bangla
+- News Marathi 24x7
+- News One
+- News18 Urdu
+- Noor TV (United Kingdom)
+- Onkar News
+- OuterSphere by Lionsgate
+- PTV Home
+- Paigham Television
+- Peace TV Bangla
+- Peace TV Urdu
+- Prameya News7
+- Probashi TV News
+- RK Bhakthi TV
+- Rajdhani TV
+- Saang
+- Sailam TV
+- Salaam TV
+- Sankara TV
+- Sky Plus TV
+- Sonar Bangla
+- Sony Aath
+- Such TV
+- TVi HD
+- TamilVision-TV
+- The Jack Hanna Channel
+- Veerali TV
+- Vokta TV
+- WE Baduga TV
+- ZB Bhakti
+- ZB Cinema
+- Zainabia Channel
+- Zee 24 Ghanta
+- Zindagi TV
 

@@ -1,65 +1,69 @@
 #EXTM3U url-tvg="https://iptv-epg.org/files/epg-in.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_IN1.xml.gz"
-# Built 2026-12-09 · 143 channels · 143 streams · 1 groups · cut from all-channels-by-language.m3u
+# Built 2026-12-09 · 150 channels · 150 streams · 1 groups · cut from all-channels-by-language.m3u
 #EXTINF:-1 tvg-id="ZEETELUGU.in" tvg-name="Zee Telugu HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/zee-telugu-hd-in.png" group-title="Telugu",Zee Telugu HD
 https://da86m1sqpm3o0.cloudfront.net/230822/zeetelugu.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="STARMAA.in" tvg-name="Maa TV HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/star-maa-hd-in.png" group-title="Telugu",Maa TV HD
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starmaa1.smil/chunklist_b2628000.m3u8
 #EXTINF:-1 tvg-id="ETV.in" tvg-name="ETV Telugu HD" tvg-logo="https://iptv-epg.org/images/Y8ZxylAd_LGpMg25RB3BUw5XGzkx0ks3WQ26aj6So3Y8-JKmHSgdmtVL0iUqm9dBWIWZVrcD9hvnUhjzjl0YN0DZJ3D1g8vLca-2" group-title="Telugu",ETV Telugu HD
-https://d1qkhu31k9gfli.cloudfront.net/v1/a801314f85894ba289029d23aae579a7/airt16KSW.m3u8
+https://etwinpull-mp.akamaized.net/out/v1/85f7038f343e4984b66e74af3abd1f7b/ak895347.m3u8
 #EXTINF:-1 tvg-id="ETVPlus.in" tvg-name="ETV Plus HD" tvg-logo="https://iptv-epg.org/images/WnPVGnXEnDi0gf861NwOThhwC-em4xK4-eWwzGwNk4dm6Q1bcwZLoIvV4LIm16wv_Y3vzJezTO7ubpBjXvdcp9646cAoAO8ZkuYNV_BXkA" group-title="Telugu",ETV Plus HD
-https://yupplivegcpusa.yuppcdn.net/100823/smil:etvplus.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
+https://d2qbg25361k63d.cloudfront.net/7d95c8f44ab14e1196e5c2df9189b33a/etvL76H6.m3u8
 #EXTINF:-1 tvg-id="ETVLife.in" tvg-name="ETV Life" tvg-logo="https://iptv-epg.org/images/Ylv0WGFzWsVcC23G82j4PMGEagXfFgAPSrUyuPNQ5Ziqly0ZtNsiZ214L7T6mdaT29Hs4TWJBUY_FxJ4sAz3JJqDQBITaEOnjIOfjKoiMg" group-title="Telugu",ETV Life
-https://dvzyzjgug9hl1.cloudfront.net/b149e4ea70324b9d9c1fbc11e09e6459/index.m3u8
+https://d15mjojxgag4el.cloudfront.net/b149e4ea70324b9d9c1fbc11e09e6459/index.m3u8
 #EXTINF:-1 tvg-name="ETV Comedy" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN4900003U3_20251106T195117SQUARE.png" group-title="Telugu",ETV Comedy
 https://cc-wie8j8y69d2uy.akamaized.net/WWBI/Amagi/ETV_Comedy_IN/playlist.m3u8
 #EXTINF:-1 tvg-name="ETV Josh" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN4900004LP_20250811T033452SQUARE.png" group-title="Telugu",ETV Josh
 https://cc-uyh1ow5zouoio.akamaized.net/WWBI/Amagi/ETV_Josh_IN/playlist.m3u8
 #EXTINF:-1 tvg-name="Telugu One" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN400058AF_20260311T004509SQUARE.png" group-title="Telugu",Telugu One
-https://teluguone-yupptv.vgcdn.net/v1/019be9e3f04d1ea55784338b5c3e89/019be9e4474415fc60e93459e1e808/teluguone_2500k.m3u8
+https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/4eda1f4a-c0ee-4273-adfe-17afc51977fc/playlist.m3u8
 #EXTINF:-1 tvg-name="Maa Movies HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/star-maa-movies-hd-in.png" group-title="Telugu",Maa Movies HD
-https://da86m1sqpm3o0.cloudfront.net/28072023/smil:maamovies.smil/playlist.m3u8
+https://da86m1sqpm3o0.cloudfront.net/28072023/smil:maamovies.smil/chunklist_b2628000.m3u8
 #EXTINF:-1 tvg-name="Maa Gold USA" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/star-maa-gold-in.png" group-title="Telugu",Maa Gold USA
 https://bhoomtv.keralive.workers.dev/v1/master/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/starmaagoldus_delay_https/index.m3u8
 #EXTINF:-1 tvg-id="ETVCinema.in" tvg-name="ETV Cinema HD" tvg-logo="https://iptv-epg.org/images/HCFKLBC6zV-z3R21MsLrbMN8zWbKjvFzUy8CabnjZjfl8d9j91L9Zr9TzqVAnklPOAHv5anXVLHNIVzxtVMVEMkhulzO39CbMUMTUiKGjPIq" group-title="Telugu",ETV Cinema HD
 https://yupplivegcpusa.yuppcdn.net/100823/smil:etvcinema.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 #EXTINF:-1 tvg-name="KTV New Movies" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/ktv-new-movies-24bb5664.jpg" group-title="Telugu",KTV New Movies
 https://mumbai-edge.smartplaytv.in/KTVNEWMOVIES/index.m3u8
-#EXTINF:-1 tvg-name="Superfine Films" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/superfine-films-49ee9f38.jpg" group-title="Telugu",Superfine Films
-https://runn-tv.keralive.workers.dev/runntv/stream/suptel/playlist.m3u8
+#EXTINF:-1 tvg-name="Superfine Films" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/superfine-films-49ee9f38.jpg" group-title="Telugu",Superfine Films [Geo]
+https://supflm-telugu.cdn.runn.tv/runntv/stream/suptel/playlist.m3u8
 #EXTINF:-1 tvg-id="ETVAbhiruchi.in" tvg-name="ETV Music" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ETVMusic12.png" group-title="Telugu",ETV Music
-https://d3q3jhzdhmsx48.cloudfront.net/78e9244a64104ef48987207cea0cf20b/index.m3u8
-#EXTINF:-1 tvg-name="ETV Beats" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ETVBeats1.png" group-title="Telugu",ETV Beats [Geo]
-https://amg00871-amg00871c3-amgplt0173.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg00871-amg00871c3-amgplt0173/playlist.m3u8
+https://d7exlqr5z2drf.cloudfront.net/v1/master/9d43eacaed199f8d5883927e7aef514a8a08e108/ETV_ABHIRUCHI_H264-5_cloud-in/index.m3u8
+#EXTINF:-1 tvg-name="ETV Beats" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ETVBeats1.png" group-title="Telugu",ETV Beats
+https://cc-szivnms4rlah6.akamaized.net/WWBI/Amagi/ETV_Music_IN/playlist.m3u8
 #EXTINF:-1 tvg-name="Maa Music USA" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/star-maa-music-in.png" group-title="Telugu",Maa Music USA
 https://yupp-music.keralive.workers.dev/v1/master/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/starmaamusic_us_https/index.m3u8
+#EXTINF:-1 tvg-name="K Music Telugu" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/k-music-telugu-7e0b9bc0.jpg" group-title="Telugu",K Music Telugu
+https://mumbai-edge.smartplaytv.in/Ds9music/index.m3u8
 #EXTINF:-1 tvg-id="TV9.Telugu.News.in" tvg-name="TV9 Telugu" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/channel/6cd7ad90b19ca8b535ba46f59c6535dc.png" group-title="Telugu",TV9 Telugu
 https://amg01106-amg01106c4-amgplt0747.playout.now3.amagi.tv/amg01106c4/hls.m3u8
 #EXTINF:-1 tvg-id="NTVTelugu.in" tvg-name="NTV" tvg-logo="https://iptv-epg.org/images/_0dYUTrqZMGui_jQF97S_aZJahinnMtenKxtdia2afXF8t9uiUT6QFRhaPr9LSIUjqMVnFixDSsptTjxkbQ_B5rfrsVZJCkq78r2lSAdFc6T" group-title="Telugu",NTV
 https://yuppmedtaorire.akamaized.net/v1/master/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/ntv_nim_https/110322/ntv/playlist.m3u8
 #EXTINF:-1 tvg-id="TV5News.in" tvg-name="TV5 News" tvg-logo="https://iptv-epg.org/images/6qD5dT9aysmGJLpTrzdW_kcxpZa2ibUxDUSMCtQQwA9Dfyvb5OgVXMW_EILI3JNUfNoG2eh9-J-0Gs5X9geOLYaej06wRQhqttNKommA-Q" group-title="Telugu",TV5 News
-https://yuppmedtaorire.akamaized.net/v1/master/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/tv5_nim_https/110322/tv5/playlist.m3u8
+https://cdn.pishow.tv/ott/live/387/master.m3u8
 #EXTINF:-1 tvg-id="V6.News.in" tvg-name="V6 News" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/channel/3d6fd1ff47b95ce18e7b450c479745ae.png" group-title="Telugu",V6 News
 https://segment.yuppcdn.net/140622/v6news_2500/chunks.m3u8
 #EXTINF:-1 tvg-id="SakshiTV.in" tvg-name="Sakshi TV" tvg-logo="https://iptv-epg.org/images/Y1_jLWRVooIaq8fgs1mm4IIW7qrW3G6Abfqe8qbEUYdA3DK0jRF02kFnVax12Vf-64UT4kNQtsIEo3Lgj5ACws7wQMjllT109G-KlmVAON8" group-title="Telugu",Sakshi TV
-https://yuppmedtaorire.akamaized.net/v1/master/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/sakshi_nim_https/240122/sakshi/playlist.m3u8
+https://vglivessai.akamaized.net/ptnr-lg/title-Sakshi_TV/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/54b361ab-0178-4d04-9f44-27005870baa1/index.m3u8
 #EXTINF:-1 tvg-id="ABN.Andhra.Jyothi.in" tvg-name="ABN Andhra Jyothi" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/channel/dbb980847ae214a5105907f35ed65e48.png" group-title="Telugu",ABN Andhra Jyothi
-https://stream.ottlive.co.in/abnandhrajyothycdn/index.m3u8
+https://cdn.pishow.tv//ott/live/407/master.m3u8
 #EXTINF:-1 tvg-id="ETVAndhraPradesh.in" tvg-name="ETV AP" tvg-logo="https://iptv-epg.org/images/tWDrv66YPbSbac6wX33h5tqed9Jx7FU9ilVS3YbpcMgza1zgh3c-63eNxDssDAtTfMM2rJuC4Gx6tWWhIVY8dIyMOH-WRKN9pY_TPstQIlEkO5pLPTwSfQ" group-title="Telugu",ETV AP
 https://d1t0ftvgxmmgk0.cloudfront.net/cdbded927dea40ab8cda857b3d12db0e/etvBBJRQ.m3u8
 #EXTINF:-1 tvg-id="ETVTelangana.in" tvg-name="ETV Telangana" tvg-logo="https://iptv-epg.org/images/TyjugID8gKEO9VHjsRMVNjFTl13h-t8InWUkxJLDWv-L1X0BcWx0gVnFZ7tRZ6CW90CYcA2010Eg70JyfpGfGPYxsTrH9r9L9vc_rdQXc27zsSNs" group-title="Telugu",ETV Telangana
-https://dsfx2j049ew4p.cloudfront.net/v1/9c5e28cb0cfc44c4b533592a24e2e939/airtCITR1.m3u8
+https://d2iclbsmm559pr.cloudfront.net/7dda7e8e5e4a49ff9ac6e6e78a5e6ae0/etv0NXKE.m3u8
 #EXTINF:-1 tvg-id="10TV.in" tvg-name="10 TV" tvg-logo="https://iptv-epg.org/images/OSZOpv7VngdAi4NB_pCGVpmooSnBQXr11JvXhkawd241EnorJay8BhvqVIIZslQsTbjPqxLBM0jTX20kRCLhxarsd-XUEliN7YXW1A" group-title="Telugu",10 TV
 https://d2gvyg6lvauoko.cloudfront.net/230226/10tv/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 #EXTINF:-1 tvg-id="TNews.in" tvg-name="T News" tvg-logo="https://iptv-epg.org/images/OG3eNzNDVrvBlKT6tmE1y3joL_VirltEMdVjjpG90DJhwJqyzz7vCMa6Gb5hkiF0VTcc2OQJg7vXfp1LjAy2_a8Z1stwI-rMRq9MMug" group-title="Telugu",T News
-https://cdn.pishow.tv/ott/live/385/master.m3u8
+https://yuppnimresmum.akamaized.net/120723/smil:tnews.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 #EXTINF:-1 tvg-id="SVBC.in" tvg-name="SVBC Telugu" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/channel/c115a8e7582f35a9fa513a70f0e761a1.png" group-title="Telugu",SVBC Telugu
 https://d1msejlow1t3l4.cloudfront.net/fta/svbctamil2/playlist.m3u8
 #EXTINF:-1 tvg-name="Tirumala HD" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/tirumala-hd-570e1e30.jpg" group-title="Telugu",Tirumala HD
 https://mumbai-edge.smartplaytv.in/TirumalaHD/index.m3u8
 #EXTINF:-1 tvg-id="Aastha.Telugu.in" tvg-name="Aastha Telugu" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/channel/35145552216d729df72b7b42429f9f39.png" group-title="Telugu",Aastha Telugu
-https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/a3e6a5fec4354ec4ae0ca5ed539ff641/index.m3u8
+https://aasthaott.akamaized.net/110923/smil:aasthatelugu.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="6.TV.in" tvg-name="6TV" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/channel/0387ed4d067d9c80d673b2ca424eb99b.png" group-title="Telugu",6TV
 https://cdn.pishow.tv/ott/live/232/master.m3u8
+#EXTINF:-1 tvg-name="9 Plus News" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/9plusnews.png" group-title="Telugu",9 Plus News
+https://stream.ottlive.co.in/9plusnews/index.m3u8
 #EXTINF:-1 tvg-id="99.TV.in" tvg-name="99 TV" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/channel/0f4aa0c0fe16fe4152e66b435c0b07ed.png" group-title="Telugu",99 TV
 https://cdn.pishow.tv/ott/live/1211/master.m3u8
 #EXTINF:-1 tvg-id="Big.TV.in" tvg-name="Big TV" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/channel/430fae1c8aa964eaf28fe6f6508e25fe.png" group-title="Telugu",Big TV
@@ -69,31 +73,37 @@ https://d2gvyg6lvauoko.cloudfront.net/230226/brknews/playlist.m3u8?hdnts=st=1735
 #EXTINF:-1 tvg-name="City News Telugu" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/city-news-telugu-a0a2aaaf.jpg" group-title="Telugu",City News Telugu
 https://mumbai-edge.smartplaytv.in/CityNewsTelugu/index.m3u8
 #EXTINF:-1 tvg-id="CVR.News.in" tvg-name="CVR News" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/channel/60ad7fb717eeef9b7d242905f8d7bced.png" group-title="Telugu",CVR News
-https://yuppnimrestreammum.akamaized.net/181224/smil:cvrtelugu.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
+https://mumbai-edge.smartplaytv.in/CVRNews/index.m3u8
 #EXTINF:-1 tvg-id="CVR.English.in" tvg-name="CVR News English" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/channel/53f8be47e716a06c04602384e88c09e1.png" group-title="Telugu",CVR News English
-https://yuppnimrestreammum.akamaized.net/181224/smil:cvrnewseng.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
+https://cdn.pishow.tv/ott/live/425/master.m3u8
 #EXTINF:-1 tvg-name="ETV News" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN4900001AQ_20250811T033458SQUARE.png" group-title="Telugu",ETV News
 https://cc-3448kp65yhc5w.akamaized.net/WWBI/Amagi/ETV_News_IN/playlist.m3u8
 #EXTINF:-1 tvg-id="HMTV.in" tvg-name="HMTV" tvg-logo="https://iptv-epg.org/images/Wljuihv0Ug7WcXijRJSCtTEqVgDPrHXkTYFul8yr3SpdRuY1TF_owMeQUaYRpBIGxoC2TYr9awdUTspxq31IoHtdHMDlfKzTw3gGPg" group-title="Telugu",HMTV
-https://yuppnimresmum.akamaized.net/28072023/smil:hmtv.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
+https://cdn.pishow.tv/ott/live/280/master.m3u8
 #EXTINF:-1 tvg-id="I.News.in" tvg-name="iNews" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/channel/a08cb41ffb90ae560b734c94329d31ed.png" group-title="Telugu",iNews
 https://yuppnimresmum.akamaized.net/28072023/smil:inews.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 #EXTINF:-1 tvg-name="J News Telugu" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/j-news-telugu-ca37070d.jpg" group-title="Telugu",J News Telugu
 https://mumbai-edge.smartplaytv.in/JNews/index.m3u8
+#EXTINF:-1 tvg-name="KTV News" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/ktv-news-45cd284a.jpg" group-title="Telugu",KTV News
+https://mumbai-edge.smartplaytv.in/KTVNews/index.m3u8
 #EXTINF:-1 tvg-id="Mahaa.News.in" tvg-name="Mahaa News" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/channel/9f4076d337bacf7a7944ab428b662c82.png" group-title="Telugu",Mahaa News
-https://yuppparoriglin.akamaized.net/181224/smil:mahatv.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
+https://yuppnimrestreammum.akamaized.net/181224/smil:mahatv.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 #EXTINF:-1 tvg-name="Mee News" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/mee-news-929d7595.jpg" group-title="Telugu",Mee News
 https://sharsolution.in/hls/meetv/meetv.m3u8
+#EXTINF:-1 tvg-name="Metro TV Telugu" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/metro-tv-telugu-905b3739.jpg" group-title="Telugu",Metro TV Telugu
+https://mercury.streambridge.link:8042/telugu/metrotv/index.m3u8
 #EXTINF:-1 tvg-name="Mojo TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/1/19/MOJO_TV_LOGO.png" group-title="Telugu",Mojo TV
 https://mumt07.tangotv.in/zHjX9OFlMOJOTV/index.m3u8
 #EXTINF:-1 tvg-name="News Adda Telugu" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/news-adda-telugu-45fc4758.jpg" group-title="Telugu",News Adda Telugu
 https://mumbai-edge.smartplaytv.in/NewsAdda/index.m3u8
+#EXTINF:-1 tvg-name="NSR News" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/nsr-news-1912e1f2.jpg" group-title="Telugu",NSR News
+https://mumbai-edge.smartplaytv.in/NSRNEWS/index.m3u8
 #EXTINF:-1 tvg-name="Prajavani TV" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/prajavani-tv-c0d81f2a.jpg" group-title="Telugu",Prajavani TV
 https://mumbai-edge.smartplaytv.in/Prajavani/index.m3u8
 #EXTINF:-1 tvg-id="Prime.9.News.in" tvg-name="Prime 9 News" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/channel/85fc63d540ea857d1f8e5cca82be7c43.png" group-title="Telugu",Prime 9 News
 https://mumbai-edge.smartplaytv.in/Prime9News/index.m3u8
 #EXTINF:-1 tvg-name="Public TV News" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/public-tv-news-0f78cabb.jpg" group-title="Telugu",Public TV News
-https://publictvtelugu.co.in/publictv_1/video.m3u8
+https://mumbai-edge.smartplaytv.in/PublicTV/index.m3u8
 #EXTINF:-1 tvg-id="RajNewsTelugu.in" tvg-name="Raj News Telugu" tvg-logo="https://iptv-epg.org/images/rM1mFhMn5rFMVvuq_aHcMdvINgAmpbuE6tNA9g3_S5uVqbKO-2DpnBT0wqdELgPozNMBK6KLBL4uqdvSa_U8q0MtCfPO-XJniZNUc17Frm7FPENdgA" group-title="Telugu",Raj News Telugu
 https://cdn.pishow.tv/ott/live/279/master.m3u8
 #EXTINF:-1 tvg-name="S9 News Guntur" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/s9-news-guntur-024cc44b.jpg" group-title="Telugu",S9 News Guntur
@@ -129,7 +139,7 @@ https://mumbai-edge.smartplaytv.in/AnjaliTV/index.m3u8
 #EXTINF:-1 tvg-name="AVN TV Telugu" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/avn-tv-telugu-1985e169.jpg" group-title="Telugu",AVN TV Telugu
 https://mumbai-edge.smartplaytv.in/AVNTV/index.m3u8
 #EXTINF:-1 tvg-id="AyushTV.in" tvg-name="Ayush TV" tvg-logo="https://iptv-epg.org/images/C6HyUYp89AdOeRQcHWAfmitUBkmzm1D82CucUIqTjZSDzPajDh7sDLQ6bIOMv6NLESPx_K_mUCyQhzL-QA6YNqIIqqNmNgKz4VrqoIF5nQ" group-title="Telugu",Ayush TV
-https://95eryw39dwn4-hls-live.wmncdn.net/Ayushu/271ddf829afeece44d8732757fba1a66.sdp/index.m3u8
+https://d1msejlow1t3l4.cloudfront.net/fta/ayushtv/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 #EXTINF:-1 tvg-name="Bathukamma TV" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/bathukamma-tv-abe4508a.jpg" group-title="Telugu",Bathukamma TV
 https://mumbai-edge.smartplaytv.in/BathukammaTV/video.m3u8
 #EXTINF:-1 tvg-name="BCN Channel" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/bcn-channel-6110472b.jpg" group-title="Telugu",BCN Channel
@@ -158,6 +168,8 @@ https://mumbai-edge.smartplaytv.in/GeeTV/index.m3u8
 https://mumbai-edge.smartplaytv.in/GSGrameena/index.m3u8
 #EXTINF:-1 tvg-name="Jee TV" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/jee-tv-efe55367.jpg" group-title="Telugu",Jee TV
 https://vvsolutions.in/aplocaltv/aplocaltv.m3u8
+#EXTINF:-1 tvg-name="Jogulamba TV" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/jogulamba-tv-7ecfd8cb.jpg" group-title="Telugu",Jogulamba TV
+https://mumbai-edge.smartplaytv.in/JogulambaTV/index.m3u8
 #EXTINF:-1 tvg-name="KCN" tvg-logo="https://play-lh.googleusercontent.com/sfxGAj8et5iKbygQ7Plp6gSvsvLodM4b7HU0K_1dx_etJMo3FUEIkf0z7KdWTEb-Gwhx5Vz9bQjpB8g_oz6jry0=w240-h480" group-title="Telugu",KCN
 https://proxy.b4uplay.com/https://cloud.kcncable.in/hls/kcn/index.m3u8
 #EXTINF:-1 tvg-name="KCN Banjara" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/kcn-banjara-2598dd18.jpg" group-title="Telugu",KCN Banjara
@@ -172,8 +184,6 @@ https://proxy.b4uplay.com/https://cloud.kcncable.in/hls/kcnprathyaksha/index.m3u
 https://live.kpsnetwork.in/kps/kps/index.m3u8
 #EXTINF:-1 tvg-name="KRS TV" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/krs-tv-534c334a.jpg" group-title="Telugu",KRS TV
 https://mumbai-edge.smartplaytv.in/ds9e/index.m3u8
-#EXTINF:-1 tvg-name="KTV Bollywood" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/ktv-bollywood-ab542404.jpg" group-title="Telugu",KTV Bollywood
-https://mumbai-edge.smartplaytv.in/KTVBOLLYWOOD/index.m3u8
 #EXTINF:-1 tvg-name="KTV Comedy" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/ktv-comedy-f6eed684.jpg" group-title="Telugu",KTV Comedy
 https://mumbai-edge.smartplaytv.in/KTVCOMEDY/index.m3u8
 #EXTINF:-1 tvg-name="KTV Hollywood" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/ktv-hollywood-b093dfc0.jpg" group-title="Telugu",KTV Hollywood
@@ -183,13 +193,13 @@ https://d1msejlow1t3l4.cloudfront.net/fta/mahaamax/playlist.m3u8?hdnts=st=173589
 #EXTINF:-1 tvg-name="Mana TV" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/mana-tv-f8fb8d13.jpg" group-title="Telugu",Mana TV
 https://yupplivegcp1.yuppcdn.net/120723/smil:manatv2.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 #EXTINF:-1 tvg-name="Mana TV International" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/mana-tv-international-9625f077.jpg" group-title="Telugu",Mana TV International
-https://manatv.akamaized.net/090823/smil:manatvint.smil/index.m3u8
+https://yuppnimrestreammum.akamaized.net/090823/smil:manatvint.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 #EXTINF:-1 tvg-name="Mango Mobile TV" tvg-logo="https://dvvlqr1rtlak3.cloudfront.net/Mango/MANGOTVLOGO.jpg" group-title="Telugu",Mango Mobile TV
 https://amg01911-mangotv-amg01911c1-lg-in-1340.playouts.now.amagi.tv/playlist/amg01911-mangomassmedia-mangotv-lgin/playlist.m3u8
 #EXTINF:-1 tvg-name="Media 10 Telugu" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/media-10-telugu-ccd51227.jpg" group-title="Telugu",Media 10 Telugu
 https://mumbai-edge.smartplaytv.in/Media10News/index.m3u8
 #EXTINF:-1 tvg-name="NSTV Telugu" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/nstv-telugu-45d949d0.jpg" group-title="Telugu",NSTV Telugu
-https://nstv.co.in/nstv/index.m3u8
+https://mumbai-edge.smartplaytv.in/NSTV/index.m3u8
 #EXTINF:-1 tvg-name="PCN HD" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/pcn-hd-cc47cbfa.jpg" group-title="Telugu",PCN HD
 https://mumbai-edge.smartplaytv.in/PCNHD/index.m3u8
 #EXTINF:-1 tvg-id="PMC.Telugu.in" tvg-name="PMC Telugu" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/channel/2422c9a59c8fe8f59c46293ceaf02dc1.png" group-title="Telugu",PMC Telugu
@@ -204,6 +214,8 @@ https://srt.streamwell.in/rvdigital.m3u8
 https://live.kpsnetwork.in/sstv/sstv/index.m3u8
 #EXTINF:-1 tvg-id="Sai.TV.Telugu.in" tvg-name="Sai TV Telugu" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/channel/be1a781b0b9490d35a4cdf598f1e40bf.png" group-title="Telugu",Sai TV Telugu
 https://mumbai-edge.smartplaytv.in/SaiTV/index.m3u8
+#EXTINF:-1 tvg-name="Shreyas TV" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/shreyas-tv-c8339912.jpg" group-title="Telugu",Shreyas TV
+https://mumbai-edge.smartplaytv.in/ShreyasTV/index.m3u8
 #EXTINF:-1 tvg-name="SS TV HD" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/ss-tv-hd-f05f4a39.jpg" group-title="Telugu",SS TV HD
 https://5dd3981940faa.streamlock.net:443/snewsnpt/snewsnpt/playlist.m3u8
 #EXTINF:-1 tvg-name="SSLC Gold" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/sslc-gold-1075e741.jpg" group-title="Telugu",SSLC Gold
@@ -268,10 +280,12 @@ https://fta.ektv.in/live/705/master.m3u8
 https://cdn.pishow.tv/ott/live/1624/master.m3u8
 #EXTINF:-1 tvg-id="HinduDharmam.in" tvg-name="Hindu Dharmam" tvg-logo="https://iptv-epg.org/images/tUzzVqEaf28egleZ3ssfQCsWeEio-Op89gQw_FZLZ5YsFk0MA1973mwBGmJ8EbxJ8THyVoT2SW6-KYfhJXiFIDUKf3VhmQ9sUUHWF1fnS58fyWB_" group-title="Telugu",Hindu Dharmam
 https://mumt01.tangotv.in/O5aw8Zn3HINDUDHARMAM/index.m3u8
+#EXTINF:-1 tvg-name="KTV Bhakthi" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/ktv-bhakthi-8aac48fb.jpg" group-title="Telugu",KTV Bhakthi
+https://mumbai-edge.smartplaytv.in/KTVBHAKTHI/index.m3u8
+#EXTINF:-1 tvg-id="Mahaa.Bhakthi.in" tvg-name="Mahaa Bhakti" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/channel/0127f7f59e1b1b714be76545172cdba0.png" group-title="Telugu",Mahaa Bhakti
+https://mumbai-edge.smartplaytv.in/MahaBhakthi/index.m3u8
 #EXTINF:-1 tvg-name="Nireekshana TV" tvg-logo="https://i.imgur.com/nGJv6QR.png" group-title="Telugu",Nireekshana TV
 https://fta.ektv.in/live/706/master.m3u8
-#EXTINF:-1 tvg-name="RK Bhakthi TV" tvg-logo="https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/logos/bhoomtv/rk-bhakthi-tv-00e63bd4.jpg" group-title="Telugu",RK Bhakthi TV
-https://mumbai-edge.smartplaytv.in/RKBhakthiTV/index.m3u8
 #EXTINF:-1 tvg-id="Subhavartha.TV.in" tvg-name="Subhavaartha TV" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/channel/678082e1ebcd319f92bcf19b9c94e20e.png" group-title="Telugu",Subhavaartha TV
 https://2mk9qae4rwyb-hls-live.wmncdn.net/shubhavartha/live.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="SVBC.in" tvg-name="SVBC" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/channel/c115a8e7582f35a9fa513a70f0e761a1.png" group-title="Telugu",SVBC

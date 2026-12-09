@@ -291,15 +291,13 @@
         "hin": "Hindi",
         "kan": "Kannada",
         "mal": "Malayalam",
-        "ben": "Bengali",
         "mar": "Marathi",
         "guj": "Gujarati",
         "pan": "Punjabi",
         "ori": "Odia",
         "bho": "Bhojpuri",
         "nep": "Nepali",
-        "sin": "Sinhala",
-        "urd": "Urdu"
+        "sin": "Sinhala"
       }
     }
   }
