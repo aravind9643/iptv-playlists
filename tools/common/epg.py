@@ -20,7 +20,10 @@ def fetch(url, max_age_hours=24):
     os.makedirs(CACHE_DIR, exist_ok=True)
     path = os.path.join(CACHE_DIR, re.sub(r"[^\w.]", "_", url.split("://", 1)[-1]))
     if not os.path.exists(path) or time.time() - os.path.getmtime(path) > max_age_hours * 3600:
-        req = urllib.request.Request(url, headers={"User-Agent": "iptv-playlists/1.0"})
+        headers = {"User-Agent": "iptv-playlists/1.0"}
+        if "api.github.com" in url and os.environ.get("GITHUB_TOKEN"):   # avoid the shared-IP rate limit in Actions
+            headers["Authorization"] = "Bearer " + os.environ["GITHUB_TOKEN"]
+        req = urllib.request.Request(url, headers=headers)
         with urllib.request.urlopen(req, timeout=180) as r:
             data = r.read()
         with open(path, "wb") as f:

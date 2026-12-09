@@ -40,6 +40,8 @@ jobs:
         run: python -m unittest discover -s tests
 
       - name: Rebuild playlists
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
         run: python tools/bhoomtv/update-playlists.py --check
 
       - name: Commit changes
