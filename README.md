@@ -145,6 +145,22 @@ check finds it working again (every rebuild starts from the full raw download). 
 python tools/common/make-favorites.py
 ```
 
+## IPTV Checker (M3U, Xtream Codes, Stalker)
+
+A local web page for testing any playlist or IPTV account. You only need Python 3.9+; no packages to install.
+
+```
+python tools/checker/iptv-checker.py
+```
+
+This opens http://127.0.0.1:8765. Everything runs on your own PC, and passwords and MAC addresses are hidden in results and exports.
+
+- **M3U playlist**: paste a URL or the playlist text, or open a file. Each stream is followed down to real video, and you get its status, response time, HTTP code, type, resolutions, bitrate, codecs, fps, server and redirects. You can filter, sort and search the results, then export the working streams as a new `.m3u`, or everything as CSV.
+- **Xtream Codes**: enter the server, username and password, or paste a `get.php` link. You get account status, expiry and days left, trial flag, connections used and allowed, formats, server time zone, and counts of live channels, movies and series. You can then test the live channels.
+- **Stalker portal**: enter the portal URL and MAC address. You get account status, expiry, tariff and counts. You can then test the live channels; the checker asks the portal for a fresh link for each one.
+
+Statuses: **Working** (video downloaded), **Blocked** (401/403, may still play in an app), **No video** (manifest without video), **Dead** (404 or unknown host), **Error / timeout**.
+
 ## Using a playlist
 
 In TiviMate, Kodi (PVR IPTV Simple Client), OTT Navigator, VLC or any IPTV player, add a playlist **by URL**.
