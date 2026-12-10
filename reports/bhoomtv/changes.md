@@ -1,100 +1,70 @@
 # Changes since the previous build
 
-1534 channels now · **55 added** · **37 removed**
+1532 channels now · **30 added** · **32 removed**
 
 ## Added
-- 2 Telugu
-- ANB News
-- Aadvik TV
-- Aaron TV
-- Anand Wari TV
-- Andy Haryana
-- Asoka TV
-- BVG
-- Bangla Plus HD
-- Bhagyam TV
-- Bharat Samachar
-- C-10
-- Drisya News Pala
-- FGN Channel
-- Food & Health
-- Fort Channels
-- Gee TV
-- Goldmines Bollywood
-- Hyder TV
-- IBC Bakthi
-- IN 24 News
-- India Talkies
-- Ishwar Bhakti TV
-- JRP TV HD
-- Jayam TV Sivakasi
-- Jayam TV Trichy
-- Jith TV
-- Jogulamba TV
-- Kairali Arabia
-- Kalki Channel
-- Kasaragod Vision
-- Lokmat Bharat
-- Middle East
-- Nam City TV
-- PMC Telugu
-- Pratham News
-- Rana Cable Movie
-- S9 News Guntur
-- Sadhna Plus News
-- Sahana News
-- Sai Leela TV
-- Sandesh News
-- Santhiya TV Kumbakonam
-- Siri Kannada
-- Smart Sri TV
-- Soham TV
-- TG5 News Telugu
-- TNP News
-- TV7 Bharat
-- TV7 National
-- Thanthi TV
-- The Bonus
-- The Voice TV
-- Valam TV Dayro
-- WE Baduga TV
-
-## Removed
-- ABC News (India)
 - Aadhavan TV
-- Anand TV (United Kingdom)
 - Apple TV Marthandam
-- Bhakthi Siri TV
+- Bollywood Movies
 - Cinemax
 - City News Telugu
 - Devi Kathalu
-- Devi TV
-- Drisya TV
 - Eagle TV
 - Ekamra Jatra
 - Ekamra One Paschima
 - Free Movies Plus
-- Gujarat First News
+- Gujarat First
 - Janataa TV Kannada
-- KC Music
 - KC TV Coimbatore
-- KTV Comedy
+- KRS TV
 - KTV News
-- Karnataka News Beat
-- MTV Chennai
-- Madurai Arasi TV
-- N Vision
-- Nachiyaa TV
+- Matha TV
+- Mathan TV
+- Nijam TV
 - PCN HD
-- Prime TV
 - Rock TV
 - SNE Music Beats
 - Sankara TV
 - Sindhura News
 - Thendral TV
-- Upohar Bangla
+- Tunes 6
 - VRM Media
 - Vinodam HD
+- Vision (India)
 - Vistaar News
 - Zillar Barta News
+
+## Removed
+- 9 Plus News
+- Adhyatm TV
+- BCN Channel
+- Bathukamma TV
+- Bhagyam TV
+- Ekamra Paramatma
+- Eye Tamil
+- Fort Channels
+- Gangaur TV
+- HBO
+- Hosanna TV Hindi
+- Jayam TV Namakkal
+- Kalki Channel
+- Metro TV Telugu
+- Network 10
+- New Vision Mundakayam
+- News 24
+- News Adda Telugu
+- Northeast Live
+- Raagam TV
+- SS TV
+- SSLC Cinemalu
+- SSLC Kathalu
+- SV News Telugu
+- Sailam TV
+- Shalwin TV HD
+- South Vision
+- Super Toons TV
+- TV7 National
+- TamilVision-TV
+- The Bonus
+- Vinayaga TV
 
