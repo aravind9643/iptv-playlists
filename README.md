@@ -156,8 +156,8 @@ python tools/checker/iptv-checker.py
 This opens http://127.0.0.1:8765. Everything runs on your own PC, and passwords and MAC addresses are hidden in results and exports.
 
 - **M3U playlist**: paste a URL or the playlist text, or open a file. Each stream is followed down to real video, and you get its status, response time, HTTP code, type, resolutions, bitrate, codecs, fps, server and redirects. You can filter, sort and search the results, then export the working streams as a new `.m3u`, or everything as CSV.
-- **Xtream Codes**: enter the server, username and password, or paste a `get.php` link. You get account status, expiry and days left, trial flag, connections used and allowed, formats, server time zone, and counts of live channels, movies and series. You can then test the live channels.
-- **Stalker portal**: enter the portal URL and MAC address. You get account status, expiry, tariff and counts. You can then test the live channels; the checker asks the portal for a fresh link for each one.
+- **Xtream Codes**: enter the server, username and password, or paste a `get.php` link. You get a short summary that is ready to copy: host, port, time zone, number of live channels, VOD and series, status, created and expiry dates, and max and active connections. Channels are not tested.
+- **Stalker portal**: enter the portal URL and MAC address. You get the same kind of summary: portal, port, time zone, counts, status, expiry, tariff and max connections.
 
 Statuses: **Working** (video downloaded), **Blocked** (401/403, may still play in an app), **No video** (manifest without video), **Dead** (404 or unknown host), **Error / timeout**.
 

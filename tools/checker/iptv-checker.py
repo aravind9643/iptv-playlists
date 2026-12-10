@@ -214,6 +214,14 @@ def xtream_api(base, user, pw, action="", timeout=20, size=80_000_000):
     return json.loads(r["body"].decode("utf-8", "replace") or "null"), r
 
 
+def _short(ts):
+    try:
+        d = datetime.fromtimestamp(int(ts), timezone.utc)
+        return f"{d.month}/{d.day}/{d.year}"
+    except (TypeError, ValueError):
+        return "Unlimited" if ts in (None, "", "null", 0, "0") else str(ts)
+
+
 def _date(ts):
     try:
         return datetime.fromtimestamp(int(ts), timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
@@ -266,14 +274,28 @@ def xtream_info(server, user, pw):
         },
         "counts": {},
     }
-    for label, action in (("Live categories", "get_live_categories"), ("Live channels", "get_live_streams"),
-                          ("Movie categories", "get_vod_categories"), ("Movies", "get_vod_streams"),
-                          ("Series categories", "get_series_categories"), ("Series", "get_series")):
+    for label, action in (("Live", "get_live_streams"), ("VOD", "get_vod_streams"), ("Series", "get_series")):
         try:
-            items, _ = xtream_api(base, user, pw, action, timeout=60)
-            info["counts"][label] = len(items) if isinstance(items, list) else 0
+            items, _ = xtream_api(base, user, pw, action, timeout=90)
+            info["counts"][label] = f"{len(items):,}" if isinstance(items, list) else "0"
         except Exception as e:
             info["counts"][label] = f"error ({type(e).__name__})"
+    active = str(u.get("status", "")).lower() == "active" and (days == "" or days >= 0)
+    info["summary"] = [
+        ("🌐", "Host", urllib.parse.urlparse(base).hostname or base),
+        ("🔌", "Port", s.get("port") or urllib.parse.urlparse(base).port or 80),
+        ("⏲️", "Timezone", s.get("timezone", "")),
+        ("📡", "Live Channels", info["counts"]["Live"]),
+        ("🎬", "VOD", info["counts"]["VOD"]),
+        ("📺", "Series", info["counts"]["Series"]),
+        ("🤝", "Status", ("✅ " if active else "❌ ") + (u.get("status") or "Unknown") + ("" if days == "" or days >= 0 else " (expired)")),
+        ("👶🏻", "Created", _short(u.get("created_at"))),
+        ("👴🏻", "Expiry", _short(exp) + (f" ({days} days left)" if days != "" and days >= 0 else "")),
+        ("👨‍👩‍👧‍👦", "Max Connections", u.get("max_connections", "")),
+        ("👨", "Active Connections", u.get("active_cons", "")),
+    ]
+    if str(u.get("is_trial")) == "1":
+        info["summary"].insert(7, ("🧪", "Trial", "Yes"))
     return info
 
 
@@ -376,15 +398,29 @@ def stalker_info(portal, mac):
         "counts": {},
     }
     try:
-        info["counts"]["Live channels"] = len(st.channels())
-        info["counts"]["Live categories"] = len(st.genres())
+        js = st._call({"type": "itv", "action": "get_all_channels"}) or {}
+        data = js.get("data", []) if isinstance(js, dict) else js
+        info["counts"]["Live"] = f"{len(data or []):,}"
     except Exception as e:
-        info["counts"]["Live channels"] = f"error ({type(e).__name__})"
-    for label, t in (("Movie categories", "vod"), ("Series categories", "series")):
+        info["counts"]["Live"] = f"error ({type(e).__name__})"
+    for label, t in (("VOD", "vod"), ("Series", "series")):
         try:
-            info["counts"][label] = len(st._call({"type": t, "action": "get_categories"}) or [])
+            js = st._call({"type": t, "action": "get_ordered_list", "p": "1"}) or {}
+            total = js.get("total_items") if isinstance(js, dict) else None
+            info["counts"][label] = f"{int(total):,}" if total not in (None, "") else "n/a"
         except Exception as e:
             info["counts"][label] = f"error ({type(e).__name__})"
+    pu = urllib.parse.urlparse(st.root)
+    info["summary"] = [
+        ("🌐", "Portal", pu.hostname or st.root), ("🔌", "Port", pu.port or (443 if pu.scheme == "https" else 80)),
+        ("⏲️", "Timezone", p.get("default_timezone") or ""),
+        ("📡", "Live Channels", info["counts"]["Live"]), ("🎬", "VOD", info["counts"]["VOD"]),
+        ("📺", "Series", info["counts"]["Series"]),
+        ("🤝", "Status", "❌ Blocked" if blocked else "✅ Active"),
+        ("👴🏻", "Expiry", info["account"]["Expires"] or "Unknown"),
+        ("💳", "Tariff", info["account"]["Tariff"]),
+        ("👨‍👩‍👧‍👦", "Max Connections", info["account"]["Max connections"]),
+    ]
     return info
 
 
@@ -514,24 +550,8 @@ class Handler(BaseHTTPRequestHandler):
                 return self._start(Job(entries, header), b, header)
             if self.path == "/api/xtream/info":
                 return self._send(xtream_info(b.get("server", ""), b.get("user", ""), b.get("pass", "")))
-            if self.path == "/api/xtream/check":
-                _, user, pw = xtream_parts(b.get("server", ""), b.get("user", ""), b.get("pass", ""))
-                entries = xtream_live_entries(b.get("server", ""), user, pw, b.get("fmt", "m3u8"))
-                if b.get("limit"):
-                    entries = entries[: int(b["limit"])]
-                if not entries:
-                    return self._send({"error": "The account has no live channels."})
-                return self._start(Job(entries, secret=pw), b, {})
             if self.path == "/api/stalker/info":
                 return self._send(stalker_info(b.get("portal", ""), b.get("mac", "")))
-            if self.path == "/api/stalker/check":
-                st = Stalker(b.get("portal", ""), b.get("mac", ""))
-                entries = st.channels()
-                if b.get("limit"):
-                    entries = entries[: int(b["limit"])]
-                if not entries:
-                    return self._send({"error": "The portal returned no live channels."})
-                return self._start(Job(entries, secret=[st.mac, st.token], resolve=st.link), b, {})
             if self.path == "/api/stop":
                 job = JOBS.get(b.get("job"))
                 if job:
@@ -585,7 +605,7 @@ table{width:100%;border-collapse:collapse;font-size:13px}th,td{text-align:left;p
 th{color:var(--muted);font-weight:500;cursor:pointer;position:sticky;top:0;background:var(--card);white-space:nowrap}
 td.n{white-space:nowrap}td img{width:28px;height:28px;object-fit:contain;border-radius:4px;background:#0c0e14}
 .wrap{max-height:62vh;overflow:auto}.reason{color:var(--muted);font-size:12px}.url{color:var(--muted);font-size:11px;word-break:break-all}
-tr:hover td{background:#1c202b}.copy{cursor:pointer;color:var(--accent)}
+tr:hover td{background:#1c202b}.sum{font:15px/1.9 system-ui,Segoe UI,sans-serif;margin:0;white-space:pre-wrap}.copy{cursor:pointer;color:var(--accent)}
 </style></head><body>
 <header><h1>IPTV Checker</h1><span>Test M3U playlists and Xtream Codes accounts · runs on this PC only</span></header>
 <main>
@@ -611,21 +631,8 @@ tr:hover td{background:#1c202b}.copy{cursor:pointer;color:var(--accent)}
   </div>
   <div class="actions"><button class="btn" id="xinfo">Check account</button><span class="hint">Your password stays on this PC and is hidden in results and exports.</span></div>
   <div class="err" id="e2"></div>
-  <div id="xres" hidden style="margin-top:16px">
-    <div class="row" style="grid-template-columns:1fr 1fr">
-      <div><h3>Account</h3><div class="kv" id="xacc"></div></div>
-      <div><h3>Server</h3><div class="kv" id="xsrv"></div></div>
-    </div>
-    <h3 style="margin-top:16px">Content</h3><div class="kv" id="xcnt"></div>
-    <h3 style="margin-top:16px">Links</h3><div class="kv" id="xlnk"></div>
-    <div class="row" style="margin-top:16px">
-      <div><label>Test live channels</label><select id="xlim"><option value="50">First 50</option><option value="200">First 200</option><option value="0">All</option></select></div>
-      <div><label>Format</label><select id="xfmt"><option value="m3u8">HLS (.m3u8)</option><option value="ts">MPEG-TS (.ts)</option></select></div>
-      <div><label>Parallel checks</label><input id="w2" type="number" value="10" min="1" max="32"></div>
-      <div><label>Timeout (s)</label><input id="to2" type="number" value="12" min="2" max="60"></div>
-    </div>
-    <div class="actions"><button class="btn" id="xgo">Test live channels</button><span class="hint">Keep parallel checks below the account's max connections if the server is strict.</span></div>
-  </div>
+  <div id="xres" hidden style="margin-top:16px"><pre class="sum" id="xsum"></pre>
+    <div class="actions"><button class="btn ghost" id="xcopy">Copy</button></div></div>
 </section>
 
 <section id="t-st" class="card" hidden>
@@ -635,19 +642,8 @@ tr:hover td{background:#1c202b}.copy{cursor:pointer;color:var(--accent)}
   </div>
   <div class="actions"><button class="btn" id="sinfo">Check portal</button><span class="hint">Logs in like a MAG box with your MAC. The MAC stays on this PC and is hidden in results.</span></div>
   <div class="err" id="e3"></div>
-  <div id="sres" hidden style="margin-top:16px">
-    <div class="row" style="grid-template-columns:1fr 1fr">
-      <div><h3>Account</h3><div class="kv" id="sacc"></div></div>
-      <div><h3>Portal</h3><div class="kv" id="ssrv"></div></div>
-    </div>
-    <h3 style="margin-top:16px">Content</h3><div class="kv" id="scnt"></div>
-    <div class="row" style="margin-top:16px">
-      <div><label>Test live channels</label><select id="slim"><option value="50">First 50</option><option value="200">First 200</option><option value="0">All</option></select></div>
-      <div><label>Parallel checks</label><input id="w3" type="number" value="5" min="1" max="16"></div>
-      <div><label>Timeout (s)</label><input id="to3" type="number" value="12" min="2" max="60"></div>
-    </div>
-    <div class="actions"><button class="btn" id="sgo">Test live channels</button><span class="hint">Each channel needs a fresh link from the portal, so this is slower than M3U. Keep parallel checks low.</span></div>
-  </div>
+  <div id="sres" hidden style="margin-top:16px"><pre class="sum" id="ssum"></pre>
+    <div class="actions"><button class="btn ghost" id="scopy">Copy</button></div></div>
 </section>
 
 <section id="res" class="card" hidden>
@@ -685,20 +681,15 @@ $('#go1').onclick=async()=>{const src=$('#src').value.trim(); if(!src){$('#e1').
 const xcred=()=>({server:$('#xs').value,user:$('#xu').value,pass:$('#xp').value});
 $('#xs').onchange=()=>{try{const u=new URL($('#xs').value); const p=u.searchParams; if(p.get('username')){$('#xu').value=p.get('username'); $('#xp').value=p.get('password')||''; $('#xs').value=u.origin;}}catch(e){}};
 const kv=(el,o)=>{el.innerHTML=Object.entries(o).filter(([k,v])=>v!==''&&v!=null).map(([k,v])=>`<div><span>${esc(k)}</span><b>${esc(v)}</b></div>`).join('');};
-$('#xinfo').onclick=async()=>{$('#xinfo').disabled=true; $('#e2').textContent='Contacting server…'; $('#xres').hidden=true;
-  try{const d=await post('/api/xtream/info',xcred()); if(d.error){$('#e2').textContent=d.error;return;} $('#e2').textContent='';
-    const st=(d.account.Status||'').toLowerCase(); d.account.Status=(st==='active'?'✅ ':'⚠️ ')+d.account.Status;
-    kv($('#xacc'),d.account); kv($('#xsrv'),{...d.server,'Response time':d.response_ms+' ms'}); kv($('#xcnt'),d.counts); kv($('#xlnk'),d.links); $('#xres').hidden=false;
-  }finally{$('#xinfo').disabled=false;}};
-$('#xgo').onclick=async()=>{$('#xgo').disabled=true; $('#e2').textContent='Loading channel list…';
-  try{begin(await post('/api/xtream/check',{...xcred(),limit:+$('#xlim').value,fmt:$('#xfmt').value,workers:+$('#w2').value,timeout:+$('#to2').value}),$('#e2'));}finally{$('#xgo').disabled=false;}};
+const sum=d=>d.summary.filter(r=>r[2]!==''&&r[2]!=null).map(([i,k,v])=>`${i} ${k}: ${v}`).join('\n');
+function info(btn,url,body,err,box,res,msg){btn.disabled=true; err.textContent=msg; res.hidden=true;
+  post(url,body).then(d=>{if(d.error){err.textContent=d.error;return;} err.textContent=''; box.textContent=sum(d); res.hidden=false;})
+  .catch(e=>err.textContent=String(e)).finally(()=>btn.disabled=false);}
+$('#xinfo').onclick=()=>info($('#xinfo'),'/api/xtream/info',xcred(),$('#e2'),$('#xsum'),$('#xres'),'Contacting server… (counting channels can take a minute)');
 const scred=()=>({portal:$('#sp').value,mac:$('#sm').value});
-$('#sinfo').onclick=async()=>{$('#sinfo').disabled=true; $('#e3').textContent='Logging in to the portal…'; $('#sres').hidden=true;
-  try{const d=await post('/api/stalker/info',scred()); if(d.error){$('#e3').textContent=d.error;return;} $('#e3').textContent='';
-    kv($('#sacc'),d.account); kv($('#ssrv'),d.server); kv($('#scnt'),d.counts); $('#sres').hidden=false;
-  }finally{$('#sinfo').disabled=false;}};
-$('#sgo').onclick=async()=>{$('#sgo').disabled=true; $('#e3').textContent='Loading channel list…';
-  try{begin(await post('/api/stalker/check',{...scred(),limit:+$('#slim').value,workers:+$('#w3').value,timeout:+$('#to3').value}),$('#e3'));}finally{$('#sgo').disabled=false;}};
+$('#sinfo').onclick=()=>info($('#sinfo'),'/api/stalker/info',scred(),$('#e3'),$('#ssum'),$('#sres'),'Logging in to the portal…');
+$('#xcopy').onclick=()=>navigator.clipboard.writeText($('#xsum').textContent);
+$('#scopy').onclick=()=>navigator.clipboard.writeText($('#ssum').textContent);
 $('#stop').onclick=()=>job&&post('/api/stop',{job});
 document.querySelectorAll('[data-x]').forEach(b=>b.onclick=()=>job&&(location.href=`/api/export/${job}?fmt=${b.dataset.x}`));
 async function poll(){clearTimeout(timer); const d=await (await fetch(`/api/job/${job}?since=0`)).json();
