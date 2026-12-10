@@ -155,6 +155,8 @@ python tools/checker/iptv-checker.py
 
 This opens http://127.0.0.1:8765. Everything runs on your own PC, and passwords and MAC addresses are hidden in results and exports.
 
+There is one box: paste a playlist link, an Xtream `get.php` link, a Stalker portal URL or the playlist text, or drop a file on it. The checker recognises what it is. Xtream links show the account summary first; **Test live streams** checks the first 500 live channels (movies and series are skipped). Under **Options** you can set parallel checks, timeout, a limit, and whether to test only live TV. Click a stream to see all of its details.
+
 - **M3U playlist**: paste a URL or the playlist text, or open a file. Each stream is followed down to real video, and you get its status, response time, HTTP code, type, resolutions, bitrate, codecs, fps, server and redirects. You can filter, sort and search the results, then export the working streams as a new `.m3u`, or everything as CSV.
 - **Xtream Codes**: enter the server, username and password, or paste a `get.php` link. You get a short summary that is ready to copy: host, port, time zone, number of live channels, VOD and series, status, created and expiry dates, and max and active connections. Channels are not tested.
 - **Stalker portal**: enter the portal URL and MAC address. You get the same kind of summary: portal, port, time zone, counts, status, expiry, tariff and max connections.

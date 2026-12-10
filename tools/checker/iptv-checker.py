@@ -426,6 +426,7 @@ def stalker_info(portal, mac):
 
 # ------------------------------------------------------------------ jobs ----------------------------------------
 JOBS = {}
+VOD = re.compile(r"/(movie|series)/|\.(mkv|mp4|avi)(\?|$)", re.I)
 
 
 class Job:
@@ -436,6 +437,7 @@ class Job:
         self.resolve = resolve                   # Stalker: turns a channel's cmd into a playable link first
         self.results = [None] * len(entries)
         self.done, self.running, self.cancel = 0, False, False
+        self.order = []                          # indexes in the order they finished
         self.started = self.finished = None
 
     def start(self, workers, timeout):
@@ -452,10 +454,12 @@ class Job:
                     self.results[i] = {"url": e["url"], "status": "dead", "reason": f"portal gave no link ({ex})",
                                        "code": "", "ms": "", "type": "", "resolution": "", "bitrate": "", "codecs": "",
                                        "fps": "", "variants": "", "server": "", "final_url": "", "segment": ""}
+                    self.order.append(i)
                     self.done += 1
                     return
             res = probe(e["url"], timeout)
             self.results[i] = res
+            self.order.append(i)
             self.done += 1
 
         def run():
@@ -473,7 +477,7 @@ class Job:
 
     def rows(self, since=0):
         out = []
-        for i in range(since, len(self.entries)):
+        for i in self.order[since:]:
             e, r = self.entries[i], self.results[i] or {}
             out.append({"i": i, "name": e["name"], "group": e["group"], "logo": e["logo"], "tvg_id": e["tvg_id"],
                         "url": self.hide(e["url"]), **{k: (self.hide(str(v)) if k in ("url", "final_url") else v)
@@ -509,7 +513,7 @@ class Handler(BaseHTTPRequestHandler):
         if m and m.group(1) in JOBS:
             job = JOBS[m.group(1)]
             since = int(q.get("since", ["0"])[0])
-            done_rows = [r for r in job.rows(since) if r.get("status")]
+            done_rows = job.rows(since)
             return self._send({"total": len(job.entries), "done": job.done, "running": job.running,
                                "seconds": round((job.finished or time.time()) - (job.started or time.time()), 1),
                                "rows": done_rows})
@@ -543,11 +547,21 @@ class Handler(BaseHTTPRequestHandler):
         try:
             b = self._body()
             if self.path == "/api/m3u":
-                text = load_text(b.get("source", ""))
+                src = b.get("source", "").strip()
+                text = load_text(src)
                 header, entries = parse_m3u(text)
                 if not entries:
                     return self._send({"error": "No streams found in that playlist."})
-                return self._start(Job(entries, header), b, header)
+                skipped = cut = 0
+                if b.get("live_only"):
+                    live = [e for e in entries if not VOD.search(e["url"])]
+                    skipped, entries = len(entries) - len(live), live
+                if b.get("limit") and len(entries) > int(b["limit"]):
+                    entries, cut = entries[: int(b["limit"])], 1
+                if not entries:
+                    return self._send({"error": "No live streams found (only movies / series)."})
+                pw = urllib.parse.parse_qs(urllib.parse.urlparse(src).query).get("password", [""])[0] if src.startswith("http") else ""
+                return self._start(Job(entries, header, secret=pw), b, header, skipped=skipped, cut=cut)
             if self.path == "/api/xtream/info":
                 return self._send(xtream_info(b.get("server", ""), b.get("user", ""), b.get("pass", "")))
             if self.path == "/api/stalker/info":
@@ -561,158 +575,245 @@ class Handler(BaseHTTPRequestHandler):
             return self._send({"error": f"{type(e).__name__}: {e}"})
         self._send({"error": "not found"}, code=404)
 
-    def _start(self, job, b, header):
+    def _start(self, job, b, header, **extra):
         JOBS[job.id] = job
         job.start(int(b.get("workers", 20)), float(b.get("timeout", 10)))
         groups = {}
         for e in job.entries:
             groups[e["group"]] = groups.get(e["group"], 0) + 1
         return self._send({"job": job.id, "total": len(job.entries), "groups": len(groups),
-                           "epg": header.get("url-tvg") or header.get("x-tvg-url") or ""})
+                           "epg": header.get("url-tvg") or header.get("x-tvg-url") or "", **extra})
 
 
 PAGE = r"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>IPTV Checker</title>
 <style>
-:root{--bg:#0f1117;--card:#181b24;--line:#272b38;--text:#e6e8ef;--muted:#8b90a0;--accent:#4f8cff;
---ok:#2fbf71;--dead:#ef4b4b;--broken:#f08a24;--blocked:#c9a227;--unknown:#7c8296}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:14px/1.45 system-ui,Segoe UI,sans-serif}
-header{padding:16px 24px;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:16px}
-header h1{font-size:18px;margin:0}header span{color:var(--muted)}
-main{padding:20px 24px;max-width:1500px;margin:auto}
-.tabs{display:flex;gap:4px;margin-bottom:16px}.tabs button{background:none;border:1px solid var(--line);color:var(--muted);
-padding:8px 18px;border-radius:8px;cursor:pointer;font-size:14px}.tabs button.on{background:var(--accent);color:#fff;border-color:var(--accent)}
-.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin-bottom:16px}
-label{display:block;color:var(--muted);font-size:12px;margin:0 0 4px}
-input,textarea,select{width:100%;background:#0c0e14;color:var(--text);border:1px solid var(--line);border-radius:8px;padding:8px 10px;font:inherit}
-textarea{height:90px;resize:vertical;font-family:ui-monospace,Consolas,monospace;font-size:12px}
-.row{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));margin-bottom:12px}
-.btn{background:var(--accent);color:#fff;border:0;border-radius:8px;padding:9px 18px;cursor:pointer;font:inherit;font-weight:600}
-.btn.ghost{background:none;border:1px solid var(--line);color:var(--text);font-weight:400}.btn:disabled{opacity:.5;cursor:default}
-.actions{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
-.hint{color:var(--muted);font-size:12px}
-.err{color:var(--dead);margin-top:8px}
-.bar{height:8px;background:#0c0e14;border-radius:4px;overflow:hidden;margin:10px 0}.bar i{display:block;height:100%;background:var(--accent);width:0;transition:width .3s}
-.chips{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0}.chip{border:1px solid var(--line);border-radius:999px;padding:4px 12px;cursor:pointer;user-select:none}
-.chip.on{border-color:var(--accent);background:#1d2742}.chip b{margin-left:6px}
-.dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;vertical-align:middle}
-.ok{background:var(--ok)}.dead{background:var(--dead)}.broken{background:var(--broken)}.blocked{background:var(--blocked)}.unknown{background:var(--unknown)}
-.kv{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:4px 24px}.kv div{display:flex;justify-content:space-between;
-border-bottom:1px dashed var(--line);padding:4px 0;gap:12px}.kv span{color:var(--muted)}.kv b{font-weight:500;text-align:right;word-break:break-all}
-h3{margin:4px 0 10px;font-size:14px;color:var(--muted);font-weight:600;text-transform:uppercase;letter-spacing:.04em}
-table{width:100%;border-collapse:collapse;font-size:13px}th,td{text-align:left;padding:7px 8px;border-bottom:1px solid var(--line);vertical-align:top}
-th{color:var(--muted);font-weight:500;cursor:pointer;position:sticky;top:0;background:var(--card);white-space:nowrap}
-td.n{white-space:nowrap}td img{width:28px;height:28px;object-fit:contain;border-radius:4px;background:#0c0e14}
-.wrap{max-height:62vh;overflow:auto}.reason{color:var(--muted);font-size:12px}.url{color:var(--muted);font-size:11px;word-break:break-all}
-tr:hover td{background:#1c202b}.sum{font:15px/1.9 system-ui,Segoe UI,sans-serif;margin:0;white-space:pre-wrap}.copy{cursor:pointer;color:var(--accent)}
+:root{--bg:#f6f7f9;--surface:#fff;--sunk:#f0f2f5;--line:#e3e6ea;--text:#16191f;--muted:#69707d;--faint:#9aa1ad;
+--accent:#3b6cf6;--accent-soft:#e8eefe;--ok:#1f9d55;--blocked:#b7791f;--broken:#dd6b20;--dead:#e03e3e;--unknown:#8a91a0;
+--shadow:0 1px 2px rgba(16,24,40,.05),0 1px 3px rgba(16,24,40,.06);--r:14px}
+@media (prefers-color-scheme:dark){:root{--bg:#0d0f13;--surface:#15181e;--sunk:#0f1216;--line:#252a33;--text:#e8eaee;--muted:#9097a4;
+--faint:#5f6672;--accent:#6b93ff;--accent-soft:#1a2340;--shadow:none}}
+*{box-sizing:border-box}html,body{margin:0}body{background:var(--bg);color:var(--text);font:14px/1.5 "Segoe UI Variable","Segoe UI",system-ui,-apple-system,sans-serif;-webkit-font-smoothing:antialiased}
+button,input,select,textarea{font:inherit;color:inherit}
+.top{display:flex;align-items:center;gap:12px;padding:14px 28px;border-bottom:1px solid var(--line);background:var(--surface)}
+.mark{width:28px;height:28px;border-radius:8px;background:linear-gradient(135deg,var(--accent),#8b5cf6);display:grid;place-items:center;color:#fff;font-weight:700;font-size:13px}
+.top b{font-size:15px}.pill{margin-left:auto;display:flex;align-items:center;gap:6px;font-size:12px;color:var(--muted);background:var(--sunk);border:1px solid var(--line);padding:4px 10px;border-radius:999px}
+.pill i{width:7px;height:7px;border-radius:50%;background:var(--ok)}
+.wrap{max-width:1180px;margin:0 auto;padding:36px 24px 60px}
+.hero h1{font-size:26px;letter-spacing:-.02em;margin:0 0 6px}.hero p{margin:0 0 22px;color:var(--muted)}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow)}
+.input{padding:6px;display:flex;flex-direction:column}
+.field{position:relative}
+#src{width:100%;min-height:64px;max-height:220px;resize:vertical;border:0;outline:0;background:none;padding:14px 14px 10px;font-size:15px}
+#src::placeholder{color:var(--faint)}
+.bar{display:flex;align-items:center;gap:8px;padding:6px 8px 6px 12px;border-top:1px solid var(--line);flex-wrap:wrap}
+.detect{font-size:12px;color:var(--muted);display:flex;align-items:center;gap:6px}
+.tag{font-size:11px;font-weight:600;letter-spacing:.03em;text-transform:uppercase;padding:3px 8px;border-radius:6px;background:var(--sunk);color:var(--muted);border:1px solid var(--line)}
+.tag.on{background:var(--accent-soft);color:var(--accent);border-color:transparent}
+.grow{flex:1}
+.btn{border:0;border-radius:10px;padding:9px 16px;font-weight:600;cursor:pointer;background:var(--accent);color:#fff;display:inline-flex;align-items:center;gap:8px;white-space:nowrap}
+.btn:hover{filter:brightness(1.06)}.btn:disabled{opacity:.55;cursor:default}
+.btn.sec{background:var(--sunk);color:var(--text);border:1px solid var(--line);font-weight:500}
+.btn.link{background:none;color:var(--muted);padding:8px 10px;font-weight:500}.btn.link:hover{color:var(--text)}
+.extra{display:none;gap:10px;padding:0 8px 10px;grid-template-columns:repeat(auto-fit,minmax(180px,1fr))}.extra.show{display:grid}
+label{display:block;font-size:12px;color:var(--muted);margin:0 0 4px;font-weight:500}
+.in{width:100%;background:var(--sunk);border:1px solid var(--line);border-radius:9px;padding:8px 10px;outline:0}
+.in:focus{border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
+.check{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--text);margin-top:22px}
+.hints{display:flex;gap:18px;margin:14px 2px 0;color:var(--faint);font-size:12px;flex-wrap:wrap}.hints span b{color:var(--muted);font-weight:500}
+.drop{border:1.5px dashed var(--accent)!important}
+.status{display:none;align-items:center;gap:10px;margin:18px 2px 0;color:var(--muted)}.status.show{display:flex}
+.status.err{color:var(--dead)}.spin{width:16px;height:16px;border-radius:50%;border:2px solid var(--line);border-top-color:var(--accent);animation:s .8s linear infinite}
+.status.err .spin{display:none}@keyframes s{to{transform:rotate(360deg)}}
+section{margin-top:28px}.sh{display:flex;align-items:center;gap:10px;margin:0 2px 12px}.sh h2{font-size:15px;margin:0}.sh .grow+*{margin-left:auto}
+.sum{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:0;background:var(--surface);box-shadow:var(--shadow);border-radius:var(--r);overflow:hidden;border:1px solid var(--line)}
+.sum div{background:var(--surface);outline:1px solid var(--line);padding:14px 16px}.sum span{display:block;font-size:12px;color:var(--muted)}.sum b{font-size:16px;font-weight:600;word-break:break-word}
+.sum .em{font-size:15px;margin-right:6px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px}
+.kpi{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px;cursor:pointer;text-align:left;box-shadow:var(--shadow);transition:.15s}
+.kpi .l{font-size:12px;color:var(--muted);display:flex;align-items:center;gap:6px}.kpi .v{font-size:24px;font-weight:650;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.kpi.off{opacity:.45}.kpi:hover{border-color:var(--faint)}.kpi.info{cursor:default}
+.d{width:8px;height:8px;border-radius:50%;display:inline-block;flex:none}
+.ok{background:var(--ok)}.blocked{background:var(--blocked)}.broken{background:var(--broken)}.dead{background:var(--dead)}.unknown{background:var(--unknown)}
+.prog{height:6px;border-radius:3px;background:var(--sunk);overflow:hidden;display:flex;margin:14px 0 4px}.prog i{display:block;height:100%;transition:width .4s}
+.pmeta{display:flex;gap:12px;font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
+.tools{display:flex;gap:8px;padding:10px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.tools .in{width:auto}.tools .q{flex:1;min-width:200px}
+.menu{position:relative}.menu ul{display:none;position:absolute;right:0;top:calc(100% + 6px);list-style:none;margin:0;padding:6px;background:var(--surface);border:1px solid var(--line);border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.12);min-width:230px;z-index:5}
+.menu.open ul{display:block}.menu li{padding:8px 10px;border-radius:7px;cursor:pointer}.menu li:hover{background:var(--sunk)}.menu li small{display:block;color:var(--muted)}
+.tbl{max-height:64vh;overflow:auto}table{width:100%;border-collapse:collapse}
+th{position:sticky;top:0;background:var(--surface);font-size:12px;font-weight:500;color:var(--muted);text-align:left;padding:9px 12px;border-bottom:1px solid var(--line);cursor:pointer;white-space:nowrap;user-select:none}
+th.s::after{content:" ↓"}th.s.up::after{content:" ↑"}
+td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:middle}tr:last-child td{border-bottom:0}
+tbody tr{cursor:pointer}tbody tr:hover td{background:var(--sunk)}
+.ch{display:flex;align-items:center;gap:10px;min-width:220px}.logo{width:32px;height:32px;border-radius:7px;background:var(--sunk);flex:none;object-fit:contain;display:grid;place-items:center;font-size:12px;color:var(--faint);font-weight:600}
+.nm{font-weight:550}.sub{font-size:12px;color:var(--muted)}.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+.st{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:550;white-space:nowrap}
+.q-hd{font-size:11px;font-weight:700;padding:1px 5px;border-radius:4px;background:var(--accent-soft);color:var(--accent);margin-right:6px}
+.det td{background:var(--sunk);cursor:default}.det .kv{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:8px 24px;font-size:12px}
+.det .kv span{color:var(--muted);display:block}.det .kv b{font-weight:500;word-break:break-all}
+.empty{padding:40px;text-align:center;color:var(--muted)}
+.toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%) translateY(20px);background:var(--text);color:var(--bg);padding:8px 14px;border-radius:8px;font-size:13px;opacity:0;transition:.2s;pointer-events:none}
+.toast.show{opacity:1;transform:translateX(-50%)}
+[hidden]{display:none!important}
 </style></head><body>
-<header><h1>IPTV Checker</h1><span>Test M3U playlists and Xtream Codes accounts · runs on this PC only</span></header>
-<main>
-<div class="tabs"><button class="on" data-t="m3u">M3U playlist</button><button data-t="xt">Xtream Codes</button><button data-t="st">Stalker portal</button></div>
+<div class="top"><div class="mark">TV</div><b>IPTV Checker</b><div class="pill"><i></i>Runs locally · nothing leaves this PC</div></div>
+<div class="wrap">
+  <div class="hero"><h1>Check a playlist or IPTV account</h1><p>Paste anything: an M3U link, an Xtream <code>get.php</code> link, a Stalker portal, or the playlist text itself.</p></div>
 
-<section id="t-m3u" class="card">
-  <label>Playlist URL, or paste the playlist text</label>
-  <textarea id="src" placeholder="https://example.com/playlist.m3u   — or paste #EXTM3U ... here"></textarea>
-  <div class="row" style="margin-top:12px">
-    <div><label>…or open a file</label><input type="file" id="file" accept=".m3u,.m3u8,.txt"></div>
-    <div><label>Parallel checks</label><input id="w1" type="number" value="20" min="1" max="64"></div>
-    <div><label>Timeout per stream (s)</label><input id="to1" type="number" value="10" min="2" max="60"></div>
-  </div>
-  <div class="actions"><button class="btn" id="go1">Check playlist</button><span class="hint">Each stream is followed down to real video, so "ok" means it actually plays.</span></div>
-  <div class="err" id="e1"></div>
-</section>
-
-<section id="t-xt" class="card" hidden>
-  <div class="row">
-    <div style="grid-column:span 2"><label>Server (http://host:port) — or paste a full get.php link</label><input id="xs" placeholder="http://example.com:8080"></div>
-    <div><label>Username</label><input id="xu" autocomplete="off"></div>
-    <div><label>Password</label><input id="xp" type="password" autocomplete="off"></div>
-  </div>
-  <div class="actions"><button class="btn" id="xinfo">Check account</button><span class="hint">Your password stays on this PC and is hidden in results and exports.</span></div>
-  <div class="err" id="e2"></div>
-  <div id="xres" hidden style="margin-top:16px"><pre class="sum" id="xsum"></pre>
-    <div class="actions"><button class="btn ghost" id="xcopy">Copy</button></div></div>
-</section>
-
-<section id="t-st" class="card" hidden>
-  <div class="row">
-    <div style="grid-column:span 2"><label>Portal URL (e.g. http://host:port/c/)</label><input id="sp" placeholder="http://example.com:8080/c/"></div>
-    <div><label>MAC address</label><input id="sm" placeholder="00:1A:79:XX:XX:XX" autocomplete="off"></div>
-  </div>
-  <div class="actions"><button class="btn" id="sinfo">Check portal</button><span class="hint">Logs in like a MAG box with your MAC. The MAC stays on this PC and is hidden in results.</span></div>
-  <div class="err" id="e3"></div>
-  <div id="sres" hidden style="margin-top:16px"><pre class="sum" id="ssum"></pre>
-    <div class="actions"><button class="btn ghost" id="scopy">Copy</button></div></div>
-</section>
-
-<section id="res" class="card" hidden>
-  <div class="actions" style="justify-content:space-between">
-    <div><b id="prog">0 / 0</b> <span class="hint" id="meta"></span></div>
-    <div class="actions">
-      <button class="btn ghost" id="stop">Stop</button>
-      <button class="btn ghost" data-x="m3u&which=ok">Export working .m3u</button>
-      <button class="btn ghost" data-x="m3u&which=playable">Export working + blocked .m3u</button>
-      <button class="btn ghost" data-x="csv&which=all">Export all as CSV</button>
+  <div class="box input" id="box">
+    <div class="field"><textarea id="src" rows="2" placeholder="https://… or drop a .m3u file here" spellcheck="false"></textarea></div>
+    <div class="extra" id="x-xt">
+      <div><label>Server</label><input class="in" id="xs" placeholder="http://host:port"></div>
+      <div><label>Username</label><input class="in" id="xu" autocomplete="off"></div>
+      <div><label>Password</label><input class="in" id="xp" type="password" autocomplete="off"></div>
+    </div>
+    <div class="extra" id="x-st">
+      <div><label>MAC address</label><input class="in" id="sm" placeholder="00:1A:79:XX:XX:XX" autocomplete="off"></div>
+    </div>
+    <div class="extra" id="x-opt">
+      <div><label>Parallel checks</label><input class="in" id="w" type="number" value="20" min="1" max="64"></div>
+      <div><label>Timeout per stream (seconds)</label><input class="in" id="to" type="number" value="10" min="2" max="60"></div>
+      <div><label>Test at most</label><select class="in" id="lim"><option value="0">All streams</option><option value="100">First 100</option><option value="500">First 500</option><option value="2000">First 2,000</option></select></div>
+      <label class="check"><input type="checkbox" id="live" checked> Live TV only (skip movies &amp; series)</label>
+    </div>
+    <div class="bar">
+      <div class="detect"><span class="tag" data-k="m3u">M3U</span><span class="tag" data-k="xt">Xtream</span><span class="tag" data-k="st">Stalker</span><span id="dtxt"></span></div>
+      <div class="grow"></div>
+      <button class="btn link" id="optb">Options</button>
+      <label class="btn link" style="margin:0">Open file<input type="file" id="file" accept=".m3u,.m3u8,.txt" hidden></label>
+      <button class="btn sec" id="go2" hidden></button>
+      <button class="btn" id="go">Check</button>
     </div>
   </div>
-  <div class="bar"><i id="barf"></i></div>
-  <div class="chips" id="chips"></div>
-  <div class="row" style="grid-template-columns:2fr 1fr"><input id="q" placeholder="Filter by name, group, reason…"><select id="grp"><option value="">All groups</option></select></div>
-  <div class="wrap"><table><thead><tr>
-    <th data-k="status">Status</th><th></th><th data-k="name">Channel</th><th data-k="group">Group</th><th data-k="ms">Time</th>
-    <th data-k="resolution">Quality</th><th data-k="type">Type</th><th data-k="code">HTTP</th><th>Details</th>
-  </tr></thead><tbody id="tb"></tbody></table></div>
-</section>
-</main>
+  <div class="hints"><span><b>⌘/Ctrl + Enter</b> to run</span><span><b>Xtream links</b> show account info first. Streams are only tested if you ask</span><span><b>Passwords &amp; MACs</b> are masked in results and exports</span></div>
+  <div class="status" id="status"><div class="spin"></div><span id="stxt"></span><button class="btn link" id="stopb" hidden>Stop</button></div>
+
+  <section id="acc" hidden>
+    <div class="sh"><h2 id="acct">Account</h2><div class="grow"></div><button class="btn sec" id="copy">Copy summary</button></div>
+    <div class="sum" id="sum"></div>
+  </section>
+
+  <section id="res" hidden>
+    <div class="sh"><h2>Streams</h2><span class="sub" id="rmeta"></span></div>
+    <div class="kpis" id="kpis"></div>
+    <div class="prog" id="prog"></div>
+    <div class="pmeta" id="pmeta"></div>
+    <div class="box" style="margin-top:14px">
+      <div class="tools">
+        <input class="in q" id="q" placeholder="Search channel, group or reason">
+        <select class="in" id="grp"><option value="">All groups</option></select>
+        <div class="menu" id="exm"><button class="btn sec" id="exb">Export ▾</button><ul>
+          <li data-x="m3u&which=ok">Working streams<small>.m3u playlist, ready for your player</small></li>
+          <li data-x="m3u&which=playable">Working + blocked<small>.m3u, blocked may still play in apps</small></li>
+          <li data-x="csv&which=all">Full report<small>.csv with every detail</small></li></ul></div>
+      </div>
+      <div class="tbl"><table><thead><tr>
+        <th data-k="name">Channel</th><th data-k="status">Status</th><th data-k="h">Quality</th><th data-k="ms">Response</th><th data-k="type">Type</th>
+      </tr></thead><tbody id="tb"></tbody></table><div class="empty" id="empty" hidden>No streams match these filters.</div></div>
+    </div>
+  </section>
+</div>
+<div class="toast" id="toast"></div>
 <script>
-const $=s=>document.querySelector(s), esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const LABEL={ok:'Working',blocked:'Blocked (403)',broken:'No video',dead:'Dead',unknown:'Error / timeout'};
-let job=null, rows=[], shown=new Set(Object.keys(LABEL)), sortK='i', sortD=1, timer=null;
-document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.tabs button').forEach(x=>x.classList.toggle('on',x===b));
-  $('#t-m3u').hidden=b.dataset.t!=='m3u'; $('#t-xt').hidden=b.dataset.t!=='xt'; $('#t-st').hidden=b.dataset.t!=='st';});
-$('#file').onchange=e=>{const f=e.target.files[0]; if(f){const r=new FileReader(); r.onload=()=>$('#src').value=r.result; r.readAsText(f);}};
-async function post(u,b){const r=await fetch(u,{method:'POST',body:JSON.stringify(b)}); return r.json();}
-function begin(d,err){ if(d.error){err.textContent=d.error;return;} err.textContent=''; job=d.job; rows=[];
-  $('#res').hidden=false; $('#meta').textContent=`${d.groups??''} groups${d.epg?' · EPG: '+d.epg:''}`; poll(); }
-$('#go1').onclick=async()=>{const src=$('#src').value.trim(); if(!src){$('#e1').textContent='Paste a URL or playlist first.';return;}
-  $('#go1').disabled=true; $('#e1').textContent='Loading playlist…';
-  try{begin(await post('/api/m3u',{source:src,workers:+$('#w1').value,timeout:+$('#to1').value}),$('#e1'));}finally{$('#go1').disabled=false;}};
-const xcred=()=>({server:$('#xs').value,user:$('#xu').value,pass:$('#xp').value});
-$('#xs').onchange=()=>{try{const u=new URL($('#xs').value); const p=u.searchParams; if(p.get('username')){$('#xu').value=p.get('username'); $('#xp').value=p.get('password')||''; $('#xs').value=u.origin;}}catch(e){}};
-const kv=(el,o)=>{el.innerHTML=Object.entries(o).filter(([k,v])=>v!==''&&v!=null).map(([k,v])=>`<div><span>${esc(k)}</span><b>${esc(v)}</b></div>`).join('');};
-const sum=d=>d.summary.filter(r=>r[2]!==''&&r[2]!=null).map(([i,k,v])=>`${i} ${k}: ${v}`).join('\n');
-function info(btn,url,body,err,box,res,msg){btn.disabled=true; err.textContent=msg; res.hidden=true;
-  post(url,body).then(d=>{if(d.error){err.textContent=d.error;return;} err.textContent=''; box.textContent=sum(d); res.hidden=false;})
-  .catch(e=>err.textContent=String(e)).finally(()=>btn.disabled=false);}
-$('#xinfo').onclick=()=>info($('#xinfo'),'/api/xtream/info',xcred(),$('#e2'),$('#xsum'),$('#xres'),'Contacting server… (counting channels can take a minute)');
-const scred=()=>({portal:$('#sp').value,mac:$('#sm').value});
-$('#sinfo').onclick=()=>info($('#sinfo'),'/api/stalker/info',scred(),$('#e3'),$('#ssum'),$('#sres'),'Logging in to the portal…');
-$('#xcopy').onclick=()=>navigator.clipboard.writeText($('#xsum').textContent);
-$('#scopy').onclick=()=>navigator.clipboard.writeText($('#ssum').textContent);
-$('#stop').onclick=()=>job&&post('/api/stop',{job});
-document.querySelectorAll('[data-x]').forEach(b=>b.onclick=()=>job&&(location.href=`/api/export/${job}?fmt=${b.dataset.x}`));
-async function poll(){clearTimeout(timer); const d=await (await fetch(`/api/job/${job}?since=0`)).json();
-  rows=d.rows; $('#prog').textContent=`${d.done} / ${d.total} checked`+(d.running?'':' · done')+` · ${d.seconds}s`;
-  $('#barf').style.width=(100*d.done/Math.max(1,d.total))+'%'; render(); if(d.running) timer=setTimeout(poll,1000);}
-function render(){const c={}; rows.forEach(r=>c[r.status]=(c[r.status]||0)+1);
-  $('#chips').innerHTML=Object.keys(LABEL).map(s=>`<span class="chip ${shown.has(s)?'on':''}" data-s="${s}"><span class="dot ${s}"></span>${LABEL[s]}<b>${c[s]||0}</b></span>`).join('');
-  document.querySelectorAll('.chip').forEach(ch=>ch.onclick=()=>{const s=ch.dataset.s; shown.has(s)?shown.delete(s):shown.add(s); render();});
-  const gs=[...new Set(rows.map(r=>r.group))].sort(), cur=$('#grp').value;
-  if($('#grp').options.length!==gs.length+1) $('#grp').innerHTML='<option value="">All groups</option>'+gs.map(g=>`<option ${g===cur?'selected':''}>${esc(g)}</option>`).join('');
-  const q=$('#q').value.toLowerCase(), g=$('#grp').value;
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const ST={ok:'Working',blocked:'Blocked',broken:'No video',dead:'Dead',unknown:'Error'};
+const TIP={ok:'Video downloaded',blocked:'401/403 · may still play in an app',broken:'Manifest but no video',dead:'404 or host not found',unknown:'Timeout or server error'};
+let mode='m3u',job=null,rows=[],shown=new Set(Object.keys(ST)),sortK='i',sortD=1,timer=null,openRow=-1,since=0;
+const toast=m=>{const t=$('#toast');t.textContent=m;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),1600);};
+const status=(m,err)=>{const s=$('#status');s.classList.toggle('show',!!m);s.classList.toggle('err',!!err);$('#stxt').textContent=m||'';};
+async function post(u,b){const r=await fetch(u,{method:'POST',body:JSON.stringify(b)});return r.json();}
+
+/* ---------- smart detection ---------- */
+function detect(){const v=$('#src').value.trim();let m='m3u',note='';
+  try{if(/^https?:\/\//i.test(v)&&!v.includes('\n')){const u=new URL(v),p=u.searchParams;
+    if(p.get('username')&&p.get('password')||/player_api\.php/.test(u.pathname)){m='xt';$('#xs').value=u.origin;$('#xu').value=p.get('username')||$('#xu').value;$('#xp').value=p.get('password')||$('#xp').value;note='account link';}
+    else if(/\/c\/?$|portal\.php|stalker_portal|load\.php/.test(u.pathname)){m='st';note='needs a MAC address';}
+    else note='playlist link';}
+  else if(v.startsWith('#EXTM3U')) note=`pasted playlist · ${(v.match(/^#EXTINF/gm)||[]).length.toLocaleString()} entries`;}catch(e){}
+  mode=v?m:'m3u';$$('.tag').forEach(t=>t.classList.toggle('on',!!v&&t.dataset.k===mode));$('#dtxt').textContent=note;
+  $('#x-xt').classList.toggle('show',mode==='xt');$('#x-st').classList.toggle('show',mode==='st');
+  $('#go').textContent={m3u:'Check streams',xt:'Get account info',st:'Check portal'}[mode];
+  $('#go2').hidden=mode!=='xt';$('#go2').textContent='Test live streams';}
+$('#src').addEventListener('input',detect);
+$('#optb').onclick=()=>$('#x-opt').classList.toggle('show');
+const readFile=f=>{const r=new FileReader();r.onload=()=>{$('#src').value=r.result;detect();toast(`Loaded ${f.name}`);};r.readAsText(f);};
+$('#file').onchange=e=>e.target.files[0]&&readFile(e.target.files[0]);
+const box=$('#box');['dragover','dragenter'].forEach(ev=>box.addEventListener(ev,e=>{e.preventDefault();box.classList.add('drop');}));
+['dragleave','drop'].forEach(ev=>box.addEventListener(ev,()=>box.classList.remove('drop')));
+box.addEventListener('drop',e=>{e.preventDefault();const f=e.dataTransfer.files[0];f&&readFile(f);});
+document.addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&e.key==='Enter')$('#go').click();});
+
+/* ---------- actions ---------- */
+const opts=()=>({workers:+$('#w').value,timeout:+$('#to').value,limit:+$('#lim').value,live_only:$('#live').checked});
+function busy(b){$('#go').disabled=$('#go2').disabled=b;}
+$('#go').onclick=async()=>{const v=$('#src').value.trim();if(!v&&mode!=='xt'){status('Paste a link or a playlist first.',true);$('#src').focus();return;}
+  busy(true);$('#acc').hidden=true;$('#res').hidden=true;clearTimeout(timer);
+  try{
+    if(mode==='xt'){status('Contacting the server… counting channels can take up to a minute on big servers');
+      showAcc(await post('/api/xtream/info',{server:$('#xs').value,user:$('#xu').value,pass:$('#xp').value}),'Xtream account');}
+    else if(mode==='st'){if(!$('#sm').value.trim()){status('Enter the MAC address for this portal.',true);$('#sm').focus();return;}
+      status('Logging in to the portal…');showAcc(await post('/api/stalker/info',{portal:v,mac:$('#sm').value}),'Stalker portal');}
+    else{status('Downloading the playlist…');begin(await post('/api/m3u',{source:v,...opts()}));}
+  }catch(e){status('Could not reach the checker. Is the script still running?',true);}finally{busy(false);}};
+$('#go2').onclick=async()=>{busy(true);status('Downloading the channel list…');
+  const u=`${$('#xs').value.replace(/\/$/,'')}/get.php?username=${encodeURIComponent($('#xu').value)}&password=${encodeURIComponent($('#xp').value)}&type=m3u_plus&output=ts`;
+  const o=opts();if(!o.limit){o.limit=500;}
+  try{begin(await post('/api/m3u',{source:u,...o,live_only:true}));}finally{busy(false);}};
+function showAcc(d,title){if(d.error){status(d.error,true);return;}status('');
+  $('#acct').textContent=title;const list=d.summary.filter(r=>r[2]!==''&&r[2]!=null);
+  $('#sum').innerHTML=list.map(([i,k,v])=>`<div><span><span class="em">${i}</span>${esc(k)}</span><b>${esc(v)}</b></div>`).join('');
+  $('#copy').onclick=()=>{navigator.clipboard.writeText(list.map(([i,k,v])=>`${i} ${k}: ${v}`).join('\n'));toast('Summary copied');};
+  $('#acc').hidden=false;$('#acc').scrollIntoView({behavior:'smooth',block:'start'});}
+function begin(d){if(d.error){status(d.error,true);return;}
+  job=d.job;rows=[];since=0;openRow=-1;$('#res').hidden=false;$('#stopb').hidden=false;
+  $('#rmeta').textContent=[`${d.total.toLocaleString()} streams`,`${d.groups} group${d.groups===1?'':'s'}`,d.skipped?`${d.skipped.toLocaleString()} movies/series skipped`:'' ,d.cut?`limited to first ${d.total.toLocaleString()}`:''].filter(Boolean).join(' · ');
+  poll();}
+$('#stopb').onclick=()=>{job&&post('/api/stop',{job});toast('Stopping…');};
+async function poll(){clearTimeout(timer);const d=await(await fetch(`/api/job/${job}?since=${since}`)).json();
+  rows.push(...d.rows);since+=d.rows.length;
+  const pct=Math.round(100*d.done/Math.max(1,d.total));
+  status(d.running?`Checking streams · ${d.done.toLocaleString()} of ${d.total.toLocaleString()} (${pct}%)`:'');
+  $('#stopb').hidden=!d.running;
+  const c={};rows.forEach(r=>c[r.status]=(c[r.status]||0)+1);
+  $('#prog').innerHTML=Object.keys(ST).map(s=>`<i class="${s}" style="width:${100*(c[s]||0)/Math.max(1,d.total)}%"></i>`).join('');
+  const okms=rows.filter(r=>r.status==='ok'&&r.ms).map(r=>+r.ms).sort((a,b)=>a-b);
+  $('#pmeta').innerHTML=`<span>${d.done.toLocaleString()} / ${d.total.toLocaleString()} checked</span><span>${d.seconds}s</span>`+(okms.length?`<span>median response ${okms[okms.length>>1]} ms</span>`:'')+(d.running?'':'<span>✓ done</span>');
+  render(c);if(d.running)timer=setTimeout(poll,1000);}
+
+/* ---------- table ---------- */
+const height=r=>parseInt(r.resolution)||0;
+function render(c){c=c||rows.reduce((a,r)=>(a[r.status]=(a[r.status]||0)+1,a),{});
+  const hd=rows.filter(r=>r.status==='ok'&&height(r)>=720).length;
+  $('#kpis').innerHTML=Object.keys(ST).map(s=>`<button class="kpi ${shown.has(s)?'':'off'}" data-s="${s}" title="${TIP[s]}"><div class="l"><span class="d ${s}"></span>${ST[s]}</div><div class="v">${(c[s]||0).toLocaleString()}</div></button>`).join('')
+    +`<div class="kpi info"><div class="l">HD working (720p+)</div><div class="v">${hd.toLocaleString()}</div></div>`;
+  $$('.kpi[data-s]').forEach(k=>k.onclick=()=>{const s=k.dataset.s;
+    if(shown.size===5){shown=new Set([s]);}else if(shown.has(s)&&shown.size===1){shown=new Set(Object.keys(ST));}else{shown.has(s)?shown.delete(s):shown.add(s);}render();});
+  const gs=[...new Set(rows.map(r=>r.group).filter(Boolean))].sort(),cur=$('#grp').value;
+  if($('#grp').options.length!==gs.length+1)$('#grp').innerHTML='<option value="">All groups</option>'+gs.map(g=>`<option ${g===cur?'selected':''}>${esc(g)}</option>`).join('');
+  const q=$('#q').value.toLowerCase(),g=$('#grp').value;
   let list=rows.filter(r=>shown.has(r.status)&&(!g||r.group===g)&&(!q||(r.name+' '+r.group+' '+r.reason).toLowerCase().includes(q)));
-  const num=k=>['ms','code','i'].includes(k); list.sort((a,b)=>{const x=a[sortK],y=b[sortK]; return (num(sortK)?((+x||1e9)-(+y||1e9)):String(x).localeCompare(String(y)))*sortD;});
-  $('#tb').innerHTML=list.slice(0,3000).map(r=>`<tr><td class="n"><span class="dot ${r.status}"></span>${LABEL[r.status]}</td>
-    <td>${r.logo?`<img loading="lazy" src="${esc(r.logo)}" onerror="this.remove()">`:''}</td>
-    <td><b>${esc(r.name)}</b><div class="url copy" title="Click to copy" data-u="${esc(r.url)}">${esc(r.url)}</div></td>
-    <td>${esc(r.group)}</td><td class="n">${r.ms!==''?esc(r.ms)+' ms':''}</td>
-    <td>${esc(r.resolution)}${r.bitrate?'<div class="reason">'+esc(r.bitrate)+(r.fps?' · '+esc(r.fps)+' fps':'')+'</div>':''}</td>
-    <td>${esc(r.type)}${r.variants?'<div class="reason">'+r.variants+' variants</div>':''}</td><td>${esc(r.code)}</td>
-    <td><div class="reason">${esc(r.reason)}</div>${r.codecs?'<div class="reason">'+esc(r.codecs)+'</div>':''}${r.server?'<div class="reason">server: '+esc(r.server)+'</div>':''}${r.final_url?'<div class="url">→ '+esc(r.final_url)+'</div>':''}</td></tr>`).join('');
-  document.querySelectorAll('.copy').forEach(el=>el.onclick=()=>navigator.clipboard.writeText(el.dataset.u));}
-$('#q').oninput=render; $('#grp').onchange=render;
-document.querySelectorAll('th[data-k]').forEach(th=>th.onclick=()=>{const k=th.dataset.k; sortD=sortK===k?-sortD:1; sortK=k; render();});
+  const key=r=>sortK==='h'?height(r):r[sortK];const num=['ms','i','h'].includes(sortK);
+  list.sort((a,b)=>{const x=key(a),y=key(b);return(num?((+x||(sortK==='h'?0:1e9))-(+y||(sortK==='h'?0:1e9))):String(x).localeCompare(String(y)))*sortD;});
+  $$('th').forEach(th=>{th.classList.toggle('s',th.dataset.k===sortK);th.classList.toggle('up',sortD<0);});
+  $('#empty').hidden=list.length>0;
+  $('#tb').innerHTML=list.slice(0,2000).map(r=>{const h=height(r);return `<tr data-i="${r.i}">
+    <td><div class="ch">${r.logo?`<img class="logo" loading="lazy" src="${esc(r.logo)}" onerror="this.outerHTML='<div class=logo>${esc((r.name||'?')[0])}</div>'">`:`<div class="logo">${esc((r.name||'?')[0])}</div>`}
+      <div><div class="nm">${esc(r.name)}</div><div class="sub">${esc(r.group)}</div></div></div></td>
+    <td><span class="st"><span class="d ${r.status}"></span>${ST[r.status]}</span><div class="sub">${esc(r.reason)}</div></td>
+    <td class="num">${h>=720?'<span class="q-hd">HD</span>':''}${esc((r.resolution||'').split(' / ')[0])}<div class="sub">${esc(r.bitrate)}</div></td>
+    <td class="num">${r.ms!==''&&r.ms!=null?esc(r.ms)+' ms':'–'}</td><td>${esc(r.type)||'–'}</td></tr>`+(openRow===r.i?detail(r):'');}).join('');
+  $$('#tb tr[data-i]').forEach(tr=>tr.onclick=()=>{openRow=openRow===+tr.dataset.i?-1:+tr.dataset.i;render();});}
+function detail(r){const f=[['Stream URL',r.url],['Redirects to',r.final_url],['HTTP code',r.code],['All resolutions',r.resolution],['Variants',r.variants],['Codecs',r.codecs],['Frame rate',r.fps&&r.fps+' fps'],['Server',r.server],['First segment',r.segment],['EPG id',r.tvg_id]].filter(x=>x[1]!==''&&x[1]!=null);
+  return `<tr class="det"><td colspan="5"><div class="kv">${f.map(([k,v])=>`<div><span>${k}</span><b>${esc(v)}</b></div>`).join('')}</div>
+    <div style="margin-top:10px"><button class="btn sec" onclick="event.stopPropagation();navigator.clipboard.writeText(${esc(JSON.stringify(r.url))});toast('URL copied')">Copy URL</button></div></td></tr>`;}
+$('#q').oninput=()=>render();$('#grp').onchange=()=>render();
+$$('th[data-k]').forEach(th=>th.onclick=()=>{const k=th.dataset.k;sortD=sortK===k?-sortD:(k==='h'?-1:1);sortK=k;render();});
+$('#exb').onclick=e=>{e.stopPropagation();$('#exm').classList.toggle('open');};document.addEventListener('click',()=>$('#exm').classList.remove('open'));
+$$('[data-x]').forEach(li=>li.onclick=()=>job&&(location.href=`/api/export/${job}?fmt=${li.dataset.x}`));
+detect();
 </script></body></html>"""
 
 
@@ -721,7 +822,12 @@ def main():
     ap.add_argument("--port", type=int, default=8765)
     ap.add_argument("--no-browser", action="store_true")
     a = ap.parse_args()
-    server = ThreadingHTTPServer(("127.0.0.1", a.port), Handler)
+    ThreadingHTTPServer.allow_reuse_address = False      # on Windows reuse would let two copies share the port
+    try:
+        server = ThreadingHTTPServer(("127.0.0.1", a.port), Handler)
+    except OSError:
+        sys.exit(f"Port {a.port} is busy - the checker may already be running (open http://127.0.0.1:{a.port}) "
+                 f"or start it with --port {a.port + 1}")
     url = f"http://127.0.0.1:{a.port}"
     print(f"IPTV Checker running at {url}  (Ctrl+C to stop)")
     if not a.no_browser:
