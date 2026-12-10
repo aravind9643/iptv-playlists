@@ -1,77 +1,127 @@
 # Changes since the previous build
 
-1555 channels now · **36 added** · **33 removed**
+1516 channels now · **40 added** · **79 removed**
 
 ## Added
-- Adhyatm TV
-- Asian News
-- BCN Channel
-- Bhakthi Siri TV
-- Bharat AtoZ
-- CBC News
-- City Channel Kasargod
-- Cold Case Files
-- ENT Family
-- FilmRise True Crime
-- Horror by ALTER
-- Hosanna TV Hindi
-- Hyder TV
-- JRP TV HD
-- Jayam TV Sivakasi
-- KC Music
-- KTV Hollywood
-- Kasaragod Vision
-- Laxmi TV Gujarati
-- Metro TV Telugu
-- Movies Now HD
-- Mr. Beast
-- Nascar
-- News 21
-- News 24
-- OuterSphere by Lionsgate
-- Prajavani TV
-- Prime TV
-- Sadvidya TV
-- TV45
-- TVi HD
-- TamilVision-TV
-- The Jack Hanna Channel
-- Thendral TV
-- Tunes 6
-- Veerali TV
-
-## Removed
 - ABC News (India)
+- AJ Net News
 - Aadhavan TV
-- Aalo TV Bangla
+- Amma Vision
 - Anand TV (India)
 - Archana TV
-- Bhakti Play
-- CNN-News18
 - CTV (India)
+- Chintpurni Live
+- Dukhnivaran Patiala Live
 - Ekamra Baiscope
-- Firstpost
 - Gujarat First News
-- Jayam TV Trichy
+- Jayam TV Karur
 - K Music Telugu
+- KNR Channel
 - KTV Comedy
 - KTV News
+- Kabaddi 24x7
 - Karnataka News Beat
-- Laughter Shots
-- Lionsgate Network
 - Live Times
-- NH Namo
-- Nam City TV
+- MDN TV
+- N Vision
+- Nachiyaa TV
 - Namdhari TV
+- Nanaksar Live
 - Nick Jr.
+- Periyar Vision
 - Powervision TV
-- Roja Movies
-- Roja TV
+- Powran TV
+- Raga TV
+- Ragni
+- SSLC Banjara Dolu
+- SSLC Cinemalu
+- SSLC Kathalu
+- SSLC Music
 - Shalwin TV HD
 - Swatantra TV
-- TV7 National
-- Travelxp HD
+- Tamil Oli TV
 - Upohar Bangla
 - Vajram TV
 - Zodiak TV
+
+## Removed
+- 2 Telugu
+- ACN Cinema HD
+- ANB News
+- Aadvik TV
+- Aaron TV
+- Abnaz TV
+- Adhiyaman TV
+- Amma Channel
+- Anand Wari TV
+- Andy Haryana
+- Asoka TV
+- BVG
+- Bangla Plus HD
+- Bhagyam TV
+- Bharat Samachar
+- Bollywood Movies
+- C-10
+- DD Saptagiri
+- Drisya News Pala
+- FGN Channel
+- Food & Health
+- Fort Channels
+- Gee TV
+- Goldmines Bollywood
+- Gujarat First
+- Hyder TV
+- IBC Bakthi
+- IN 24 News
+- Idhayam TV
+- India Talkies
+- Ishwar Bhakti TV
+- JRP TV HD
+- Jayam TV Sivakasi
+- Jith TV
+- Jogulamba TV
+- KM Television
+- KRS TV
+- Kairali Arabia
+- Kalki Channel
+- Kasaragod Vision
+- Kerala Today
+- Kittu TV
+- Lokmat Bharat
+- Maniway TV
+- Matha TV
+- Mathan TV
+- Media Vision TV
+- Middle East
+- Nambikkai TV
+- Nation News
+- Nijam TV
+- PMC Telugu
+- Pratham News
+- Raatdin Bangla
+- Rana Cable Movie
+- S9 News Guntur
+- Sadhna Plus News
+- Sahana News
+- Sai Leela TV
+- Sandesh News
+- Santhiya TV Kumbakonam
+- Santvani Channel
+- Siri Kannada
+- Smart Sri TV
+- Soham TV
+- Swastik TV
+- TCN Trikaripur
+- TG5 News Telugu
+- TNP News
+- Tamil Janam
+- Thanthi TV
+- The Bonus
+- The Voice TV
+- Tunes 6
+- V Tamil HD
+- Valam TV Dayro
+- Veerali TV
+- Vision (India)
+- WE Baduga TV
 
