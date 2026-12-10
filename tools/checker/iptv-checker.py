@@ -326,14 +326,18 @@ class Stalker:
         p = re.sub(r"/c$", "", p)
         self.root = re.sub(r"/(stalker_portal/server/load|server/load|portal)\.php.*$", "", p)
         self.timeout, self.token, self.api = timeout, "", None
+        answered = False
         for path in ("/portal.php", "/server/load.php", "/stalker_portal/server/load.php"):
             try:
                 js = self._call({"type": "stb", "action": "handshake", "token": "", "prehash": "0"}, self.root + path)
+                answered = answered or js is not None
                 if isinstance(js, dict) and js.get("token"):
                     self.api, self.token = self.root + path, js["token"]
                     break
             except Exception:
                 continue
+        if not self.api and answered:
+            raise RuntimeError("The portal refused this MAC address (not registered, expired or blocked)")
         if not self.api:
             raise RuntimeError("No Stalker portal answered at that address (tried portal.php and load.php)")
         self.profile = self._call({"type": "stb", "action": "get_profile", "hd": "1", "num_banks": "2",
@@ -508,6 +512,32 @@ def detect(line):
     return {"kind": "m3u", "url": url}
 
 
+def expand_lines(text):
+    """One entry per thing to check. MAC addresses on their own lines belong to the portal URL above them,
+    so  'http://host/c/' + three MAC lines  becomes three portal checks. Several MACs on one line work too."""
+    out, portal, waiting = [], None, False
+    for raw in text.splitlines():
+        line = raw.strip()
+        if not line or line.startswith("#"):
+            continue
+        url = re.search(r"https?://\S+", line)
+        macs = MAC_RE.findall(line)
+        if url:
+            if waiting:                       # previous portal had no MAC lines after it - check it as it is
+                out.append(portal)
+            if macs or detect(line)["kind"] != "stalker":
+                out += [f"{url.group(0)} {m}" for m in macs] if macs else [line]
+                portal, waiting = url.group(0) if macs else None, False
+            else:
+                portal, waiting = url.group(0), True
+        elif macs and portal:
+            out += [f"{portal} {m}" for m in macs]
+            waiting = False
+    if waiting:
+        out.append(portal)
+    return out
+
+
 def mask(text, *secrets):
     for s in secrets:
         if s:
@@ -518,7 +548,9 @@ def mask(text, *secrets):
 def check_link(line, sample=10, timeout=10):
     """Everything worth knowing about one link, without testing every channel."""
     d = detect(line)
-    out = {"kind": d["kind"], "url": mask(d["url"], d.get("pass"), d.get("mac")), "line": line.strip()}
+    out = {"kind": d["kind"], "url": mask(d["url"], d.get("pass")), "line": line.strip()}
+    if d.get("mac"):
+        out["url"] += "  ·  MAC " + d["mac"].upper()
     t0 = time.time()
     if d["kind"] == "xtream":
         info = xtream_info(d["url"], d["user"], d["pass"])
@@ -678,13 +710,13 @@ class Handler(BaseHTTPRequestHandler):
             if self.path == "/api/stalker/info":
                 return self._send(stalker_info(b.get("portal", ""), b.get("mac", "")))
             if self.path == "/api/detect":
-                lines = [l for l in b.get("text", "").splitlines() if re.search(r"https?://", l)]
+                lines = expand_lines(b.get("text", ""))
                 if b.get("text", "").lstrip().startswith("#EXTM3U") or not lines:
                     return self._send({"kind": "text" if b.get("text", "").strip() else "", "links": []})
                 return self._send({"kind": "many" if len(lines) > 1 else detect(lines[0])["kind"],
                                    "links": [dict(detect(l), line=l.strip()) for l in lines]})
             if self.path == "/api/batch":
-                lines = [l.strip() for l in b.get("text", "").splitlines() if re.search(r"https?://", l)]
+                lines = expand_lines(b.get("text", ""))
                 if not lines:
                     return self._send({"error": "No links found."})
                 job = Batch(lines[:200])
@@ -794,7 +826,7 @@ tbody tr{cursor:pointer}tbody tr:hover td{background:var(--sunk)}
   <div class="hero"><h1>Check a playlist or IPTV account</h1><p>Paste anything: an M3U link, an Xtream <code>get.php</code> link, a Stalker portal, or the playlist text itself.</p></div>
 
   <div class="box input" id="box">
-    <div class="field"><textarea id="src" rows="2" placeholder="Paste one or more links, one per line (M3U, Xtream get.php, Stalker portal + MAC), or playlist text. Or drop a .m3u file." spellcheck="false"></textarea></div>
+    <div class="field"><textarea id="src" rows="2" placeholder="Paste one or more links, one per line: M3U, Xtream get.php, or a Stalker portal with its MAC addresses on the lines below it. Or paste playlist text, or drop a .m3u file." spellcheck="false"></textarea></div>
     <div class="extra" id="x-xt">
       <div><label>Server</label><input class="in" id="xs" placeholder="http://host:port"></div>
       <div><label>Username</label><input class="in" id="xu" autocomplete="off"></div>
@@ -890,7 +922,7 @@ async function runBatch(){$('#batch').hidden=false;$('#cards').innerHTML='';stat
 function cardText(r){return [`${KNAME[r.kind]||''} · ${r.url}`,...(r.error?['❌ '+r.error]:(r.summary||[]).filter(x=>x[2]!==''&&x[2]!=null).map(([i,k,v])=>`${i} ${k}: ${v}`))].join('\n');}
 function drawCards(r){const res=r.results;const ok=res.filter(x=>x&&x.ok).length,bad=res.filter(x=>x&&!x.ok).length;
   $('#bmeta').textContent=`${ok} working · ${bad} not working`+(r.done<r.total?` · ${r.total-r.done} checking`:'');
-  $('#cards').innerHTML=res.map((x,i)=>{const l=links[i]||{};if(!x)return `<div class="card"><div class="ch2"><span class="tag on">${KNAME[l.kind]||'Link'}</span><div class="spin"></div></div><div class="u">${esc((l.line||'').replace(l.pass||'\u0000','***').replace(l.mac||'\u0000','***'))}</div></div>`;
+  $('#cards').innerHTML=res.map((x,i)=>{const l=links[i]||{};if(!x)return `<div class="card"><div class="ch2"><span class="tag on">${KNAME[l.kind]||'Link'}</span><div class="spin"></div></div><div class="u">${esc((l.line||'').replace(l.pass||'\u0000','***'))}</div></div>`;
     const rows=(x.summary||[]).filter(s=>s[2]!==''&&s[2]!=null);
     return `<div class="card ${x.ok?'good':'bad'}"><div class="ch2"><span class="tag on">${KNAME[x.kind]||'?'}</span>${x.kind_note?`<span class="tag">${esc(x.kind_note)}</span>`:''}<span class="st"><span class="d ${x.ok?'ok':'dead'}"></span>${x.ok?'Working':'Not working'}</span><span class="grow"></span><span class="sub">${x.seconds??''}s</span></div>
       <div class="u">${esc(x.url)}</div>
