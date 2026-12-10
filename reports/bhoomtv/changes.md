@@ -1,78 +1,102 @@
 # Changes since the previous build
 
-1532 channels now · **35 added** · **35 removed**
+1512 channels now · **37 added** · **57 removed**
 
 ## Added
-- ABC News (India)
-- Aalo TV Bangla
-- Adhyatm TV
-- Anand TV (United Kingdom)
-- BCN Channel
-- Bhagyam TV
-- Bhakti Play
-- Devi TV
-- Ekamra Paramatma
-- Eye Tamil
-- Fort Channels
-- Gangaur TV
-- HBO
-- Hosanna TV Hindi
-- Kalki Channel
-- Karnataka News Beat
-- MTV Chennai
-- Nambikkai TV
-- Network 10
-- New Vision Mundakayam
-- News 24
-- News Adda Telugu
-- Northeast Live
-- Prime TV
-- Raagam TV
-- SS TV
-- SSLC Cinemalu
-- SSLC Kathalu
-- SV News Telugu
-- South Vision
-- Super Toons TV
-- TV7 National
-- TamilVision-TV
-- The Bonus
-- Upohar Bangla
-
-## Removed
+- 9 Plus News
 - Aadhavan TV
-- Aaj Ki khabar
 - B Prime Bangla
-- CTV (India)
+- Bathukamma TV
 - Cnews Bharat
 - Devi Kathalu
+- Drisya TV
 - Eagle TV
 - Ekamra Bharat
-- JRP TV HD
+- Gujarat First News
+- Jayam TV Namakkal
 - Jith TV
+- KC Music
 - KTV Bhakthi
 - KTV Bollywood
+- KTV Comedy
 - KTV New Movies
-- Kantipur TV
-- King TV
 - Lokmat Bharat
 - Mango (India)
 - Matha TV
-- Mathi TV
 - Media9
+- Metro TV Telugu
 - Mh 1 Prime
+- Mullai TV
+- N Vision
 - News 21
 - Powervision TV
-- Powran TV
 - Prime Asia HD
 - Raj News Malayalam
 - SNE Music Beats
-- Sadhna News Madhya Pradesh/Chhattisgarh
 - Sai Leela TV
 - Sky Plus TV
 - Sudarshan News
 - TV7 Bharat
 - Tunes 6
 - VV Movies
-- Vistaar News
+- Vinayaga TV
+
+## Removed
+- 2 Telugu
+- ATN TV
+- AVN TV Telugu
+- Aaron TV
+- Asian News
+- BCN Channel
+- BSC Old
+- BSTV (India)
+- Bangla Plus HD
+- Bhakti Play
+- Bhakti Sagar
+- C-10
+- Ekamra Baiscope
+- Ekamra Jatra
+- Ekamra Paramatma
+- First India News
+- Fort Channels
+- Gee TV
+- Gopuram TV
+- Har Khabar
+- KC TV Coimbatore
+- MH One Dil Se
+- MH One Movies
+- MH One Shraddha
+- Maha Movie
+- Media Plus
+- Mh 1 News
+- Mojo TV
+- Moon TV HD
+- Nagara TV
+- News 24 MP & Chhattisgarh
+- News Marathi 24×7
+- Northeast Live
+- PTC News
+- Peace of Mind TV
+- Periyar Vision
+- Prameya News7
+- Pudhari News
+- Puthiya Thalaimurai Express
+- Raagam TV
+- Rang Rangoli TV
+- Right TV
+- Sandesh News
+- Santhiya TV Kumbakonam
+- Sarvik TV
+- Sathiyam TV
+- Sindhura News
+- Spice TV
+- Subhavaartha TV
+- Super Toons TV
+- Thanthi One
+- Thendral TV
+- Upohar Bangla
+- Vajra TV
+- Vajram TV
+- Veduka HD Channel
+- Vissa TV
 
