@@ -1,97 +1,70 @@
 # Changes since the previous build
 
-1512 channels now · **37 added** · **57 removed**
+1534 channels now · **70 added** · **48 removed**
 
 ## Added
-- 9 Plus News
-- Aadhavan TV
-- B Prime Bangla
-- Bathukamma TV
-- Cnews Bharat
-- Devi Kathalu
-- Drisya TV
-- Eagle TV
-- Ekamra Bharat
-- Gujarat First News
-- Jayam TV Namakkal
-- Jith TV
-- KC Music
-- KTV Bhakthi
-- KTV Bollywood
-- KTV Comedy
-- KTV New Movies
-- Lokmat Bharat
-- Mango (India)
-- Matha TV
-- Media9
-- Metro TV Telugu
-- Mh 1 Prime
-- Mullai TV
-- N Vision
-- News 21
-- Powervision TV
-- Prime Asia HD
-- Raj News Malayalam
-- SNE Music Beats
-- Sai Leela TV
-- Sky Plus TV
-- Sudarshan News
-- TV7 Bharat
-- Tunes 6
-- VV Movies
-- Vinayaga TV
-
-## Removed
 - 2 Telugu
+- ACN Cinema HD
 - ATN TV
 - AVN TV Telugu
+- Aaj Ki khabar
 - Aaron TV
+- Amma Channel
 - Asian News
 - BCN Channel
-- BSC Old
 - BSTV (India)
 - Bangla Plus HD
-- Bhakti Play
-- Bhakti Sagar
+- Bhakthi Siri TV
 - C-10
+- CTV (India)
+- Durai Melodies
 - Ekamra Baiscope
 - Ekamra Jatra
 - Ekamra Paramatma
 - First India News
 - Fort Channels
-- Gee TV
+- GlobeON TV
 - Gopuram TV
 - Har Khabar
+- Idhayam TV
+- JRP TV HD
 - KC TV Coimbatore
+- KM Television
+- Kittu TV
 - MH One Dil Se
 - MH One Movies
 - MH One Shraddha
+- Madurai Arasi TV
 - Maha Movie
-- Media Plus
+- Maniway TV
+- Mathi TV
+- Media Vision TV
 - Mh 1 News
 - Mojo TV
 - Moon TV HD
-- Nagara TV
+- Nation News
 - News 24 MP & Chhattisgarh
 - News Marathi 24×7
-- Northeast Live
 - PTC News
 - Peace of Mind TV
-- Periyar Vision
 - Prameya News7
 - Pudhari News
 - Puthiya Thalaimurai Express
-- Raagam TV
+- Raatdin Bangla
 - Rang Rangoli TV
 - Right TV
+- Sadhna News Madhya Pradesh/Chhattisgarh
+- Sailam TV
 - Sandesh News
 - Santhiya TV Kumbakonam
 - Sarvik TV
 - Sathiyam TV
+- Shalwin TV HD
 - Sindhura News
 - Spice TV
 - Subhavaartha TV
 - Super Toons TV
+- Tamil Janam
 - Thanthi One
 - Thendral TV
 - Upohar Bangla
@@ -99,4 +72,55 @@
 - Vajram TV
 - Veduka HD Channel
 - Vissa TV
+- Vistaar News
+
+## Removed
+- ABC News (India)
+- Aalo TV Bangla
+- Amogha TV
+- Anjali TV
+- B Prime Bangla
+- BCT Music
+- BHI Channel
+- CTN
+- Cnews Bharat
+- ENT Channel
+- Eagle TV
+- Emperor TV
+- Free Movies Plus
+- Gee TV Music
+- Gujarat First
+- Hosanna TV Hindi
+- Idhayam Kids
+- Jayam TV Karur
+- Jayam TV Namakkal
+- Jogulamba TV
+- KC Music
+- KNR Channel
+- KRS TV
+- KTV Bhakthi
+- KTV Bollywood
+- KTV Hollywood
+- KTV Music
+- Kadamba TV
+- Mathan TV
+- Mullai TV
+- Music Beats Kannada
+- N Vision
+- NTC TV
+- Nam City TV
+- Namma Bengaluru
+- National Geographic
+- News Adda Telugu
+- Prime News
+- Prime TV
+- Punjabi Shorts
+- Pure Punjabi HD
+- SRK TV
+- SV News Telugu
+- Sankara TV
+- Smart Sri TV
+- Star Media
+- The Voice TV
+- Tunes 6
 
