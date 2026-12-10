@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en" data-theme="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>IPTV Checker</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%235b7cfa'/><path d='M9 11h14v10H9z' fill='none' stroke='white' stroke-width='2.2'/><path d='M13 25h6' stroke='white' stroke-width='2.2'/></svg>">
+<link rel="stylesheet" href="/app.css?v=12">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <div class="logo-mark"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="12" rx="2.5"/><path d="M8 21h8M12 17v4"/></svg></div>
+    <div><b>IPTV Checker</b><small>Playlists · Xtream · Stalker</small></div>
+  </div>
+  <div class="top-r">
+    <span class="local"><i></i>Runs locally — nothing leaves this PC</span>
+    <button class="btn sec" id="histb" title="History (H)"><svg viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5M12 7v5l3 2"/></svg>History</button>
+    <button class="icon-btn" id="theme" title="Theme (T)"><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9z"/></svg></button>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="composer card" id="box">
+    <div class="composer-head">
+      <h1>What do you want to check?</h1>
+      <p>Paste an M3U link, an Xtream <code>get.php</code> link, a Stalker portal with MAC addresses, raw playlist text — or many of them, one per line.</p>
+    </div>
+    <div class="field">
+      <textarea id="src" rows="3" spellcheck="false" placeholder="http://example.com/get.php?username=…&amp;password=…&#10;http://portal.example.com/c/&#10;00:1A:79:12:34:56"></textarea>
+      <div class="dropzone">Drop your .m3u file</div>
+    </div>
+
+    <div class="detected" id="detected" hidden></div>
+
+    <div class="extra" id="x-xt" hidden>
+      <div><label for="xs">Server</label><input class="in" id="xs" placeholder="http://host:port"></div>
+      <div><label for="xu">Username</label><input class="in" id="xu" autocomplete="off"></div>
+      <div><label for="xp">Password</label><div class="pw"><input class="in" id="xp" type="password" autocomplete="off"><button class="eye" id="eye" type="button" title="Show">👁</button></div></div>
+    </div>
+    <div class="extra" id="x-st" hidden>
+      <div><label for="sm">MAC address</label><input class="in mono" id="sm" placeholder="00:1A:79:XX:XX:XX" autocomplete="off"></div>
+    </div>
+
+    <div class="opts" id="x-opt" hidden>
+      <div><label for="w">Parallel checks <output id="wv">20</output></label><input type="range" id="w" min="1" max="64" value="20"></div>
+      <div><label for="to">Timeout per stream <output id="tov">10s</output></label><input type="range" id="to" min="2" max="60" value="10"></div>
+      <div><label for="lim">Test at most</label>
+        <div class="seg" id="lim"><button data-v="0" class="on">All</button><button data-v="100">100</button><button data-v="500">500</button><button data-v="2000">2k</button></div></div>
+      <div><label>Content</label><label class="switch"><input type="checkbox" id="live" checked><span></span>Live TV only</label></div>
+    </div>
+
+    <div class="bar">
+      <div class="kinds" id="kinds">
+        <span class="kind" data-k="m3u">M3U</span><span class="kind" data-k="xt">Xtream</span><span class="kind" data-k="st">Stalker</span>
+        <span class="dtxt" id="dtxt">Waiting for input</span>
+      </div>
+      <div class="bar-r">
+        <button class="btn ghost" id="optb" title="Options (O)"><svg viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg>Options</button>
+        <label class="btn ghost"><svg viewBox="0 0 24 24"><path d="M12 15V4M7 9l5-5 5 5M5 20h14"/></svg>Open file<input type="file" id="file" accept=".m3u,.m3u8,.txt" hidden></label>
+        <button class="btn sec" id="go2" hidden>Test live streams</button>
+        <button class="btn primary" id="go"><span id="golbl">Check</span><kbd>Ctrl ↵</kbd></button>
+      </div>
+    </div>
+  </section>
+
+  <div class="hnote" id="hnote" hidden></div>
+  <div class="status" id="status" hidden>
+    <div class="spin"></div><span id="stxt"></span><button class="btn ghost sm" id="stopb" hidden>Stop</button>
+  </div>
+
+  <section class="empty-state" id="welcome">
+    <div class="tile"><span>📋</span><b>M3U playlists</b><p>Every stream tested for status, latency, resolution, bitrate and codecs. Export the working ones.</p></div>
+    <div class="tile"><span>🔑</span><b>Xtream accounts</b><p>Status, expiry, connections, formats and channel counts — then test the live channels.</p></div>
+    <div class="tile"><span>📡</span><b>Stalker portals</b><p>Put MAC addresses under a portal URL and each one is checked against it.</p></div>
+  </section>
+
+  <section id="batch" hidden>
+    <div class="sec-head"><h2>Links</h2><span class="muted" id="bmeta"></span><div class="sp"></div>
+      <div class="search gfilter"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="gq" placeholder="Filter all: category, MAC, link…"><kbd>/</kbd></div>
+      <div class="seg" id="bfilter"><button data-v="all" class="on">All</button><button data-v="ok">Working</button><button data-v="bad">Not working</button></div>
+      <div class="seg" id="bview"><button data-v="table" title="Table">☰ Table</button><button data-v="cards" title="Cards">▦ Cards</button></div>
+      <select class="in sortsel" id="bsort" title="Sort">
+        <option value="i:1">Sort: Original order</option>
+        <option value="ok:-1">Sort: Working first</option>
+        <option value="ok:1">Sort: Not working first</option>
+        <option value="days:-1">Sort: Most days left</option>
+        <option value="days:1">Sort: Fewest days left</option>
+        <option value="live:-1">Sort: Most live channels</option>
+        <option value="vod:-1">Sort: Most movies</option>
+        <option value="series:-1">Sort: Most series</option>
+        <option value="cats:-1">Sort: Most live categories</option>
+        <option value="conn:-1">Sort: Most connections</option>
+        <option value="s:1">Sort: Fastest check</option>
+        <option value="link:1">Sort: Link / MAC (A–Z)</option>
+      </select>
+      <button class="btn sec" id="copyall">Copy…</button></div>
+    <div class="cards" id="cards"></div>
+    <div class="card table-card" id="btable" hidden><div class="tbl"><table class="bt"><thead id="bthead"></thead><tbody id="btbody"></tbody></table></div></div>
+  </section>
+
+  <section id="acc" hidden>
+    <div class="sec-head"><h2 id="acct">Account</h2><div class="sp"></div><button class="btn sec" id="plb" hidden>Build playlist</button><button class="btn sec" id="copy">Copy…</button></div>
+    <div class="acc-hero card" id="acchero"></div>
+    <div class="sum" id="sum"></div>
+    <div class="card cats" id="cats" hidden></div>
+  </section>
+
+  <section id="res" hidden>
+    <div class="sec-head"><h2>Streams</h2><span class="muted" id="rmeta"></span></div>
+    <div class="overview card">
+      <div class="donut-wrap"><svg class="donut" viewBox="0 0 42 42" id="donut"></svg><div class="donut-c"><b id="okpct">0%</b><small>working</small></div></div>
+      <div class="ov-r">
+        <div class="kpis" id="kpis"></div>
+        <div class="prog" id="prog"></div>
+        <div class="pmeta" id="pmeta"></div>
+      </div>
+    </div>
+    <div class="card table-card">
+      <div class="tools">
+        <div class="search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="q" placeholder="Search channel, group or reason"><kbd>/</kbd></div>
+        <select class="in" id="grp"><option value="">All groups</option></select>
+        <label class="switch sm"><input type="checkbox" id="hdonly"><span></span>HD only</label>
+        <div class="sp"></div>
+        <div class="menu" id="exm"><button class="btn primary" id="exb"><svg viewBox="0 0 24 24"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Export</button><ul>
+          <li data-x="m3u&which=ok"><b>Working streams</b><small>.m3u playlist, ready for your player</small></li>
+          <li data-x="m3u&which=playable"><b>Working + blocked</b><small>.m3u — blocked may still play in apps</small></li>
+          <li data-x="csv&which=all"><b>Full report</b><small>.csv with every detail</small></li></ul></div>
+      </div>
+      <div class="tbl"><table><thead><tr>
+        <th data-k="name">Channel</th><th data-k="status">Status</th><th data-k="h">Quality</th><th data-k="ms" class="r">Response</th><th data-k="type">Type</th>
+      </tr></thead><tbody id="tb"></tbody></table>
+        <div class="empty" id="empty" hidden>No streams match these filters.</div>
+        <div class="more" id="more" hidden><button class="btn sec" id="moreb">Show more</button></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<aside class="drawer hist" id="hist" aria-hidden="true">
+  <div class="drawer-head"><div><b>History</b><div class="sub" id="hmeta"></div></div><button class="icon-btn" id="hclose" title="Close (Esc)">✕</button></div>
+  <div class="hist-tools"><div class="search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="hq" placeholder="Search history"></div>
+    <div class="seg" id="hk"><button data-v="" class="on">All</button><button data-v="batch">Links</button><button data-v="streams">Playlists</button><button data-v="acct">Accounts</button></div></div>
+  <div class="drawer-body hist-list" id="hlist"></div>
+  <div class="hist-foot"><span class="sub">Saved on this PC in tools/checker/history</span><div class="sp"></div><button class="btn ghost sm" id="hclear">Clear all</button></div>
+</aside>
+<aside class="drawer" id="drawer" aria-hidden="true">
+  <div class="drawer-head"><div class="ch" id="dhead"></div><button class="icon-btn" id="dclose" title="Close (Esc)">✕</button></div>
+  <div class="drawer-body" id="dbody"></div>
+</aside>
+<div class="scrim" id="scrim"></div>
+<dialog id="cpd" class="cpd">
+  <div class="cpd-h"><b id="cpdt">Copy</b><span class="muted" id="cpdmeta"></span><div class="sp"></div><button class="icon-btn" id="cpdx" title="Close (Esc)">✕</button></div>
+  <div class="cpd-p"><span class="muted">Presets</span><div class="seg" id="cpp">
+    <button data-v="full">Full summary</button><button data-v="cats">With categories + counts</button><button data-v="urlmac">URL + MAC only</button>
+    <button data-v="line">One line each</button><button data-v="md">Markdown table</button><button data-v="custom" disabled>Custom</button></div></div>
+  <div class="cpd-b">
+    <div class="cpd-o">
+      <h4 class="cp-batch">Accounts</h4>
+      <div class="seg full cp-batch" id="cpst"><button data-v="all">All</button><button data-v="ok">Working</button><button data-v="bad">Not working</button></div>
+      <select class="in cp-batch" id="cpsort" title="Sort accounts">
+        <option value="i:1">Original order</option>
+        <option value="ok:-1">Working first</option>
+        <option value="ok:1">Not working first</option>
+        <option value="days:-1">Most days left</option>
+        <option value="days:1">Fewest days left</option>
+        <option value="live:-1">Most live channels</option>
+        <option value="vod:-1">Most movies</option>
+        <option value="series:-1">Most series</option>
+        <option value="cats:-1">Most live categories</option>
+        <option value="conn:-1">Most connections</option>
+        <option value="s:1">Fastest check</option>
+        <option value="link:1">Link / MAC (A–Z)</option>
+      </select>
+      <h4>Categories filter</h4>
+      <div class="search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="cpq" placeholder="Filter categories…"></div>
+      <small class="hint">e.g. <code>nba, us|, -adult</code> — comma = any of these, <code>-</code> leaves out</small>
+      <div class="kchk"><label class="ck"><input type="checkbox" data-kind="Live"><span><b>Live TV</b></span></label>
+        <label class="ck"><input type="checkbox" data-kind="VOD"><span><b>Movies</b></span></label>
+        <label class="ck"><input type="checkbox" data-kind="Series"><span><b>Series</b></span></label></div>
+      <label class="ck cp-batch"><input type="checkbox" id="cponly"><span><b>Only accounts with matches</b><small>Skip accounts where no category matches</small></span></label>
+      <span class="muted sm-l">Sort categories</span>
+      <div class="seg full" id="cpcs"><button data-v="server">Portal order</button><button data-v="az">A–Z</button><button data-v="items">Most items</button></div>
+      <h4>Layout</h4>
+      <div class="seg full" id="cpl"><button data-v="block">Blocks</button><button data-v="line">One line</button><button data-v="md">Table</button></div>
+      <h4>Account</h4>
+      <label class="ck"><input type="checkbox" data-o="header"><span><b>Header</b><small>Date and working / not working totals</small></span></label>
+      <label class="ck"><input type="checkbox" data-o="status"><span><b>Status</b><small>✅ / ❌ and the reason</small></span></label>
+      <label class="ck"><input type="checkbox" data-o="link"><span><b>Portal / server URL</b></span></label>
+      <label class="ck"><input type="checkbox" data-o="mac"><span><b>MAC address</b></span></label>
+      <label class="ck"><input type="checkbox" data-o="expiry"><span><b>Expiry</b><small>Date and days left</small></span></label>
+      <label class="ck"><input type="checkbox" data-o="counts"><span><b>Live / movies / series counts</b></span></label>
+      <label class="ck"><input type="checkbox" data-o="conn"><span><b>Connections</b></span></label>
+      <label class="ck"><input type="checkbox" data-o="details"><span><b>Other details</b><small>Timezone, tariff, trial…</small></span></label>
+      <h4>Categories</h4>
+      <label class="ck"><input type="checkbox" data-o="catsum"><span><b>Category totals</b><small>e.g. 898 live · 434 movie</small></span></label>
+      <label class="ck"><input type="checkbox" data-o="catnames"><span><b>Category names</b><small>Every category, one per line</small></span></label>
+      <label class="ck"><input type="checkbox" data-o="catcounts"><span><b>Items per category</b><small>Channel / title count next to each name</small></span></label>
+    </div>
+    <div class="cpd-v"><h4>Preview</h4><textarea id="cpdprev" readonly spellcheck="false"></textarea></div>
+  </div>
+  <div class="cpd-f"><span class="muted" id="cpdsize"></span><div class="sp"></div><button class="btn sec" id="cpdcancel">Cancel</button><button class="btn primary" id="cpdgo">Copy to clipboard</button></div>
+</dialog>
+<dialog id="pld" class="cpd pld">
+  <div class="cpd-h"><div><b>Build playlist</b><div class="sub" id="plsub"></div></div><div class="sp"></div><button class="icon-btn" id="plx" title="Close (Esc)">✕</button></div>
+  <div class="cpd-b">
+    <div class="cpd-o">
+      <h4>Include</h4>
+      <div id="plkind"><label class="ck"><input type="checkbox" data-k="Live"><span><b>Live TV</b></span></label>
+        <label class="ck pl-x"><input type="checkbox" data-k="VOD"><span><b>Movies</b><small>Can be very large</small></span></label></div>
+      <small class="hint pl-x">Series are not included: each show needs its own request.</small>
+      <small class="hint pl-s">Stalker playlists contain live TV.</small>
+      <h4 class="pl-x">Stream format</h4>
+      <div class="seg full pl-x" id="plfmt"><button data-v="ts">MPEG-TS (.ts)</button><button data-v="m3u8">HLS (.m3u8)</button></div>
+      <h4 class="pl-s">Links</h4>
+      <div class="seg full pl-s" id="plmode"><button data-v="proxy">Via this PC</button><button data-v="direct">Direct portal</button></div>
+      <small class="hint pl-s"><b>Via this PC</b>: always fresh, works while the checker runs, on this PC only.<br><b>Direct</b>: works anywhere, but links may expire.</small>
+      <div class="warnbox" id="plwarn" hidden>Lots of movies selected — the file may be tens of MB. Pick fewer categories for a lighter playlist.</div>
+    </div>
+    <div class="cpd-v">
+      <div class="pl-head"><div class="seg" id="pltabs"></div><div class="sp"></div>
+        <button class="btn ghost sm" id="plall">Select all</button><button class="btn ghost sm" id="plnone">None</button><button class="btn ghost sm" id="plonly" title="Select only the categories shown">Only these</button></div>
+      <div class="search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="plq" placeholder="Filter categories… e.g. uk|, sport, -adult"></div>
+      <div class="pllist" id="pllist"></div>
+      <div class="plres" id="plres" hidden>
+        <div class="plres-h"><span>✅</span><div id="plinfo"></div><div class="sp"></div>
+          <button class="btn primary sm" id="plcopy">Copy playlist</button><button class="btn sec sm" id="pldl">Download .m3u</button></div>
+        <div class="plurl"><input class="in mono" id="plurl" readonly><button class="btn sec sm" id="plcurl">Copy URL</button></div>
+        <small class="hint">Paste the URL into VLC or another player on this PC. It works while the checker is running.</small>
+        <textarea id="plprev" readonly spellcheck="false"></textarea>
+      </div>
+    </div>
+  </div>
+  <div class="cpd-f"><span class="muted" id="plsum"></span><div class="sp"></div><button class="btn sec" id="plclose">Close</button><button class="btn primary" id="plgo">Build playlist</button></div>
+</dialog>
+<div class="toast" id="toast"></div>
+<script src="/app.js?v=9"></script>
+</body>
+</html>
