@@ -1,58 +1,12 @@
 # Changes since the previous build
 
-1516 channels now · **40 added** · **79 removed**
+1534 channels now · **55 added** · **37 removed**
 
 ## Added
-- ABC News (India)
-- AJ Net News
-- Aadhavan TV
-- Amma Vision
-- Anand TV (India)
-- Archana TV
-- CTV (India)
-- Chintpurni Live
-- Dukhnivaran Patiala Live
-- Ekamra Baiscope
-- Gujarat First News
-- Jayam TV Karur
-- K Music Telugu
-- KNR Channel
-- KTV Comedy
-- KTV News
-- Kabaddi 24x7
-- Karnataka News Beat
-- Live Times
-- MDN TV
-- N Vision
-- Nachiyaa TV
-- Namdhari TV
-- Nanaksar Live
-- Nick Jr.
-- Periyar Vision
-- Powervision TV
-- Powran TV
-- Raga TV
-- Ragni
-- SSLC Banjara Dolu
-- SSLC Cinemalu
-- SSLC Kathalu
-- SSLC Music
-- Shalwin TV HD
-- Swatantra TV
-- Tamil Oli TV
-- Upohar Bangla
-- Vajram TV
-- Zodiak TV
-
-## Removed
 - 2 Telugu
-- ACN Cinema HD
 - ANB News
 - Aadvik TV
 - Aaron TV
-- Abnaz TV
-- Adhiyaman TV
-- Amma Channel
 - Anand Wari TV
 - Andy Haryana
 - Asoka TV
@@ -60,45 +14,31 @@
 - Bangla Plus HD
 - Bhagyam TV
 - Bharat Samachar
-- Bollywood Movies
 - C-10
-- DD Saptagiri
 - Drisya News Pala
 - FGN Channel
 - Food & Health
 - Fort Channels
 - Gee TV
 - Goldmines Bollywood
-- Gujarat First
 - Hyder TV
 - IBC Bakthi
 - IN 24 News
-- Idhayam TV
 - India Talkies
 - Ishwar Bhakti TV
 - JRP TV HD
 - Jayam TV Sivakasi
+- Jayam TV Trichy
 - Jith TV
 - Jogulamba TV
-- KM Television
-- KRS TV
 - Kairali Arabia
 - Kalki Channel
 - Kasaragod Vision
-- Kerala Today
-- Kittu TV
 - Lokmat Bharat
-- Maniway TV
-- Matha TV
-- Mathan TV
-- Media Vision TV
 - Middle East
-- Nambikkai TV
-- Nation News
-- Nijam TV
+- Nam City TV
 - PMC Telugu
 - Pratham News
-- Raatdin Bangla
 - Rana Cable Movie
 - S9 News Guntur
 - Sadhna Plus News
@@ -106,22 +46,55 @@
 - Sai Leela TV
 - Sandesh News
 - Santhiya TV Kumbakonam
-- Santvani Channel
 - Siri Kannada
 - Smart Sri TV
 - Soham TV
-- Swastik TV
-- TCN Trikaripur
 - TG5 News Telugu
 - TNP News
-- Tamil Janam
+- TV7 Bharat
+- TV7 National
 - Thanthi TV
 - The Bonus
 - The Voice TV
-- Tunes 6
-- V Tamil HD
 - Valam TV Dayro
-- Veerali TV
-- Vision (India)
 - WE Baduga TV
+
+## Removed
+- ABC News (India)
+- Aadhavan TV
+- Anand TV (United Kingdom)
+- Apple TV Marthandam
+- Bhakthi Siri TV
+- Cinemax
+- City News Telugu
+- Devi Kathalu
+- Devi TV
+- Drisya TV
+- Eagle TV
+- Ekamra Jatra
+- Ekamra One Paschima
+- Free Movies Plus
+- Gujarat First News
+- Janataa TV Kannada
+- KC Music
+- KC TV Coimbatore
+- KTV Comedy
+- KTV News
+- Karnataka News Beat
+- MTV Chennai
+- Madurai Arasi TV
+- N Vision
+- Nachiyaa TV
+- PCN HD
+- Prime TV
+- Rock TV
+- SNE Music Beats
+- Sankara TV
+- Sindhura News
+- Thendral TV
+- Upohar Bangla
+- VRM Media
+- Vinodam HD
+- Vistaar News
+- Zillar Barta News
 
