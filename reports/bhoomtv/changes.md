@@ -1,99 +1,30 @@
 # Changes since the previous build
 
-1534 channels now · **70 added** · **48 removed**
+1527 channels now · **53 added** · **60 removed**
 
 ## Added
-- 2 Telugu
-- ACN Cinema HD
-- ATN TV
-- AVN TV Telugu
-- Aaj Ki khabar
-- Aaron TV
-- Amma Channel
-- Asian News
-- BCN Channel
-- BSTV (India)
-- Bangla Plus HD
-- Bhakthi Siri TV
-- C-10
-- CTV (India)
-- Durai Melodies
-- Ekamra Baiscope
-- Ekamra Jatra
-- Ekamra Paramatma
-- First India News
-- Fort Channels
-- GlobeON TV
-- Gopuram TV
-- Har Khabar
-- Idhayam TV
-- JRP TV HD
-- KC TV Coimbatore
-- KM Television
-- Kittu TV
-- MH One Dil Se
-- MH One Movies
-- MH One Shraddha
-- Madurai Arasi TV
-- Maha Movie
-- Maniway TV
-- Mathi TV
-- Media Vision TV
-- Mh 1 News
-- Mojo TV
-- Moon TV HD
-- Nation News
-- News 24 MP & Chhattisgarh
-- News Marathi 24×7
-- PTC News
-- Peace of Mind TV
-- Prameya News7
-- Pudhari News
-- Puthiya Thalaimurai Express
-- Raatdin Bangla
-- Rang Rangoli TV
-- Right TV
-- Sadhna News Madhya Pradesh/Chhattisgarh
-- Sailam TV
-- Sandesh News
-- Santhiya TV Kumbakonam
-- Sarvik TV
-- Sathiyam TV
-- Shalwin TV HD
-- Sindhura News
-- Spice TV
-- Subhavaartha TV
-- Super Toons TV
-- Tamil Janam
-- Thanthi One
-- Thendral TV
-- Upohar Bangla
-- Vajra TV
-- Vajram TV
-- Veduka HD Channel
-- Vissa TV
-- Vistaar News
-
-## Removed
 - ABC News (India)
 - Aalo TV Bangla
+- Abnaz TV
+- Adhiyaman TV
 - Amogha TV
 - Anjali TV
 - B Prime Bangla
 - BCT Music
 - BHI Channel
-- CTN
+- BSC Old
+- Bhakti Sagar
 - Cnews Bharat
+- DD Saptagiri
 - ENT Channel
-- Eagle TV
 - Emperor TV
 - Free Movies Plus
+- Gee TV
 - Gee TV Music
 - Gujarat First
 - Hosanna TV Hindi
 - Idhayam Kids
 - Jayam TV Karur
-- Jayam TV Namakkal
 - Jogulamba TV
 - KC Music
 - KNR Channel
@@ -101,26 +32,90 @@
 - KTV Bhakthi
 - KTV Bollywood
 - KTV Hollywood
-- KTV Music
 - Kadamba TV
+- Mana Pithapuram
 - Mathan TV
-- Mullai TV
-- Music Beats Kannada
-- N Vision
+- Media Plus
 - NTC TV
+- Nagara TV
 - Nam City TV
 - Namma Bengaluru
-- National Geographic
 - News Adda Telugu
+- Northeast Live
+- Periyar Vision
 - Prime News
-- Prime TV
 - Punjabi Shorts
-- Pure Punjabi HD
 - SRK TV
 - SV News Telugu
 - Sankara TV
+- Santvani Channel
 - Smart Sri TV
 - Star Media
+- TCN Trikaripur
+- TS9 News Telugu
 - The Voice TV
 - Tunes 6
+- Vedha Sri
+
+## Removed
+- 9 Plus News
+- Aadhavan TV
+- Aaron TV
+- Anand TV (India)
+- BVG
+- Bangla Plus HD
+- Bigg Boss Live 24x7
+- Bright Simrose TV
+- Calvary TV
+- Channel Win
+- City News Telugu
+- DD Bharati
+- DD Sports HD
+- Daily Post TV
+- Devi Cable Channel
+- Drisya TV
+- Ekamra Baiscope
+- Ekamra Bharat
+- Ekamra Musiq
+- Gopuram TV
+- Gujarat First News
+- HSTV
+- Happy Kids TV
+- J News Telugu
+- Kairali News
+- Karnataka News Beat
+- MDN TV
+- Magnavision TV
+- Matha TV
+- Mh 1 Music
+- NSC9 News
+- NSR News
+- Nation News
+- News 24
+- News Hour
+- News Leader
+- Power Vision TV
+- Prajavani TV
+- SSLC Banjara Dolu
+- SSLC Cinemalu
+- SSLC Kathalu
+- SSLC Music
+- Sai Leela TV
+- Sailam TV
+- Samrudhi TV
+- Santhiya TV Kumbakonam
+- Series K BY MBC
+- Shreyas TV
+- South Vision
+- Sree News
+- Tamil Oli TV
+- Time TV
+- V Tamil
+- Village TV
+- Vision (India)
+- WOW Kidz
+- WOW Kidz Tamil
+- WOW Kidz Telugu
+- Xumo Free Kids TV
+- Zingabad
 
