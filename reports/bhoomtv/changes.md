@@ -1,121 +1,106 @@
 # Changes since the previous build
 
-1527 channels now · **53 added** · **60 removed**
+1523 channels now · **47 added** · **51 removed**
 
 ## Added
-- ABC News (India)
-- Aalo TV Bangla
-- Abnaz TV
-- Adhiyaman TV
-- Amogha TV
-- Anjali TV
-- B Prime Bangla
-- BCT Music
-- BHI Channel
-- BSC Old
-- Bhakti Sagar
-- Cnews Bharat
-- DD Saptagiri
-- ENT Channel
-- Emperor TV
-- Free Movies Plus
-- Gee TV
-- Gee TV Music
-- Gujarat First
-- Hosanna TV Hindi
-- Idhayam Kids
-- Jayam TV Karur
-- Jogulamba TV
-- KC Music
-- KNR Channel
-- KRS TV
-- KTV Bhakthi
-- KTV Bollywood
-- KTV Hollywood
-- Kadamba TV
-- Mana Pithapuram
-- Mathan TV
-- Media Plus
-- NTC TV
-- Nagara TV
-- Nam City TV
-- Namma Bengaluru
-- News Adda Telugu
-- Northeast Live
-- Periyar Vision
-- Prime News
-- Punjabi Shorts
-- SRK TV
-- SV News Telugu
-- Sankara TV
-- Santvani Channel
-- Smart Sri TV
-- Star Media
-- TCN Trikaripur
-- TS9 News Telugu
-- The Voice TV
-- Tunes 6
-- Vedha Sri
-
-## Removed
-- 9 Plus News
 - Aadhavan TV
 - Aaron TV
 - Anand TV (India)
 - BVG
-- Bangla Plus HD
-- Bigg Boss Live 24x7
 - Bright Simrose TV
-- Calvary TV
+- CTN
 - Channel Win
 - City News Telugu
 - DD Bharati
 - DD Sports HD
 - Daily Post TV
-- Devi Cable Channel
 - Drisya TV
 - Ekamra Baiscope
 - Ekamra Bharat
 - Ekamra Musiq
 - Gopuram TV
-- Gujarat First News
-- HSTV
 - Happy Kids TV
+- Imai TV
 - J News Telugu
-- Kairali News
+- Jayam TV Namakkal
 - Karnataka News Beat
+- Kerala Today
+- King TV
+- Lion TV
 - MDN TV
-- Magnavision TV
 - Matha TV
+- Metro Live
 - Mh 1 Music
 - NSC9 News
-- NSR News
+- Nachiyaa TV
 - Nation News
-- News 24
-- News Hour
-- News Leader
-- Power Vision TV
+- Newstar
 - Prajavani TV
-- SSLC Banjara Dolu
-- SSLC Cinemalu
-- SSLC Kathalu
-- SSLC Music
-- Sai Leela TV
-- Sailam TV
+- Raagam TV
 - Samrudhi TV
 - Santhiya TV Kumbakonam
-- Series K BY MBC
+- Satya Infocus
 - Shreyas TV
 - South Vision
-- Sree News
+- Swastik TV
 - Tamil Oli TV
 - Time TV
-- V Tamil
+- Veerali TV
 - Village TV
 - Vision (India)
-- WOW Kidz
-- WOW Kidz Tamil
-- WOW Kidz Telugu
 - Xumo Free Kids TV
 - Zingabad
+
+## Removed
+- 24 Hours TV
+- ACN Cinema HD
+- Aalayam TV
+- Amma Channel
+- Asoka TV
+- BCN Channel
+- Baaz TV
+- Bhagyam TV
+- Bhakthi Siri TV
+- DD Kashir
+- Devi TV
+- Durai Melodies
+- Fawesome
+- Fawesome Crime
+- Fawesome Horror
+- Global India
+- HBO
+- Janataa TV Kannada
+- Jayam TV Trichy
+- KTV Bhakthi
+- KTV Bollywood
+- KTV Comedy
+- KTV Folk
+- KTV Hollywood
+- KTV News
+- MTV Chennai
+- Mahua Khabar
+- Mana Pithapuram
+- Mercy TV (India)
+- Nick Jr.
+- PMC Telugu
+- Periyar Vision
+- Powervision TV
+- Prime Asia HD
+- RK Gold
+- Raatdin Bangla
+- Rana Cable Movie
+- Rana Cable TV
+- Rock TV
+- SS TV HD
+- Shalwin TV HD
+- Shiksha TV
+- Sindhura News
+- TV7 National
+- The Bonus
+- Tunes 6
+- VTV Entertainment
+- Vaanam TV HD
+- Vedha Sri
+- Vee9 News Telugu
+- Zee Cinema HD
 
