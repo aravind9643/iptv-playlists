@@ -1,9 +1,10 @@
 // ==UserScript==
 // @name         BhoomTV M3U Builder
 // @namespace    local.playlists
-// @version      2.10
+// @version      2.11
 // @description  Panel on bhoomtv.org that builds an organized M3U playlist (one group per language) from chosen categories.
 // @match        https://bhoomtv.org/*
+// @match        https://www.bhoomtv.org/*
 // @grant        none
 // @updateURL    https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/tools/bhoomtv/playlist-builder.user.js
 // @downloadURL  https://raw.githubusercontent.com/aravind9643/iptv-playlists/main/tools/bhoomtv/playlist-builder.user.js
