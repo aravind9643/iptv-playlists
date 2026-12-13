@@ -1,136 +1,83 @@
 # Changes since the previous build
 
-1535 channels now · **72 added** · **56 removed**
+1522 channels now · **31 added** · **44 removed**
 
 ## Added
-- Aalo TV Bangla
-- Aaron TV
-- Amogha TV
-- Archana TV
-- Bright Simrose TV
-- CK Time TV North America
-- Colors Gujarati UK
-- Colors Gujarati USA
-- Daily Post
-- Devi Kathalu
-- Drishya TV
-- Eagle TV
-- Ekamra Paramatma
-- Family Movie Club
-- FilmRise Action
-- Filmrise Sci-Fi
-- Fort Channels
-- Free Travel & Lifestyle TV
-- Gee TV Music
-- Gopuram TV
-- HBO
-- Harin TV
-- Harvest USA
-- History Hunters
-- Horror & Thriller Movies
-- Hosanna TV Hindi
-- India Daily 24x7
-- J News Telugu
-- Janapadalu
-- KC TV Coimbatore
-- KTV Bollywood
-- KTV Music
-- KTV News
-- Kantipur TV
-- Karnataka News Beat
-- LooLoo Kids
-- MH1 News
-- Nam City TV
-- New K Movies - Subtitle
-- News 24
-- News18 Rajasthan
-- OuterSphere
-- Pluto TV 80's Action
-- Raj Music
-- Retro Action Movies
-- Retro Crime Action
-- Retro Crime Drama
-- Sadvidya TV
-- Sai TV Telugu
-- Sailam TV
-- Santhiya TV
-- Shreyas TV
-- Sindhura News
-- Suriya TV Tamil
-- Surya TV HD - Geo 🔒
-- Swastik TV
-- TNP News
-- TTN 24
-- TV27 News
-- TV7 Bharat
-- TV7 National
-- Thendral TV
-- Time TV
-- Vaagai TV
-- Valam Dayro
-- Vedha Sri
-- Xumo Action & Drama TV
-- Xumo Action Movies
-- Xumo Comedy Movies
-- Xumo Free Comedy TV
-- Xumo Movies
-- Zee Cinema HD
-
-## Removed
-- 9 Plus News
 - ATN TV
-- Action Hollywood Movies
 - BVG
-- Bathukamma TV Janapadalu
-- Chardikla Time TV North America
-- Cinema
-- Colors Gujarati
+- Bhakti Play
 - Durai Melodies
-- Food & Health
 - GlobeON TV
-- Harvest TV
-- History Hit
-- India Daily 24×7
-- Laxmi TV Gujarati
-- LooLoo Kids TV
-- MTV Chennai
+- Gujarat First News
+- JRP TV HD
+- KC Music
+- Live Times
 - Mahotsav TV
 - Mana Pithapuram
 - Mango (India)
 - Metro Live
-- Movie Sphere by Lionsgate
 - N Vision
 - Nattuvartha TV
-- New K Movies
 - News Leader
-- News Marathi 24×7
-- OuterSphere by Lionsgate
-- Pluto TV 80’s Action
-- Pluto TV Family Movie Club
-- Pluto TV Retro Action Movies
-- Pluto TV Retro Crime Action
-- Pluto TV Retro Crime Drama
 - Powervision TV
-- Prajavani TV
 - Prime News
-- RCN Odia
 - Raagam TV
-- Raj Musix Malayalam
-- Raj Musix Tamil
 - Rana Cable Movie
+- Rana Cable TV
 - Rock TV
-- Sikh Ratnavali
-- Surya TV
-- TS9 News Telugu
+- Sachin TV Music
+- Sana Plus HD
 - TTN TV
 - TVi HD
 - TamilVision-TV
-- The Jack Hanna Channel
 - Top News Marathi
-- Tunes 6
 - UTV Utsav
 - V Tamil
 - VBC News Thodupuzha
-- Valam Dayro TV
-- Xumo Free Travel & Lifestyle TV
+
+## Removed
+- ABC News (India)
+- ANB News
+- Aaron TV
+- Aastha
+- Anand TV (India)
+- Apple TV Marthandam
+- Archana TV
+- Asian News
+- Asoka TV
+- Bhakti Dhara
+- Bharat AtoZ
+- Channel Win
+- Daily Post
+- Devi Cable Channel
+- Devi TV
+- Drishya TV
+- Ekamra Musiq
+- Ekamra Paramatma
+- Free Movies Plus
+- Hosanna TV Hindi
+- Idhayam TV
+- Jith TV
+- KC TV Coimbatore
+- Kalki Channel
+- Mathan TV
+- Mathi TV
+- Mei Alai TV
+- Nation News
+- Oli TV HD
+- Peace of Mind TV
+- Prime Asia HD
+- S9 News Guntur
+- SSLC Banjara Dolu
+- SSLC Kathalu
+- Sailam TV
+- Santvani Channel
+- Suriya TV Tamil
+- TV7 National
+- The Bonus
+- Thendral TV
+- Vedha Sri
+- Vedic
+- Vinayaga TV
+- Zee Cinema HD
 

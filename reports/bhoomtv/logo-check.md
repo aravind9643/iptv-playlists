@@ -26,6 +26,7 @@ These logos were found through a shortened name (HD, TV, USA removed), so they a
 | Hindi | Amar Ujala TV | iptv-org | <img src="https://i.imgur.com/ndQ8LZp.png" height="40"> |
 | Hindi | And TV HD USA | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/and-tv-hd-in.png" height="40"> |
 | Hindi | And TV SD | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/and-tv-hd-in.png" height="40"> |
+| Hindi | Awakening TV | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/awakening-in.png" height="40"> |
 | Hindi | Colors Cineplex UK | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/colors-cineplex-hd-in.png" height="40"> |
 | Hindi | Colors Cineplex USA | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/colors-cineplex-hd-in.png" height="40"> |
 | Hindi | Colors MENA HD | iptv-org | <img src="https://i.imgur.com/LjNFTdC.png" height="40"> |
@@ -34,6 +35,7 @@ These logos were found through a shortened name (HD, TV, USA removed), so they a
 | Hindi | Colors UK | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/colors-hd-in.png" height="40"> |
 | Hindi | Colors USA | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/colors-hd-in.png" height="40"> |
 | Hindi | Dangal TV | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/dangal-in.png" height="40"> |
+| Hindi | Divya TV | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/divya-in.png" height="40"> |
 | Hindi | Epic TV | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/epic-in.png" height="40"> |
 | Hindi | Mango (India) | iptv-org | <img src="https://i.imgur.com/neZm4CY.png" height="40"> |
 | Hindi | Manoranjan TV | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/manoranjan-in.png" height="40"> |
@@ -45,11 +47,16 @@ These logos were found through a shortened name (HD, TV, USA removed), so they a
 | Hindi | Star Plus USA | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/star-plus-hd-in.png" height="40"> |
 | Hindi | Sun Neo HD | iptv-org | <img src="https://dtil.tmsimg.com/assets/GNLZZGG002Z06B5.png?lock=720x540" height="40"> |
 | Hindi | The Q India | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/the-q-in.png" height="40"> |
+| Hindi | Vedic TV | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/vedic-in.png" height="40"> |
 | Hindi | Balle Balle HD | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/balle-balle-in.png" height="40"> |
 | Hindi | CTV (India) | iptv-org | <img src="https://d3jnkp3lrs2hd5.cloudfront.net/images/320x180/38fc08d3-8427-4330-b42e-23e92744c146.jpg" height="40"> |
 | Hindi | Hindi Hits HD | iptv-org | <img src="https://i.imgur.com/WBRh4FJ.jpeg" height="40"> |
-| Hindi | Peace of Mind TV | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/peace-of-mind-in.png" height="40"> |
+| Hindi | Aastha TV | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/aastha-in.png" height="40"> |
+| Hindi | Aastha UK | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/aastha-in.png" height="40"> |
+| Hindi | Aastha USA | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/aastha-in.png" height="40"> |
 | Hindi | Sanskar TV | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/sanskar-in.png" height="40"> |
+| Hindi | Sanskar UK | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/sanskar-in.png" height="40"> |
+| Hindi | Sanskar USA | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/sanskar-in.png" height="40"> |
 | Hindi | Sindh TV (India) | iptv-org | <img src="https://papaji.freetvindia.com/media/Sindth_TV.png" height="40"> |
 | Kannada | Suvarna TV HD | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/star-suvarna-hd-in.png" height="40"> |
 | Malayalam | Asianet HD USA | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/asianet-hd-in.png" height="40"> |
@@ -82,24 +89,14 @@ These logos were found through a shortened name (HD, TV, USA removed), so they a
 | Nepali | Zee Nepal TV | iptv-org | <img src="https://i.imgur.com/TKe35fJ.png" height="40"> |
 | Sinhala | Rupavahini TV | iptv-org | <img src="https://i.imgur.com/vgHTfR0.png" height="40"> |
 | English | Sky News UK | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-news-uk.png" height="40"> |
-| Other | Awakening TV | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/awakening-in.png" height="40"> |
-| Other | Charge TV | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/charge-us.png" height="40"> |
-| Other | Dharma Live | iptv-org | <img src="https://i.imgur.com/KZsIYZA.png" height="40"> |
-| Other | Divya TV | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/divya-in.png" height="40"> |
-| Other | Heart Land TV | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/heartland-us.png" height="40"> |
-| Other | Horror TV | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/horror-channel-uk.png" height="40"> |
-| Other | PixL TV | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/pixl-us.png" height="40"> |
-| Other | Red Bull TV UK | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/red-bull-tv-int.png" height="40"> |
-| Other | Super Toons TV | iptv-org | <img src="https://upload.wikimedia.org/wikipedia/commons/0/02/SuperToons.png" height="40"> |
-| Other | Terra Mater Wild TV | iptv-org | <img src="https://i.imgur.com/EbMK3Ph.png" height="40"> |
-| Other | Vedic TV | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/vedic-in.png" height="40"> |
-| Other | Happy Kids TV | iptv-org | <img src="https://i.imgur.com/cPrUCFw.png" height="40"> |
-| Other | Kids TV USA | iptv-org | <img src="https://i.imgur.com/B5YiUIP.png" height="40"> |
-| Other | Aastha TV | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/aastha-in.png" height="40"> |
-| Other | Aastha UK | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/aastha-in.png" height="40"> |
-| Other | Aastha USA | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/aastha-in.png" height="40"> |
-| Other | Sanskar TV | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/sanskar-in.png" height="40"> |
-| Other | Sanskar UK | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/sanskar-in.png" height="40"> |
-| Other | Sanskar USA | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/sanskar-in.png" height="40"> |
-| Other | Discovery Turbo TV | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/discovery-turbo-uk.png" height="40"> |
-| Other | A Sports HD | iptv-org | <img src="https://i.imgur.com/EVJuFRs.png" height="40"> |
+| English | Charge TV | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/charge-us.png" height="40"> |
+| English | Heart Land TV | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/heartland-us.png" height="40"> |
+| English | Horror TV | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/horror-channel-uk.png" height="40"> |
+| English | PixL TV | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/pixl-us.png" height="40"> |
+| English | Red Bull TV UK | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/red-bull-tv-int.png" height="40"> |
+| English | Super Toons TV | iptv-org | <img src="https://upload.wikimedia.org/wikipedia/commons/0/02/SuperToons.png" height="40"> |
+| English | Terra Mater Wild TV | iptv-org | <img src="https://i.imgur.com/EbMK3Ph.png" height="40"> |
+| English | Happy Kids TV | iptv-org | <img src="https://i.imgur.com/cPrUCFw.png" height="40"> |
+| English | Kids TV USA | iptv-org | <img src="https://i.imgur.com/B5YiUIP.png" height="40"> |
+| English | Discovery Turbo TV | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/discovery-turbo-uk.png" height="40"> |
+| English | A Sports HD | iptv-org | <img src="https://i.imgur.com/EVJuFRs.png" height="40"> |

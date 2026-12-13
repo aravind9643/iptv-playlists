@@ -26,9 +26,12 @@ Channels that may be the same channel under two names. Feeds for other countries
 | Hindi | And TV HD USA · And TV SD | same TV guide (andtv.in) |
 | Hindi | Colors Rishtey UK · Colors Rishtey USA | same TV guide (ColorsRishtey.in) |
 | Hindi | Colors UK · Colors USA | same TV guide (Colors.in) |
+| Hindi | Dharm Sandesh · Dharma Sandesh | same TV guide (DharmaSandesh.in) |
 | Hindi | NDTV · NDTV India | same TV guide (NDTVIndia.in) |
 | Hindi | Star Bharat HD USA · Star Bharat UK | same TV guide (STARBHARAT.in) |
 | Hindi | Star Plus UK · Star Plus USA | same TV guide (STARPLUS.in) |
+| Hindi | Aastha TV · Aastha UK · Aastha USA | same TV guide (Aastha.in) |
+| Hindi | Sanskar TV · Sanskar UK · Sanskar USA | same TV guide (Sanskar.in) |
 | Hindi | Aaj Tak · Aaj Tak HD | similar names |
 | Hindi | Aaj Tak · Aaj Tak SD | similar names |
 | Hindi | Aaj Tak HD · Aaj Tak SD | similar names |
@@ -40,6 +43,3 @@ Channels that may be the same channel under two names. Feeds for other countries
 | Malayalam | Asianet Movies HD · Asianet Movies SD | similar names |
 | Bengali | Star Jalsha HD · Star Jalsha HD UK | same TV guide (STARJALSHA.in) |
 | Gujarati | Colors Gujarati UK · Colors Gujarati USA | same TV guide (Colors.in) |
-| Other | Dharm Sandesh · Dharma Sandesh | same TV guide (DharmaSandesh.in) |
-| Other | Aastha TV · Aastha UK · Aastha USA | same TV guide (Aastha.in) |
-| Other | Sanskar TV · Sanskar UK · Sanskar USA | same TV guide (Sanskar.in) |
