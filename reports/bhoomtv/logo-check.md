@@ -9,7 +9,6 @@ These logos were found through a shortened name (HD, TV, USA removed), so they a
 | Telugu | Maa Music USA | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/star-maa-music-in.png" height="40"> |
 | Telugu | Maa TV HD | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/star-maa-hd-in.png" height="40"> |
 | Telugu | Maa TV HD USA | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/star-maa-hd-in.png" height="40"> |
-| Telugu | Nickelodeon (India) | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/nickelodeon-uk.png" height="40"> |
 | Telugu | DD Sports HD | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/dd-sports-in.png" height="40"> |
 | Tamil | Chithiram TV | iptv-org | <img src="https://dvdh7g0f0hwck.cloudfront.net/assets/images/channel/CHITHIRAM_Transparent_0a0a1cd6-cba5-4899-b22d-ce53fa1236dd.png" height="40"> |
 | Tamil | Star Vijay UK | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/vijay-tv-hd-in.png" height="40"> |

@@ -1,87 +1,36 @@
 # Changes since the previous build
 
-1523 channels now · **47 added** · **51 removed**
+1519 channels now · **47 added** · **51 removed**
 
 ## Added
-- Aadhavan TV
-- Aaron TV
-- Anand TV (India)
-- BVG
-- Bright Simrose TV
-- CTN
-- Channel Win
-- City News Telugu
-- DD Bharati
-- DD Sports HD
-- Daily Post TV
-- Drisya TV
-- Ekamra Baiscope
-- Ekamra Bharat
-- Ekamra Musiq
-- Gopuram TV
-- Happy Kids TV
-- Imai TV
-- J News Telugu
-- Jayam TV Namakkal
-- Karnataka News Beat
-- Kerala Today
-- King TV
-- Lion TV
-- MDN TV
-- Matha TV
-- Metro Live
-- Mh 1 Music
-- NSC9 News
-- Nachiyaa TV
-- Nation News
-- Newstar
-- Prajavani TV
-- Raagam TV
-- Samrudhi TV
-- Santhiya TV Kumbakonam
-- Satya Infocus
-- Shreyas TV
-- South Vision
-- Swastik TV
-- Tamil Oli TV
-- Time TV
-- Veerali TV
-- Village TV
-- Vision (India)
-- Xumo Free Kids TV
-- Zingabad
-
-## Removed
 - 24 Hours TV
-- ACN Cinema HD
+- 9 Plus News
 - Aalayam TV
-- Amma Channel
 - Asoka TV
+- B4U Bhojpuri Plus
 - BCN Channel
-- Baaz TV
+- Bangla Plus HD
 - Bhagyam TV
 - Bhakthi Siri TV
+- Calvary TV
 - DD Kashir
+- Devi Cable Channel
 - Devi TV
 - Durai Melodies
-- Fawesome
-- Fawesome Crime
-- Fawesome Horror
 - Global India
-- HBO
-- Janataa TV Kannada
+- HSTV
 - Jayam TV Trichy
 - KTV Bhakthi
-- KTV Bollywood
 - KTV Comedy
 - KTV Folk
 - KTV Hollywood
-- KTV News
+- Kairali News
 - MTV Chennai
-- Mahua Khabar
 - Mana Pithapuram
 - Mercy TV (India)
-- Nick Jr.
+- Music Beats Kannada
+- N Vision
+- News Leader
 - PMC Telugu
 - Periyar Vision
 - Powervision TV
@@ -89,18 +38,69 @@
 - RK Gold
 - Raatdin Bangla
 - Rana Cable Movie
-- Rana Cable TV
 - Rock TV
 - SS TV HD
-- Shalwin TV HD
+- SSLC Banjara Dolu
+- SSLC Cinemalu
+- SSLC Kathalu
+- SSLC Music
+- Sai Leela TV
 - Shiksha TV
-- Sindhura News
-- TV7 National
 - The Bonus
 - Tunes 6
-- VTV Entertainment
-- Vaanam TV HD
-- Vedha Sri
+- V Tamil
 - Vee9 News Telugu
-- Zee Cinema HD
+
+## Removed
+- Aalo TV Bangla
+- Aaron TV
+- Amma Vision
+- Amogha TV
+- Archana TV
+- Bright Simrose TV
+- Chithiram TV
+- Daily Post TV
+- Devi Kathalu
+- Drishya TV
+- Drisya TV
+- Ekamra Paramatma
+- Fort Channels
+- Gee TV Music
+- Gopuram TV
+- Harin TV
+- Hosanna TV Hindi
+- Imai TV
+- J News Telugu
+- JRP TV HD
+- Jayam TV Namakkal
+- KC Music
+- KC TV Coimbatore
+- KPS TV
+- Karnataka News Beat
+- Kerala Today
+- King TV
+- Live Times
+- Nam City TV
+- News J Tamil
+- Sadvidya TV
+- Sai Sayantika TV
+- Sai TV Telugu
+- Sana Plus HD
+- Santhiya TV Kumbakonam
+- Sarvik TV
+- Satya Infocus
+- Shreyas TV
+- Sivan Temple TV
+- Suriya TV Tamil
+- Swarnavahini
+- Swastik TV
+- TCN Trikaripur
+- TNP News
+- TV27 News
+- TV7 Bharat
+- Thendral TV
+- Time TV
+- Vaagai TV
+- Veerali TV
+- Zodiak TV
 
