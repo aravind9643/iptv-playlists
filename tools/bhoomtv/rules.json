@@ -16,7 +16,8 @@
     "Nepali",
     "Sinhala",
     "Urdu",
-    "English"
+    "English",
+    "Persian"
   ],
   "preferred_language": "Telugu",
   "genres": [
@@ -154,6 +155,8 @@
     ]
   },
   "doordarshan_default_language": "Hindi",
+  "default_language": "English",
+  "_default_language_help": "Language for channels with no language in their group or name (the site's international free channels are English).",
   "language_keywords": [
     [
       "Telugu",
@@ -181,7 +184,7 @@
     ],
     [
       "Gujarati",
-      "gujarat|girnar"
+      "gujarat|girnar|valam dayro"
     ],
     [
       "Punjabi",
@@ -209,11 +212,15 @@
     ],
     [
       "Hindi",
-      "hindi|\\bdd (national|news)|bollywood|aaj tak|\\bzee (tv|cinema|anmol)|sony (sab|max)|\\bb4u"
+      "hindi|\\bdd (national|news)|bollywood|aaj tak|\\bzee (tv|cinema|anmol)|sony (sab|max)|\\bb4u|aastha|sanskar|satsang|\\bshubh|ishwar|divya|sadhna|bhajan|bhakti|\\bdharm|adhyatm|atmadarshan|jyotish|kartavya|kalyan tv|kripa tv|sharnam|sanatan|shri shyam|sai leela|vedic tv|vedant|vidhata|subharti|sanmarg|shiksha tv|disha tv|anand tv|aadinath|hare krsna|haryana|hi dost|india tv yoga|astroscience|peace of mind|songdew|awakening tv|bless tv|total bhakti"
     ],
     [
       "English",
       "english|\\bbbc|\\bcnn|bloomberg|al jazeera|\\bnhk|france 24|\\bdw\\b|euronews|sky news|\\bcbc"
+    ],
+    [
+      "Persian",
+      "persian|persiana|farsi"
     ]
   ],
   "genre_keywords": [

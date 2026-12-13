@@ -66,7 +66,7 @@ def classify(name, e):
         lang = lang or find(LANG_RX, text) or RULES["doordarshan_default_language"]
     if " | " in e.group:                     # input is already organized: keep its language/genre
         lang, genre = e.group.replace(" (Web player)", "").split(" | ", 1)
-    lang = lang or find(LANG_RX, text)
+    lang = lang or find(LANG_RX, text) or RULES.get("default_language")
     if genre in (None, "Entertainment", "Regional"):
         genre = find(GENRE_RX, text) or genre or "Entertainment"
     o = OVERRIDES.get(name) or OVERRIDES.get(e.name) or {}
