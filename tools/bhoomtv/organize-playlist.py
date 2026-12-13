@@ -3,7 +3,7 @@
 Usage:
   python tools/bhoomtv/organize-playlist.py [input.m3u] [output.m3u] [--no-epg] [--no-logos]
 
-Defaults: sources/bhoomtv/all-channels-by-category.m3u -> playlists/bhoomtv/all-channels-by-language.m3u
+Defaults: sources/bhoomtv/all-channels-by-language.m3u (or ...-by-category.m3u, whichever is newer) -> playlists/bhoomtv/all-channels-by-language.m3u
 Grouping rules and manual fixes live in tools/bhoomtv/rules.json.
 """
 import json
@@ -56,6 +56,8 @@ def classify(name, e):
     lang = genre = None
     for c in cats:
         l, g = CATS.get(c, (None, None))
+        if c in RULES["languages"]:           # by-language export from the builder: the group is the language
+            l = c
         lang = lang or l
         if g and (genre in (None, "Entertainment", "Regional")):
             genre = g
@@ -71,9 +73,16 @@ def classify(name, e):
     return o.get("language", lang), o.get("genre", genre)
 
 
+def default_source():
+    """The newest export in sources/bhoomtv: by language (preferred) or by category."""
+    files = [os.path.join(ROOT, "sources/bhoomtv", f) for f in ("all-channels-by-language.m3u", "all-channels-by-category.m3u")]
+    files = [f for f in files if os.path.exists(f)]
+    return max(files, key=os.path.getmtime) if files else files
+
+
 def main(argv):
     args = [a for a in argv if not a.startswith("--")]
-    src = args[0] if args else os.path.join(ROOT, "sources/bhoomtv/all-channels-by-category.m3u")
+    src = args[0] if args else default_source()
     dst = args[1] if len(args) > 1 else os.path.join(ROOT, "playlists/bhoomtv/all-channels-by-language.m3u")
     _, entries = m3u.read(src)
 

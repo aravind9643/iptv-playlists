@@ -91,7 +91,7 @@ put at the top of their language group.
 
 1. Install `tools/bhoomtv/playlist-builder.user.js` in Tampermonkey, open the site, tick all categories,
    choose *Group by: Site category*, click **Build playlist**, then **Download .m3u**.
-   It saves `all-channels-by-category.m3u` — put it in `sources/bhoomtv/` (raw input, not a playlist to watch).
+   Save `all-channels-by-language.m3u` (Language mode) or `all-channels-by-category.m3u` (Site category mode) in `sources/bhoomtv/` (raw input, not a playlist to watch). The newer file is used. Category mode keeps a little more genre detail (News/Movies playlists); language mode works too.
 2. Rebuild everything else:
    ```
    python tools/bhoomtv/update-playlists.py --check

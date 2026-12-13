@@ -5,7 +5,7 @@ Usage:
   python tools/bhoomtv/update-playlists.py --check    # ...and also remove dead streams first (takes ~2 min)
 
 Steps:
-  1. sources/bhoomtv/all-channels-by-category.m3u -> all-channels-by-language.m3u  (one group per language)
+  1. sources/bhoomtv/all-channels-by-language.m3u (or -by-category) -> all-channels-by-language.m3u  (one group per language)
   2. one stream per channel: --check keeps the fastest working one (check-streams.py --fix --best-only),
      without --check the first one
   4. my-favorites.m3u from favorites.txt                              (common/make-favorites.py)
