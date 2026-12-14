@@ -1,57 +1,24 @@
 # Changes since the previous build
 
-1522 channels now · **31 added** · **44 removed**
+1523 channels now · **57 added** · **56 removed**
 
 ## Added
-- ATN TV
-- BVG
-- Bhakti Play
-- Durai Melodies
-- GlobeON TV
-- Gujarat First News
-- JRP TV HD
-- KC Music
-- Live Times
-- Mahotsav TV
-- Mana Pithapuram
-- Mango (India)
-- Metro Live
-- N Vision
-- Nattuvartha TV
-- News Leader
-- Powervision TV
-- Prime News
-- Raagam TV
-- Rana Cable Movie
-- Rana Cable TV
-- Rock TV
-- Sachin TV Music
-- Sana Plus HD
-- TTN TV
-- TVi HD
-- TamilVision-TV
-- Top News Marathi
-- UTV Utsav
-- V Tamil
-- VBC News Thodupuzha
-
-## Removed
 - ABC News (India)
 - ANB News
 - Aaron TV
-- Aastha
-- Anand TV (India)
+- Amma Vision
 - Apple TV Marthandam
 - Archana TV
 - Asian News
-- Asoka TV
+- Baaz TV
 - Bhakti Dhara
 - Bharat AtoZ
 - Channel Win
+- Chithiram TV
 - Daily Post
-- Devi Cable Channel
 - Devi TV
 - Drishya TV
+- Drisya TV
 - Ekamra Musiq
 - Ekamra Paramatma
 - Free Movies Plus
@@ -59,25 +26,96 @@
 - Idhayam TV
 - Jith TV
 - KC TV Coimbatore
+- KCL Kozhikode
+- KPS TV
 - Kalki Channel
+- Laxmi TV Gujarati
+- MTV Chennai
+- Mahua Khabar
+- Marutam TV
 - Mathan TV
 - Mathi TV
 - Mei Alai TV
+- NSR News
 - Nation News
+- News J Tamil
+- Nick Jr.
 - Oli TV HD
-- Peace of Mind TV
+- Powran TV
+- Prajavani TV
 - Prime Asia HD
+- Prime TV
+- Pure Punjabi HD
 - S9 News Guntur
-- SSLC Banjara Dolu
-- SSLC Kathalu
+- Sai Sayantika TV
 - Sailam TV
 - Santvani Channel
+- Sarvik TV
+- Sivan Temple TV
 - Suriya TV Tamil
+- Swarnavahini
 - TV7 National
-- The Bonus
-- Thendral TV
+- VTV Entertainment
 - Vedha Sri
-- Vedic
 - Vinayaga TV
 - Zee Cinema HD
+- Zodiak TV
+
+## Removed
+- 2 Telugu
+- AJ Net News
+- Amogha TV
+- BCT Music
+- Bathukamma TV
+- Bhakthi Siri TV
+- Bhakti Play
+- Big TV 24x7
+- Cinemax
+- City News Telugu
+- DD Kashir
+- Darshan 24
+- Ekamra Bharat
+- Guarantee News
+- Hansitha TV
+- Hare Krsna
+- IBC Bakthi
+- IBC Tamil
+- Ind 24
+- Jayam TV Karur
+- Jogulamba TV
+- KBP Times
+- KC Music
+- KTV News
+- Kannur Vision
+- Live Times
+- Lokshahi News
+- MH1 News
+- Mahaa Max
+- Mahua Play
+- N Vision
+- NTV UAE HD
+- Nachiyaa TV
+- News 21
+- Pasand TV
+- Periyar Vision
+- Punjabi Shorts
+- Ragni
+- Rana Cable TV
+- Right TV
+- Rock TV
+- SSLC Janapadalu
+- SSLC Music
+- Sachin TV Music
+- Santhiya TV
+- TNP News
+- TTN TV
+- TV7 Bharat
+- Total TV
+- Upohar Bangla
+- V Tamil
+- V6 News
+- Veduka HD Channel
+- Vidiyal TV
+- Vizag Local News
+- Zingabad
 
