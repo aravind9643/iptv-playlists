@@ -39,9 +39,9 @@ put at the top of their language group.
 <!-- STATS:bhoomtv -->
 | Playlist | Channels | Streams | Groups | Built | Link for IPTV apps |
 |---|---:|---:|---:|---|---|
-| [`all-channels-by-language.m3u`](https://aravind9643.github.io/iptv-playlists/all.m3u) | 1539 | 1539 | 17 | 2026-12-14 | `https://aravind9643.github.io/iptv-playlists/all.m3u` |
-| [`my-favorites.m3u`](https://aravind9643.github.io/iptv-playlists/favorites.m3u) | 31 | 31 | 6 | 2026-12-14 | `https://aravind9643.github.io/iptv-playlists/favorites.m3u` |
-| [`new-channels.m3u`](https://aravind9643.github.io/iptv-playlists/new.m3u) | 311 | 311 | 12 | 2026-12-14 | `https://aravind9643.github.io/iptv-playlists/new.m3u` |
+| [`all-channels-by-language.m3u`](https://aravind9643.github.io/iptv-playlists/all.m3u) | 1532 | 1532 | 17 | 2026-12-15 | `https://aravind9643.github.io/iptv-playlists/all.m3u` |
+| [`my-favorites.m3u`](https://aravind9643.github.io/iptv-playlists/favorites.m3u) | 32 | 32 | 6 | 2026-12-15 | `https://aravind9643.github.io/iptv-playlists/favorites.m3u` |
+| [`new-channels.m3u`](https://aravind9643.github.io/iptv-playlists/new.m3u) | 310 | 310 | 12 | 2026-12-15 | `https://aravind9643.github.io/iptv-playlists/new.m3u` |
 <!-- /STATS:bhoomtv -->
 
 | Playlist | What's in it |
@@ -57,22 +57,22 @@ put at the top of their language group.
 <!-- LANGUAGES:bhoomtv -->
 | Language | Channels | Streams | Link for IPTV apps |
 |---|---:|---:|---|
-| Bengali | 38 | 38 | `https://aravind9643.github.io/iptv-playlists/bengali.m3u` |
-| Bhojpuri | 10 | 10 | `https://aravind9643.github.io/iptv-playlists/bhojpuri.m3u` |
-| English | 376 | 376 | `https://aravind9643.github.io/iptv-playlists/english.m3u` |
-| Gujarati | 28 | 28 | `https://aravind9643.github.io/iptv-playlists/gujarati.m3u` |
-| Hindi | 402 | 402 | `https://aravind9643.github.io/iptv-playlists/hindi.m3u` |
+| Bengali | 34 | 34 | `https://aravind9643.github.io/iptv-playlists/bengali.m3u` |
+| Bhojpuri | 12 | 12 | `https://aravind9643.github.io/iptv-playlists/bhojpuri.m3u` |
+| English | 377 | 377 | `https://aravind9643.github.io/iptv-playlists/english.m3u` |
+| Gujarati | 25 | 25 | `https://aravind9643.github.io/iptv-playlists/gujarati.m3u` |
+| Hindi | 404 | 404 | `https://aravind9643.github.io/iptv-playlists/hindi.m3u` |
 | Kannada | 49 | 49 | `https://aravind9643.github.io/iptv-playlists/kannada.m3u` |
 | Malayalam | 100 | 100 | `https://aravind9643.github.io/iptv-playlists/malayalam.m3u` |
-| Marathi | 23 | 23 | `https://aravind9643.github.io/iptv-playlists/marathi.m3u` |
+| Marathi | 24 | 24 | `https://aravind9643.github.io/iptv-playlists/marathi.m3u` |
 | Nepali | 25 | 25 | `https://aravind9643.github.io/iptv-playlists/nepali.m3u` |
-| Odia | 24 | 24 | `https://aravind9643.github.io/iptv-playlists/odia.m3u` |
+| Odia | 23 | 23 | `https://aravind9643.github.io/iptv-playlists/odia.m3u` |
 | Punjabi | 96 | 96 | `https://aravind9643.github.io/iptv-playlists/punjabi.m3u` |
 | Sinhala | 10 | 10 | `https://aravind9643.github.io/iptv-playlists/sinhala.m3u` |
-| Tamil | 213 | 213 | `https://aravind9643.github.io/iptv-playlists/tamil.m3u` |
-| Telugu-Movies | 9 | 9 | `https://aravind9643.github.io/iptv-playlists/telugu-movies.m3u` |
-| Telugu-News | 27 | 27 | `https://aravind9643.github.io/iptv-playlists/telugu-news.m3u` |
-| Telugu | 138 | 138 | `https://aravind9643.github.io/iptv-playlists/telugu.m3u` |
+| Tamil | 208 | 208 | `https://aravind9643.github.io/iptv-playlists/tamil.m3u` |
+| Telugu-Movies | 10 | 10 | `https://aravind9643.github.io/iptv-playlists/telugu-movies.m3u` |
+| Telugu-News | 31 | 31 | `https://aravind9643.github.io/iptv-playlists/telugu-news.m3u` |
+| Telugu | 139 | 139 | `https://aravind9643.github.io/iptv-playlists/telugu.m3u` |
 <!-- /LANGUAGES:bhoomtv -->
 
 **Reports** (updated by every rebuild, in [`reports/bhoomtv/`](reports/bhoomtv/))

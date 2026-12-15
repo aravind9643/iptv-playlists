@@ -1,121 +1,113 @@
 # Changes since the previous build
 
-1523 channels now · **57 added** · **56 removed**
+1516 channels now · **49 added** · **56 removed**
 
 ## Added
-- ABC News (India)
-- ANB News
-- Aaron TV
-- Amma Vision
-- Apple TV Marthandam
-- Archana TV
-- Asian News
-- Baaz TV
-- Bhakti Dhara
-- Bharat AtoZ
-- Channel Win
-- Chithiram TV
-- Daily Post
-- Devi TV
-- Drishya TV
-- Drisya TV
-- Ekamra Musiq
-- Ekamra Paramatma
-- Free Movies Plus
-- Hosanna TV Hindi
-- Idhayam TV
-- Jith TV
-- KC TV Coimbatore
-- KCL Kozhikode
-- KPS TV
-- Kalki Channel
-- Laxmi TV Gujarati
-- MTV Chennai
-- Mahua Khabar
-- Marutam TV
-- Mathan TV
-- Mathi TV
-- Mei Alai TV
-- NSR News
-- Nation News
-- News J Tamil
-- Nick Jr.
-- Oli TV HD
-- Powran TV
-- Prajavani TV
-- Prime Asia HD
-- Prime TV
-- Pure Punjabi HD
-- S9 News Guntur
-- Sai Sayantika TV
-- Sailam TV
-- Santvani Channel
-- Sarvik TV
-- Sivan Temple TV
-- Suriya TV Tamil
-- Swarnavahini
-- TV7 National
-- VTV Entertainment
-- Vedha Sri
-- Vinayaga TV
-- Zee Cinema HD
-- Zodiak TV
-
-## Removed
-- 2 Telugu
+- 9 Plus News
 - AJ Net News
 - Amogha TV
 - BCT Music
-- Bathukamma TV
-- Bhakthi Siri TV
-- Bhakti Play
 - Big TV 24x7
 - Cinemax
 - City News Telugu
 - DD Kashir
 - Darshan 24
+- Devi Cable Channel
 - Ekamra Bharat
 - Guarantee News
-- Hansitha TV
 - Hare Krsna
 - IBC Bakthi
 - IBC Tamil
 - Ind 24
-- Jayam TV Karur
 - Jogulamba TV
 - KBP Times
 - KC Music
 - KTV News
+- KTV Old Movies
 - Kannur Vision
 - Live Times
 - Lokshahi News
 - MH1 News
 - Mahaa Max
 - Mahua Play
-- N Vision
 - NTV UAE HD
-- Nachiyaa TV
+- National Geographic
 - News 21
 - Pasand TV
 - Periyar Vision
 - Punjabi Shorts
+- RJ Tamil TV
 - Ragni
-- Rana Cable TV
 - Right TV
 - Rock TV
-- SSLC Janapadalu
-- SSLC Music
 - Sachin TV Music
 - Santhiya TV
+- Shalwin TV HD
+- Sree News
 - TNP News
-- TTN TV
-- TV7 Bharat
+- The Bonus
 - Total TV
-- Upohar Bangla
 - V Tamil
 - V6 News
-- Veduka HD Channel
-- Vidiyal TV
+- Veerali TV
 - Vizag Local News
 - Zingabad
+
+## Removed
+- ATN TV
+- Aadhavan TV
+- Abnaz TV
+- Archana TV
+- Asian News
+- BSC Old
+- Baaz TV
+- Bangla Plus HD
+- Channel Win
+- D24 Entertainment
+- Devi TV
+- Dheeran TV
+- Diya TV
+- GS Grameeena
+- GlobeON TV
+- Gopuram TV
+- Gujarat First
+- Gujarat First News
+- India Daily 24x7
+- Jayam TV Sivakasi
+- Jee TV
+- KBC News
+- KC TV Coimbatore
+- KCL Kozhikode
+- KPS TV
+- KTV Folk
+- Kittu TV
+- Malappuram Cable Vision
+- Mathan TV
+- Mei Alai TV
+- Music Beats Kannada
+- N Media Channel
+- NE Bharat24
+- NSR News
+- Network 10
+- PCN Channel HD
+- PCN HD
+- Powran TV
+- Prameya News7
+- Pulse 24
+- Raga TV
+- Rana Cable Movie
+- Rang Rangoli TV
+- SSLC Gold
+- SV News Telugu
+- Sadvidya TV
+- Sai Sayantika TV
+- Sindhura News
+- Steelbird Music TV
+- Sudarshan News
+- TTN 24
+- Tamil Oli TV
+- Time TV
+- Vedant Swar Shree
+- Vedha Sri
+- Zee Cinema HD
 
