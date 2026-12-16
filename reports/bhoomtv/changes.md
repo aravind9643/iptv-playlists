@@ -1,113 +1,104 @@
 # Changes since the previous build
 
-1516 channels now · **49 added** · **56 removed**
+1528 channels now · **54 added** · **42 removed**
 
 ## Added
-- 9 Plus News
-- AJ Net News
-- Amogha TV
-- BCT Music
-- Big TV 24x7
-- Cinemax
-- City News Telugu
-- DD Kashir
-- Darshan 24
-- Devi Cable Channel
-- Ekamra Bharat
-- Guarantee News
-- Hare Krsna
-- IBC Bakthi
-- IBC Tamil
-- Ind 24
-- Jogulamba TV
-- KBP Times
-- KC Music
-- KTV News
-- KTV Old Movies
-- Kannur Vision
-- Live Times
-- Lokshahi News
-- MH1 News
-- Mahaa Max
-- Mahua Play
-- NTV UAE HD
-- National Geographic
-- News 21
-- Pasand TV
-- Periyar Vision
-- Punjabi Shorts
-- RJ Tamil TV
-- Ragni
-- Right TV
-- Rock TV
-- Sachin TV Music
-- Santhiya TV
-- Shalwin TV HD
-- Sree News
-- TNP News
-- The Bonus
-- Total TV
-- V Tamil
-- V6 News
-- Veerali TV
-- Vizag Local News
-- Zingabad
-
-## Removed
 - ATN TV
 - Aadhavan TV
 - Abnaz TV
-- Archana TV
-- Asian News
 - BSC Old
-- Baaz TV
-- Bangla Plus HD
-- Channel Win
+- BTV HD
+- Bathukamma TV
 - D24 Entertainment
 - Devi TV
 - Dheeran TV
 - Diya TV
-- GS Grameeena
 - GlobeON TV
 - Gopuram TV
 - Gujarat First
-- Gujarat First News
 - India Daily 24x7
 - Jayam TV Sivakasi
 - Jee TV
 - KBC News
 - KC TV Coimbatore
-- KCL Kozhikode
 - KPS TV
-- KTV Folk
-- Kittu TV
 - Malappuram Cable Vision
 - Mathan TV
 - Mei Alai TV
+- Mullai TV
 - Music Beats Kannada
-- N Media Channel
 - NE Bharat24
 - NSR News
-- Network 10
+- Nachiyaa TV
 - PCN Channel HD
-- PCN HD
 - Powran TV
 - Prameya News7
 - Pulse 24
 - Raga TV
 - Rana Cable Movie
+- Rana Cable TV
 - Rang Rangoli TV
 - SSLC Gold
+- SSLC Janapadalu
+- SSLC Kathalu
+- SSLC Music
 - SV News Telugu
 - Sadvidya TV
 - Sai Sayantika TV
 - Sindhura News
 - Steelbird Music TV
 - Sudarshan News
+- TCN Trikaripur
 - TTN 24
+- TTN TV
 - Tamil Oli TV
 - Time TV
-- Vedant Swar Shree
-- Vedha Sri
+- Upohar Bangla
+- Veduka HD Channel
+- Vidiyal TV
 - Zee Cinema HD
+
+## Removed
+- A1TV Telugu
+- ANB News
+- Aadvik TV
+- Adhyatm TV
+- Amogha TV
+- Bhakti Dhara
+- Bollywood Movies
+- C Malayalam TV
+- Cnews Bharat
+- D5 Punjabiz TV
+- Devi Kathalu
+- Durai Melodies
+- Ekamra Baiscope
+- Emperor TV
+- Jayam TV Trichy
+- Jogulamba TV
+- K Music Telugu
+- KC Music
+- KRS TV
+- KTV Comedy
+- Kalki Channel
+- LEGO Channel
+- M Nadu TV
+- MNadu News
+- MTV Chennai
+- Metro TV Telugu
+- News Adda Telugu
+- PMC Telugu
+- RJ Tamil TV
+- Raatdin Bangla
+- Right TV
+- SNE Music Beats
+- Saang
+- Sairam TV
+- Santhiya TV
+- Star Media
+- TV7 National
+- TVN News
+- Tamil Janam
+- Vande Bharat News
+- Vistaar News
+- Zingabad
 
