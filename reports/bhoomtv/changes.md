@@ -1,104 +1,97 @@
 # Changes since the previous build
 
-1528 channels now · **54 added** · **42 removed**
+1531 channels now · **46 added** · **43 removed**
 
 ## Added
-- ATN TV
-- Aadhavan TV
-- Abnaz TV
-- BSC Old
-- BTV HD
-- Bathukamma TV
-- D24 Entertainment
-- Devi TV
-- Dheeran TV
-- Diya TV
-- GlobeON TV
-- Gopuram TV
-- Gujarat First
-- India Daily 24x7
-- Jayam TV Sivakasi
-- Jee TV
-- KBC News
-- KC TV Coimbatore
-- KPS TV
-- Malappuram Cable Vision
-- Mathan TV
-- Mei Alai TV
-- Mullai TV
-- Music Beats Kannada
-- NE Bharat24
-- NSR News
-- Nachiyaa TV
-- PCN Channel HD
-- Powran TV
-- Prameya News7
-- Pulse 24
-- Raga TV
-- Rana Cable Movie
-- Rana Cable TV
-- Rang Rangoli TV
-- SSLC Gold
-- SSLC Janapadalu
-- SSLC Kathalu
-- SSLC Music
-- SV News Telugu
-- Sadvidya TV
-- Sai Sayantika TV
-- Sindhura News
-- Steelbird Music TV
-- Sudarshan News
-- TCN Trikaripur
-- TTN 24
-- TTN TV
-- Tamil Oli TV
-- Time TV
-- Upohar Bangla
-- Veduka HD Channel
-- Vidiyal TV
-- Zee Cinema HD
-
-## Removed
+- 2 Telugu
 - A1TV Telugu
 - ANB News
 - Aadvik TV
 - Adhyatm TV
-- Amogha TV
-- Bhakti Dhara
+- Asian News
+- Asoka TV
+- Bangla Plus HD
 - Bollywood Movies
-- C Malayalam TV
+- Channel Win
 - Cnews Bharat
 - D5 Punjabiz TV
 - Devi Kathalu
 - Durai Melodies
 - Ekamra Baiscope
 - Emperor TV
+- GS Grameeena
+- Gujarat First News
 - Jayam TV Trichy
-- Jogulamba TV
 - K Music Telugu
 - KC Music
 - KRS TV
 - KTV Comedy
+- KTV Folk
 - Kalki Channel
-- LEGO Channel
-- M Nadu TV
-- MNadu News
+- Kittu TV
 - MTV Chennai
-- Metro TV Telugu
+- N Media Channel
+- Network 10
 - News Adda Telugu
+- PCN HD
 - PMC Telugu
-- RJ Tamil TV
-- Raatdin Bangla
 - Right TV
 - SNE Music Beats
-- Saang
 - Sairam TV
-- Santhiya TV
 - Star Media
 - TV7 National
 - TVN News
 - Tamil Janam
+- Thendral TV
+- Urchagam TV
 - Vande Bharat News
+- Vedant Swar Shree
+- Vedha Sri
 - Vistaar News
 - Zingabad
+
+## Removed
+- Aadhavan TV
+- Aalayam TV
+- Apple TV Marthandam
+- B Prime Bangla
+- BCN Channel
+- Big TV 24x7
+- D24 Entertainment
+- DD Kashir
+- Diya TV
+- Ekamra Cinema
+- Idhayam Kids
+- Janapadalu
+- Jith TV
+- KM Television
+- KTV Music
+- Kantipur TV
+- Karnataka News Beat
+- Live Times
+- Madurai Arasi TV
+- Mathi TV
+- Mei Alai TV
+- NSR News
+- Nation News
+- News J Tamil
+- Northeast Live
+- Prajavani TV
+- Prime Music HD
+- RK Bhakthi TV
+- Rana Cable Music
+- SSLC Gold
+- SSLC Kathalu
+- SSLC Music
+- SSS HD
+- Sankara TV
+- Slugterra
+- TTN TV
+- TV Today Janakpur
+- TV13 Gujarati
+- Time TV
+- VTV Entertainment
+- Vee9 News Telugu
+- Vizag Local News
+- Zillar Barta News
 
