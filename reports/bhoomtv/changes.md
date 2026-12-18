@@ -1,97 +1,106 @@
 # Changes since the previous build
 
-1531 channels now · **46 added** · **43 removed**
+1517 channels now · **42 added** · **56 removed**
 
 ## Added
-- 2 Telugu
-- A1TV Telugu
-- ANB News
-- Aadvik TV
-- Adhyatm TV
-- Asian News
-- Asoka TV
-- Bangla Plus HD
-- Bollywood Movies
-- Channel Win
-- Cnews Bharat
-- D5 Punjabiz TV
-- Devi Kathalu
-- Durai Melodies
-- Ekamra Baiscope
-- Emperor TV
-- GS Grameeena
-- Gujarat First News
-- Jayam TV Trichy
-- K Music Telugu
-- KC Music
-- KRS TV
-- KTV Comedy
-- KTV Folk
-- Kalki Channel
-- Kittu TV
-- MTV Chennai
-- N Media Channel
-- Network 10
-- News Adda Telugu
-- PCN HD
-- PMC Telugu
-- Right TV
-- SNE Music Beats
-- Sairam TV
-- Star Media
-- TV7 National
-- TVN News
-- Tamil Janam
-- Thendral TV
-- Urchagam TV
-- Vande Bharat News
-- Vedant Swar Shree
-- Vedha Sri
-- Vistaar News
-- Zingabad
-
-## Removed
 - Aadhavan TV
 - Aalayam TV
 - Apple TV Marthandam
 - B Prime Bangla
 - BCN Channel
+- Baaz TV
+- Bhakti Dhara
 - Big TV 24x7
+- C Malayalam TV
 - D24 Entertainment
-- DD Kashir
 - Diya TV
 - Ekamra Cinema
 - Idhayam Kids
 - Janapadalu
+- Jayam TV Namakkal
 - Jith TV
-- KM Television
-- KTV Music
-- Kantipur TV
+- Jogulamba TV
 - Karnataka News Beat
+- King TV
+- LEGO Channel
 - Live Times
 - Madurai Arasi TV
-- Mathi TV
 - Mei Alai TV
+- Metro TV Telugu
 - NSR News
 - Nation News
 - News J Tamil
 - Northeast Live
 - Prajavani TV
-- Prime Music HD
+- RJ Tamil TV
 - RK Bhakthi TV
+- Raatdin Bangla
 - Rana Cable Music
 - SSLC Gold
-- SSLC Kathalu
-- SSLC Music
-- SSS HD
 - Sankara TV
-- Slugterra
-- TTN TV
 - TV Today Janakpur
 - TV13 Gujarati
+- TV7 Bharat
 - Time TV
-- VTV Entertainment
-- Vee9 News Telugu
+- V Tamil HD
 - Vizag Local News
 - Zillar Barta News
+
+## Removed
+- ABC News (India)
+- AJ Net News
+- Aalo TV Bangla
+- Aaron TV
+- Abnaz TV
+- Adhiyaman TV
+- Anand TV (United Kingdom)
+- BCT Music
+- BTV HD
+- Bollywood Movies
+- Chithiram TV
+- City News Telugu
+- Darshan 24
+- Durai Melodies
+- GS Grameeena
+- Gopuram TV
+- Gujarat First News
+- Happy Kids TV
+- Hosanna TV Hindi
+- IBC Bakthi
+- IN 24 News
+- KC Music
+- KTV Hollywood
+- KTV Old Movies
+- Kasaragod Vision
+- Laxmi TV Gujarati
+- MH1 News
+- Mahotsav TV
+- Mathan TV
+- Media Plus
+- Nachiyaa TV
+- Namma Bengaluru
+- News Adda Telugu
+- News Leader
+- PCN HD
+- Powervision TV
+- Prime 9 News
+- Prime News
+- Pudhari News
+- RK Gold
+- Raagam TV
+- Raga TV
+- Rana Cable TV
+- SVBC 2
+- Sadda TV USA
+- Sai TV Telugu
+- Sindhura News
+- Sky Plus TV
+- Spice TV
+- TV45
+- Tirumala HD
+- Urchagam TV
+- Vajram TV
+- Veduka HD Channel
+- Zee Cinema HD
+- Zingabad
 
