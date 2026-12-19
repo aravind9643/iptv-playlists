@@ -1,52 +1,8 @@
 # Changes since the previous build
 
-1517 channels now · **42 added** · **56 removed**
+1509 channels now · **51 added** · **59 removed**
 
 ## Added
-- Aadhavan TV
-- Aalayam TV
-- Apple TV Marthandam
-- B Prime Bangla
-- BCN Channel
-- Baaz TV
-- Bhakti Dhara
-- Big TV 24x7
-- C Malayalam TV
-- D24 Entertainment
-- Diya TV
-- Ekamra Cinema
-- Idhayam Kids
-- Janapadalu
-- Jayam TV Namakkal
-- Jith TV
-- Jogulamba TV
-- Karnataka News Beat
-- King TV
-- LEGO Channel
-- Live Times
-- Madurai Arasi TV
-- Mei Alai TV
-- Metro TV Telugu
-- NSR News
-- Nation News
-- News J Tamil
-- Northeast Live
-- Prajavani TV
-- RJ Tamil TV
-- RK Bhakthi TV
-- Raatdin Bangla
-- Rana Cable Music
-- SSLC Gold
-- Sankara TV
-- TV Today Janakpur
-- TV13 Gujarati
-- TV7 Bharat
-- Time TV
-- V Tamil HD
-- Vizag Local News
-- Zillar Barta News
-
-## Removed
 - ABC News (India)
 - AJ Net News
 - Aalo TV Bangla
@@ -54,53 +10,109 @@
 - Abnaz TV
 - Adhiyaman TV
 - Anand TV (United Kingdom)
-- BCT Music
+- Archana TV
 - BTV HD
 - Bollywood Movies
 - Chithiram TV
-- City News Telugu
 - Darshan 24
-- Durai Melodies
-- GS Grameeena
 - Gopuram TV
 - Gujarat First News
 - Happy Kids TV
-- Hosanna TV Hindi
 - IBC Bakthi
 - IN 24 News
-- KC Music
-- KTV Hollywood
-- KTV Old Movies
+- Jayam TV Karur
+- KCL Kozhikode
+- KM Television
+- KTV Music
 - Kasaragod Vision
 - Laxmi TV Gujarati
+- M Nadu TV
 - MH1 News
+- MNadu News
 - Mahotsav TV
-- Mathan TV
 - Media Plus
 - Nachiyaa TV
 - Namma Bengaluru
 - News Adda Telugu
-- News Leader
 - PCN HD
 - Powervision TV
 - Prime 9 News
+- Prime Music HD
 - Prime News
 - Pudhari News
 - RK Gold
 - Raagam TV
-- Raga TV
 - Rana Cable TV
 - SVBC 2
 - Sadda TV USA
 - Sai TV Telugu
+- Santhiya TV
 - Sindhura News
 - Sky Plus TV
-- Spice TV
 - TV45
-- Tirumala HD
-- Urchagam TV
+- Tunes 6
+- VTV Entertainment
 - Vajram TV
 - Veduka HD Channel
-- Zee Cinema HD
-- Zingabad
+
+## Removed
+- AVN TV Telugu
+- Aadhavan TV
+- Aadvik TV
+- Anjali TV
+- Arputhar Yesu TV
+- Asoka TV
+- BHI Channel
+- Chardikla Time TV
+- Drisya News Pala
+- Eagle TV
+- Ekamra Baiscope
+- Ekamra Cinema
+- Ekamra Jatra
+- Fort Channels
+- GlobeON TV
+- Idhayam Kids
+- J News Telugu
+- JRP TV HD
+- Jayam TV Namakkal
+- K7 Keralam
+- KBC News
+- KBP Times
+- KTV Bhakthi
+- Karnataka News Beat
+- King TV
+- Knock Bhakti Punjabi
+- Lion TV
+- Lokmat Bharat
+- Movies Now HD
+- Mullai TV
+- News J Tamil
+- Oli TV HD
+- Oye Music
+- PCN Channel HD
+- Prime TV
+- RJ Tamil TV
+- Rana Cable Movie
+- SRK TV
+- Sach Bedhadak
+- Sachin TV Music
+- Sailam TV
+- Sarvik TV
+- Shalwin TV HD
+- Shreyas TV
+- Sindh TV (India)
+- Sindhura Music
+- South Vision
+- Suriya TV Tamil
+- Suryodaya TV HD
+- TNP News
+- TV7 Bharat
+- Thendral TV
+- Time TV
+- VCN HD
+- VV Movies
+- VV Music
+- Village TV
+- Vizag Local News
+- WE Baduga TV
 
