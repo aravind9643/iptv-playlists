@@ -58,6 +58,7 @@ These logos were found through a shortened name (HD, TV, USA removed), so they a
 | Hindi | Sanskar UK | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/sanskar-in.png" height="40"> |
 | Hindi | Sanskar USA | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/sanskar-in.png" height="40"> |
 | Hindi | Sindh TV (India) | iptv-org | <img src="https://papaji.freetvindia.com/media/Sindth_TV.png" height="40"> |
+| Hindi | Discovery Science (India) | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/discovery-science-uk.png" height="40"> |
 | Kannada | Suvarna TV HD | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/star-suvarna-hd-in.png" height="40"> |
 | Malayalam | Asianet HD USA | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/asianet-hd-in.png" height="40"> |
 | Malayalam | Asianet Plus UK | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/asianet-plus-in.png" height="40"> |

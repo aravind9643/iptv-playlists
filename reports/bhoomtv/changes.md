@@ -1,118 +1,107 @@
 # Changes since the previous build
 
-1509 channels now · **51 added** · **59 removed**
+1524 channels now · **57 added** · **42 removed**
 
 ## Added
-- ABC News (India)
-- AJ Net News
-- Aalo TV Bangla
-- Aaron TV
-- Abnaz TV
-- Adhiyaman TV
-- Anand TV (United Kingdom)
-- Archana TV
-- BTV HD
-- Bollywood Movies
-- Chithiram TV
-- Darshan 24
-- Gopuram TV
-- Gujarat First News
-- Happy Kids TV
-- IBC Bakthi
-- IN 24 News
-- Jayam TV Karur
-- KCL Kozhikode
-- KM Television
-- KTV Music
-- Kasaragod Vision
-- Laxmi TV Gujarati
-- M Nadu TV
-- MH1 News
-- MNadu News
-- Mahotsav TV
-- Media Plus
-- Nachiyaa TV
-- Namma Bengaluru
-- News Adda Telugu
-- PCN HD
-- Powervision TV
-- Prime 9 News
-- Prime Music HD
-- Prime News
-- Pudhari News
-- RK Gold
-- Raagam TV
-- Rana Cable TV
-- SVBC 2
-- Sadda TV USA
-- Sai TV Telugu
-- Santhiya TV
-- Sindhura News
-- Sky Plus TV
-- TV45
-- Tunes 6
-- VTV Entertainment
-- Vajram TV
-- Veduka HD Channel
-
-## Removed
 - AVN TV Telugu
 - Aadhavan TV
 - Aadvik TV
+- Amogha TV
 - Anjali TV
 - Arputhar Yesu TV
 - Asoka TV
+- BCT Music
 - BHI Channel
-- Chardikla Time TV
+- Discovery Science (India)
 - Drisya News Pala
-- Eagle TV
+- Durai Melodies
 - Ekamra Baiscope
 - Ekamra Cinema
 - Ekamra Jatra
 - Fort Channels
-- GlobeON TV
+- GS Grameeena
+- Hosanna TV Hindi
 - Idhayam Kids
 - J News Telugu
 - JRP TV HD
-- Jayam TV Namakkal
 - K7 Keralam
-- KBC News
 - KBP Times
-- KTV Bhakthi
+- KC Music
+- KTV Hollywood
+- KTV Old Movies
 - Karnataka News Beat
-- King TV
-- Knock Bhakti Punjabi
+- Kerala Today
 - Lion TV
 - Lokmat Bharat
+- Mathi TV
 - Movies Now HD
 - Mullai TV
 - News J Tamil
+- News Leader
 - Oli TV HD
-- Oye Music
 - PCN Channel HD
-- Prime TV
 - RJ Tamil TV
 - Rana Cable Movie
 - SRK TV
+- SSS HD
 - Sach Bedhadak
-- Sachin TV Music
 - Sailam TV
-- Sarvik TV
-- Shalwin TV HD
-- Shreyas TV
-- Sindh TV (India)
 - Sindhura Music
 - South Vision
 - Suriya TV Tamil
 - Suryodaya TV HD
 - TNP News
 - TV7 Bharat
-- Thendral TV
-- Time TV
+- Tirumala HD
 - VCN HD
 - VV Movies
 - VV Music
-- Village TV
 - Vizag Local News
 - WE Baduga TV
+- Zee Cinema HD
+- Zingabad
+
+## Removed
+- Bhakti Dhara
+- Bhakti Sagor
+- Bharat AtoZ
+- CTV (India)
+- Chithiram TV
+- Devi Cable Channel
+- Devi Kathalu
+- Drisya TV
+- Gee TV
+- Harin TV
+- Idhayam TV
+- Jayam TV Trichy
+- KC TV Coimbatore
+- KPS TV
+- KTV News
+- Kalki Channel
+- Live Times
+- MH1 News
+- MTV Chennai
+- Mahotsav TV
+- Manasu TV
+- Media 10 Telugu
+- Nachiyaa TV
+- National Geographic
+- News 21
+- Periyar Vision
+- Retro TV
+- SS TV
+- Sai Sayantika TV
+- Sai TV Telugu
+- Shalini TV
+- Silver Sat Media
+- Star Media
+- Steelbird Music TV
+- TCN Trikaripur
+- TV Today Janakpur
+- TV45
+- Vaagai TV
+- Vajram TV
+- Vinayaga TV
+- Vision (India)
+- Vistaar News
 
