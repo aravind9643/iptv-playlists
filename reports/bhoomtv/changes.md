@@ -1,50 +1,8 @@
 # Changes since the previous build
 
-1517 channels now · **40 added** · **43 removed**
+1513 channels now · **37 added** · **41 removed**
 
 ## Added
-- 7x Punjabi TV
-- Aadvik TV
-- Aalo TV Bangla
-- Aaron TV
-- B Prime Bangla
-- Bathukamma TV
-- Fort Channels
-- Gee TV Music
-- Happy Kids TV
-- Hosanna TV Hindi
-- Jayam TV Namakkal
-- KTV News
-- KTV Old Movies
-- Mahua Khabar
-- Media Plus
-- Moon TV HD
-- NSC9 News
-- PCN HD
-- Prajavani TV
-- Rana Cable Music
-- SS TV
-- SSLC Gold
-- Sailam TV
-- Sindhura Music
-- Sindhura News
-- Sky Plus TV
-- Suriya TV Tamil
-- Suriyan TV
-- Swastik TV
-- The Voice TV
-- Travelxp HD
-- Urchagam TV
-- V Tamil HD
-- Vajram TV
-- Vedant Swar Shree
-- Vinayaga TV
-- Vistaar News
-- WE Baduga TV
-- Zee Cinema HD
-- Zillar Barta News
-
-## Removed
 - 24 Hours TV
 - Aadhavan TV
 - Amogha TV
@@ -53,21 +11,19 @@
 - BCT Music
 - Bangla Plus HD
 - Devi Kathalu
-- Devi TV
 - Discovery Turbo TV
 - Eagle TV
 - Earth Xtra
 - Global India
-- Gopuram TV
 - HOW TO by WB TV
 - Hare Krsna
 - Harin TV
-- Idhayam Kids
-- Jayam TV Sivakasi
+- JRP TV HD
 - KM Television
 - KTV Bhakthi
 - KTV Folk
 - Kalki Channel
+- Live Times
 - Lokmat Bharat
 - MTV Chennai
 - Mathan TV
@@ -80,12 +36,51 @@
 - OuterSphere
 - Power Rangers
 - Powervision TV
-- Powran TV
 - Raagam TV
 - Rang Rangoli TV
-- Swatantra TV
-- TV7 Bharat
 - V Tamil
-- VTV Entertainment
 - Veerali TV
+
+## Removed
+- 7x Punjabi TV
+- 9 Plus News
+- ABC News (India)
+- Aadvik TV
+- BTV HD
+- Big TV 24x7
+- C-10
+- Channel Win
+- Dainik Asha
+- Durai Melodies
+- Gee TV
+- Hosanna TV Hindi
+- IN 24 News
+- Idhayam TV
+- Jayam TV Trichy
+- K Music Telugu
+- KBP Times
+- KTV News
+- King TV
+- MDN TV
+- MH1 News
+- Media Plus
+- Movies Now HD
+- N Media Channel
+- News Leader
+- Nick Jr.
+- Prime News
+- RK Bhakthi TV
+- Retro TV
+- Ruhasha TV
+- Santvani Channel
+- South Vision
+- Suriyan TV
+- Thendral TV
+- Top News Marathi
+- Travelxp HD
+- Tunes 6
+- Upohar Bangla
+- VCN HD
+- Village TV
+- Vinodam HD
 
