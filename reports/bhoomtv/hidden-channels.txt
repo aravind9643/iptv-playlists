@@ -1,5 +1,7 @@
-Bengali / Bhakti Sagor
+Bengali / Bangla Plus HD
+Bengali / Khushboo Bangla
 Bengali / News Time Bangla
+Bhojpuri / Mahua Play
 English / 3RS Cartoon Movies
 English / A Sports HD
 English / A-Z B-Flix
@@ -16,6 +18,7 @@ English / Fawesome Crime
 English / Fawesome Horror
 English / FilmRise Free Movies
 English / HGTV
+English / Happy Kids TV
 English / Heart Land TV
 English / Lionsgate Network
 English / Mix Hollywood
@@ -33,17 +36,14 @@ English / Top Movies UK
 English / True Crime UK
 English / World's Wildest Police Videos
 English / Xumo Sci-Fi & Fantasy
+Gujarati / Gujarat First News
 Hindi / Amar Ujala TV
 Hindi / Atmadarshan TV
-Hindi / Bhakti Dhara
 Hindi / Bhakti Play
 Hindi / Bharat AtoZ
 Hindi / Bless TV
-Hindi / CTV (India)
 Hindi / Cook & Bake
-Hindi / DD Kashir
 Hindi / Dharma Sandesh
-Hindi / Fateh TV
 Hindi / Firstpost
 Hindi / God Stands TV Hindi
 Hindi / Haryana Beats
@@ -54,67 +54,68 @@ Hindi / Jus One
 Hindi / Jyotish Duniya
 Hindi / KBC News
 Hindi / Kalyan TV
+Hindi / Kanshi TV
 Hindi / Kartavya TV
 Hindi / Kiddo Matix
 Hindi / Kings Of Comedy
 Hindi / LLBN TV South Asia
 Hindi / Laughter Shots
-Hindi / Live Times
-Hindi / MH1 News
 Hindi / MTA2 Europe
-Hindi / Mahotsav TV
 Hindi / NH Namo
-Hindi / News 21
+Hindi / Network 10
 Hindi / News Hour
+Hindi / Prime News
+Hindi / Sach Bedhadak
 Hindi / Sanmarg TV
 Hindi / Sanskar Digital
 Hindi / Satsang Digital
 Hindi / Shin-chan
-Hindi / Shri Shyam TV
 Hindi / Sindh TV (India)
-Hindi / TV45
+Hindi / TV27 News
+Hindi / TV7 Bharat
 Hindi / Tak 360
 Hindi / Vidhata Darshan TV
 Hindi / Vistaar News
 Hindi / WOW Kidz
+Hindi / Zingabad
 Kannada / Bhakthi Siri TV
 Kannada / DCN 24
 Kannada / DTV Kannada
 Kannada / Janataa TV Kannada
-Kannada / Kalki Channel
 Kannada / NKTV Kannada
+Kannada / Namma Bengaluru
 Kannada / RCN Channel
 Kannada / RCN Music
+Kannada / Sharavega TV
 Kannada / TV23 Kannada
 Malayalam / Bigg Boss Live 24x7
 Malayalam / CCNET Cherupuzha
-Malayalam / Drisya TV
+Malayalam / Cranganore TV
 Malayalam / GlobeON TV
 Malayalam / Magnavision TV
 Malayalam / N Vision
-Malayalam / Periyar Vision
+Malayalam / Powran TV
 Malayalam / Shalom America
-Malayalam / TCN Trikaripur
 Malayalam / Thanima TV
 Malayalam / V9 News Vadakkencherry
 Malayalam / VCV
-Malayalam / Vision (India)
 Malayalam / Z Malayalam News
 Marathi / Maiboli
 Nepali / Janata TV HD
 Nepali / Kantipur TV
 Nepali / Pokhara Television
 Nepali / Sajha TV HD
-Nepali / TV Today Janakpur
 Nepali / Yoho Television HD
-Punjabi / Chardikla Time TV
+Odia / Ekamra Nilachakra
 Punjabi / God Stands TV Punjabi
 Punjabi / Jus Punjabi
 Punjabi / Knock Bhakti Punjabi
 Punjabi / Oye Music
+Punjabi / Parvasi TV HD
 Punjabi / Prime Canada TV
 Punjabi / Saang
 Punjabi / Steelbird Music TV
+Rajasthani / Kittu TV
 Sinhala / Ada Derana 24
 Sinhala / Ahasa TV
 Sinhala / Asia TV
@@ -147,26 +148,29 @@ Tamil / Amma Channel
 Tamil / Amman TV
 Tamil / Anandam TV
 Tamil / Annai Tamil
+Tamil / Arighni TV
 Tamil / Arunan TV
 Tamil / Ashoka TV
+Tamil / Asoka TV
 Tamil / Blue Moon TV
 Tamil / CITI Channel
-Tamil / Chithiram TV
 Tamil / Chola TV
 Tamil / Dark TV
 Tamil / Devathai TV
 Tamil / Diamond Music
 Tamil / Diamond TV
 Tamil / Diamond Talkies
-Tamil / Eagle TV
+Tamil / Durai Melodies
 Tamil / Enthiran TV
 Tamil / G Max TV
 Tamil / Garudan TV
 Tamil / Global TV
+Tamil / Gopuram TV
 Tamil / Hai TV
 Tamil / Hansitha TV
 Tamil / Harin TV
 Tamil / Hitech TV
+Tamil / Idhayam Kids
 Tamil / Idhayam TV
 Tamil / Imai TV
 Tamil / Imayam
@@ -174,10 +178,9 @@ Tamil / Isai Saral
 Tamil / JC TV
 Tamil / JCV
 Tamil / JCV Musix
-Tamil / Jayam TV Namakkal
-Tamil / Jayam TV Trichy
-Tamil / KC TV Coimbatore
+Tamil / KC Music
 Tamil / KM Music
+Tamil / KM Television
 Tamil / Kanna TV
 Tamil / King TV
 Tamil / Kumari Kathir TV
@@ -189,19 +192,20 @@ Tamil / MTA6 Asia
 Tamil / MTA7 Asia
 Tamil / MTV Chennai
 Tamil / Malar TV
-Tamil / Manasu TV
 Tamil / Mathan TV
+Tamil / Mathi TV
 Tamil / Me 24 Tamil
 Tamil / Mediacorp Entertainment
 Tamil / Monara TV
+Tamil / Moon TV HD
 Tamil / NDTV LANKA
 Tamil / NTN TV
-Tamil / Nachiyaa TV
+Tamil / Nijam TV
+Tamil / Nila TV
 Tamil / PR TV
 Tamil / Pasamalar TV
 Tamil / Penguin TV
-Tamil / Prime TV
-Tamil / Raga TV
+Tamil / Raagam TV
 Tamil / Retro TV
 Tamil / Riya TV
 Tamil / Roja Movies
@@ -211,58 +215,49 @@ Tamil / S Max Tamil
 Tamil / SGB TV
 Tamil / SJ Surya TV
 Tamil / SR Musix HD
-Tamil / SS TV
 Tamil / STN TV
 Tamil / SV Channel
 Tamil / Sachin TV Music
+Tamil / Sailam TV
 Tamil / Sakthi TV HD
-Tamil / Sarvik TV
 Tamil / Sha TV
 Tamil / Shalini TV
 Tamil / Shalwin TV HD
 Tamil / Silver Sat Media
 Tamil / Sooriyan TV
 Tamil / Sooriyan TV Cinema
-Tamil / Spice TV
 Tamil / Star Media
 Tamil / Star Tamil Television
 Tamil / Succes TV Tamil
 Tamil / TTN TV
 Tamil / Thalapathy TV
 Tamil / Tharun Movies HD
-Tamil / Thendral TV
 Tamil / Thendral TV Madurai
 Tamil / Thirai Isai
 Tamil / Thirai TV
-Tamil / Time TV
 Tamil / Travelxp HD
+Tamil / Tunes 6
 Tamil / UCN TV
 Tamil / Urchagam TV
-Tamil / Vaagai TV
 Tamil / Vaanam TV HD
-Tamil / Vajram TV
-Tamil / Village TV
-Tamil / Vinayaga TV
 Tamil / WOW Kidz Tamil
+Telugu / A1TV Telugu
+Telugu / AVN TV Telugu
 Telugu / BCT Keerthana
 Telugu / BCT Movies
-Telugu / City News Telugu
+Telugu / Bathukamma TV
 Telugu / Darshanam Bakthi
 Telugu / Devi Cable Channel
-Telugu / Devi Kathalu
-Telugu / Gee TV
-Telugu / KPS TV
-Telugu / KTV Bhakthi
-Telugu / KTV News
-Telugu / Media 10 Telugu
+Telugu / Mee News
+Telugu / NSR News
+Telugu / PCN HD
+Telugu / PMC Telugu
 Telugu / SSLC Banjara Dolu
 Telugu / SSLC Kathalu
 Telugu / SSLC Multiplex
 Telugu / SSLC Music
-Telugu / Sai Sayantika TV
 Telugu / Sai TV Telugu
 Telugu / Satya Infocus
 Telugu / Shreyas TV
 Telugu / Siti 24x7 News
-Telugu / Vee9 News Telugu
 Telugu / WOW Kidz Telugu

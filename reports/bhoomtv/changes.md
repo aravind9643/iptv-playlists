@@ -1,107 +1,91 @@
 # Changes since the previous build
 
-1524 channels now · **57 added** · **42 removed**
+1527 channels now · **43 added** · **40 removed**
 
 ## Added
-- AVN TV Telugu
-- Aadhavan TV
-- Aadvik TV
-- Amogha TV
-- Anjali TV
-- Arputhar Yesu TV
-- Asoka TV
-- BCT Music
-- BHI Channel
-- Discovery Science (India)
-- Drisya News Pala
-- Durai Melodies
-- Ekamra Baiscope
-- Ekamra Cinema
-- Ekamra Jatra
-- Fort Channels
-- GS Grameeena
-- Hosanna TV Hindi
-- Idhayam Kids
-- J News Telugu
-- JRP TV HD
-- K7 Keralam
-- KBP Times
-- KC Music
-- KTV Hollywood
-- KTV Old Movies
-- Karnataka News Beat
-- Kerala Today
-- Lion TV
-- Lokmat Bharat
-- Mathi TV
-- Movies Now HD
-- Mullai TV
-- News J Tamil
-- News Leader
-- Oli TV HD
-- PCN Channel HD
-- RJ Tamil TV
-- Rana Cable Movie
-- SRK TV
-- SSS HD
-- Sach Bedhadak
-- Sailam TV
-- Sindhura Music
-- South Vision
-- Suriya TV Tamil
-- Suryodaya TV HD
-- TNP News
-- TV7 Bharat
-- Tirumala HD
-- VCN HD
-- VV Movies
-- VV Music
-- Vizag Local News
-- WE Baduga TV
-- Zee Cinema HD
-- Zingabad
-
-## Removed
 - Bhakti Dhara
 - Bhakti Sagor
-- Bharat AtoZ
 - CTV (India)
+- Chardikla Time TV
 - Chithiram TV
-- Devi Cable Channel
+- City News Telugu
+- DD Kashir
 - Devi Kathalu
 - Drisya TV
+- Eagle TV
 - Gee TV
-- Harin TV
-- Idhayam TV
+- Jayam TV Namakkal
 - Jayam TV Trichy
 - KC TV Coimbatore
 - KPS TV
+- KTV Bhakthi
 - KTV News
 - Kalki Channel
 - Live Times
 - MH1 News
-- MTV Chennai
 - Mahotsav TV
 - Manasu TV
 - Media 10 Telugu
 - Nachiyaa TV
-- National Geographic
 - News 21
 - Periyar Vision
-- Retro TV
+- Prime TV
+- Raga TV
 - SS TV
 - Sai Sayantika TV
-- Sai TV Telugu
-- Shalini TV
-- Silver Sat Media
-- Star Media
-- Steelbird Music TV
+- Sarvik TV
+- Spice TV
 - TCN Trikaripur
 - TV Today Janakpur
 - TV45
+- Thendral TV
+- Time TV
 - Vaagai TV
 - Vajram TV
+- Vee9 News Telugu
+- Village TV
 - Vinayaga TV
 - Vision (India)
-- Vistaar News
+
+## Removed
+- A1TV Telugu
+- AVN TV Telugu
+- Arighni TV
+- Asoka TV
+- Bangla Plus HD
+- Bathukamma TV
+- Cranganore TV
+- Durai Melodies
+- Ekamra Nilachakra
+- Gopuram TV
+- Gujarat First News
+- Happy Kids TV
+- Idhayam Kids
+- KC Music
+- KM Television
+- Kanshi TV
+- Khushboo Bangla
+- Kittu TV
+- Mahua Play
+- Mathi TV
+- Mee News
+- Moon TV HD
+- NSR News
+- Namma Bengaluru
+- Network 10
+- Nijam TV
+- Nila TV
+- PCN HD
+- PMC Telugu
+- Parvasi TV HD
+- Powran TV
+- Prime News
+- Raagam TV
+- Sach Bedhadak
+- Sailam TV
+- Sharavega TV
+- TV27 News
+- TV7 Bharat
+- Tunes 6
+- Zingabad
 

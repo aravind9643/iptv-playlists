@@ -5,6 +5,7 @@ The stream of each channel below looks like a different channel. If the suggesti
 | Group | Listed as | Why | renames entry |
 |---|---|---|---|
 | Telugu | Metro TV Telugu | iptv-org lists this address as **Metro TV (India)** | `"Metro TV Telugu": "Metro TV (India)"` |
+| Telugu | ETV Beats | iptv-org lists this address as **ETV Music** | `"ETV Beats": "ETV Music"` |
 | Telugu | Janapadalu | iptv-org lists this address as **Mastiii** | `"Janapadalu": "Mastiii"` |
 | Tamil | Raj Digital Plus | the address names **Raj TV** | `"Raj Digital Plus": "Raj TV"` |
 | Tamil | SJ Surya TV | the address names **Suriya TV** | `"SJ Surya TV": "Suriya TV"` |
