@@ -1,103 +1,91 @@
 # Changes since the previous build
 
-1520 channels now · **44 added** · **51 removed**
+1517 channels now · **40 added** · **43 removed**
 
 ## Added
-- A1TV Telugu
-- AVN TV Telugu
-- Arighni TV
-- Asoka TV
-- Bangla Plus HD
-- Bharat AtoZ
-- Cranganore TV
-- Devi Cable Channel
-- Durai Melodies
-- Ekamra Nilachakra
-- GlobeON TV
-- Gopuram TV
-- Harin TV
-- Idhayam Kids
-- Idhayam TV
-- KM Television
-- Kanshi TV
-- Khushboo Bangla
-- King TV
-- MTV Chennai
-- Mahua Play
-- Mathan TV
-- Mathi TV
-- Mee News
-- NSR News
-- Namma Bengaluru
-- National Geographic
-- Network 10
-- Nijam TV
-- Oye Music
-- PMC Telugu
-- Powran TV
-- Prime News
-- Raagam TV
-- Retro TV
-- Sach Bedhadak
-- Sai TV Telugu
-- Shalini TV
-- Silver Sat Media
-- Star Media
-- TV27 News
-- TV7 Bharat
-- Tunes 6
-- Zingabad
-
-## Removed
 - 7x Punjabi TV
 - Aadvik TV
 - Aalo TV Bangla
 - Aaron TV
-- Abnaz TV
-- Amma Vision
-- Arputhar Yesu TV
 - B Prime Bangla
-- C Malayalam TV
-- Ekamra Manoranjan
+- Bathukamma TV
 - Fort Channels
 - Gee TV Music
+- Happy Kids TV
 - Hosanna TV Hindi
-- JRP TV HD
-- Jayam TV Karur
 - Jayam TV Namakkal
-- Jee TV
-- Joy TV
 - KTV News
 - KTV Old Movies
-- Live Times
 - Mahua Khabar
 - Media Plus
-- Mullai TV
+- Moon TV HD
 - NSC9 News
-- Nachiyaa TV
-- Periyar Vision
+- PCN HD
 - Prajavani TV
-- Raga TV
 - Rana Cable Music
 - SS TV
 - SSLC Gold
+- Sailam TV
 - Sindhura Music
 - Sindhura News
 - Sky Plus TV
-- Smart Sri TV
 - Suriya TV Tamil
 - Suriyan TV
-- Swarnavahini
 - Swastik TV
-- TNP News
-- Tamil Oli TV
 - The Voice TV
+- Travelxp HD
+- Urchagam TV
 - V Tamil HD
 - Vajram TV
 - Vedant Swar Shree
-- Vidiyal TV
 - Vinayaga TV
+- Vistaar News
 - WE Baduga TV
 - Zee Cinema HD
 - Zillar Barta News
+
+## Removed
+- 24 Hours TV
+- Aadhavan TV
+- Amogha TV
+- Anjali TV
+- Asoka TV
+- BCT Music
+- Bangla Plus HD
+- Devi Kathalu
+- Devi TV
+- Discovery Turbo TV
+- Eagle TV
+- Earth Xtra
+- Global India
+- Gopuram TV
+- HOW TO by WB TV
+- Hare Krsna
+- Harin TV
+- Idhayam Kids
+- Jayam TV Sivakasi
+- KM Television
+- KTV Bhakthi
+- KTV Folk
+- Kalki Channel
+- Lokmat Bharat
+- MTV Chennai
+- Mathan TV
+- Mathi TV
+- Mei Alai TV
+- Metro TV Telugu
+- My Little Pony
+- Mysterious Worlds
+- Northeast Live
+- OuterSphere
+- Power Rangers
+- Powervision TV
+- Powran TV
+- Raagam TV
+- Rang Rangoli TV
+- Swatantra TV
+- TV7 Bharat
+- V Tamil
+- VTV Entertainment
+- Veerali TV
 
