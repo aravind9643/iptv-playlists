@@ -144,6 +144,34 @@ def is_clearkey(license_url):
     return _KEY_SERVERS[server]
 
 
+_CLEARKEYS = {}   # licence URL -> "kid:key,kid:key" in hex, filled by prefetch_clearkeys()
+
+
+def _b64hex(s):
+    return base64.urlsafe_b64decode(s + "=" * (-len(s) % 4)).hex()
+
+
+def _fetch_clearkeys(license_url):
+    try:
+        req = urllib.request.Request(license_url, headers={"User-Agent": "Mozilla/5.0"})
+        with urllib.request.urlopen(req, timeout=20) as r:
+            keys = json.loads(r.read(65536)).get("keys", [])
+        return ",".join(f"{_b64hex(k['kid'])}:{_b64hex(k['k'])}" for k in keys) or None
+    except Exception:
+        return None
+
+
+def prefetch_clearkeys(urls):
+    """Players like OTT Navigator and TiviMate can't fetch ClearKey keys from a URL, so the keys are
+    written into the playlist. A URL whose keys can't be fetched is kept as a URL."""
+    urls = [u for u in set(urls) if is_clearkey(u)]
+    with ThreadPoolExecutor(16) as ex:
+        for u, k in zip(urls, ex.map(_fetch_clearkeys, urls)):
+            if k:
+                _CLEARKEYS[u] = k
+    print(f"ClearKey keys inlined for {len(_CLEARKEYS)} of {len(urls)} channels")
+
+
 def extinf(meta, item, group, tvg_id=""):
     name = item.get("title") or meta["name"]
     logo = item.get("poster") or meta.get("poster", "")
@@ -167,7 +195,8 @@ def extinf(meta, item, group, tvg_id=""):
     elif item.get("licenseUrl"):
         kind = "clearkey" if is_clearkey(item["licenseUrl"]) else "com.widevine.alpha"
         lines.append(f"#KODIPROP:inputstream.adaptive.license_type={kind}")
-        lines.append(f"#KODIPROP:inputstream.adaptive.license_key={item['licenseUrl']}")
+        key = _CLEARKEYS.get(item["licenseUrl"], item["licenseUrl"])
+        lines.append(f"#KODIPROP:inputstream.adaptive.license_key={key}")
     if hdr.get("User-Agent"):
         lines.append(f"#EXTVLCOPT:http-user-agent={hdr['User-Agent']}")
     if hdr.get("Referer"):
@@ -211,6 +240,7 @@ def main():
     def genkey(g):
         return GENRE_ORDER.index(g) if g in GENRE_ORDER else len(GENRE_ORDER)
     rows.sort(key=lambda r: (gkey(r[0]), genkey(r[1]), r[2].lower()))
+    prefetch_clearkeys(r[4]["licenseUrl"] for r in rows if r[4].get("licenseUrl"))
     blocks = [extinf(m, it, g, t) for g, _, _, m, it, t in rows]
 
     header = f'#EXTM3U url-tvg="{",".join(guides)}"' if guides else "#EXTM3U"
