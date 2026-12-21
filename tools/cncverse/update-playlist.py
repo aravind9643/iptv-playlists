@@ -127,6 +127,23 @@ def entries_for(meta):
     return items
 
 
+_KEY_SERVERS = {}
+
+
+def is_clearkey(license_url):
+    """True when the licence server hands out ClearKey JSON ({"keys": [...]}) instead of Widevine.
+    Probed once per server path (e.g. https://sxcce.dpdns.org/jtv/ck/)."""
+    server = license_url.split("?", 1)[0].rsplit("/", 1)[0]
+    if server not in _KEY_SERVERS:
+        try:
+            req = urllib.request.Request(license_url, headers={"User-Agent": "Mozilla/5.0"})
+            with urllib.request.urlopen(req, timeout=20) as r:
+                _KEY_SERVERS[server] = "keys" in json.loads(r.read(65536))
+        except Exception:
+            _KEY_SERVERS[server] = False
+    return _KEY_SERVERS[server]
+
+
 def extinf(meta, item, group, tvg_id=""):
     name = item.get("title") or meta["name"]
     logo = item.get("poster") or meta.get("poster", "")
@@ -148,7 +165,8 @@ def extinf(meta, item, group, tvg_id=""):
         lines.append("#KODIPROP:inputstream.adaptive.license_type=clearkey")
         lines.append(f"#KODIPROP:inputstream.adaptive.license_key={k}")
     elif item.get("licenseUrl"):
-        lines.append("#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha")
+        kind = "clearkey" if is_clearkey(item["licenseUrl"]) else "com.widevine.alpha"
+        lines.append(f"#KODIPROP:inputstream.adaptive.license_type={kind}")
         lines.append(f"#KODIPROP:inputstream.adaptive.license_key={item['licenseUrl']}")
     if hdr.get("User-Agent"):
         lines.append(f"#EXTVLCOPT:http-user-agent={hdr['User-Agent']}")
