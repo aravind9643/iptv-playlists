@@ -32,6 +32,7 @@ import webbrowser
 import zlib
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
+from pathlib import Path
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) VLC/3.0.20 LibVLC/3.0.20"
@@ -274,12 +275,22 @@ def xtream_info(server, user, pw):
         },
         "counts": {},
     }
-    for label, action in (("Live", "get_live_streams"), ("VOD", "get_vod_streams"), ("Series", "get_series")):
+    info["categories"] = {}
+    for label, action, cat_action in (("Live", "get_live_streams", "get_live_categories"),
+                                      ("VOD", "get_vod_streams", "get_vod_categories"),
+                                      ("Series", "get_series", "get_series_categories")):
         try:
             items, _ = xtream_api(base, user, pw, action, timeout=90)
-            info["counts"][label] = f"{len(items):,}" if isinstance(items, list) else "0"
+            items = items if isinstance(items, list) else []
+            info["counts"][label] = f"{len(items):,}"
         except Exception as e:
-            info["counts"][label] = f"error ({type(e).__name__})"
+            items, info["counts"][label] = [], f"error ({type(e).__name__})"
+        try:
+            cats, _ = xtream_api(base, user, pw, cat_action)
+            names = {str(c.get("category_id")): c.get("category_name", "") for c in (cats or []) if isinstance(c, dict)}
+        except Exception:
+            names = {}
+        info["categories"][label] = category_counts(names, (str(i.get("category_id")) for i in items if isinstance(i, dict)))
     active = str(u.get("status", "")).lower() == "active" and (days == "" or days >= 0)
     info["summary"] = [
         ("🌐", "Host", urllib.parse.urlparse(base).hostname or base),
@@ -351,9 +362,17 @@ class Stalker:
                    "Cookie": f"mac={urllib.parse.quote(self.mac)}; stb_lang=en; timezone=UTC"}
         if self.token:
             headers["Authorization"] = "Bearer " + self.token
-        req = urllib.request.Request(url, headers=headers)
-        with urllib.request.urlopen(req, timeout=self.timeout, context=NO_VERIFY) as r:
-            data = json.loads(r.read().decode("utf-8", "replace") or "null")
+        for attempt in range(4):                  # portals rate-limit bursts: wait and retry on HTTP 429
+            req = urllib.request.Request(url, headers=headers)
+            try:
+                with urllib.request.urlopen(req, timeout=self.timeout, context=NO_VERIFY) as r:
+                    data = json.loads(r.read().decode("utf-8", "replace") or "null")
+                break
+            except urllib.error.HTTPError as e:
+                if e.code != 429 or attempt == 3:
+                    raise
+                wait = e.headers.get("Retry-After", "") if e.headers else ""
+                time.sleep(min(10, int(wait)) if wait.isdigit() else 1.5 * (attempt + 1))
         return data.get("js") if isinstance(data, dict) else None
 
     def genres(self):
@@ -375,6 +394,64 @@ class Stalker:
         if not url.startswith("http"):
             raise RuntimeError("no http link")
         return url
+
+
+def category_counts(names, ids):
+    """[[name, items], ...] in the server's own order; categories with no items keep a count of 0."""
+    n = {k: 0 for k in names}
+    for i in ids:
+        n[i] = n.get(i, 0) + 1
+    return [[names.get(k) or f"Category {k}", c] for k, c in n.items() if names.get(k) or c]
+
+
+def _days_left(text):
+    """Days until an expiry date written as 2027-04-08 / 'April 8, 2027, 3:33 am' / a timestamp. None if unknown."""
+    t = str(text or "").strip()
+    if not t or t.startswith("0000"):
+        return None
+    if t.isdigit() and len(t) >= 9:
+        d = datetime.fromtimestamp(int(t), timezone.utc).replace(tzinfo=None)
+    else:
+        t = re.sub(r"\s+", " ", t.replace(",", "")).strip()
+        d = None
+        for f in ("%Y-%m-%d %H:%M:%S", "%Y-%m-%d %H:%M", "%Y-%m-%d", "%B %d %Y %I:%M %p", "%B %d %Y", "%d.%m.%Y"):
+            try:
+                d = datetime.strptime(t if "%p" not in f else t.upper().replace("AM", "AM"), f)
+                break
+            except ValueError:
+                continue
+        if d is None:
+            return None
+    return (d - datetime.now()).days
+
+
+CAT_CACHE = {}                                   # (portal, MAC, kind) -> {category title: items}
+COUNT_SLOTS = threading.BoundedSemaphore(4)      # at most 4 counting requests at once, for all accounts together
+
+
+def stalker_category_counts(portal, mac, kind, only=None):
+    """{name: items} for the movie ('VOD') or series categories of one Stalker account - all of them, or just
+    the names in `only`. One request per category, so it runs only when asked for; results are cached."""
+    known = CAT_CACHE.setdefault((portal, mac.upper(), kind), {})
+    want = set(only) if only else None
+    t = {"VOD": "vod", "Series": "series"}[kind]
+    st = Stalker(portal, mac)
+    cats = [c for c in (st._call({"type": t, "action": "get_categories"}) or [])
+            if isinstance(c, dict) and str(c.get("id")) != "*" and c.get("title")
+            and (want is None or c["title"] in want) and c["title"] not in known]
+
+    def count(c):
+        with COUNT_SLOTS:
+            try:
+                js = st._call({"type": t, "action": "get_ordered_list", "category": c.get("id"), "p": "1"}) or {}
+                n = js.get("total_items") if isinstance(js, dict) else None
+                if str(n).isdigit():
+                    known[c["title"]] = int(n)
+            except Exception:
+                pass
+    with ThreadPoolExecutor(4) as pool:
+        list(pool.map(count, cats))
+    return {k: v for k, v in known.items() if want is None or k in want}
 
 
 def stalker_info(portal, mac):
@@ -401,12 +478,26 @@ def stalker_info(portal, mac):
                    "Storages": ", ".join((p.get("storages") or {}).keys()) if isinstance(p.get("storages"), dict) else ""},
         "counts": {},
     }
+    info["categories"] = {}
     try:
         js = st._call({"type": "itv", "action": "get_all_channels"}) or {}
         data = js.get("data", []) if isinstance(js, dict) else js
         info["counts"]["Live"] = f"{len(data or []):,}"
+        try:
+            genres = st.genres()
+        except Exception:
+            genres = {}
+        genres.pop("*", None)
+        info["categories"]["Live"] = category_counts(genres, (str(c.get("tv_genre_id")) for c in data or []))
     except Exception as e:
         info["counts"]["Live"] = f"error ({type(e).__name__})"
+    for label, t in (("VOD", "vod"), ("Series", "series")):
+        try:
+            cats = st._call({"type": t, "action": "get_categories"}) or []
+            info["categories"][label] = [[c.get("title", ""), None] for c in cats
+                                         if isinstance(c, dict) and str(c.get("id")) != "*" and c.get("title")]
+        except Exception:
+            pass
     for label, t in (("VOD", "vod"), ("Series", "series")):
         try:
             js = st._call({"type": t, "action": "get_ordered_list", "p": "1"}) or {}
@@ -415,13 +506,28 @@ def stalker_info(portal, mac):
         except Exception as e:
             info["counts"][label] = f"error ({type(e).__name__})"
     pu = urllib.parse.urlparse(st.root)
+    # profile "status" means different things on different portals, so judge by what the account can actually get
+    exp = info["account"]["Expires"]
+    days = _days_left(exp)
+    live = int(str(info["counts"]["Live"]).replace(",", "")) if str(info["counts"]["Live"]).replace(",", "").isdigit() else 0
+    if str(p.get("blocked", "0")) == "1":
+        verdict = "❌ Blocked"
+    elif days is not None and days < 0:
+        verdict = "❌ Expired"
+    elif not live:
+        verdict = "❌ Not active (no channels)"
+    else:
+        verdict = "✅ Active"
+    info["days_left"] = days
+    if days is not None and days >= 0:
+        exp = f"{exp} ({days} days left)"
     info["summary"] = [
         ("🌐", "Portal", pu.hostname or st.root), ("🔌", "Port", pu.port or (443 if pu.scheme == "https" else 80)),
         ("⏲️", "Timezone", p.get("default_timezone") or ""),
         ("📡", "Live Channels", info["counts"]["Live"]), ("🎬", "VOD", info["counts"]["VOD"]),
         ("📺", "Series", info["counts"]["Series"]),
-        ("🤝", "Status", "❌ Blocked" if blocked else "✅ Active"),
-        ("👴🏻", "Expiry", info["account"]["Expires"] or "Unknown"),
+        ("🤝", "Status", verdict),
+        ("👴🏻", "Expiry", exp if days is not None else (exp or "Unknown")),
         ("💳", "Tariff", info["account"]["Tariff"]),
         ("👨‍👩‍👧‍👦", "Max Connections", info["account"]["Max connections"]),
     ]
@@ -434,7 +540,7 @@ VOD = re.compile(r"/(movie|series)/|\.(mkv|mp4|avi)(\?|$)", re.I)
 
 
 class Job:
-    def __init__(self, entries, header=None, secret=None, resolve=None):
+    def __init__(self, entries, header=None, secret=None, resolve=None, title="", source="", meta=None):
         self.id = uuid.uuid4().hex[:10]
         self.entries, self.header = entries, header or {}
         self.secrets = [x for x in (secret if isinstance(secret, (list, tuple)) else [secret]) if x]
@@ -443,6 +549,7 @@ class Job:
         self.done, self.running, self.cancel = 0, False, False
         self.order = []                          # indexes in the order they finished
         self.started = self.finished = None
+        self.title, self.source, self.meta, self.history = title, source, meta or {}, None
 
     def start(self, workers, timeout):
         self.running, self.started = True, time.time()
@@ -470,6 +577,12 @@ class Job:
             with ThreadPoolExecutor(max(1, min(workers, 64))) as pool:
                 list(pool.map(one, range(len(self.entries))))
             self.running, self.finished = False, time.time()
+            ok = sum(1 for r in self.results if r and r.get("status") == "ok")
+            done = sum(1 for r in self.results if r)
+            self.history = history_save("streams", self.title or f"{len(self.entries)} streams", {
+                "source": self.source, "header": self.header, "meta": self.meta, "secrets": self.secrets,
+                "entries": self.entries, "results": self.results, "order": self.order,
+                "seconds": round(self.finished - self.started, 1)}, ok, done - ok)
 
         threading.Thread(target=run, daemon=True).start()
 
@@ -574,6 +687,13 @@ def check_link(line, sample=10, timeout=10):
     return out
 
 
+def _groups(entries):
+    n = {}
+    for e in entries:
+        n[e["group"] or "(no group)"] = n.get(e["group"] or "(no group)", 0) + 1
+    return [[g, c] for g, c in n.items()]
+
+
 def m3u_overview(url, sample, timeout):
     try:
         header, entries = parse_m3u(load_text(url))
@@ -600,19 +720,185 @@ def m3u_overview(url, sample, timeout):
         ("🧪", "Sample test", f"{ok} of {len(res)} working"),
         ("🤝", "Status", "✅ Working" if ok else "❌ Not working"),
         ("📅", "EPG", "yes" if header.get("url-tvg") or header.get("x-tvg-url") else "no"),
-    ], "sample_ok": ok, "sample": len(res)}
+    ], "sample_ok": ok, "sample": len(res),
+        "categories": {"Live": _groups(live), "VOD": _groups([e for e in entries if VOD.search(e["url"])])}}
     if m and first.netloc:
         info["xtream"] = (f"{first.scheme}://{first.netloc}", m.group(1), m.group(2))
     return info
+
+
+# ------------------------------------------------------------------ build playlists ------------------------------
+PLAYLISTS = {}                 # id -> m3u text, served at /playlist/<id>.m3u while the checker runs
+SESSIONS = {}                  # (portal, MAC) -> logged-in Stalker client, reused for fresh links
+SESSION_LOCK = threading.Lock()
+
+
+def _attr(v):
+    return str(v or "").replace('"', "'").replace("\n", " ").strip()
+
+
+def _extinf(name, group, logo="", tvg_id=""):
+    return (f'#EXTINF:-1 tvg-id="{_attr(tvg_id)}" tvg-name="{_attr(name)}" tvg-logo="{_attr(logo)}" '
+            f'group-title="{_attr(group)}",{str(name or "").strip()}')
+
+
+def _pick(cats, wanted):
+    """None = every category; otherwise a set of names to keep."""
+    return None if wanted is None else set(wanted)
+
+
+def xtream_playlist(server, user, pw, kinds, wanted, fmt="ts"):
+    base, user, pw = xtream_parts(server, user, pw)
+    q = f"username={urllib.parse.quote(user)}&password={urllib.parse.quote(pw)}"
+    lines, n = [f'#EXTM3U url-tvg="{base}/xmltv.php?{q}" x-tvg-url="{base}/xmltv.php?{q}"'], 0
+    for kind, cat_action, action, path in (("Live", "get_live_categories", "get_live_streams", "live"),
+                                           ("VOD", "get_vod_categories", "get_vod_streams", "movie")):
+        if kind not in kinds:
+            continue
+        keep = _pick(None, (wanted or {}).get(kind))
+        cats = {str(c.get("category_id")): c.get("category_name", "")
+                for c in (xtream_api(base, user, pw, cat_action)[0] or []) if isinstance(c, dict)}
+        for it in xtream_api(base, user, pw, action, timeout=120)[0] or []:
+            if not isinstance(it, dict):
+                continue
+            group = cats.get(str(it.get("category_id")), "")
+            if keep is not None and group not in keep:
+                continue
+            sid = it.get("stream_id")
+            ext = fmt if kind == "Live" else (it.get("container_extension") or "mp4")
+            lines += [_extinf(it.get("name"), group, it.get("stream_icon"), it.get("epg_channel_id") if kind == "Live" else ""),
+                      f"{base}/{path}/{user}/{pw}/{sid}.{ext}"]
+            n += 1
+    return "\n".join(lines) + "\n", n
+
+
+def stalker_session(portal, mac, fresh=False):
+    key = (portal, mac.upper())
+    with SESSION_LOCK:
+        if fresh or key not in SESSIONS:
+            SESSIONS[key] = Stalker(portal, mac)
+        return SESSIONS[key]
+
+
+def stalker_play(portal, mac, cmd):
+    """A playable link for one channel right now (tokens expire, so this is asked for at play time)."""
+    for fresh in (False, True):
+        try:
+            return stalker_session(portal, mac, fresh).link({"cmd": cmd})
+        except Exception:
+            if fresh:
+                raise
+
+
+def stalker_playlist(portal, mac, wanted, mode, host):
+    st = stalker_session(portal, mac, fresh=True)
+    keep = _pick(None, (wanted or {}).get("Live"))
+    lines, n, local = ["#EXTM3U"], 0, 0
+    for c in st.channels():
+        if keep is not None and c["group"] not in keep:
+            continue
+        cmd = c["cmd"]
+        direct = re.sub(r"^\S*ffmpeg\s+|^auto\s+", "", (cmd or "").strip())
+        needs_token = not direct.startswith("http") or urllib.parse.urlparse(direct).hostname in ("localhost", "127.0.0.1", None)
+        if mode == "direct" and not needs_token:
+            url = direct
+        else:
+            local += needs_token and mode == "direct"
+            url = f"{host}/stalker/play?" + urllib.parse.urlencode({"portal": portal, "mac": mac.upper(), "cmd": cmd})
+        lines += [_extinf(c["name"], c["group"], c["logo"], c["tvg_id"]), url]
+        n += 1
+    return "\n".join(lines) + "\n", n, local
+
+
+def build_playlist(b, host):
+    """POST /api/playlist: {line, kinds:[Live,VOD], categories:{Live:[names]|null, VOD:[...]}, fmt, mode}"""
+    d = detect(b.get("line", ""))
+    kinds, wanted = set(b.get("kinds") or ["Live"]), b.get("categories") or {}
+    note = ""
+    if d["kind"] == "xtream":
+        text, n = xtream_playlist(d["url"], d["user"], d["pass"], kinds, wanted, b.get("fmt", "ts"))
+        name = f"{d['user']}@{urllib.parse.urlparse(d['url']).hostname}"
+    elif d["kind"] == "stalker" and d.get("mac"):
+        text, n, local = stalker_playlist(d["url"], d["mac"], wanted, b.get("mode", "proxy"), host)
+        name = f"{d['mac'].replace(':', '')}@{urllib.parse.urlparse(d['url']).hostname}"
+        if local:
+            note = f"{local:,} channels have no direct link on this portal, so they go through this PC anyway."
+    else:
+        return {"error": "Playlists can be built for Xtream accounts and Stalker portals (with a MAC)."}
+    pid = uuid.uuid4().hex[:8]
+    PLAYLISTS[pid] = text
+    safe = re.sub(r"[^\w.@-]+", "_", name)
+    return {"id": pid, "count": n, "text": text if len(text) < 3_000_000 else "", "size": len(text),
+            "url": f"{host}/playlist/{pid}.m3u", "filename": f"{safe}.m3u", "note": note}
+
+
+# ------------------------------------------------------------------ history --------------------------------------
+HISTORY = Path(__file__).resolve().parent / "history"     # one JSON file per finished check; git-ignored
+HISTORY_LOCK = threading.Lock()
+
+
+def history_save(kind, title, record, ok=0, bad=0):
+    """Keep a finished check on disk so it can be reopened later. Returns its id."""
+    hid = time.strftime("%Y%m%d-%H%M%S-") + uuid.uuid4().hex[:6]
+    meta = {"id": hid, "time": time.strftime("%Y-%m-%d %H:%M:%S"), "kind": kind, "title": title[:160],
+            "ok": ok, "bad": bad, "total": ok + bad}
+    try:
+        with HISTORY_LOCK:
+            HISTORY.mkdir(exist_ok=True)
+            (HISTORY / f"{hid}.json").write_text(json.dumps({**meta, **record}), encoding="utf-8")
+            (HISTORY / f"{hid}.meta.json").write_text(json.dumps(meta), encoding="utf-8")
+    except OSError as e:
+        print("Could not save history:", e)
+    return hid
+
+
+def history_list():
+    out = []
+    for f in sorted(HISTORY.glob("*.meta.json"), reverse=True) if HISTORY.exists() else []:
+        try:
+            out.append(json.loads(f.read_text(encoding="utf-8")))
+        except Exception:
+            continue
+    return out
+
+
+def history_get(hid):
+    f = HISTORY / f"{hid}.json"
+    if not re.fullmatch(r"[\w-]+", hid) or not f.exists():
+        return None
+    return json.loads(f.read_text(encoding="utf-8"))
+
+
+def history_delete(hid=None):
+    if not HISTORY.exists():
+        return 0
+    ids = [f.name[:-10] for f in HISTORY.glob("*.meta.json")] if hid is None else \
+        ([hid] if re.fullmatch(r"[\w-]+", hid or "") else [])
+    n = 0
+    for i in ids:
+        for f in (HISTORY / f"{i}.json", HISTORY / f"{i}.meta.json"):
+            if f.exists():
+                f.unlink()
+        n += 1
+    return n
+
+
+def batch_title(lines):
+    hosts = []
+    for l in lines:
+        h = urllib.parse.urlparse(detect(l)["url"]).hostname or l[:40]
+        if h not in hosts:
+            hosts.append(h)
+    return f"{len(lines)} link{'s' if len(lines) != 1 else ''} · " + ", ".join(hosts[:3]) + (f" +{len(hosts) - 3}" if len(hosts) > 3 else "")
 
 
 BATCHES = {}
 
 
 class Batch:
-    def __init__(self, lines):
+    def __init__(self, lines, text=""):
         self.id = uuid.uuid4().hex[:10]
-        self.lines, self.results = lines, [None] * len(lines)
+        self.lines, self.results, self.text = lines, [None] * len(lines), text
         threading.Thread(target=self._run, daemon=True).start()
 
     def _run(self):
@@ -623,6 +909,10 @@ class Batch:
                 self.results[i] = {"kind": "?", "url": self.lines[i][:80], "ok": False, "error": f"{type(e).__name__}: {e}"}
         with ThreadPoolExecutor(4) as pool:
             list(pool.map(one, range(len(self.lines))))
+        ok = sum(bool(r and r.get("ok")) for r in self.results)
+        self.history = history_save("batch", batch_title(self.lines), {
+            "text": self.text, "links": [dict(detect(l), line=l.strip()) for l in self.lines], "results": self.results},
+            ok, len(self.results) - ok)
 
 # ------------------------------------------------------------------ web server ----------------------------------
 class Handler(BaseHTTPRequestHandler):
@@ -632,7 +922,7 @@ class Handler(BaseHTTPRequestHandler):
     def _send(self, body, ctype="application/json", code=200, extra=None):
         data = body if isinstance(body, bytes) else (json.dumps(body) if ctype == "application/json" else body).encode("utf-8")
         self.send_response(code)
-        self.send_header("Content-Type", ctype + ("; charset=utf-8" if "text" in ctype or "json" in ctype else ""))
+        self.send_header("Content-Type", ctype + ("; charset=utf-8" if "text" in ctype or "javascript" in ctype or "json" in ctype else ""))
         self.send_header("Content-Length", str(len(data)))
         for k, v in (extra or {}).items():
             self.send_header(k, v)
@@ -646,8 +936,9 @@ class Handler(BaseHTTPRequestHandler):
     def do_GET(self):
         path, _, query = self.path.partition("?")
         q = urllib.parse.parse_qs(query)
-        if path == "/":
-            return self._send(PAGE, "text/html")
+        if path in STATIC:
+            name, ctype = STATIC[path]
+            return self._send((WEB / name).read_bytes(), ctype, extra={"Cache-Control": "no-cache"})
         m = re.match(r"^/api/job/(\w+)$", path)
         if m and m.group(1) in JOBS:
             job = JOBS[m.group(1)]
@@ -656,10 +947,29 @@ class Handler(BaseHTTPRequestHandler):
             return self._send({"total": len(job.entries), "done": job.done, "running": job.running,
                                "seconds": round((job.finished or time.time()) - (job.started or time.time()), 1),
                                "rows": done_rows})
+        m = re.match(r"^/playlist/(\w+)\.m3u8?$", path)
+        if m:
+            text = PLAYLISTS.get(m.group(1))
+            if text is None:
+                return self._send({"error": "This playlist was built in an earlier session - build it again."}, code=404)
+            return self._send(text, "audio/x-mpegurl")
+        if path == "/stalker/play":
+            try:
+                url = stalker_play(q["portal"][0], q["mac"][0], q["cmd"][0])
+            except Exception as e:
+                return self._send({"error": f"Portal gave no link: {e}"}, code=502)
+            self.send_response(302)
+            self.send_header("Location", url)
+            self.send_header("Content-Length", "0")
+            self.end_headers()
+            return
+        if path == "/api/history":
+            return self._send({"items": history_list()})
         m = re.match(r"^/api/batch/(\w+)$", path)
         if m and m.group(1) in BATCHES:
             res = BATCHES[m.group(1)].results
-            return self._send({"done": sum(r is not None for r in res), "total": len(res), "results": res})
+            return self._send({"done": sum(r is not None for r in res), "total": len(res), "results": res,
+                               "history": getattr(BATCHES[m.group(1)], "history", None)})
         m = re.match(r"^/api/export/(\w+)$", path)
         if m and m.group(1) in JOBS:
             return self._export(JOBS[m.group(1)], q.get("fmt", ["m3u"])[0], q.get("which", ["ok"])[0])
@@ -704,22 +1014,60 @@ class Handler(BaseHTTPRequestHandler):
                 if not entries:
                     return self._send({"error": "No live streams found (only movies / series)."})
                 pw = urllib.parse.parse_qs(urllib.parse.urlparse(src).query).get("password", [""])[0] if src.startswith("http") else ""
-                return self._start(Job(entries, header, secret=pw), b, header, skipped=skipped, cut=cut)
+                title = mask(src, pw)[:120] if src.startswith("http") else f"Pasted playlist · {len(entries):,} streams"
+                meta = {"skipped": skipped, "cut": cut}
+                return self._start(Job(entries, header, secret=pw, title=title, source=src if src.startswith("http") else "",
+                                       meta=meta), b, header, skipped=skipped, cut=cut)
             if self.path == "/api/xtream/info":
-                return self._send(xtream_info(b.get("server", ""), b.get("user", ""), b.get("pass", "")))
+                d = xtream_info(b.get("server", ""), b.get("user", ""), b.get("pass", ""))
+                if not d.get("error"):
+                    good = any(k == "Status" and "✅" in str(v) for _, k, v in d.get("summary", []))
+                    d["history"] = history_save("xtream", f"Xtream · {b.get('user', '')} @ {urllib.parse.urlparse(b.get('server', '')).hostname or b.get('server', '')}",
+                                                {"input": {k: b.get(k, "") for k in ("server", "user", "pass")}, "data": d}, int(good), int(not good))
+                return self._send(d)
             if self.path == "/api/stalker/info":
-                return self._send(stalker_info(b.get("portal", ""), b.get("mac", "")))
+                d = stalker_info(b.get("portal", ""), b.get("mac", ""))
+                if not d.get("error"):
+                    good = any(k == "Status" and "✅" in str(v) for _, k, v in d.get("summary", []))
+                    d["history"] = history_save("stalker", f"Stalker · {b.get('mac', '').upper()} @ {urllib.parse.urlparse(b.get('portal', '')).hostname or b.get('portal', '')}",
+                                                {"input": {k: b.get(k, "") for k in ("portal", "mac")}, "data": d}, int(good), int(not good))
+                return self._send(d)
+            if self.path == "/api/playlist":
+                return self._send(build_playlist(b, f"http://{self.headers.get('Host') or '127.0.0.1'}"))
+            if self.path == "/api/history/delete":
+                return self._send({"deleted": history_delete(None if b.get("all") else b.get("id", ""))})
+            if self.path == "/api/history/open":
+                rec = history_get(b.get("id", ""))
+                if not rec:
+                    return self._send({"error": "That check is no longer in the history."})
+                if rec["kind"] == "streams":                 # rebuild the job so the table, filters and exports work
+                    job = Job(rec["entries"], rec.get("header"), secret=rec.get("secrets"), title=rec["title"])
+                    job.results, job.order = rec["results"], rec.get("order") or [i for i, r in enumerate(rec["results"]) if r]
+                    job.done = len(job.order)
+                    job.finished = time.time()
+                    job.started = job.finished - float(rec.get("seconds") or 0)
+                    JOBS[job.id] = job
+                    groups = len({e["group"] for e in job.entries})
+                    return self._send({"kind": "streams", "id": rec["id"], "time": rec["time"], "title": rec["title"],
+                                       "source": rec.get("source", ""), "job": job.id, "total": len(job.entries), "groups": groups,
+                                       "epg": (rec.get("header") or {}).get("url-tvg", ""), **(rec.get("meta") or {})})
+                return self._send(rec)
             if self.path == "/api/detect":
                 lines = expand_lines(b.get("text", ""))
                 if b.get("text", "").lstrip().startswith("#EXTM3U") or not lines:
                     return self._send({"kind": "text" if b.get("text", "").strip() else "", "links": []})
                 return self._send({"kind": "many" if len(lines) > 1 else detect(lines[0])["kind"],
                                    "links": [dict(detect(l), line=l.strip()) for l in lines]})
+            if self.path == "/api/categories":
+                d = detect(b.get("line", ""))
+                if d["kind"] != "stalker" or not d.get("mac"):
+                    return self._send({"error": "Only Stalker accounts need this."})
+                return self._send({"counts": stalker_category_counts(d["url"], d["mac"], b.get("kind", "VOD"), b.get("only"))})
             if self.path == "/api/batch":
                 lines = expand_lines(b.get("text", ""))
                 if not lines:
                     return self._send({"error": "No links found."})
-                job = Batch(lines[:200])
+                job = Batch(lines[:200], b.get("text", ""))
                 BATCHES[job.id] = job
                 return self._send({"batch": job.id, "total": len(job.lines)})
             if self.path == "/api/stop":
@@ -741,275 +1089,8 @@ class Handler(BaseHTTPRequestHandler):
                            "epg": header.get("url-tvg") or header.get("x-tvg-url") or "", **extra})
 
 
-PAGE = r"""<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>IPTV Checker</title>
-<style>
-:root{--bg:#f6f7f9;--surface:#fff;--sunk:#f0f2f5;--line:#e3e6ea;--text:#16191f;--muted:#69707d;--faint:#9aa1ad;
---accent:#3b6cf6;--accent-soft:#e8eefe;--ok:#1f9d55;--blocked:#b7791f;--broken:#dd6b20;--dead:#e03e3e;--unknown:#8a91a0;
---shadow:0 1px 2px rgba(16,24,40,.05),0 1px 3px rgba(16,24,40,.06);--r:14px}
-@media (prefers-color-scheme:dark){:root{--bg:#0d0f13;--surface:#15181e;--sunk:#0f1216;--line:#252a33;--text:#e8eaee;--muted:#9097a4;
---faint:#5f6672;--accent:#6b93ff;--accent-soft:#1a2340;--shadow:none}}
-*{box-sizing:border-box}html,body{margin:0}body{background:var(--bg);color:var(--text);font:14px/1.5 "Segoe UI Variable","Segoe UI",system-ui,-apple-system,sans-serif;-webkit-font-smoothing:antialiased}
-button,input,select,textarea{font:inherit;color:inherit}
-.top{display:flex;align-items:center;gap:12px;padding:14px 28px;border-bottom:1px solid var(--line);background:var(--surface)}
-.mark{width:28px;height:28px;border-radius:8px;background:linear-gradient(135deg,var(--accent),#8b5cf6);display:grid;place-items:center;color:#fff;font-weight:700;font-size:13px}
-.top b{font-size:15px}.pill{margin-left:auto;display:flex;align-items:center;gap:6px;font-size:12px;color:var(--muted);background:var(--sunk);border:1px solid var(--line);padding:4px 10px;border-radius:999px}
-.pill i{width:7px;height:7px;border-radius:50%;background:var(--ok)}
-.wrap{max-width:1180px;margin:0 auto;padding:36px 24px 60px}
-.hero h1{font-size:26px;letter-spacing:-.02em;margin:0 0 6px}.hero p{margin:0 0 22px;color:var(--muted)}
-.box{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow)}
-.input{padding:6px;display:flex;flex-direction:column}
-.field{position:relative}
-#src{width:100%;min-height:64px;max-height:220px;resize:vertical;border:0;outline:0;background:none;padding:14px 14px 10px;font-size:15px}
-#src::placeholder{color:var(--faint)}
-.bar{display:flex;align-items:center;gap:8px;padding:6px 8px 6px 12px;border-top:1px solid var(--line);flex-wrap:wrap}
-.detect{font-size:12px;color:var(--muted);display:flex;align-items:center;gap:6px}
-.tag{font-size:11px;font-weight:600;letter-spacing:.03em;text-transform:uppercase;padding:3px 8px;border-radius:6px;background:var(--sunk);color:var(--muted);border:1px solid var(--line)}
-.tag.on{background:var(--accent-soft);color:var(--accent);border-color:transparent}
-.grow{flex:1}
-.btn{border:0;border-radius:10px;padding:9px 16px;font-weight:600;cursor:pointer;background:var(--accent);color:#fff;display:inline-flex;align-items:center;gap:8px;white-space:nowrap}
-.btn:hover{filter:brightness(1.06)}.btn:disabled{opacity:.55;cursor:default}
-.btn.sec{background:var(--sunk);color:var(--text);border:1px solid var(--line);font-weight:500}
-.btn.link{background:none;color:var(--muted);padding:8px 10px;font-weight:500}.btn.link:hover{color:var(--text)}
-.extra{display:none;gap:10px;padding:0 8px 10px;grid-template-columns:repeat(auto-fit,minmax(180px,1fr))}.extra.show{display:grid}
-label{display:block;font-size:12px;color:var(--muted);margin:0 0 4px;font-weight:500}
-.in{width:100%;background:var(--sunk);border:1px solid var(--line);border-radius:9px;padding:8px 10px;outline:0}
-.in:focus{border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
-.check{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--text);margin-top:22px}
-.hints{display:flex;gap:18px;margin:14px 2px 0;color:var(--faint);font-size:12px;flex-wrap:wrap}.hints span b{color:var(--muted);font-weight:500}
-.drop{border:1.5px dashed var(--accent)!important}
-.status{display:none;align-items:center;gap:10px;margin:18px 2px 0;color:var(--muted)}.status.show{display:flex}
-.status.err{color:var(--dead)}.spin{width:16px;height:16px;border-radius:50%;border:2px solid var(--line);border-top-color:var(--accent);animation:s .8s linear infinite}
-.status.err .spin{display:none}@keyframes s{to{transform:rotate(360deg)}}
-section{margin-top:28px}.sh{display:flex;align-items:center;gap:10px;margin:0 2px 12px}.sh h2{font-size:15px;margin:0}.sh .grow+*{margin-left:auto}
-.sum{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:0;background:var(--surface);box-shadow:var(--shadow);border-radius:var(--r);overflow:hidden;border:1px solid var(--line)}
-.sum div{background:var(--surface);outline:1px solid var(--line);padding:14px 16px}.sum span{display:block;font-size:12px;color:var(--muted)}.sum b{font-size:16px;font-weight:600;word-break:break-word}
-.sum .em{font-size:15px;margin-right:6px}
-.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px}
-.kpi{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px;cursor:pointer;text-align:left;box-shadow:var(--shadow);transition:.15s}
-.kpi .l{font-size:12px;color:var(--muted);display:flex;align-items:center;gap:6px}.kpi .v{font-size:24px;font-weight:650;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
-.kpi.off{opacity:.45}.kpi:hover{border-color:var(--faint)}.kpi.info{cursor:default}
-.d{width:8px;height:8px;border-radius:50%;display:inline-block;flex:none}
-.ok{background:var(--ok)}.blocked{background:var(--blocked)}.broken{background:var(--broken)}.dead{background:var(--dead)}.unknown{background:var(--unknown)}
-.prog{height:6px;border-radius:3px;background:var(--sunk);overflow:hidden;display:flex;margin:14px 0 4px}.prog i{display:block;height:100%;transition:width .4s}
-.pmeta{display:flex;gap:12px;font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
-.tools{display:flex;gap:8px;padding:10px;border-bottom:1px solid var(--line);flex-wrap:wrap}
-.tools .in{width:auto}.tools .q{flex:1;min-width:200px}
-.menu{position:relative}.menu ul{display:none;position:absolute;right:0;top:calc(100% + 6px);list-style:none;margin:0;padding:6px;background:var(--surface);border:1px solid var(--line);border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.12);min-width:230px;z-index:5}
-.menu.open ul{display:block}.menu li{padding:8px 10px;border-radius:7px;cursor:pointer}.menu li:hover{background:var(--sunk)}.menu li small{display:block;color:var(--muted)}
-.tbl{max-height:64vh;overflow:auto}table{width:100%;border-collapse:collapse}
-th{position:sticky;top:0;background:var(--surface);font-size:12px;font-weight:500;color:var(--muted);text-align:left;padding:9px 12px;border-bottom:1px solid var(--line);cursor:pointer;white-space:nowrap;user-select:none}
-th.s::after{content:" ↓"}th.s.up::after{content:" ↑"}
-td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:middle}tr:last-child td{border-bottom:0}
-tbody tr{cursor:pointer}tbody tr:hover td{background:var(--sunk)}
-.ch{display:flex;align-items:center;gap:10px;min-width:220px}.logo{width:32px;height:32px;border-radius:7px;background:var(--sunk);flex:none;object-fit:contain;display:grid;place-items:center;font-size:12px;color:var(--faint);font-weight:600}
-.nm{font-weight:550}.sub{font-size:12px;color:var(--muted)}.num{font-variant-numeric:tabular-nums;white-space:nowrap}
-.st{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:550;white-space:nowrap}
-.q-hd{font-size:11px;font-weight:700;padding:1px 5px;border-radius:4px;background:var(--accent-soft);color:var(--accent);margin-right:6px}
-.det td{background:var(--sunk);cursor:default}.det .kv{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:8px 24px;font-size:12px}
-.det .kv span{color:var(--muted);display:block}.det .kv b{font-weight:500;word-break:break-all}
-.empty{padding:40px;text-align:center;color:var(--muted)}
-.toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%) translateY(20px);background:var(--text);color:var(--bg);padding:8px 14px;border-radius:8px;font-size:13px;opacity:0;transition:.2s;pointer-events:none}
-.toast.show{opacity:1;transform:translateX(-50%)}
-.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:12px}
-.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:14px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:8px}
-.card.good{border-left:3px solid var(--ok)}.card.bad{border-left:3px solid var(--dead)}
-.ch2{display:flex;align-items:center;gap:8px}.u{font-size:12px;color:var(--muted);word-break:break-all;font-family:ui-monospace,Consolas,monospace}
-.mini{display:grid;grid-template-columns:1fr 1fr;gap:4px 14px;font-size:13px}.mini div{display:flex;justify-content:space-between;gap:8px;border-bottom:1px dashed var(--line);padding:3px 0}
-.mini span{color:var(--muted);white-space:nowrap}.mini b{font-weight:550;text-align:right}
-.errline{color:var(--dead);font-size:13px}.cact{display:flex;gap:6px;margin-top:auto}.cact .btn{padding:6px 12px;font-size:13px}
-[hidden]{display:none!important}
-</style></head><body>
-<div class="top"><div class="mark">TV</div><b>IPTV Checker</b><div class="pill"><i></i>Runs locally · nothing leaves this PC</div></div>
-<div class="wrap">
-  <div class="hero"><h1>Check a playlist or IPTV account</h1><p>Paste anything: an M3U link, an Xtream <code>get.php</code> link, a Stalker portal, or the playlist text itself.</p></div>
-
-  <div class="box input" id="box">
-    <div class="field"><textarea id="src" rows="2" placeholder="Paste one or more links, one per line: M3U, Xtream get.php, or a Stalker portal with its MAC addresses on the lines below it. Or paste playlist text, or drop a .m3u file." spellcheck="false"></textarea></div>
-    <div class="extra" id="x-xt">
-      <div><label>Server</label><input class="in" id="xs" placeholder="http://host:port"></div>
-      <div><label>Username</label><input class="in" id="xu" autocomplete="off"></div>
-      <div><label>Password</label><input class="in" id="xp" type="password" autocomplete="off"></div>
-    </div>
-    <div class="extra" id="x-st">
-      <div><label>MAC address</label><input class="in" id="sm" placeholder="00:1A:79:XX:XX:XX" autocomplete="off"></div>
-    </div>
-    <div class="extra" id="x-opt">
-      <div><label>Parallel checks</label><input class="in" id="w" type="number" value="20" min="1" max="64"></div>
-      <div><label>Timeout per stream (seconds)</label><input class="in" id="to" type="number" value="10" min="2" max="60"></div>
-      <div><label>Test at most</label><select class="in" id="lim"><option value="0">All streams</option><option value="100">First 100</option><option value="500">First 500</option><option value="2000">First 2,000</option></select></div>
-      <label class="check"><input type="checkbox" id="live" checked> Live TV only (skip movies &amp; series)</label>
-    </div>
-    <div class="bar">
-      <div class="detect"><span class="tag" data-k="m3u">M3U</span><span class="tag" data-k="xt">Xtream</span><span class="tag" data-k="st">Stalker</span><span id="dtxt"></span></div>
-      <div class="grow"></div>
-      <button class="btn link" id="optb">Options</button>
-      <label class="btn link" style="margin:0">Open file<input type="file" id="file" accept=".m3u,.m3u8,.txt" hidden></label>
-      <button class="btn sec" id="go2" hidden></button>
-      <button class="btn" id="go">Check</button>
-    </div>
-  </div>
-  <div class="hints"><span><b>⌘/Ctrl + Enter</b> to run</span><span><b>Many links?</b> Paste one per line and each one is detected and checked</span><span><b>Passwords &amp; MACs</b> are masked in results and exports</span></div>
-  <div class="status" id="status"><div class="spin"></div><span id="stxt"></span><button class="btn link" id="stopb" hidden>Stop</button></div>
-
-  <section id="batch" hidden>
-    <div class="sh"><h2>Links</h2><span class="sub" id="bmeta"></span><div class="grow"></div><button class="btn sec" id="copyall">Copy all</button></div>
-    <div class="cards" id="cards"></div>
-  </section>
-
-  <section id="acc" hidden>
-    <div class="sh"><h2 id="acct">Account</h2><div class="grow"></div><button class="btn sec" id="copy">Copy summary</button></div>
-    <div class="sum" id="sum"></div>
-  </section>
-
-  <section id="res" hidden>
-    <div class="sh"><h2>Streams</h2><span class="sub" id="rmeta"></span></div>
-    <div class="kpis" id="kpis"></div>
-    <div class="prog" id="prog"></div>
-    <div class="pmeta" id="pmeta"></div>
-    <div class="box" style="margin-top:14px">
-      <div class="tools">
-        <input class="in q" id="q" placeholder="Search channel, group or reason">
-        <select class="in" id="grp"><option value="">All groups</option></select>
-        <div class="menu" id="exm"><button class="btn sec" id="exb">Export ▾</button><ul>
-          <li data-x="m3u&which=ok">Working streams<small>.m3u playlist, ready for your player</small></li>
-          <li data-x="m3u&which=playable">Working + blocked<small>.m3u, blocked may still play in apps</small></li>
-          <li data-x="csv&which=all">Full report<small>.csv with every detail</small></li></ul></div>
-      </div>
-      <div class="tbl"><table><thead><tr>
-        <th data-k="name">Channel</th><th data-k="status">Status</th><th data-k="h">Quality</th><th data-k="ms">Response</th><th data-k="type">Type</th>
-      </tr></thead><tbody id="tb"></tbody></table><div class="empty" id="empty" hidden>No streams match these filters.</div></div>
-    </div>
-  </section>
-</div>
-<div class="toast" id="toast"></div>
-<script>
-const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
-const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const ST={ok:'Working',blocked:'Blocked',broken:'No video',dead:'Dead',unknown:'Error'};
-const TIP={ok:'Video downloaded',blocked:'401/403 · may still play in an app',broken:'Manifest but no video',dead:'404 or host not found',unknown:'Timeout or server error'};
-let mode='m3u',job=null,rows=[],shown=new Set(Object.keys(ST)),sortK='i',sortD=1,timer=null,openRow=-1,since=0;
-const toast=m=>{const t=$('#toast');t.textContent=m;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),1600);};
-const status=(m,err)=>{const s=$('#status');s.classList.toggle('show',!!m);s.classList.toggle('err',!!err);$('#stxt').textContent=m||'';};
-async function post(u,b){const r=await fetch(u,{method:'POST',body:JSON.stringify(b)});return r.json();}
-
-/* ---------- smart detection ---------- */
-const KIND={m3u:'m3u',xtream:'xt',stalker:'st',text:'m3u',many:'many'};
-const KNAME={m3u:'M3U',xtream:'Xtream',stalker:'Stalker'};
-let dt=null,links=[];
-function detect(){clearTimeout(dt);dt=setTimeout(async()=>{const v=$('#src').value;let d={kind:'',links:[]};
-  if(v.trim()){try{d=await post('/api/detect',{text:v});}catch(e){}}
-  links=d.links||[];mode=KIND[d.kind]||'m3u';let note='';
-  if(d.kind==='many'){const c={};links.forEach(l=>c[l.kind]=(c[l.kind]||0)+1);
-    note=`${links.length} links · `+Object.entries(c).map(([k,n])=>`${n} ${KNAME[k]}`).join(', ');}
-  else if(d.kind==='xtream'){const l=links[0];$('#xs').value=l.url.replace(/\/(get|player_api)\.php.*$/,'').replace(/\/$/,'');try{$('#xs').value=new URL(l.url).origin;}catch(e){}
-    $('#xu').value=l.user;$('#xp').value=l.pass;note='Xtream account detected';}
-  else if(d.kind==='stalker'){if(links[0].mac)$('#sm').value=links[0].mac;note=links[0].mac?'Stalker portal + MAC detected':'Stalker portal · add the MAC';}
-  else if(d.kind==='m3u')note='M3U playlist link';
-  else if(d.kind==='text')note=`pasted playlist · ${(v.match(/^#EXTINF/gm)||[]).length.toLocaleString()} entries`;
-  $$('.tag').forEach(t=>t.classList.toggle('on',d.kind==='many'?links.some(l=>KIND[l.kind]===t.dataset.k):!!d.kind&&t.dataset.k===mode));
-  $('#dtxt').textContent=note;
-  $('#x-xt').classList.toggle('show',mode==='xt');$('#x-st').classList.toggle('show',mode==='st');
-  $('#go').textContent={m3u:'Check streams',xt:'Get account info',st:'Check portal',many:`Check ${links.length} links`}[mode];
-  $('#go2').hidden=mode!=='xt';$('#go2').textContent='Test live streams';},200);}
-let btimer=null;
-async function runBatch(){$('#batch').hidden=false;$('#cards').innerHTML='';status('Checking links…');
-  const d=await post('/api/batch',{text:$('#src').value});if(d.error){status(d.error,true);return;}
-  const poll=async()=>{const r=await(await fetch('/api/batch/'+d.batch)).json();drawCards(r);
-    if(r.done<r.total){status(`Checking links · ${r.done} of ${r.total} done`);btimer=setTimeout(poll,1200);}else status('');};
-  poll();}
-function cardText(r){return [`${KNAME[r.kind]||''} · ${r.url}`,...(r.error?['❌ '+r.error]:(r.summary||[]).filter(x=>x[2]!==''&&x[2]!=null).map(([i,k,v])=>`${i} ${k}: ${v}`))].join('\n');}
-function drawCards(r){const res=r.results;const ok=res.filter(x=>x&&x.ok).length,bad=res.filter(x=>x&&!x.ok).length;
-  $('#bmeta').textContent=`${ok} working · ${bad} not working`+(r.done<r.total?` · ${r.total-r.done} checking`:'');
-  $('#cards').innerHTML=res.map((x,i)=>{const l=links[i]||{};if(!x)return `<div class="card"><div class="ch2"><span class="tag on">${KNAME[l.kind]||'Link'}</span><div class="spin"></div></div><div class="u">${esc((l.line||'').replace(l.pass||'\u0000','***'))}</div></div>`;
-    const rows=(x.summary||[]).filter(s=>s[2]!==''&&s[2]!=null);
-    return `<div class="card ${x.ok?'good':'bad'}"><div class="ch2"><span class="tag on">${KNAME[x.kind]||'?'}</span>${x.kind_note?`<span class="tag">${esc(x.kind_note)}</span>`:''}<span class="st"><span class="d ${x.ok?'ok':'dead'}"></span>${x.ok?'Working':'Not working'}</span><span class="grow"></span><span class="sub">${x.seconds??''}s</span></div>
-      <div class="u">${esc(x.url)}</div>
-      ${x.error?`<div class="errline">${esc(x.error)}</div>`:`<div class="mini">${rows.map(([e,k,v])=>`<div><span>${e} ${esc(k)}</span><b>${esc(v)}</b></div>`).join('')}</div>`}
-      <div class="cact"><button class="btn sec" data-copy="${i}">Copy</button><button class="btn link" data-open="${i}">Open in detail</button></div></div>`;}).join('');
-  $$('[data-copy]').forEach(b=>b.onclick=()=>{navigator.clipboard.writeText(cardText(res[b.dataset.copy]));toast('Copied');});
-  $$('[data-open]').forEach(b=>b.onclick=()=>{$('#src').value=res[b.dataset.open].line;$('#batch').hidden=true;detect();window.scrollTo({top:0,behavior:'smooth'});});
-  $('#copyall').onclick=()=>{navigator.clipboard.writeText(res.filter(Boolean).map(cardText).join('\n\n'));toast('All results copied');};}
-$('#src').addEventListener('input',detect);
-$('#optb').onclick=()=>$('#x-opt').classList.toggle('show');
-const readFile=f=>{const r=new FileReader();r.onload=()=>{$('#src').value=r.result;detect();toast(`Loaded ${f.name}`);};r.readAsText(f);};
-$('#file').onchange=e=>e.target.files[0]&&readFile(e.target.files[0]);
-const box=$('#box');['dragover','dragenter'].forEach(ev=>box.addEventListener(ev,e=>{e.preventDefault();box.classList.add('drop');}));
-['dragleave','drop'].forEach(ev=>box.addEventListener(ev,()=>box.classList.remove('drop')));
-box.addEventListener('drop',e=>{e.preventDefault();const f=e.dataTransfer.files[0];f&&readFile(f);});
-document.addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&e.key==='Enter')$('#go').click();});
-
-/* ---------- actions ---------- */
-const opts=()=>({workers:+$('#w').value,timeout:+$('#to').value,limit:+$('#lim').value,live_only:$('#live').checked});
-function busy(b){$('#go').disabled=$('#go2').disabled=b;}
-$('#go').onclick=async()=>{const v=$('#src').value.trim();if(!v&&mode!=='xt'){status('Paste a link or a playlist first.',true);$('#src').focus();return;}
-  busy(true);$('#acc').hidden=true;$('#res').hidden=true;$('#batch').hidden=true;clearTimeout(timer);clearTimeout(btimer);
-  try{
-    if(mode==='many'){await runBatch();}
-    else if(mode==='xt'){status('Contacting the server… counting channels can take up to a minute on big servers');
-      showAcc(await post('/api/xtream/info',{server:$('#xs').value,user:$('#xu').value,pass:$('#xp').value}),'Xtream account');}
-    else if(mode==='st'){if(!$('#sm').value.trim()){status('Enter the MAC address for this portal.',true);$('#sm').focus();return;}
-      status('Logging in to the portal…');showAcc(await post('/api/stalker/info',{portal:(links[0]||{}).url||v,mac:$('#sm').value}),'Stalker portal');}
-    else{status('Downloading the playlist…');begin(await post('/api/m3u',{source:v,...opts()}));}
-  }catch(e){status('Could not reach the checker. Is the script still running?',true);}finally{busy(false);}};
-$('#go2').onclick=async()=>{busy(true);status('Downloading the channel list…');
-  const u=`${$('#xs').value.replace(/\/$/,'')}/get.php?username=${encodeURIComponent($('#xu').value)}&password=${encodeURIComponent($('#xp').value)}&type=m3u_plus&output=ts`;
-  const o=opts();if(!o.limit){o.limit=500;}
-  try{begin(await post('/api/m3u',{source:u,...o,live_only:true}));}finally{busy(false);}};
-function showAcc(d,title){if(d.error){status(d.error,true);return;}status('');
-  $('#acct').textContent=title;const list=d.summary.filter(r=>r[2]!==''&&r[2]!=null);
-  $('#sum').innerHTML=list.map(([i,k,v])=>`<div><span><span class="em">${i}</span>${esc(k)}</span><b>${esc(v)}</b></div>`).join('');
-  $('#copy').onclick=()=>{navigator.clipboard.writeText(list.map(([i,k,v])=>`${i} ${k}: ${v}`).join('\n'));toast('Summary copied');};
-  $('#acc').hidden=false;$('#acc').scrollIntoView({behavior:'smooth',block:'start'});}
-function begin(d){if(d.error){status(d.error,true);return;}
-  job=d.job;rows=[];since=0;openRow=-1;$('#res').hidden=false;$('#stopb').hidden=false;
-  $('#rmeta').textContent=[`${d.total.toLocaleString()} streams`,`${d.groups} group${d.groups===1?'':'s'}`,d.skipped?`${d.skipped.toLocaleString()} movies/series skipped`:'' ,d.cut?`limited to first ${d.total.toLocaleString()}`:''].filter(Boolean).join(' · ');
-  poll();}
-$('#stopb').onclick=()=>{job&&post('/api/stop',{job});toast('Stopping…');};
-async function poll(){clearTimeout(timer);const d=await(await fetch(`/api/job/${job}?since=${since}`)).json();
-  rows.push(...d.rows);since+=d.rows.length;
-  const pct=Math.round(100*d.done/Math.max(1,d.total));
-  status(d.running?`Checking streams · ${d.done.toLocaleString()} of ${d.total.toLocaleString()} (${pct}%)`:'');
-  $('#stopb').hidden=!d.running;
-  const c={};rows.forEach(r=>c[r.status]=(c[r.status]||0)+1);
-  $('#prog').innerHTML=Object.keys(ST).map(s=>`<i class="${s}" style="width:${100*(c[s]||0)/Math.max(1,d.total)}%"></i>`).join('');
-  const okms=rows.filter(r=>r.status==='ok'&&r.ms).map(r=>+r.ms).sort((a,b)=>a-b);
-  $('#pmeta').innerHTML=`<span>${d.done.toLocaleString()} / ${d.total.toLocaleString()} checked</span><span>${d.seconds}s</span>`+(okms.length?`<span>median response ${okms[okms.length>>1]} ms</span>`:'')+(d.running?'':'<span>✓ done</span>');
-  render(c);if(d.running)timer=setTimeout(poll,1000);}
-
-/* ---------- table ---------- */
-const height=r=>parseInt(r.resolution)||0;
-function render(c){c=c||rows.reduce((a,r)=>(a[r.status]=(a[r.status]||0)+1,a),{});
-  const hd=rows.filter(r=>r.status==='ok'&&height(r)>=720).length;
-  $('#kpis').innerHTML=Object.keys(ST).map(s=>`<button class="kpi ${shown.has(s)?'':'off'}" data-s="${s}" title="${TIP[s]}"><div class="l"><span class="d ${s}"></span>${ST[s]}</div><div class="v">${(c[s]||0).toLocaleString()}</div></button>`).join('')
-    +`<div class="kpi info"><div class="l">HD working (720p+)</div><div class="v">${hd.toLocaleString()}</div></div>`;
-  $$('.kpi[data-s]').forEach(k=>k.onclick=()=>{const s=k.dataset.s;
-    if(shown.size===5){shown=new Set([s]);}else if(shown.has(s)&&shown.size===1){shown=new Set(Object.keys(ST));}else{shown.has(s)?shown.delete(s):shown.add(s);}render();});
-  const gs=[...new Set(rows.map(r=>r.group).filter(Boolean))].sort(),cur=$('#grp').value;
-  if($('#grp').options.length!==gs.length+1)$('#grp').innerHTML='<option value="">All groups</option>'+gs.map(g=>`<option ${g===cur?'selected':''}>${esc(g)}</option>`).join('');
-  const q=$('#q').value.toLowerCase(),g=$('#grp').value;
-  let list=rows.filter(r=>shown.has(r.status)&&(!g||r.group===g)&&(!q||(r.name+' '+r.group+' '+r.reason).toLowerCase().includes(q)));
-  const key=r=>sortK==='h'?height(r):r[sortK];const num=['ms','i','h'].includes(sortK);
-  list.sort((a,b)=>{const x=key(a),y=key(b);return(num?((+x||(sortK==='h'?0:1e9))-(+y||(sortK==='h'?0:1e9))):String(x).localeCompare(String(y)))*sortD;});
-  $$('th').forEach(th=>{th.classList.toggle('s',th.dataset.k===sortK);th.classList.toggle('up',sortD<0);});
-  $('#empty').hidden=list.length>0;
-  $('#tb').innerHTML=list.slice(0,2000).map(r=>{const h=height(r);return `<tr data-i="${r.i}">
-    <td><div class="ch">${r.logo?`<img class="logo" loading="lazy" src="${esc(r.logo)}" onerror="this.outerHTML='<div class=logo>${esc((r.name||'?')[0])}</div>'">`:`<div class="logo">${esc((r.name||'?')[0])}</div>`}
-      <div><div class="nm">${esc(r.name)}</div><div class="sub">${esc(r.group)}</div></div></div></td>
-    <td><span class="st"><span class="d ${r.status}"></span>${ST[r.status]}</span><div class="sub">${esc(r.reason)}</div></td>
-    <td class="num">${h>=720?'<span class="q-hd">HD</span>':''}${esc((r.resolution||'').split(' / ')[0])}<div class="sub">${esc(r.bitrate)}</div></td>
-    <td class="num">${r.ms!==''&&r.ms!=null?esc(r.ms)+' ms':'–'}</td><td>${esc(r.type)||'–'}</td></tr>`+(openRow===r.i?detail(r):'');}).join('');
-  $$('#tb tr[data-i]').forEach(tr=>tr.onclick=()=>{openRow=openRow===+tr.dataset.i?-1:+tr.dataset.i;render();});}
-function detail(r){const f=[['Stream URL',r.url],['Redirects to',r.final_url],['HTTP code',r.code],['All resolutions',r.resolution],['Variants',r.variants],['Codecs',r.codecs],['Frame rate',r.fps&&r.fps+' fps'],['Server',r.server],['First segment',r.segment],['EPG id',r.tvg_id]].filter(x=>x[1]!==''&&x[1]!=null);
-  return `<tr class="det"><td colspan="5"><div class="kv">${f.map(([k,v])=>`<div><span>${k}</span><b>${esc(v)}</b></div>`).join('')}</div>
-    <div style="margin-top:10px"><button class="btn sec" onclick="event.stopPropagation();navigator.clipboard.writeText(${esc(JSON.stringify(r.url))});toast('URL copied')">Copy URL</button></div></td></tr>`;}
-$('#q').oninput=()=>render();$('#grp').onchange=()=>render();
-$$('th[data-k]').forEach(th=>th.onclick=()=>{const k=th.dataset.k;sortD=sortK===k?-sortD:(k==='h'?-1:1);sortK=k;render();});
-$('#exb').onclick=e=>{e.stopPropagation();$('#exm').classList.toggle('open');};document.addEventListener('click',()=>$('#exm').classList.remove('open'));
-$$('[data-x]').forEach(li=>li.onclick=()=>job&&(location.href=`/api/export/${job}?fmt=${li.dataset.x}`));
-detect();
-</script></body></html>"""
+WEB = Path(__file__).resolve().parent / "web"
+STATIC = {"/": ("index.html", "text/html"), "/app.css": ("app.css", "text/css"), "/app.js": ("app.js", "text/javascript")}
 
 
 def main():
