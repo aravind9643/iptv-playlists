@@ -1,7 +1,9 @@
-Bengali / Bangla Plus HD
-Bengali / Khushboo Bangla
+Bengali / Aalo TV Bangla
+Bengali / B Prime Bangla
 Bengali / News Time Bangla
-Bhojpuri / Mahua Play
+Bengali / Rana Cable Music
+Bengali / Zillar Barta News
+Bhojpuri / Mahua Khabar
 English / 3RS Cartoon Movies
 English / A Sports HD
 English / A-Z B-Flix
@@ -24,7 +26,6 @@ English / Lionsgate Network
 English / Mix Hollywood
 English / Modern Innovations
 English / Movie Box
-English / National Geographic
 English / Nature Moments
 English / Newflix
 English / Real Crime
@@ -40,7 +41,6 @@ Gujarati / Gujarat First News
 Hindi / Amar Ujala TV
 Hindi / Atmadarshan TV
 Hindi / Bhakti Play
-Hindi / Bharat AtoZ
 Hindi / Bless TV
 Hindi / Cook & Bake
 Hindi / Dharma Sandesh
@@ -48,53 +48,55 @@ Hindi / Firstpost
 Hindi / God Stands TV Hindi
 Hindi / Haryana Beats
 Hindi / Hollywood Desi
+Hindi / Hosanna TV Hindi
 Hindi / Ishwar Vani TV
 Hindi / Jus Hindi
 Hindi / Jus One
 Hindi / Jyotish Duniya
 Hindi / KBC News
 Hindi / Kalyan TV
-Hindi / Kanshi TV
 Hindi / Kartavya TV
 Hindi / Kiddo Matix
 Hindi / Kings Of Comedy
 Hindi / LLBN TV South Asia
 Hindi / Laughter Shots
+Hindi / Live Times
 Hindi / MTA2 Europe
 Hindi / NH Namo
-Hindi / Network 10
+Hindi / NSC9 News
 Hindi / News Hour
-Hindi / Prime News
-Hindi / Sach Bedhadak
 Hindi / Sanmarg TV
 Hindi / Sanskar Digital
 Hindi / Satsang Digital
 Hindi / Shin-chan
 Hindi / Sindh TV (India)
-Hindi / TV27 News
-Hindi / TV7 Bharat
+Hindi / TNP News
 Hindi / Tak 360
+Hindi / The Voice TV
+Hindi / Vedant Swar Shree
 Hindi / Vidhata Darshan TV
 Hindi / Vistaar News
 Hindi / WOW Kidz
-Hindi / Zingabad
+Hindi / Zee Cinema HD
 Kannada / Bhakthi Siri TV
 Kannada / DCN 24
 Kannada / DTV Kannada
 Kannada / Janataa TV Kannada
 Kannada / NKTV Kannada
-Kannada / Namma Bengaluru
 Kannada / RCN Channel
 Kannada / RCN Music
 Kannada / Sharavega TV
+Kannada / Sindhura Music
+Kannada / Sindhura News
+Kannada / Swastik TV
 Kannada / TV23 Kannada
 Malayalam / Bigg Boss Live 24x7
+Malayalam / C Malayalam TV
 Malayalam / CCNET Cherupuzha
-Malayalam / Cranganore TV
-Malayalam / GlobeON TV
 Malayalam / Magnavision TV
+Malayalam / Media Plus
 Malayalam / N Vision
-Malayalam / Powran TV
+Malayalam / Periyar Vision
 Malayalam / Shalom America
 Malayalam / Thanima TV
 Malayalam / V9 News Vadakkencherry
@@ -106,11 +108,11 @@ Nepali / Kantipur TV
 Nepali / Pokhara Television
 Nepali / Sajha TV HD
 Nepali / Yoho Television HD
-Odia / Ekamra Nilachakra
+Odia / Ekamra Manoranjan
+Punjabi / 7x Punjabi TV
 Punjabi / God Stands TV Punjabi
 Punjabi / Jus Punjabi
 Punjabi / Knock Bhakti Punjabi
-Punjabi / Oye Music
 Punjabi / Parvasi TV HD
 Punjabi / Prime Canada TV
 Punjabi / Saang
@@ -126,6 +128,7 @@ Sinhala / Imai TV
 Sinhala / Nethra TV
 Sinhala / Shraddha TV
 Sinhala / Sobawa TV
+Sinhala / Swarnavahini
 Sinhala / Swarnawahini
 Sinhala / TV One
 Sinhala / The Buddhist
@@ -138,20 +141,23 @@ Tamil / ACN Cinema HD
 Tamil / ATN Media
 Tamil / AVS TV
 Tamil / Aadhavan Colours
+Tamil / Aadvik TV
+Tamil / Aaron TV
 Tamil / Aathvik TV
+Tamil / Abnaz TV
 Tamil / Adhir Alai TV
 Tamil / Agam TV
 Tamil / Agaram TV
 Tamil / Agasham TV
 Tamil / Akilam TV
 Tamil / Amma Channel
+Tamil / Amma Vision
 Tamil / Amman TV
 Tamil / Anandam TV
 Tamil / Annai Tamil
-Tamil / Arighni TV
+Tamil / Arputhar Yesu TV
 Tamil / Arunan TV
 Tamil / Ashoka TV
-Tamil / Asoka TV
 Tamil / Blue Moon TV
 Tamil / CITI Channel
 Tamil / Chola TV
@@ -160,29 +166,27 @@ Tamil / Devathai TV
 Tamil / Diamond Music
 Tamil / Diamond TV
 Tamil / Diamond Talkies
-Tamil / Durai Melodies
 Tamil / Enthiran TV
+Tamil / Fort Channels
 Tamil / G Max TV
 Tamil / Garudan TV
 Tamil / Global TV
-Tamil / Gopuram TV
 Tamil / Hai TV
 Tamil / Hansitha TV
-Tamil / Harin TV
 Tamil / Hitech TV
-Tamil / Idhayam Kids
-Tamil / Idhayam TV
 Tamil / Imai TV
 Tamil / Imayam
 Tamil / Isai Saral
 Tamil / JC TV
 Tamil / JCV
 Tamil / JCV Musix
+Tamil / JRP TV HD
+Tamil / Jayam TV Karur
+Tamil / Jayam TV Namakkal
+Tamil / Joy TV
 Tamil / KC Music
 Tamil / KM Music
-Tamil / KM Television
 Tamil / Kanna TV
-Tamil / King TV
 Tamil / Kumari Kathir TV
 Tamil / Kumari TV
 Tamil / Lime TV Tenkasi
@@ -190,23 +194,20 @@ Tamil / MCN HD
 Tamil / MN Music
 Tamil / MTA6 Asia
 Tamil / MTA7 Asia
-Tamil / MTV Chennai
 Tamil / Malar TV
-Tamil / Mathan TV
-Tamil / Mathi TV
 Tamil / Me 24 Tamil
 Tamil / Mediacorp Entertainment
 Tamil / Monara TV
 Tamil / Moon TV HD
+Tamil / Mullai TV
 Tamil / NDTV LANKA
 Tamil / NTN TV
-Tamil / Nijam TV
+Tamil / Nachiyaa TV
 Tamil / Nila TV
 Tamil / PR TV
 Tamil / Pasamalar TV
 Tamil / Penguin TV
-Tamil / Raagam TV
-Tamil / Retro TV
+Tamil / Raga TV
 Tamil / Riya TV
 Tamil / Roja Movies
 Tamil / Roja TV
@@ -215,48 +216,54 @@ Tamil / S Max Tamil
 Tamil / SGB TV
 Tamil / SJ Surya TV
 Tamil / SR Musix HD
+Tamil / SS TV
 Tamil / STN TV
 Tamil / SV Channel
 Tamil / Sachin TV Music
 Tamil / Sailam TV
 Tamil / Sakthi TV HD
 Tamil / Sha TV
-Tamil / Shalini TV
 Tamil / Shalwin TV HD
-Tamil / Silver Sat Media
+Tamil / Sky Plus TV
+Tamil / Smart Sri TV
 Tamil / Sooriyan TV
 Tamil / Sooriyan TV Cinema
-Tamil / Star Media
 Tamil / Star Tamil Television
 Tamil / Succes TV Tamil
+Tamil / Suriya TV Tamil
+Tamil / Suriyan TV
 Tamil / TTN TV
+Tamil / Tamil Oli TV
 Tamil / Thalapathy TV
 Tamil / Tharun Movies HD
 Tamil / Thendral TV Madurai
 Tamil / Thirai Isai
 Tamil / Thirai TV
 Tamil / Travelxp HD
-Tamil / Tunes 6
 Tamil / UCN TV
 Tamil / Urchagam TV
+Tamil / V Tamil HD
 Tamil / Vaanam TV HD
+Tamil / Vajram TV
+Tamil / Vidiyal TV
+Tamil / Vinayaga TV
+Tamil / WE Baduga TV
 Tamil / WOW Kidz Tamil
-Telugu / A1TV Telugu
-Telugu / AVN TV Telugu
 Telugu / BCT Keerthana
 Telugu / BCT Movies
 Telugu / Bathukamma TV
 Telugu / Darshanam Bakthi
-Telugu / Devi Cable Channel
-Telugu / Mee News
-Telugu / NSR News
+Telugu / Gee TV Music
+Telugu / Jee TV
+Telugu / KTV News
+Telugu / KTV Old Movies
 Telugu / PCN HD
-Telugu / PMC Telugu
+Telugu / Prajavani TV
 Telugu / SSLC Banjara Dolu
+Telugu / SSLC Gold
 Telugu / SSLC Kathalu
 Telugu / SSLC Multiplex
 Telugu / SSLC Music
-Telugu / Sai TV Telugu
 Telugu / Satya Infocus
 Telugu / Shreyas TV
 Telugu / Siti 24x7 News

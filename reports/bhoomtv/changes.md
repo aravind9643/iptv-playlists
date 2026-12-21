@@ -1,91 +1,103 @@
 # Changes since the previous build
 
-1527 channels now · **43 added** · **40 removed**
+1520 channels now · **44 added** · **51 removed**
 
 ## Added
-- Bhakti Dhara
-- Bhakti Sagor
-- CTV (India)
-- Chardikla Time TV
-- Chithiram TV
-- City News Telugu
-- DD Kashir
-- Devi Kathalu
-- Drisya TV
-- Eagle TV
-- Gee TV
-- Jayam TV Namakkal
-- Jayam TV Trichy
-- KC TV Coimbatore
-- KPS TV
-- KTV Bhakthi
-- KTV News
-- Kalki Channel
-- Live Times
-- MH1 News
-- Mahotsav TV
-- Manasu TV
-- Media 10 Telugu
-- Nachiyaa TV
-- News 21
-- Periyar Vision
-- Prime TV
-- Raga TV
-- SS TV
-- Sai Sayantika TV
-- Sarvik TV
-- Spice TV
-- TCN Trikaripur
-- TV Today Janakpur
-- TV45
-- Thendral TV
-- Time TV
-- Vaagai TV
-- Vajram TV
-- Vee9 News Telugu
-- Village TV
-- Vinayaga TV
-- Vision (India)
-
-## Removed
 - A1TV Telugu
 - AVN TV Telugu
 - Arighni TV
 - Asoka TV
 - Bangla Plus HD
-- Bathukamma TV
+- Bharat AtoZ
 - Cranganore TV
+- Devi Cable Channel
 - Durai Melodies
 - Ekamra Nilachakra
+- GlobeON TV
 - Gopuram TV
-- Gujarat First News
-- Happy Kids TV
+- Harin TV
 - Idhayam Kids
-- KC Music
+- Idhayam TV
 - KM Television
 - Kanshi TV
 - Khushboo Bangla
-- Kittu TV
+- King TV
+- MTV Chennai
 - Mahua Play
+- Mathan TV
 - Mathi TV
 - Mee News
-- Moon TV HD
 - NSR News
 - Namma Bengaluru
+- National Geographic
 - Network 10
 - Nijam TV
-- Nila TV
-- PCN HD
+- Oye Music
 - PMC Telugu
-- Parvasi TV HD
 - Powran TV
 - Prime News
 - Raagam TV
+- Retro TV
 - Sach Bedhadak
-- Sailam TV
-- Sharavega TV
+- Sai TV Telugu
+- Shalini TV
+- Silver Sat Media
+- Star Media
 - TV27 News
 - TV7 Bharat
 - Tunes 6
 - Zingabad
+
+## Removed
+- 7x Punjabi TV
+- Aadvik TV
+- Aalo TV Bangla
+- Aaron TV
+- Abnaz TV
+- Amma Vision
+- Arputhar Yesu TV
+- B Prime Bangla
+- C Malayalam TV
+- Ekamra Manoranjan
+- Fort Channels
+- Gee TV Music
+- Hosanna TV Hindi
+- JRP TV HD
+- Jayam TV Karur
+- Jayam TV Namakkal
+- Jee TV
+- Joy TV
+- KTV News
+- KTV Old Movies
+- Live Times
+- Mahua Khabar
+- Media Plus
+- Mullai TV
+- NSC9 News
+- Nachiyaa TV
+- Periyar Vision
+- Prajavani TV
+- Raga TV
+- Rana Cable Music
+- SS TV
+- SSLC Gold
+- Sindhura Music
+- Sindhura News
+- Sky Plus TV
+- Smart Sri TV
+- Suriya TV Tamil
+- Suriyan TV
+- Swarnavahini
+- Swastik TV
+- TNP News
+- Tamil Oli TV
+- The Voice TV
+- V Tamil HD
+- Vajram TV
+- Vedant Swar Shree
+- Vidiyal TV
+- Vinayaga TV
+- WE Baduga TV
+- Zee Cinema HD
+- Zillar Barta News
 
