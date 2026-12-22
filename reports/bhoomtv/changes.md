@@ -1,86 +1,124 @@
 # Changes since the previous build
 
-1513 channels now · **37 added** · **41 removed**
+1503 channels now · **53 added** · **63 removed**
 
 ## Added
-- 24 Hours TV
-- Aadhavan TV
-- Amogha TV
-- Anjali TV
-- Asoka TV
-- BCT Music
-- Bangla Plus HD
-- Devi Kathalu
-- Discovery Turbo TV
-- Eagle TV
-- Earth Xtra
-- Global India
-- HOW TO by WB TV
-- Hare Krsna
-- Harin TV
-- JRP TV HD
-- KM Television
-- KTV Bhakthi
-- KTV Folk
-- Kalki Channel
-- Live Times
-- Lokmat Bharat
-- MTV Chennai
-- Mathan TV
-- Mathi TV
-- Mei Alai TV
-- Metro TV Telugu
-- My Little Pony
-- Mysterious Worlds
-- Northeast Live
-- OuterSphere
-- Power Rangers
-- Powervision TV
-- Raagam TV
-- Rang Rangoli TV
-- V Tamil
-- Veerali TV
-
-## Removed
 - 7x Punjabi TV
-- 9 Plus News
 - ABC News (India)
-- Aadvik TV
-- BTV HD
+- Amma Vision
+- Arputhar Yesu TV
 - Big TV 24x7
+- C Malayalam TV
 - C-10
-- Channel Win
 - Dainik Asha
+- Devi TV
 - Durai Melodies
+- Ekamra Manoranjan
 - Gee TV
+- Gujarat First News
 - Hosanna TV Hindi
 - IN 24 News
+- Idhayam Kids
 - Idhayam TV
+- Jayam TV Karur
+- Jayam TV Sivakasi
 - Jayam TV Trichy
+- Jee TV
+- Joy TV
 - K Music Telugu
 - KBP Times
-- KTV News
-- King TV
+- Kittu TV
 - MDN TV
-- MH1 News
 - Media Plus
 - Movies Now HD
+- Mullai TV
 - N Media Channel
-- News Leader
 - Nick Jr.
+- Nila TV
+- Periyar Vision
 - Prime News
-- RK Bhakthi TV
+- Raga TV
 - Retro TV
 - Ruhasha TV
+- SSLC Kathalu
+- SSLC Music
 - Santvani Channel
+- Smart Sri TV
 - South Vision
 - Suriyan TV
-- Thendral TV
+- Swarnavahini
+- Swatantra TV
+- TV7 Bharat
+- Tamil Oli TV
 - Top News Marathi
-- Travelxp HD
-- Tunes 6
 - Upohar Bangla
 - VCN HD
-- Village TV
+- VTV Entertainment
+- Vidiyal TV
 - Vinodam HD
+
+## Removed
+- AJ Net News
+- ATN TV
+- AVN TV Telugu
+- Anand TV
+- Anand TV (United Kingdom)
+- Argus News
+- Asoka TV
+- BVG
+- Bhakti Sagor
+- Bollywood Movies
+- Bright Simrose TV
+- Calcutta News
+- Drisya News Pala
+- Global India
+- GlobeON TV
+- HSTV
+- Happy Kids TV
+- Ishwar Bhakti TV
+- Jai Maharashtra
+- KCL Kozhikode
+- KM Television
+- Karnataka News Beat
+- Kerala Today
+- Live Times
+- M Tunes HD
+- Madurai Arasi TV
+- Mathan TV
+- Media 10 Telugu
+- Moon TV HD
+- Music Beats Kannada
+- News J Tamil
+- News7 Tamil
+- Nireekshana TV
+- PCN Channel HD
+- PCN HD
+- Public TV Nepal
+- Pulse 24
+- RJ Tamil TV
+- Rana Cable Movie
+- Rang Rangoli TV
+- SNE Music Beats
+- SRK TV
+- SS TV
+- Sailam TV
+- Santhiya TV
+- Shri Shyam TV
+- Spice TV
+- Sri Sankara Tamil
+- Suriya TV Tamil
+- TV 7 Telugu
+- TV7 National
+- Tara TV
+- The Voice TV
+- UP NOW
+- Urchagam TV
+- V Tamil
+- V Tamil HD
+- Vaagai TV
+- Vedha Sri
+- Veduka HD Channel
+- Vinayaga TV
+- Zee Cinema HD APAC
+- Zee TV SD APAC
 
