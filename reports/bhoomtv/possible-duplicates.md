@@ -14,7 +14,6 @@ Channels that may be the same channel under two names. Feeds for other countries
 | Tamil | Amma Channel · Amma TV | same TV guide (AMMA.TV.in) |
 | Tamil | Colors Tamil HD · Colors Tamil HD USA | same TV guide (COLORSTAMIL.in) |
 | Tamil | Moon TV · Moon TV HD | same TV guide (Moon.TV.in) |
-| Tamil | Sankara TV · Sri Sankara Tamil | same TV guide (SriSankaraTV.in) |
 | Tamil | Amma Channel · Amma TV | similar names |
 | Tamil | Ashoka TV · Asoka TV | similar names |
 | Tamil | Moon TV · Moon TV HD | similar names |
@@ -22,7 +21,7 @@ Channels that may be the same channel under two names. Feeds for other countries
 | Tamil | Sakthi TV HD · Shakthi Channel | similar names |
 | Tamil | V Tamil · V Tamil HD | similar names |
 | Hindi | Aaj Tak · Aaj Tak HD · Aaj Tak SD | same TV guide (AajTak.in) |
-| Hindi | 9X Jalwa · 9x Jalwa | same TV guide (9XJalwa.in) |
+| Hindi | 9X Jalwa · 9x Jalwa | same TV guide (9X.Jalwa.in) |
 | Hindi | And TV HD USA · And TV SD | same TV guide (andtv.in) |
 | Hindi | Colors Rishtey UK · Colors Rishtey USA | same TV guide (ColorsRishtey.in) |
 | Hindi | Colors UK · Colors USA | same TV guide (Colors.in) |

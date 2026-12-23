@@ -1,75 +1,22 @@
 # Changes since the previous build
 
-1503 channels now · **53 added** · **63 removed**
+1520 channels now · **67 added** · **50 removed**
 
 ## Added
-- 7x Punjabi TV
-- ABC News (India)
-- Amma Vision
-- Arputhar Yesu TV
-- Big TV 24x7
-- C Malayalam TV
-- C-10
-- Dainik Asha
-- Devi TV
-- Durai Melodies
-- Ekamra Manoranjan
-- Gee TV
-- Gujarat First News
-- Hosanna TV Hindi
-- IN 24 News
-- Idhayam Kids
-- Idhayam TV
-- Jayam TV Karur
-- Jayam TV Sivakasi
-- Jayam TV Trichy
-- Jee TV
-- Joy TV
-- K Music Telugu
-- KBP Times
-- Kittu TV
-- MDN TV
-- Media Plus
-- Movies Now HD
-- Mullai TV
-- N Media Channel
-- Nick Jr.
-- Nila TV
-- Periyar Vision
-- Prime News
-- Raga TV
-- Retro TV
-- Ruhasha TV
-- SSLC Kathalu
-- SSLC Music
-- Santvani Channel
-- Smart Sri TV
-- South Vision
-- Suriyan TV
-- Swarnavahini
-- Swatantra TV
-- TV7 Bharat
-- Tamil Oli TV
-- Top News Marathi
-- Upohar Bangla
-- VCN HD
-- VTV Entertainment
-- Vidiyal TV
-- Vinodam HD
-
-## Removed
-- AJ Net News
-- ATN TV
+- 9 Plus News
 - AVN TV Telugu
+- Aadvik TV
+- Abnaz TV
 - Anand TV
 - Anand TV (United Kingdom)
 - Argus News
-- Asoka TV
+- BTV HD
 - BVG
 - Bhakti Sagor
 - Bollywood Movies
 - Bright Simrose TV
 - Calcutta News
+- Channel Win
 - Drisya News Pala
 - Global India
 - GlobeON TV
@@ -79,16 +26,19 @@
 - Jai Maharashtra
 - KCL Kozhikode
 - KM Television
-- Karnataka News Beat
-- Kerala Today
+- KTV News
+- Kantipur TV
+- King TV
 - Live Times
 - M Tunes HD
+- MH1 News
 - Madurai Arasi TV
 - Mathan TV
 - Media 10 Telugu
 - Moon TV HD
 - Music Beats Kannada
 - News J Tamil
+- News Leader
 - News7 Tamil
 - Nireekshana TV
 - PCN Channel HD
@@ -96,29 +46,80 @@
 - Public TV Nepal
 - Pulse 24
 - RJ Tamil TV
+- RK Bhakthi TV
 - Rana Cable Movie
-- Rang Rangoli TV
 - SNE Music Beats
-- SRK TV
 - SS TV
 - Sailam TV
 - Santhiya TV
 - Shri Shyam TV
 - Spice TV
 - Sri Sankara Tamil
-- Suriya TV Tamil
+- Steelbird Music TV
 - TV 7 Telugu
 - TV7 National
 - Tara TV
 - The Voice TV
 - UP NOW
-- Urchagam TV
 - V Tamil
 - V Tamil HD
 - Vaagai TV
 - Vedha Sri
 - Veduka HD Channel
+- Village TV
 - Vinayaga TV
 - Zee Cinema HD APAC
 - Zee TV SD APAC
+
+## Removed
+- ABC News (India)
+- ANB News
+- Adhiyaman TV
+- Adhyatm TV
+- Amogha TV
+- BCT Music
+- BSC Old
+- Bathukamma TV
+- Bhakti Dhara
+- Cinemax
+- Eagle TV
+- Ekamra Bharat
+- Ekamra Nilachakra
+- GS Grameeena
+- Hindu Dharmam
+- Idhayam Kids
+- JRP TV HD
+- Jayam TV Namakkal
+- Jayam TV Trichy
+- KBP Times
+- KTV Old Movies
+- Lion TV
+- MDN TV
+- Mathi TV
+- Mh 1 Music
+- Mullai TV
+- Namdhari TV
+- National Geographic
+- Network 10
+- News TV India
+- Oli TV HD
+- Oscar TV
+- Periyar Vision
+- Powervision TV
+- Prime Music HD
+- Ragam TV
+- Ruhasha TV
+- S9 News Guntur
+- Sai Leela TV
+- Sanskar USA
+- Silver Sat Media
+- Star Media
+- Swastik TV
+- TCN Trikaripur
+- Total Bhakti
+- U Bangla TV
+- VTV Entertainment
+- Vajram TV
+- Zee Cinema HD
+- Zodiak TV
 
