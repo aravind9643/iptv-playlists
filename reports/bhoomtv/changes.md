@@ -1,125 +1,106 @@
 # Changes since the previous build
 
-1520 channels now · **67 added** · **50 removed**
+1518 channels now · **48 added** · **50 removed**
 
 ## Added
-- 9 Plus News
-- AVN TV Telugu
-- Aadvik TV
-- Abnaz TV
-- Anand TV
-- Anand TV (United Kingdom)
-- Argus News
-- BTV HD
-- BVG
-- Bhakti Sagor
-- Bollywood Movies
-- Bright Simrose TV
-- Calcutta News
-- Channel Win
-- Drisya News Pala
-- Global India
-- GlobeON TV
-- HSTV
-- Happy Kids TV
-- Ishwar Bhakti TV
-- Jai Maharashtra
-- KCL Kozhikode
-- KM Television
-- KTV News
-- Kantipur TV
-- King TV
-- Live Times
-- M Tunes HD
-- MH1 News
-- Madurai Arasi TV
-- Mathan TV
-- Media 10 Telugu
-- Moon TV HD
-- Music Beats Kannada
-- News J Tamil
-- News Leader
-- News7 Tamil
-- Nireekshana TV
-- PCN Channel HD
-- PCN HD
-- Public TV Nepal
-- Pulse 24
-- RJ Tamil TV
-- RK Bhakthi TV
-- Rana Cable Movie
-- SNE Music Beats
-- SS TV
-- Sailam TV
-- Santhiya TV
-- Shri Shyam TV
-- Spice TV
-- Sri Sankara Tamil
-- Steelbird Music TV
-- TV 7 Telugu
-- TV7 National
-- Tara TV
-- The Voice TV
-- UP NOW
-- V Tamil
-- V Tamil HD
-- Vaagai TV
-- Vedha Sri
-- Veduka HD Channel
-- Village TV
-- Vinayaga TV
-- Zee Cinema HD APAC
-- Zee TV SD APAC
-
-## Removed
-- ABC News (India)
-- ANB News
+- AJ Net News
+- ATN TV
 - Adhiyaman TV
 - Adhyatm TV
 - Amogha TV
+- Asoka TV
 - BCT Music
-- BSC Old
 - Bathukamma TV
 - Bhakti Dhara
 - Cinemax
+- Discovery Channel (India)
 - Eagle TV
 - Ekamra Bharat
 - Ekamra Nilachakra
 - GS Grameeena
 - Hindu Dharmam
-- Idhayam Kids
-- JRP TV HD
 - Jayam TV Namakkal
 - Jayam TV Trichy
 - KBP Times
 - KTV Old Movies
+- Karnataka News Beat
+- Kerala Today
 - Lion TV
 - MDN TV
 - Mathi TV
 - Mh 1 Music
 - Mullai TV
-- Namdhari TV
 - National Geographic
 - Network 10
 - News TV India
 - Oli TV HD
-- Oscar TV
 - Periyar Vision
-- Powervision TV
 - Prime Music HD
 - Ragam TV
 - Ruhasha TV
 - S9 News Guntur
+- SSLC Banjara Dolu
 - Sai Leela TV
 - Sanskar USA
-- Silver Sat Media
+- Shreyas TV
 - Star Media
 - Swastik TV
-- TCN Trikaripur
 - Total Bhakti
 - U Bangla TV
 - VTV Entertainment
 - Vajram TV
 - Zee Cinema HD
 - Zodiak TV
+
+## Removed
+- 4Sides TV
+- 9 Plus News
+- A1TV Telugu
+- AVN TV Telugu
+- Abnaz TV
+- Archana TV
+- BCN Channel
+- BVG
+- Bangla Plus HD
+- Bharat AtoZ
+- Big TV 24x7
+- Chhaya Chitram Telugu
+- DD Kashir
+- Devi Cable Channel
+- Devi Kathalu
+- Devi TV
+- Durai Melodies
+- Falak TV
+- GlobeON TV
+- Gujarat First News
+- Idhayam TV
+- Ind 24
+- India Talkies
+- KM Television
+- KTV Bollywood
+- Kadamba TV
+- King TV
+- Laxmi TV Gujarati
+- Lokmat Bharat
+- Mana Pithapuram
+- Movie Punjab
+- Movies Now HD
+- NM Media Channel HD
+- NSR News
+- Nam City TV
+- Namma Bengaluru
+- Nattuvartha TV
+- Network Payyanur
+- Nick Jr.
+- Nila TV
+- RJ Tamil TV
+- RK Bhakthi TV
+- Sivan Temple TV
+- Soneri Cinema
+- Steelbird Music TV
+- Swatantra TV
+- Time TV
+- Tirumala HD
+- V Tamil HD
+- Wayanad Vision Movies
 

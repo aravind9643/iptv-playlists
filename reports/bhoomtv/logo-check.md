@@ -4,6 +4,7 @@ These logos were found through a shortened name (HD, TV, USA removed), so they a
 
 | Group | Channel | From | Logo |
 |---|---|---|---|
+| Telugu | Discovery Channel (India) | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/discovery-channel-uk.png" height="40"> |
 | Telugu | Maa Gold USA | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/star-maa-gold-in.png" height="40"> |
 | Telugu | Maa TV HD | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/star-maa-hd-in.png" height="40"> |
 | Telugu | Maa TV HD USA | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/star-maa-hd-in.png" height="40"> |
