@@ -1,106 +1,101 @@
 # Changes since the previous build
 
-1518 channels now · **48 added** · **50 removed**
+1527 channels now · **51 added** · **42 removed**
 
 ## Added
-- AJ Net News
-- ATN TV
-- Adhiyaman TV
-- Adhyatm TV
-- Amogha TV
-- Asoka TV
-- BCT Music
-- Bathukamma TV
-- Bhakti Dhara
-- Cinemax
-- Discovery Channel (India)
-- Eagle TV
-- Ekamra Bharat
-- Ekamra Nilachakra
-- GS Grameeena
-- Hindu Dharmam
-- Jayam TV Namakkal
-- Jayam TV Trichy
-- KBP Times
-- KTV Old Movies
-- Karnataka News Beat
-- Kerala Today
-- Lion TV
-- MDN TV
-- Mathi TV
-- Mh 1 Music
-- Mullai TV
-- National Geographic
-- Network 10
-- News TV India
-- Oli TV HD
-- Periyar Vision
-- Prime Music HD
-- Ragam TV
-- Ruhasha TV
-- S9 News Guntur
-- SSLC Banjara Dolu
-- Sai Leela TV
-- Sanskar USA
-- Shreyas TV
-- Star Media
-- Swastik TV
-- Total Bhakti
-- U Bangla TV
-- VTV Entertainment
-- Vajram TV
-- Zee Cinema HD
-- Zodiak TV
-
-## Removed
 - 4Sides TV
-- 9 Plus News
 - A1TV Telugu
-- AVN TV Telugu
-- Abnaz TV
+- ABC News (India)
+- ANB News
 - Archana TV
 - BCN Channel
-- BVG
 - Bangla Plus HD
-- Bharat AtoZ
-- Big TV 24x7
 - Chhaya Chitram Telugu
-- DD Kashir
-- Devi Cable Channel
 - Devi Kathalu
 - Devi TV
 - Durai Melodies
 - Falak TV
-- GlobeON TV
+- Gopuram TV
 - Gujarat First News
+- Idhayam Kids
 - Idhayam TV
-- Ind 24
+- Imai TV
 - India Talkies
 - KM Television
 - KTV Bollywood
 - Kadamba TV
-- King TV
-- Laxmi TV Gujarati
 - Lokmat Bharat
 - Mana Pithapuram
 - Movie Punjab
-- Movies Now HD
 - NM Media Channel HD
 - NSR News
 - Nam City TV
+- Namdhari TV
 - Namma Bengaluru
 - Nattuvartha TV
 - Network Payyanur
 - Nick Jr.
 - Nila TV
+- Powervision TV
 - RJ Tamil TV
 - RK Bhakthi TV
+- Rang Rangoli TV
+- SRK TV
+- Sharavega TV
+- Silver Sat Media
 - Sivan Temple TV
 - Soneri Cinema
-- Steelbird Music TV
 - Swatantra TV
+- TCN Trikaripur
+- TNP News
+- Thendral TV
 - Time TV
 - Tirumala HD
-- V Tamil HD
+- Tunes 6
+- Urchagam TV
 - Wayanad Vision Movies
+
+## Removed
+- AJ Net News
+- Amogha TV
+- Asoka TV
+- B Prime Bangla
+- BCT Music
+- Bhakti Sagor
+- CTN
+- CTV (India)
+- Cnews Bharat
+- Eagle TV
+- Ekamra Baiscope
+- Ekamra Cinema
+- Fort Channels
+- Hosanna TV Hindi
+- IBC Tamil
+- Jogulamba TV
+- KRS TV
+- KTV Music
+- Kalaignar Seithigal
+- Kannur Vision
+- Malappuram Cable Vision
+- Mathi TV
+- Music Beats Kannada
+- NTC TV
+- NTV UAE HD
+- Northeast Live
+- Periyar Vision
+- Prime TV
+- Punjabi Hits
+- Retro TV
+- Ruhasha TV
+- SSLC Music
+- Sai TV Telugu
+- Sailam TV
+- Santhiya TV
+- TV45
+- TVi HD
+- TamilVision-TV
+- V Tamil
+- Vajram TV
+- Vinayaga TV
+- Zillar Barta News
 

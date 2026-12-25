@@ -38,6 +38,7 @@ Channels that may be the same channel under two names. Feeds for other countries
 | Kannada | Colors Kannada HD · Colors Kannada USA | same TV guide (COLORSKANNADA.in) |
 | Malayalam | Asianet HD · Asianet HD USA | same TV guide (ASIANET.in) |
 | Malayalam | Asianet Plus · Asianet Plus UK · Asianet Plus USA | same TV guide (AsianetPlus.in) |
+| Malayalam | Asianet Movies HD · Asianet Movies HD USA · Asianet Movies SD | same TV guide (AsianetMovies.in) |
 | Malayalam | Drishya TV · Drisya TV | similar names |
 | Malayalam | Asianet Movies HD · Asianet Movies SD | similar names |
 | Bengali | Star Jalsha HD · Star Jalsha HD UK | same TV guide (STARJALSHA.in) |
