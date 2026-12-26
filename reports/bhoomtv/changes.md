@@ -1,101 +1,109 @@
 # Changes since the previous build
 
-1527 channels now · **51 added** · **42 removed**
+1516 channels now · **45 added** · **56 removed**
 
 ## Added
-- 4Sides TV
-- A1TV Telugu
-- ABC News (India)
-- ANB News
-- Archana TV
-- BCN Channel
-- Bangla Plus HD
-- Chhaya Chitram Telugu
-- Devi Kathalu
-- Devi TV
-- Durai Melodies
-- Falak TV
-- Gopuram TV
-- Gujarat First News
-- Idhayam Kids
-- Idhayam TV
-- Imai TV
-- India Talkies
-- KM Television
-- KTV Bollywood
-- Kadamba TV
-- Lokmat Bharat
-- Mana Pithapuram
-- Movie Punjab
-- NM Media Channel HD
-- NSR News
-- Nam City TV
-- Namdhari TV
-- Namma Bengaluru
-- Nattuvartha TV
-- Network Payyanur
-- Nick Jr.
-- Nila TV
-- Powervision TV
-- RJ Tamil TV
-- RK Bhakthi TV
-- Rang Rangoli TV
-- SRK TV
-- Sharavega TV
-- Silver Sat Media
-- Sivan Temple TV
-- Soneri Cinema
-- Swatantra TV
-- TCN Trikaripur
-- TNP News
-- Thendral TV
-- Time TV
-- Tirumala HD
-- Tunes 6
-- Urchagam TV
-- Wayanad Vision Movies
-
-## Removed
 - AJ Net News
-- Amogha TV
+- Abnaz TV
 - Asoka TV
 - B Prime Bangla
-- BCT Music
+- BVG
 - Bhakti Sagor
+- Big TV 24x7
 - CTN
 - CTV (India)
 - Cnews Bharat
+- DD Kashir
+- Devi Cable Channel
 - Eagle TV
 - Ekamra Baiscope
 - Ekamra Cinema
 - Fort Channels
-- Hosanna TV Hindi
+- GlobeON TV
 - IBC Tamil
-- Jogulamba TV
+- JRP TV HD
 - KRS TV
 - KTV Music
 - Kalaignar Seithigal
 - Kannur Vision
+- King TV
 - Malappuram Cable Vision
 - Mathi TV
-- Music Beats Kannada
-- NTC TV
 - NTV UAE HD
 - Northeast Live
-- Periyar Vision
+- Powran TV
 - Prime TV
 - Punjabi Hits
 - Retro TV
-- Ruhasha TV
 - SSLC Music
 - Sai TV Telugu
 - Sailam TV
-- Santhiya TV
-- TV45
+- Shalwin TV HD
+- Steelbird Music TV
+- Suriya TV Tamil
+- TLC (India)
 - TVi HD
 - TamilVision-TV
 - V Tamil
 - Vajram TV
 - Vinayaga TV
 - Zillar Barta News
+
+## Removed
+- 2 Telugu
+- 24 Hours TV
+- Adhyatm TV
+- Arighni TV
+- Bagmati TV HD
+- City News Telugu
+- Cranganore TV
+- Devi TV
+- Durai Melodies
+- Ekamra Jatra
+- Eye Tamil
+- Falak TV
+- Global India
+- IN 24 News
+- Idhayam TV
+- J News Telugu
+- Jayam TV Karur
+- Jayam TV Namakkal
+- KC TV Coimbatore
+- KCN Kasaragod
+- KM Television
+- KTV Comedy
+- KTV Folk
+- Kadamba TV
+- Kerala Today
+- Khushboo Bangla
+- Kittu TV
+- Mana Pithapuram
+- Mathan TV
+- Media 10 Telugu
+- NSC9 News
+- NSR News
+- Nagara TV
+- Nam City TV
+- Nation News
+- National Gold HD TV
+- News J Tamil
+- Nila TV
+- Pulse 24
+- Sadvidya TV
+- Silver Sat Media
+- Sky Plus TV
+- Sree News
+- Swastik TV
+- TV7 Bharat
+- Tamil Janam
+- Thendral TV
+- Tunes 6
+- Urchagam TV
+- VTV Entertainment
+- Vaagai TV
+- Vedant Swar Shree
+- Vedha Sri
+- Vinodam HD
+- Vizag Local News
+- Whiplash Cinema
 

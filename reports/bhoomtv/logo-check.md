@@ -16,7 +16,6 @@ These logos were found through a shortened name (HD, TV, USA removed), so they a
 | Tamil | Oli TV HD | iptv-org | <img src="https://i.ibb.co/XfvTQyJn/main-removebg-preview.png" height="40"> |
 | Tamil | Sakthi TV HD | iptv-org | <img src="https://i.imgur.com/RX6IwK8.png" height="40"> |
 | Tamil | Sana Plus HD | iptv-org | <img src="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/SANA-PLUS-LOGO_2000_X_1125_Transpharent.png" height="40"> |
-| Tamil | Sana TV HD | iptv-org | <img src="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Sana-TV-Logo_2000_X_1125_Transpharent.png" height="40"> |
 | Tamil | Sha TV | iptv-org | <img src="https://i.imgur.com/tL9kxxB.png" height="40"> |
 | Tamil | Shakthi Channel | iptv-org | <img src="https://i.imgur.com/RX6IwK8.png" height="40"> |
 | Tamil | Star Vijay UK | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/vijay-tv-hd-in.png" height="40"> |
@@ -39,6 +38,7 @@ These logos were found through a shortened name (HD, TV, USA removed), so they a
 | Hindi | Dangal TV | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/dangal-in.png" height="40"> |
 | Hindi | Divya TV | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/divya-in.png" height="40"> |
 | Hindi | Epic TV | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/epic-in.png" height="40"> |
+| Hindi | Green Chillies TV | iptv-org | <img src="https://jiotvimages.cdn.jio.com/dare_images/images/Green_Chillies_TV.png" height="40"> |
 | Hindi | Mango (India) | iptv-org | <img src="https://i.imgur.com/neZm4CY.png" height="40"> |
 | Hindi | Manoranjan TV | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/manoranjan-in.png" height="40"> |
 | Hindi | MTV India | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/mtv-in.png" height="40"> |
@@ -47,8 +47,8 @@ These logos were found through a shortened name (HD, TV, USA removed), so they a
 | Hindi | Star Bharat UK | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/star-bharat-hd-in.png" height="40"> |
 | Hindi | Star Plus UK | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/star-plus-hd-in.png" height="40"> |
 | Hindi | Star Plus USA | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/star-plus-hd-in.png" height="40"> |
-| Hindi | Sun Neo HD | iptv-org | <img src="https://dtil.tmsimg.com/assets/GNLZZGG002Z06B5.png?lock=720x540" height="40"> |
 | Hindi | The Q India | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/the-q-in.png" height="40"> |
+| Hindi | TLC (India) | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/tlc-uk.png" height="40"> |
 | Hindi | Vedic TV | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/vedic-in.png" height="40"> |
 | Hindi | Balle Balle HD | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/balle-balle-in.png" height="40"> |
 | Hindi | CTV (India) | iptv-org | <img src="https://d3jnkp3lrs2hd5.cloudfront.net/images/320x180/38fc08d3-8427-4330-b42e-23e92744c146.jpg" height="40"> |
@@ -62,6 +62,7 @@ These logos were found through a shortened name (HD, TV, USA removed), so they a
 | Hindi | Sindh TV (India) | iptv-org | <img src="https://papaji.freetvindia.com/media/Sindth_TV.png" height="40"> |
 | Hindi | Discovery Science (India) | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/discovery-science-uk.png" height="40"> |
 | Kannada | Suvarna TV HD | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/star-suvarna-hd-in.png" height="40"> |
+| Kannada | Bhakthi Siri TV | iptv-org | <img src="https://jiotvimages.cdn.jio.com/dare_images/images/channel/f6da6ddbbd4e157e54904f34196118e7.png" height="40"> |
 | Malayalam | Asianet HD USA | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/asianet-hd-in.png" height="40"> |
 | Malayalam | Asianet Plus UK | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/asianet-plus-in.png" height="40"> |
 | Malayalam | Asianet Plus USA | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/asianet-plus-in.png" height="40"> |
