@@ -1,109 +1,119 @@
 # Changes since the previous build
 
-1516 channels now · **45 added** · **56 removed**
+1517 channels now · **56 added** · **55 removed**
 
 ## Added
-- AJ Net News
-- Abnaz TV
-- Asoka TV
-- B Prime Bangla
-- BVG
-- Bhakti Sagor
-- Big TV 24x7
-- CTN
-- CTV (India)
-- Cnews Bharat
-- DD Kashir
-- Devi Cable Channel
-- Eagle TV
-- Ekamra Baiscope
-- Ekamra Cinema
-- Fort Channels
-- GlobeON TV
-- IBC Tamil
-- JRP TV HD
-- KRS TV
-- KTV Music
-- Kalaignar Seithigal
-- Kannur Vision
-- King TV
-- Malappuram Cable Vision
-- Mathi TV
-- NTV UAE HD
-- Northeast Live
-- Powran TV
-- Prime TV
-- Punjabi Hits
-- Retro TV
-- SSLC Music
-- Sai TV Telugu
-- Sailam TV
-- Shalwin TV HD
-- Steelbird Music TV
-- Suriya TV Tamil
-- TLC (India)
-- TVi HD
-- TamilVision-TV
-- V Tamil
-- Vajram TV
-- Vinayaga TV
-- Zillar Barta News
-
-## Removed
-- 2 Telugu
 - 24 Hours TV
+- ACN Cinema HD
 - Adhyatm TV
 - Arighni TV
+- BCT Music
 - Bagmati TV HD
 - City News Telugu
 - Cranganore TV
-- Devi TV
-- Durai Melodies
 - Ekamra Jatra
 - Eye Tamil
 - Falak TV
 - Global India
+- Hansitha TV
+- Hosanna TV Hindi
 - IN 24 News
 - Idhayam TV
 - J News Telugu
 - Jayam TV Karur
 - Jayam TV Namakkal
+- Jogulamba TV
+- KC Music
 - KC TV Coimbatore
 - KCN Kasaragod
-- KM Television
 - KTV Comedy
 - KTV Folk
-- Kadamba TV
 - Kerala Today
 - Khushboo Bangla
 - Kittu TV
 - Mana Pithapuram
-- Mathan TV
 - Media 10 Telugu
 - NSC9 News
 - NSR News
+- NTC TV
 - Nagara TV
-- Nam City TV
 - Nation News
 - National Gold HD TV
 - News J Tamil
-- Nila TV
+- Periyar Vision
 - Pulse 24
+- Ruhasha TV
 - Sadvidya TV
-- Silver Sat Media
 - Sky Plus TV
 - Sree News
-- Swastik TV
 - TV7 Bharat
 - Tamil Janam
-- Thendral TV
-- Tunes 6
 - Urchagam TV
 - VTV Entertainment
 - Vaagai TV
 - Vedant Swar Shree
 - Vedha Sri
 - Vinodam HD
-- Vizag Local News
 - Whiplash Cinema
+- Zee Bollywood
+- Zee Classic
+- Zee TV
+- Zee Talkies
+
+## Removed
+- ANB News
+- ATN TV
+- AVA Family
+- Aaj Ki khabar
+- Alpha TV
+- BTV HD
+- BVG
+- Bathukamma TV
+- Bhakti Sagar
+- C Malayalam TV
+- DD Kashir
+- Devi Kathalu
+- Dukh Nivaran
+- Eagle TV
+- Ekamra Nilachakra
+- GS Grameeena
+- Gangaur TV
+- Gopuram TV
+- Ishwar Bhakti TV
+- JRP TV HD
+- KTV Bhakthi
+- Kalki Channel
+- Live Times
+- MH1 News
+- Mee News
+- Metro Live
+- Metro TV Telugu
+- Namma Bengaluru
+- Nattuvartha TV
+- PMC Telugu
+- Powran TV
+- RK Gold
+- Rana Cable Music
+- Rana Cable TV
+- Right TV
+- Rock TV
+- SSLC Banjara Dolu
+- SSLC Gold
+- SSLC Janapadalu
+- SSLC Kathalu
+- SSLC Music
+- Sailam TV
+- Sankara TV
+- Shalini TV
+- Shalwin TV HD
+- Sharavega TV
+- Shreyas TV
+- Suriya TV Tamil
+- Tara TV
+- The Bonus
+- Time TV
+- Top News Marathi
+- V Tamil
+- Vee9 News Telugu
+- Vision (India)
 

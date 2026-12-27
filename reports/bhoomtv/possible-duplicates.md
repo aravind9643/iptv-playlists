@@ -31,6 +31,7 @@ Channels that may be the same channel under two names. Feeds for other countries
 | Hindi | NDTV World · NDTV World - UK · NDTV World - US | same TV guide (ndtvworld.in) |
 | Hindi | Star Bharat HD USA · Star Bharat UK | same TV guide (STARBHARAT.in) |
 | Hindi | Star Plus UK · Star Plus USA | same TV guide (STARPLUS.in) |
+| Hindi | Zee Cine Classic · Zee Classic | same TV guide (ZeeClassic.in) |
 | Hindi | Aastha TV · Aastha UK · Aastha USA | same TV guide (Aastha.in) |
 | Hindi | Sanskar TV · Sanskar UK · Sanskar USA | same TV guide (Sanskar.in) |
 | Hindi | Aaj Tak · Aaj Tak HD | similar names |
