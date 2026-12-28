@@ -1,119 +1,117 @@
 # Changes since the previous build
 
-1517 channels now · **56 added** · **55 removed**
+1506 channels now · **49 added** · **60 removed**
 
 ## Added
-- 24 Hours TV
-- ACN Cinema HD
-- Adhyatm TV
-- Arighni TV
-- BCT Music
-- Bagmati TV HD
-- City News Telugu
-- Cranganore TV
-- Ekamra Jatra
-- Eye Tamil
-- Falak TV
-- Global India
-- Hansitha TV
-- Hosanna TV Hindi
-- IN 24 News
-- Idhayam TV
-- J News Telugu
-- Jayam TV Karur
-- Jayam TV Namakkal
-- Jogulamba TV
-- KC Music
-- KC TV Coimbatore
-- KCN Kasaragod
-- KTV Comedy
-- KTV Folk
-- Kerala Today
-- Khushboo Bangla
-- Kittu TV
-- Mana Pithapuram
-- Media 10 Telugu
-- NSC9 News
-- NSR News
-- NTC TV
-- Nagara TV
-- Nation News
-- National Gold HD TV
-- News J Tamil
-- Periyar Vision
-- Pulse 24
-- Ruhasha TV
-- Sadvidya TV
-- Sky Plus TV
-- Sree News
-- TV7 Bharat
-- Tamil Janam
-- Urchagam TV
-- VTV Entertainment
-- Vaagai TV
-- Vedant Swar Shree
-- Vedha Sri
-- Vinodam HD
-- Whiplash Cinema
-- Zee Bollywood
-- Zee Classic
-- Zee TV
-- Zee Talkies
-
-## Removed
+- 2 Telugu
 - ANB News
 - ATN TV
 - AVA Family
-- Aaj Ki khabar
+- Adhir Alai TV
 - Alpha TV
-- BTV HD
+- BSC Old
 - BVG
-- Bathukamma TV
 - Bhakti Sagar
-- C Malayalam TV
-- DD Kashir
 - Devi Kathalu
+- Devi TV
 - Dukh Nivaran
-- Eagle TV
-- Ekamra Nilachakra
+- Durai Melodies
 - GS Grameeena
 - Gangaur TV
 - Gopuram TV
 - Ishwar Bhakti TV
 - JRP TV HD
 - KTV Bhakthi
+- Kadamba TV
 - Kalki Channel
 - Live Times
 - MH1 News
 - Mee News
 - Metro Live
-- Metro TV Telugu
 - Namma Bengaluru
 - Nattuvartha TV
+- Nila TV
 - PMC Telugu
-- Powran TV
 - RK Gold
-- Rana Cable Music
 - Rana Cable TV
 - Right TV
-- Rock TV
-- SSLC Banjara Dolu
 - SSLC Gold
 - SSLC Janapadalu
-- SSLC Kathalu
-- SSLC Music
-- Sailam TV
 - Sankara TV
 - Shalini TV
-- Shalwin TV HD
-- Sharavega TV
-- Shreyas TV
+- Silver Sat Media
 - Suriya TV Tamil
+- Swastik TV
+- TV45
 - Tara TV
 - The Bonus
+- Thendral TV
 - Time TV
 - Top News Marathi
+- Travelxp HD
+- Tunes 6
 - V Tamil
 - Vee9 News Telugu
-- Vision (India)
+
+## Removed
+- ACN Cinema HD
+- AJ Net News
+- Aalo TV Bangla
+- Asoka TV
+- BCN Channel
+- BCT Music
+- Bhagyam TV
+- Bhakti Dhara
+- Bright Simrose TV
+- CCTV Kunnamkulam
+- CTN
+- Darshan 24
+- Discovery Science (India)
+- Discovery Turbo TV
+- Earth Xtra
+- Gee TV Music
+- HOW TO by WB TV
+- Hosanna TV Hindi
+- Hoysala TV Kannada
+- Idhayam Kids
+- Imai TV
+- Janapadalu
+- Jayam TV Sivakasi
+- Jayam TV Trichy
+- K Music Telugu
+- KRS TV
+- KTV Old Movies
+- King TV
+- Kittu TV
+- Madurai Arasi TV
+- Matha TV
+- Mathi TV
+- Mh 1 Music
+- Mullai TV
+- My Little Pony
+- Mysterious Worlds
+- Namdhari TV
+- News 21
+- OuterSphere
+- Periyar Vision
+- Power Rangers
+- RJ Tamil TV
+- Raga TV
+- SNE Music Beats
+- Sai Leela TV
+- Sandesh News
+- Sindhura Music
+- Sindhura News
+- Swarnavahini
+- TTN 24
+- TVN News
+- Tirumala HD
+- Upohar Bangla
+- Urchagam TV
+- VCN HD
+- WE Baduga TV
+- Zee Bollywood
+- Zee Classic
+- Zee TV
+- Zee Talkies
 
