@@ -1,71 +1,23 @@
 # Changes since the previous build
 
-1506 channels now · **49 added** · **60 removed**
+1496 channels now · **60 added** · **70 removed**
 
 ## Added
-- 2 Telugu
-- ANB News
-- ATN TV
-- AVA Family
-- Adhir Alai TV
-- Alpha TV
-- BSC Old
-- BVG
-- Bhakti Sagar
-- Devi Kathalu
-- Devi TV
-- Dukh Nivaran
-- Durai Melodies
-- GS Grameeena
-- Gangaur TV
-- Gopuram TV
-- Ishwar Bhakti TV
-- JRP TV HD
-- KTV Bhakthi
-- Kadamba TV
-- Kalki Channel
-- Live Times
-- MH1 News
-- Mee News
-- Metro Live
-- Namma Bengaluru
-- Nattuvartha TV
-- Nila TV
-- PMC Telugu
-- RK Gold
-- Rana Cable TV
-- Right TV
-- SSLC Gold
-- SSLC Janapadalu
-- Sankara TV
-- Shalini TV
-- Silver Sat Media
-- Suriya TV Tamil
-- Swastik TV
-- TV45
-- Tara TV
-- The Bonus
-- Thendral TV
-- Time TV
-- Top News Marathi
-- Travelxp HD
-- Tunes 6
-- V Tamil
-- Vee9 News Telugu
-
-## Removed
+- A Sports
 - ACN Cinema HD
-- AJ Net News
+- Aaj Ki khabar
 - Aalo TV Bangla
+- Animal Planet (India)
 - Asoka TV
-- BCN Channel
 - BCT Music
+- Bathukamma TV
 - Bhagyam TV
 - Bhakti Dhara
 - Bright Simrose TV
-- CCTV Kunnamkulam
+- C Malayalam TV
 - CTN
 - Darshan 24
+- Discovery Kids
 - Discovery Science (India)
 - Discovery Turbo TV
 - Earth Xtra
@@ -74,44 +26,113 @@
 - Hosanna TV Hindi
 - Hoysala TV Kannada
 - Idhayam Kids
-- Imai TV
+- Investigation Discovery (India)
 - Janapadalu
 - Jayam TV Sivakasi
 - Jayam TV Trichy
-- K Music Telugu
-- KRS TV
+- KM Television
 - KTV Old Movies
-- King TV
-- Kittu TV
 - Madurai Arasi TV
 - Matha TV
 - Mathi TV
+- Metro TV Telugu
 - Mh 1 Music
 - Mullai TV
 - My Little Pony
 - Mysterious Worlds
-- Namdhari TV
-- News 21
+- Nam City TV
 - OuterSphere
-- Periyar Vision
 - Power Rangers
-- RJ Tamil TV
 - Raga TV
+- Rana Cable Music
+- Rock TV
 - SNE Music Beats
 - Sai Leela TV
 - Sandesh News
 - Sindhura Music
 - Sindhura News
 - Swarnavahini
-- TTN 24
 - TVN News
+- Thanima TV
+- Thirai Isai
+- Thirai TV
 - Tirumala HD
 - Upohar Bangla
 - Urchagam TV
+- V Tamil HD
 - VCN HD
+- Vision (India)
 - WE Baduga TV
-- Zee Bollywood
-- Zee Classic
-- Zee TV
-- Zee Talkies
+
+## Removed
+- 4Sides TV
+- 7 Green 4K
+- ABC News (India)
+- ATN TV
+- Aadhavan TV
+- B Prime Bangla
+- Bhakti Sagor
+- Dainik Asha
+- Devi Cable Channel
+- Devi Kathalu
+- Ekamra Baiscope
+- Ekamra Bharat
+- Ekamra Cinema
+- Ekamra Jatra
+- Ekamra Manoranjan
+- Ekamra Musiq
+- Ekamra One Paschima
+- Ekamra Paramatma
+- Gangaur TV
+- Global India
+- GlobeON TV
+- Gopuram TV
+- HSTV
+- Happy Kids TV
+- Hebron TV
+- IBC Tamil
+- Jayam TV Namakkal
+- KBP Times
+- KC TV Coimbatore
+- KTV Bollywood
+- Kantipur TV
+- Kerala Today
+- Lokmat Bharat
+- M Tunes HD
+- MTV Chennai
+- Manasu TV
+- Mukundasen TV HD
+- NE Bharat24
+- NSC9 News
+- NSR News
+- NTC TV
+- Nepal 1
+- Network 10
+- Prajavani TV
+- Press TV
+- Public 4K TV HD
+- Raagam TV
+- Rang Rangoli TV
+- Ruhasha TV
+- SRK TV
+- SS TV
+- SSLC Cinemalu
+- SV News Telugu
+- Sarvik TV
+- Shalini TV
+- Silver Sat Media
+- Star Media
+- Suriya TV Tamil
+- TCN Trikaripur
+- TamilVision-TV
+- Thaai TV
+- The Voice TV
+- Thendral TV
+- Travelxp HD
+- Tunes 6
+- VRM Media
+- Veduka HD Channel
+- Village TV
+- Vistaar News
+- Zee Nepal TV
 

@@ -5,14 +5,9 @@ These logos were found through a shortened name (HD, TV, USA removed), so they a
 | Group | Channel | From | Logo |
 |---|---|---|---|
 | Telugu | Discovery Channel (India) | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/discovery-channel-uk.png" height="40"> |
-| Telugu | ETV Life US | iptv-org | <img src="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/ETV_life-Logo_2000_X_1125_Transphrent.png" height="40"> |
-| Telugu | ETV Plus HD | iptv-org | <img src="https://dtil.tmsimg.com/assets/s143030_ld_h15_aa.png?lock=720x540" height="40"> |
-| Telugu | ETV Plus US | iptv-org | <img src="https://dtil.tmsimg.com/assets/s143030_ld_h15_aa.png?lock=720x540" height="40"> |
 | Telugu | Maa Gold USA | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/star-maa-gold-in.png" height="40"> |
 | Telugu | Maa TV HD | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/star-maa-hd-in.png" height="40"> |
 | Telugu | Maa TV HD USA | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/star-maa-hd-in.png" height="40"> |
-| Telugu | ETV Cinema HD | iptv-org | <img src="https://dtil.tmsimg.com/assets/s143026_ld_h15_aa.png?lock=720x540" height="40"> |
-| Telugu | ETV Cinema US | iptv-org | <img src="https://dtil.tmsimg.com/assets/s143026_ld_h15_aa.png?lock=720x540" height="40"> |
 | Telugu | Maa Movies HD USA | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/star-maa-movies-hd-in.png" height="40"> |
 | Telugu | Maa Music USA | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/star-maa-music-in.png" height="40"> |
 | Telugu | DD Sports HD | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/dd-sports-in.png" height="40"> |
@@ -28,6 +23,7 @@ These logos were found through a shortened name (HD, TV, USA removed), so they a
 | Tamil | Subin TV | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/shubh-tv-in.png" height="40"> |
 | Tamil | Darshan TV | iptv-org | <img src="https://play-lh.googleusercontent.com/brn76ZzRlqS8ylZVVcc5ZFWcqUp36iJ82WyzwiQ8-Nqi_8pIZZ_gsMCXNn6YiLhOEQ" height="40"> |
 | Tamil | Life TV (India) | iptv-org | <img src="https://i.ibb.co/v1C0bdR/logo-1.png" height="40"> |
+| Tamil | Animal Planet (India) | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/animal-planet-uk.png" height="40"> |
 | Hindi | Aaj Tak SD | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/aaj-tak-hd-in.png" height="40"> |
 | Hindi | ABC News (India) | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/abc-news-live-us.png" height="40"> |
 | Hindi | Amar Ujala TV | iptv-org | <img src="https://i.imgur.com/ndQ8LZp.png" height="40"> |
@@ -52,6 +48,7 @@ These logos were found through a shortened name (HD, TV, USA removed), so they a
 | Hindi | Star Bharat UK | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/star-bharat-hd-in.png" height="40"> |
 | Hindi | Star Plus UK | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/star-plus-hd-in.png" height="40"> |
 | Hindi | Star Plus USA | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/star-plus-hd-in.png" height="40"> |
+| Hindi | Sun Neo HD | iptv-org | <img src="https://dtil.tmsimg.com/assets/GNLZZGG002Z06B5.png?lock=720x540" height="40"> |
 | Hindi | The Q India | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/the-q-in.png" height="40"> |
 | Hindi | TLC (India) | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/tlc-uk.png" height="40"> |
 | Hindi | Vedic TV | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/vedic-in.png" height="40"> |
@@ -64,6 +61,8 @@ These logos were found through a shortened name (HD, TV, USA removed), so they a
 | Hindi | Sanskar TV | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/sanskar-in.png" height="40"> |
 | Hindi | Sanskar UK | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/sanskar-in.png" height="40"> |
 | Hindi | Sanskar USA | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/sanskar-in.png" height="40"> |
+| Hindi | Discovery Science (India) | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/discovery-science-uk.png" height="40"> |
+| Hindi | Investigation Discovery (India) | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/investigation-discovery-uk.png" height="40"> |
 | Kannada | Suvarna TV HD | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/star-suvarna-hd-in.png" height="40"> |
 | Malayalam | Asianet HD USA | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/asianet-hd-in.png" height="40"> |
 | Malayalam | Asianet Plus UK | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/asianet-plus-in.png" height="40"> |
