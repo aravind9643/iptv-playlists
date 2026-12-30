@@ -1,106 +1,35 @@
 # Changes since the previous build
 
-1496 channels now · **60 added** · **70 removed**
+1506 channels now · **58 added** · **48 removed**
 
 ## Added
-- A Sports
-- ACN Cinema HD
-- Aaj Ki khabar
-- Aalo TV Bangla
-- Animal Planet (India)
-- Asoka TV
-- BCT Music
-- Bathukamma TV
-- Bhagyam TV
-- Bhakti Dhara
-- Bright Simrose TV
-- C Malayalam TV
-- CTN
-- Darshan 24
-- Discovery Kids
-- Discovery Science (India)
-- Discovery Turbo TV
-- Earth Xtra
-- Gee TV Music
-- HOW TO by WB TV
-- Hosanna TV Hindi
-- Hoysala TV Kannada
-- Idhayam Kids
-- Investigation Discovery (India)
-- Janapadalu
-- Jayam TV Sivakasi
-- Jayam TV Trichy
-- KM Television
-- KTV Old Movies
-- Madurai Arasi TV
-- Matha TV
-- Mathi TV
-- Metro TV Telugu
-- Mh 1 Music
-- Mullai TV
-- My Little Pony
-- Mysterious Worlds
-- Nam City TV
-- OuterSphere
-- Power Rangers
-- Raga TV
-- Rana Cable Music
-- Rock TV
-- SNE Music Beats
-- Sai Leela TV
-- Sandesh News
-- Sindhura Music
-- Sindhura News
-- Swarnavahini
-- TVN News
-- Thanima TV
-- Thirai Isai
-- Thirai TV
-- Tirumala HD
-- Upohar Bangla
-- Urchagam TV
-- V Tamil HD
-- VCN HD
-- Vision (India)
-- WE Baduga TV
-
-## Removed
-- 4Sides TV
 - 7 Green 4K
 - ABC News (India)
-- ATN TV
-- Aadhavan TV
+- Amogha TV
 - B Prime Bangla
+- BCN Channel
+- BTV HD
 - Bhakti Sagor
-- Dainik Asha
 - Devi Cable Channel
 - Devi Kathalu
-- Ekamra Baiscope
-- Ekamra Bharat
-- Ekamra Cinema
-- Ekamra Jatra
-- Ekamra Manoranjan
-- Ekamra Musiq
-- Ekamra One Paschima
-- Ekamra Paramatma
-- Gangaur TV
+- Eagle TV
 - Global India
-- GlobeON TV
 - Gopuram TV
-- HSTV
-- Happy Kids TV
 - Hebron TV
 - IBC Tamil
+- Imai TV
 - Jayam TV Namakkal
 - KBP Times
 - KC TV Coimbatore
+- KRS TV
 - KTV Bollywood
-- Kantipur TV
-- Kerala Today
 - Lokmat Bharat
 - M Tunes HD
+- MTA2 Europe
+- MTA6 Asia
+- MTA7 Asia
 - MTV Chennai
-- Manasu TV
+- Mathan TV
 - Mukundasen TV HD
 - NE Bharat24
 - NSC9 News
@@ -108,31 +37,78 @@
 - NTC TV
 - Nepal 1
 - Network 10
+- News 21
+- Periyar Vision
+- Powran TV
 - Prajavani TV
 - Press TV
-- Public 4K TV HD
+- RJ Tamil TV
 - Raagam TV
-- Rang Rangoli TV
 - Ruhasha TV
-- SRK TV
 - SS TV
 - SSLC Cinemalu
 - SV News Telugu
+- Sailam TV
 - Sarvik TV
-- Shalini TV
 - Silver Sat Media
-- Star Media
 - Suriya TV Tamil
-- TCN Trikaripur
+- TTN 24
 - TamilVision-TV
 - Thaai TV
 - The Voice TV
-- Thendral TV
-- Travelxp HD
-- Tunes 6
 - VRM Media
 - Veduka HD Channel
 - Village TV
 - Vistaar News
 - Zee Nepal TV
+
+## Removed
+- 24 Hours TV
+- A1TV Telugu
+- ACN Cinema HD
+- Aaron TV
+- Abnaz TV
+- Adhiyaman TV
+- Archana TV
+- Asoka TV
+- Bagmati TV HD
+- Big TV 24x7
+- Bright Simrose TV
+- City Channel Kasargod
+- Cnews Bharat
+- Darshan 24
+- Devi TV
+- Falak TV
+- Fort Channels
+- Gee TV
+- Gee TV Music
+- IN 24 News
+- Idhayam TV
+- India News Gujarati
+- JRP TV HD
+- Janapadalu
+- Lion TV
+- Madurai Arasi TV
+- Metro TV Telugu
+- Mullai TV
+- Nam City TV
+- National Geographic
+- National Gold HD TV
+- Nick Jr.
+- Prime 9 News
+- Prime News
+- Pulse 24
+- RK Gold
+- Rana Cable TV
+- SNE Music Beats
+- SSS HD
+- TV7 National
+- TVi HD
+- Thirai TV
+- Time TV
+- Ultimate TV
+- Utsav Plus
+- Veerali TV
+- Vision (India)
+- WE Baduga TV
 
