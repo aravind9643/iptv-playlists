@@ -15,18 +15,14 @@ These logos were found through a shortened name (HD, TV, USA removed), so they a
 | Tamil | Chithiram TV | iptv-org | <img src="https://dvdh7g0f0hwck.cloudfront.net/assets/images/channel/CHITHIRAM_Transparent_0a0a1cd6-cba5-4899-b22d-ce53fa1236dd.png" height="40"> |
 | Tamil | Oli TV HD | iptv-org | <img src="https://i.ibb.co/XfvTQyJn/main-removebg-preview.png" height="40"> |
 | Tamil | Sakthi TV HD | iptv-org | <img src="https://i.imgur.com/RX6IwK8.png" height="40"> |
-| Tamil | Sana Plus HD | iptv-org | <img src="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/SANA-PLUS-LOGO_2000_X_1125_Transpharent.png" height="40"> |
-| Tamil | Sana TV HD | iptv-org | <img src="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Sana-TV-Logo_2000_X_1125_Transpharent.png" height="40"> |
 | Tamil | Sha TV | iptv-org | <img src="https://i.imgur.com/tL9kxxB.png" height="40"> |
 | Tamil | Shakthi Channel | iptv-org | <img src="https://i.imgur.com/RX6IwK8.png" height="40"> |
 | Tamil | Star Vijay UK | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/vijay-tv-hd-in.png" height="40"> |
 | Tamil | Subin TV | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/shubh-tv-in.png" height="40"> |
-| Tamil | Darshan TV | iptv-org | <img src="https://play-lh.googleusercontent.com/brn76ZzRlqS8ylZVVcc5ZFWcqUp36iJ82WyzwiQ8-Nqi_8pIZZ_gsMCXNn6YiLhOEQ" height="40"> |
 | Tamil | Life TV (India) | iptv-org | <img src="https://i.ibb.co/v1C0bdR/logo-1.png" height="40"> |
 | Tamil | Animal Planet (India) | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/animal-planet-uk.png" height="40"> |
 | Hindi | Aaj Tak SD | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/aaj-tak-hd-in.png" height="40"> |
 | Hindi | ABC News (India) | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/abc-news-live-us.png" height="40"> |
-| Hindi | Amar Ujala TV | iptv-org | <img src="https://i.imgur.com/ndQ8LZp.png" height="40"> |
 | Hindi | And TV HD USA | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/and-tv-hd-in.png" height="40"> |
 | Hindi | And TV SD | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/and-tv-hd-in.png" height="40"> |
 | Hindi | Awakening TV | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/awakening-in.png" height="40"> |
@@ -48,12 +44,10 @@ These logos were found through a shortened name (HD, TV, USA removed), so they a
 | Hindi | Star Bharat UK | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/star-bharat-hd-in.png" height="40"> |
 | Hindi | Star Plus UK | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/star-plus-hd-in.png" height="40"> |
 | Hindi | Star Plus USA | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/star-plus-hd-in.png" height="40"> |
-| Hindi | Sun Neo HD | iptv-org | <img src="https://dtil.tmsimg.com/assets/GNLZZGG002Z06B5.png?lock=720x540" height="40"> |
 | Hindi | The Q India | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/the-q-in.png" height="40"> |
 | Hindi | TLC (India) | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/tlc-uk.png" height="40"> |
 | Hindi | Vedic TV | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/vedic-in.png" height="40"> |
 | Hindi | Balle Balle HD | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/balle-balle-in.png" height="40"> |
-| Hindi | CTV (India) | iptv-org | <img src="https://d3jnkp3lrs2hd5.cloudfront.net/images/320x180/38fc08d3-8427-4330-b42e-23e92744c146.jpg" height="40"> |
 | Hindi | Hindi Hits HD | iptv-org | <img src="https://i.imgur.com/WBRh4FJ.jpeg" height="40"> |
 | Hindi | Aastha TV | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/aastha-in.png" height="40"> |
 | Hindi | Aastha UK | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/aastha-in.png" height="40"> |
@@ -77,12 +71,16 @@ These logos were found through a shortened name (HD, TV, USA removed), so they a
 | Malayalam | Asianet Movies HD | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/asianet-movies-in.png" height="40"> |
 | Malayalam | Asianet Movies HD USA | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/asianet-movies-in.png" height="40"> |
 | Malayalam | Asianet Movies SD | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/asianet-movies-in.png" height="40"> |
+| Bengali | Bangla Jago TV | iptv-org | <img src="https://jiotvimages.cdn.jio.com/dare_images/images/Bangla_Jago.png" height="40"> |
 | Bengali | Star Jalsha HD UK | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/star-jalsha-hd-in.png" height="40"> |
 | Gujarati | Colors Gujarati UK | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/colors-gujarati-uk.png" height="40"> |
 | Gujarati | Colors Gujarati USA | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/colors-gujarati-uk.png" height="40"> |
+| Punjabi | Global Punjab TV | iptv-org | <img src="https://i.imgur.com/WDLqcWW.png" height="40"> |
 | Punjabi | Parvasi TV HD | iptv-org | <img src="https://d229kpbsb5jevy.cloudfront.net/yupptvnew/content/common/channel/logos/ajzsbi.png" height="40"> |
+| Punjabi | Steelbird Music TV | iptv-org | <img src="https://jiotvimages.cdn.jio.com/dare_images/images/Steelbird_Music.png" height="40"> |
 | Odia | MBC TV | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-arab-emirates/mbc-usa-ae.png" height="40"> |
 | Nepali | Bagmati TV HD | iptv-org | <img src="https://i.imgur.com/2K6qEvh.jpg" height="40"> |
+| Nepali | Global TV HD | iptv-org | <img src="https://i.imgur.com/TXBeHYi.png" height="40"> |
 | Nepali | Janata TV HD | iptv-org | <img src="https://i.imgur.com/AvCQYgu.png" height="40"> |
 | Nepali | ME TV HD | tv-logos | <img src="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/me-tv-us.png" height="40"> |
 | Nepali | Mukundasen TV HD | iptv-org | <img src="https://i.imgur.com/rgozXd6.jpeg" height="40"> |

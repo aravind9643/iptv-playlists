@@ -1,114 +1,121 @@
 # Changes since the previous build
 
-1506 channels now · **58 added** · **48 removed**
+1499 channels now · **53 added** · **60 removed**
 
 ## Added
-- 7 Green 4K
-- ABC News (India)
-- Amogha TV
-- B Prime Bangla
-- BCN Channel
-- BTV HD
-- Bhakti Sagor
-- Devi Cable Channel
-- Devi Kathalu
-- Eagle TV
-- Global India
-- Gopuram TV
-- Hebron TV
-- IBC Tamil
-- Imai TV
-- Jayam TV Namakkal
-- KBP Times
-- KC TV Coimbatore
-- KRS TV
-- KTV Bollywood
-- Lokmat Bharat
-- M Tunes HD
-- MTA2 Europe
-- MTA6 Asia
-- MTA7 Asia
-- MTV Chennai
-- Mathan TV
-- Mukundasen TV HD
-- NE Bharat24
-- NSC9 News
-- NSR News
-- NTC TV
-- Nepal 1
-- Network 10
-- News 21
-- Periyar Vision
-- Powran TV
-- Prajavani TV
-- Press TV
-- RJ Tamil TV
-- Raagam TV
-- Ruhasha TV
-- SS TV
-- SSLC Cinemalu
-- SV News Telugu
-- Sailam TV
-- Sarvik TV
-- Silver Sat Media
-- Suriya TV Tamil
-- TTN 24
-- TamilVision-TV
-- Thaai TV
-- The Voice TV
-- VRM Media
-- Veduka HD Channel
-- Village TV
-- Vistaar News
-- Zee Nepal TV
-
-## Removed
 - 24 Hours TV
+- 4Sides TV
 - A1TV Telugu
-- ACN Cinema HD
-- Aaron TV
+- ATN TV
+- AVN TV Telugu
+- Aadhavan TV
 - Abnaz TV
 - Adhiyaman TV
 - Archana TV
 - Asoka TV
 - Bagmati TV HD
+- Bharat AtoZ
 - Big TV 24x7
 - Bright Simrose TV
-- City Channel Kasargod
-- Cnews Bharat
+- DD Kashir
 - Darshan 24
 - Devi TV
 - Falak TV
 - Fort Channels
+- Gangaur TV
 - Gee TV
 - Gee TV Music
+- GlobeON TV
+- Happy Kids TV
 - IN 24 News
 - Idhayam TV
 - India News Gujarati
 - JRP TV HD
 - Janapadalu
+- K Music Telugu
 - Lion TV
-- Madurai Arasi TV
-- Metro TV Telugu
-- Mullai TV
+- Manasu TV
 - Nam City TV
 - National Geographic
-- National Gold HD TV
 - Nick Jr.
 - Prime 9 News
-- Prime News
 - Pulse 24
 - RK Gold
 - Rana Cable TV
+- Roja Movies
+- Roja TV
 - SNE Music Beats
+- SRK TV
 - SSS HD
+- Santhiya TV
+- Shalini TV
+- Shalwin TV HD
 - TV7 National
 - TVi HD
 - Thirai TV
-- Time TV
+- Tunes 6
 - Ultimate TV
-- Utsav Plus
-- Veerali TV
 - Vision (India)
-- WE Baduga TV
+
+## Removed
+- Adhir Alai TV
+- Adhyatm TV
+- Amma Vision
+- Amogha TV
+- Bhagyam TV
+- CTN
+- CTV (India)
+- City News Telugu
+- D24 Entertainment
+- Global India
+- Gopuram TV
+- Gujarat First
+- Hansitha TV
+- Harin TV
+- Hoysala TV Kannada
+- Idhayam Kids
+- Jayam TV Karur
+- Jayam TV Trichy
+- KC Music
+- KM Television
+- KTV Comedy
+- KTV Folk
+- KTV Old Movies
+- Kadamba TV
+- Khushboo Bangla
+- Kolkata TV
+- Mahimai TV
+- Mei Alai TV
+- Mh 1 Music
+- NE Bharat24
+- NSC9 News
+- Nation News
+- Powervision TV
+- Powran TV
+- Press TV
+- Prime TV
+- RK Bhakthi TV
+- Raagam TV
+- Raatdin Bangla
+- Right TV
+- Rock TV
+- Rozana Spokesman
+- Shri Shyam TV
+- South Vision
+- Sudarshan News
+- Suriya TV Tamil
+- Suriyan TV
+- Swastik TV
+- TV45
+- TV7 Bharat
+- Tamil Oli TV
+- TamilVision-TV
+- Tara TV
+- Tirumala HD
+- Top News Marathi
+- VTV Entertainment
+- Vande Bharat News
+- Vedant Swar Shree
+- Vee9 News Telugu
+- Village TV
 
