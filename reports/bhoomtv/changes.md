@@ -1,89 +1,31 @@
 # Changes since the previous build
 
-1499 channels now · **53 added** · **60 removed**
+1509 channels now · **59 added** · **49 removed**
 
 ## Added
-- 24 Hours TV
-- 4Sides TV
-- A1TV Telugu
-- ATN TV
-- AVN TV Telugu
-- Aadhavan TV
-- Abnaz TV
-- Adhiyaman TV
-- Archana TV
-- Asoka TV
-- Bagmati TV HD
-- Bharat AtoZ
-- Big TV 24x7
-- Bright Simrose TV
-- DD Kashir
-- Darshan 24
-- Devi TV
-- Falak TV
-- Fort Channels
-- Gangaur TV
-- Gee TV
-- Gee TV Music
-- GlobeON TV
-- Happy Kids TV
-- IN 24 News
-- Idhayam TV
-- India News Gujarati
-- JRP TV HD
-- Janapadalu
-- K Music Telugu
-- Lion TV
-- Manasu TV
-- Nam City TV
-- National Geographic
-- Nick Jr.
-- Prime 9 News
-- Pulse 24
-- RK Gold
-- Rana Cable TV
-- Roja Movies
-- Roja TV
-- SNE Music Beats
-- SRK TV
-- SSS HD
-- Santhiya TV
-- Shalini TV
-- Shalwin TV HD
-- TV7 National
-- TVi HD
-- Thirai TV
-- Tunes 6
-- Ultimate TV
-- Vision (India)
-
-## Removed
-- Adhir Alai TV
+- AJ Net News
 - Adhyatm TV
 - Amma Vision
 - Amogha TV
 - Bhagyam TV
-- CTN
 - CTV (India)
 - City News Telugu
+- Cnews Bharat
 - D24 Entertainment
 - Global India
-- Gopuram TV
 - Gujarat First
+- HSTV
 - Hansitha TV
 - Harin TV
 - Hoysala TV Kannada
 - Idhayam Kids
-- Jayam TV Karur
-- Jayam TV Trichy
-- KC Music
-- KM Television
 - KTV Comedy
 - KTV Folk
-- KTV Old Movies
 - Kadamba TV
+- Kerala Today
 - Khushboo Bangla
 - Kolkata TV
+- MN Music
 - Mahimai TV
 - Mei Alai TV
 - Mh 1 Music
@@ -95,27 +37,80 @@
 - Press TV
 - Prime TV
 - RK Bhakthi TV
-- Raagam TV
 - Raatdin Bangla
 - Right TV
 - Rock TV
 - Rozana Spokesman
+- SJ Surya TV
+- SSLC Banjara Dolu
+- SSLC Kathalu
+- SSLC Music
 - Shri Shyam TV
 - South Vision
+- Star Media
 - Sudarshan News
-- Suriya TV Tamil
 - Suriyan TV
 - Swastik TV
-- TV45
 - TV7 Bharat
 - Tamil Oli TV
 - TamilVision-TV
-- Tara TV
+- Thendral TV
 - Tirumala HD
 - Top News Marathi
 - VTV Entertainment
 - Vande Bharat News
 - Vedant Swar Shree
-- Vee9 News Telugu
-- Village TV
+- Veerali TV
+- WE Baduga TV
+
+## Removed
+- 2 Telugu
+- Aalo TV Bangla
+- Amrit Gurbani
+- Apple TV Marthandam
+- Archana TV
+- B Prime Bangla
+- BCN Channel
+- BHI Channel
+- Baaz TV
+- Bharat AtoZ
+- Chintpurni Live
+- DD Kashir
+- Devi TV
+- Dukhnivaran Patiala Live
+- Eagle TV
+- Hosanna TV Hindi
+- J News Telugu
+- JRP TV HD
+- Jansetu News
+- Jaya TV Srilanka
+- Jogulamba TV
+- K7 Keralam
+- KC TV Coimbatore
+- KCN Kasaragod
+- KTV Bhakthi
+- Kabaddi 24x7
+- Live Times
+- MDN TV
+- N Media Channel
+- Nam City TV
+- Nanaksar Live
+- News Adda Telugu
+- Padharo SA
+- Punjabi Music HD
+- Punjabi TV
+- RK Gold
+- Ragni
+- Rana Cable TV
+- Reporter TV
+- SRK TV
+- Sadda TV USA
+- Sindhura Music
+- TTN 24
+- TV7 National
+- Tunes 6
+- Urchagam TV
+- Vaagai TV
+- Vedha Sri
+- Vision (India)
 
