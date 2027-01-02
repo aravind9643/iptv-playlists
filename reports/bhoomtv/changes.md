@@ -1,89 +1,22 @@
 # Changes since the previous build
 
-1509 channels now · **59 added** · **49 removed**
+1507 channels now · **43 added** · **45 removed**
 
 ## Added
-- AJ Net News
-- Adhyatm TV
-- Amma Vision
-- Amogha TV
-- Bhagyam TV
-- CTV (India)
-- City News Telugu
-- Cnews Bharat
-- D24 Entertainment
-- Global India
-- Gujarat First
-- HSTV
-- Hansitha TV
-- Harin TV
-- Hoysala TV Kannada
-- Idhayam Kids
-- KTV Comedy
-- KTV Folk
-- Kadamba TV
-- Kerala Today
-- Khushboo Bangla
-- Kolkata TV
-- MN Music
-- Mahimai TV
-- Mei Alai TV
-- Mh 1 Music
-- NE Bharat24
-- NSC9 News
-- Nation News
-- Powervision TV
-- Powran TV
-- Press TV
-- Prime TV
-- RK Bhakthi TV
-- Raatdin Bangla
-- Right TV
-- Rock TV
-- Rozana Spokesman
-- SJ Surya TV
-- SSLC Banjara Dolu
-- SSLC Kathalu
-- SSLC Music
-- Shri Shyam TV
-- South Vision
-- Star Media
-- Sudarshan News
-- Suriyan TV
-- Swastik TV
-- TV7 Bharat
-- Tamil Oli TV
-- TamilVision-TV
-- Thendral TV
-- Tirumala HD
-- Top News Marathi
-- VTV Entertainment
-- Vande Bharat News
-- Vedant Swar Shree
-- Veerali TV
-- WE Baduga TV
-
-## Removed
 - 2 Telugu
 - Aalo TV Bangla
 - Amrit Gurbani
-- Apple TV Marthandam
-- Archana TV
 - B Prime Bangla
 - BCN Channel
-- BHI Channel
-- Baaz TV
 - Bharat AtoZ
+- CTN
 - Chintpurni Live
-- DD Kashir
-- Devi TV
 - Dukhnivaran Patiala Live
 - Eagle TV
-- Hosanna TV Hindi
-- J News Telugu
+- Ind 24
 - JRP TV HD
 - Jansetu News
-- Jaya TV Srilanka
+- Jayam TV Karur
 - Jogulamba TV
 - K7 Keralam
 - KC TV Coimbatore
@@ -102,15 +35,62 @@
 - RK Gold
 - Ragni
 - Rana Cable TV
-- Reporter TV
 - SRK TV
 - Sadda TV USA
+- Sharavega TV
 - Sindhura Music
 - TTN 24
+- TV45
 - TV7 National
+- Time TV
 - Tunes 6
-- Urchagam TV
-- Vaagai TV
-- Vedha Sri
+- Village TV
 - Vision (India)
+
+## Removed
+- Abnaz TV
+- Adhyatm TV
+- City News Telugu
+- Devi Kathalu
+- Divine TV
+- Durai Melodies
+- Gujarat First
+- K Music Telugu
+- KTV Bollywood
+- KTV News
+- Kalki Channel
+- Kerala Vision
+- MH1 News
+- MN Music
+- Mana Pithapuram
+- Mathi TV
+- Media Plus
+- Mh 1 Music
+- Moon TV HD
+- Nagara TV
+- Nandi TV
+- National Geographic
+- Nick Jr.
+- Nila TV
+- Oli TV HD
+- Powervision TV
+- Powran TV
+- Prajavani TV
+- Rock TV
+- SS TV
+- SSLC Banjara Dolu
+- SSLC Cinemalu
+- SSLC Kathalu
+- SSLC Music
+- Sadvidya TV
+- Shalwin TV HD
+- Sky Plus TV
+- Star Media
+- TV7 Bharat
+- Thirai Isai
+- Thirai TV
+- V Tamil
+- VBC News Thodupuzha
+- Whiplash Cinema
+- Zillar Barta News
 
